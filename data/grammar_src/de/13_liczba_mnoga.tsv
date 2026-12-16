@@ -1,0 +1,27 @@
+topic	Liczba mnoga	A1
+rule	Liczbę mnogą uczymy się
+rule	razem ze słowem; w lm
+rule	rodzajnik zawsze die.
+rule	  -e:  Tag → Tage
+rule	  -er: Kind → Kinder
+rule	  -n:  Frau → Frauen
+rule	  -s:  Auto → Autos
+rule	  –:   Lehrer → Lehrer
+page
+rule	Często dochodzi umlaut:
+rule	  Stadt → Städte
+rule	  Buch → Bücher
+rule	  Vater → Väter
+rule	Żeńskie zwykle -(e)n:
+rule	  Zeitung → Zeitungen
+rule	Obce i na -a, -o, -i: -s
+rule	  Hotel → Hotels
+rule	Celownik lm: +n (Kindern)
+choice	Ich habe zwei ___. (Kind)	Kinder	Kinde;Kinds	das Kind → die Kinder (-er)
+choice	Die ___ sind alt. (Buch)	Bücher	Buche;Buchs	das Buch → die Bücher (-er + umlaut)
+choice	Wir haben drei ___. (Auto)	Autos	Auto	na -o → -s: die Autos
+choice	Hier wohnen viele ___. (Frau)	Frauen	Frau	żeńskie: die Frau → die Frauen
+choice	In Polen gibt es viele ___. (Stadt)	Städte	Stadt;Städten	die Stadt → die Städte (umlaut + -e)
+choice	Meine ___ sind nett. (Lehrer)	Lehrer	Lehrers;Lehrern	-er: lm bez końcówki: die Lehrer
+choice	Ich esse zwei ___. (Apfel)	Äpfel	Apfel;Äpfeln	der Apfel → die Äpfel (tylko umlaut)
+choice	Ich spiele mit den ___. (Kind)	Kindern	Kinder;Kinde	celownik lm: + -n: mit den Kindern

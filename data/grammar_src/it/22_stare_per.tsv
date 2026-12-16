@@ -1,0 +1,34 @@
+topic	stare + gerundio	A2
+rule	stare + gerundio = właśnie
+rule	teraz coś robię:
+rule	  -are → -ando: parlando
+rule	  -ere/-ire → -endo:
+rule	  leggendo, dormendo
+rule	  Sto mangiando.
+rule	  – (Właśnie) jem.
+rule	stare: sto, stai, sta,
+rule	  stiamo, state, stanno
+page
+rule	Nieregularne:
+rule	  fare → facendo
+rule	  bere → bevendo
+rule	  dire → dicendo
+rule	Zwykły presente też ok;
+rule	stare + -ndo podkreśla
+rule	„w tej chwili”.
+rule	Przeszłość: stavo + -ndo
+rule	  Stavo uscendo.
+page
+rule	stare per + bezokolicznik
+rule	= zaraz coś zrobię:
+rule	  Sto per uscire.
+rule	  – Zaraz wychodzę.
+rule	  Il treno sta per partire.
+choice	Non posso parlare, sto ___.	mangiando	mangiare;mangiato	stare + gerundio
+choice	Cosa ___ facendo? (tu)	stai	sei;fai	stare: tu stai
+choice	Marco sta ___ un libro. (leggere)	leggendo	leggere;letto	-ere → -endo
+choice	I bambini stanno ___. (dormire)	dormendo	dormito;dormire	-ire → -endo
+choice	Stiamo ___ un caffè. (bere)	bevendo	bere;bevuto	bere → bevendo
+choice	Corri, il treno sta ___ partire!	per	a;di	stare per – zaraz
+choice	Quando hai chiamato, ___ uscendo.	stavo	sto;starò	przeszłość: stavo + gerundio
+choice	Aspetta, ___ per finire. (io)	sto	sono;ho	stare per: io sto per

@@ -1,0 +1,36 @@
+topic	Czas teraźniejszy	A1
+rule	-are (parlare):
+rule	  parlo, parli, parla,
+rule	  parliamo, parlate,
+rule	  parlano
+rule	-ere (prendere):
+rule	  prendo, prendi, prende,
+rule	  -iamo, -ete, -ono
+rule	-ire (dormire):
+rule	  dormo, dormi, dorme,
+page
+rule	  -iamo, -ite, -ono
+rule	Wiele -ire ma -isc-:
+rule	  capisco, capisci,
+rule	  capisce, capiamo,
+rule	  capite, capiscono
+rule	(bez -isc- w noi i voi)
+rule	Tak też: finire, pulire,
+rule	  preferire
+page
+rule	Presente też o bliskiej
+rule	przyszłości (jak w pl):
+rule	  Domani parto.
+rule	-care/-gare: h przed i:
+rule	  cerco, cerchi, cerchiamo
+rule	-iare: jedno i:
+rule	  mangiare → tu mangi
+rule	Akcent loro: PARlano
+choice	Io ___ italiano. (parlare)	parlo	parla;parli	io: -o
+choice	Tu ___ il treno? (prendere)	prendi	prende;prendo	tu: -i
+choice	Marco ___ fino alle dieci. (dormire)	dorme	dormi;dormo	-ire, lui: -e
+choice	Noi ___ a Milano. (abitare)	abitiamo	abitano;abitate	noi: -iamo
+choice	Non ___ la domanda. (io, capire)	capisco	capisci;capisce	capire: -isc-; io: capisco
+choice	Voi ___ alle otto? (finire)	finite	finisce;finiscono	-isc- nie w voi: finite
+choice	Loro ___ il tè. (preferire)	preferiscono	preferite;preferisce	loro: -iscono
+choice	Che cosa ___? (tu, cercare)	cerchi	cerco;cerca	-care: h przed i (cerchi)

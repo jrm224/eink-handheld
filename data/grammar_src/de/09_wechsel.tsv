@@ -1,0 +1,25 @@
+topic	In, an, auf: wo/wohin	A2
+rule	in, an, auf (i unter, über,
+rule	vor, hinter, neben…):
+rule	Wo? (gdzie?) → Dativ
+rule	  Ich bin im Park.
+rule	Wohin? (dokąd?) → Akk.
+rule	  Ich gehe in den Park.
+rule	Jak polskie: na stole –
+rule	na stół (dokąd?).
+page
+rule	Skróty:
+rule	in dem → im, an dem → am
+rule	  in das → ins
+rule	Czasowniki: liegen, stehen,
+rule	sein → Wo? (Dativ)
+rule	gehen, legen, stellen →
+rule	Wohin? (Akk.)
+choice	Das Buch liegt auf ___ Tisch.	dem	den;der	liegen: wo? → Dativ (der → dem)
+choice	Ich lege das Buch auf ___ Tisch.	den	dem;der	legen: wohin? → Akk. (der → den)
+choice	Wir gehen heute ___ Kino.	ins	im;in	wohin? → in das = ins
+choice	Ich bin heute ___ Kino.	im	ins;in	wo? → in dem = im
+choice	Das Bild hängt an ___ Wand.	der	die;den	wisi – wo? → Dativ (die → der)
+choice	Stell die Milch in ___ Kühlschrank!	den	dem;der	stellen: wohin? → Akk. (der → den)
+choice	Die Kinder spielen ___ Garten.	im	in den;ins	wo? → Dativ: im Garten
+choice	Wir sitzen ___ Tisch.	am	an den;ans	sitzen: wo? → an dem = am

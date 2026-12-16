@@ -1,0 +1,1102 @@
+rank	headword	pos	pl	ru	pl_ex	note
+1	e	spój.	i; a	Io e te.	Ja i ty.	przed samogłoską często ed
+2	essere	czas.	być	Sono stanco.	Jestem zmęczony.	sono, sei, è; part. stato (z essere)
+3	avere	czas.	mieć	Ho due fratelli.	Mam dwóch braci.	ho, hai, ha, abbiamo, hanno
+4	non	part.	nie	Non lo so.	Nie wiem.	
+5	che	spój.	że; który; co	So che hai ragione.	Wiem, że masz rację.	Che cosa? = Co?
+6	di	przyim.	z; od (dopełniacz)	È il libro di Marco.	To książka Marka.	di + il = del, della, dei, degli
+7	il	rodz.	rodzajnik określony (m)	Il treno è in ritardo.	Pociąg ma opóźnienie.	lm i; przed s+spółgł., z: lo / gli
+8	la	rodz.	rodzajnik (ż); ją	La porta è aperta.	Drzwi są otwarte.	lm le; jako zaimek: La vedo. = Widzę ją.
+9	un	rodz.	jakiś; jeden (m)	Ho un cane.	Mam psa.	rodzajnik nieokreślony; uno przed s+spółgł., z
+10	a	przyim.	do; w; na	Vado a Roma.	Jadę do Rzymu.	a + il = al, alla, ai, agli
+11	per	przyim.	dla; przez; żeby	Questo è per te.	To dla ciebie.	
+12	in	przyim.	w; do	Abito in Italia.	Mieszkam we Włoszech.	in + il = nel, nella, nei, negli
+13	una	rodz.	jakaś; jedna (ż)	Vorrei una birra.	Poproszę piwo.	rodzajnik nieokreślony; un' przed samogłoską
+14	fare	czas.	robić; zrobić	Che cosa fai?	Co robisz?	faccio, fai, fa; part. fatto
+15	mi	zaim.	mi; mnie; się	Mi piace il caffè.	Lubię kawę.	
+16	stare	czas.	być; czuć się; zostać	Come stai?	Jak się masz?	passato prossimo z essere; stare per = zaraz coś zrobić
+17	questo	zaim.	ten; to	Questo è mio fratello.	To mój brat.	
+18	si	zaim.	się	Come si chiama?	Jak się Pan nazywa?	si dice = mówi się
+19	la cosa	rz. ż	rzecz; co	Cosa vuoi?	Czego chcesz?	
+20	potere	czas.	móc	Posso entrare?	Mogę wejść?	posso, puoi, può, possiamo
+21	ma	spój.	ale	È caro, ma bello.	Jest drogi, ale ładny.	
+22	mio	zaim.	mój	Questa è mia madre.	To moja mama.	lm miei, mie; zwykle z rodzajnikiem: il mio
+23	andare	czas.	iść; jechać	Andiamo al cinema?	Idziemy do kina?	vado, vai, va; passato prossimo z essere
+24	lo	zaim.	go; to; rodzajnik (m)	Non lo so.	Nie wiem tego.	rodzajnik przed s+spółgł., z: lo zaino
+25	volere	czas.	chcieć	Voglio un gelato.	Chcę loda.	voglio, vuoi, vuole; vorrei = chciałbym
+26	con	przyim.	z (kimś, czymś)	Vieni con me?	Pójdziesz ze mną?	
+27	no	part.	nie	No, grazie.	Nie, dziękuję.	
+28	ti	zaim.	ci; cię; się	Ti amo.	Kocham cię.	
+29	sapere	czas.	wiedzieć; umieć	Sai nuotare?	Umiesz pływać?	so, sai, sa, sappiamo
+30	tutto	zaim.	wszystko; cały	Va tutto bene.	Wszystko w porządku.	tutti = wszyscy; tutto il giorno = cały dzień
+31	se	spój.	jeśli; czy	Se piove, resto a casa.	Jeśli pada, zostaję w domu.	
+32	da	przyim.	od; z; u	Vengo da Milano.	Jestem z Mediolanu.	da + il = dal; da Marco = u Marka
+33	quello	zaim.	tamten; to	Quello è il mio posto.	To jest moje miejsce.	przed rzecz.: quel, quella, quei, quegli
+34	dovere	czas.	musieć; być winnym	Devo andare.	Muszę iść.	devo, devi, deve; dovrei = powinienem
+36	come	przysł.	jak	Come ti chiami?	Jak masz na imię?	
+37	dire	czas.	mówić; powiedzieć	Cosa hai detto?	Co powiedziałeś?	dico, dici, dice; part. detto
+38	io	zaim.	ja	Io sono Marco.	Jestem Marco.	
+39	ci	zaim.	nas; nam; tam	Ci vediamo domani.	Do zobaczenia jutro.	c'è = jest; ci sono = są
+41	bene	przysł.	dobrze	Sto bene, grazie.	Dobrze się czuję, dzięki.	il bene = dobro
+42	tuo	zaim.	twój	Dov'è la tua borsa?	Gdzie jest twoja torba?	lm tuoi, tue
+43	molto	przysł.	bardzo; dużo	Grazie molto!	Bardzo dziękuję!	jako przym.: molti amici = wielu przyjaciół
+46	qui	przysł.	tu; tutaj	Vieni qui!	Chodź tutaj!	
+47	suo	zaim.	jego; jej; Pana/Pani	Questa è sua moglie.	To jego żona.	lm suoi, sue
+48	tu	zaim.	ty	Tu sei italiano?	Jesteś Włochem?	
+49	solo	przysł.	tylko; sam	Solo un caffè, grazie.	Tylko kawę, dziękuję.	przym.: da solo = sam, w pojedynkę
+50	me	zaim.	mnie; mi	È per me?	To dla mnie?	
+51	pensare	czas.	myśleć; sądzić	Penso di sì.	Myślę, że tak.	pensare a = myśleć o
+52	te	zaim.	ciebie; tobie	Questo è per te.	To dla ciebie.	
+54	ora	przysł.	teraz; godzina	Ora devo andare.	Teraz muszę iść.	l'ora (ż) = godzina: Che ore sono?
+55	altro	przym.	inny; drugi	Vuoi un altro caffè?	Chcesz jeszcze jedną kawę?	un altro = jeszcze jeden
+58	quando	przysł.	kiedy	Quando parti?	Kiedy wyjeżdżasz?	
+59	sì	part.	tak	Sì, certo.	Tak, oczywiście.	
+60	lei	zaim.	ona; Pani/Pan	Lei è mia sorella.	To moja siostra.	Lei = forma grzecznościowa
+61	ne	zaim.	tego; o tym; z tego	Ne voglio due.	Chcę dwa.	
+62	vedere	czas.	widzieć; zobaczyć	Ci vediamo dopo.	Do zobaczenia później.	part. visto/veduto
+66	venire	czas.	przychodzić; przyjść	Vieni alla festa?	Przyjdziesz na imprezę?	vengo, vieni, viene; passato prossimo z essere
+69	credere	czas.	wierzyć; sądzić	Non ci credo.	Nie wierzę.	
+70	primo	liczeb.	pierwszy	È la prima volta.	To pierwszy raz.	prima (przysł.) = wcześniej, przed
+71	mai	przysł.	nigdy	Non fumo mai.	Nigdy nie palę.	z non: non… mai
+72	o	spój.	albo; lub	Tè o caffè?	Herbata czy kawa?	
+73	anche	przysł.	też; także	Anch'io vengo.	Ja też idę.	
+74	il dio	rz. m	bóg; Bóg	Grazie a Dio!	Dzięki Bogu!	pl. gli dei
+75	grazie	wykrz.	dziękuję; dzięki	Grazie mille!	Wielkie dzięki!	la grazia = łaska; wdzięk
+76	chi	zaim.	kto	Chi è?	Kto to?	
+77	perché	przysł.	dlaczego; bo	Perché ridi?	Dlaczego się śmiejesz?	jako spój. = bo, ponieważ
+79	parlare	czas.	mówić; rozmawiać	Parli italiano?	Mówisz po włosku?	
+80	il signore	rz. m	pan	Buongiorno, signore.	Dzień dobry panu.	przed nazwiskiem: signor Rossi
+81	lui	zaim.	on	Lui è mio amico.	On jest moim przyjacielem.	
+82	allora	przysł.	więc; wtedy	Allora, andiamo?	To co, idziemy?	
+85	trovare	czas.	znaleźć; znajdować	Non trovo le chiavi.	Nie mogę znaleźć kluczy.	andare a trovare = odwiedzić
+86	vero	przym.	prawdziwy; prawda	È vero?	To prawda?	, vero? = prawda?
+87	niente	zaim.	nic	Non ho niente.	Nic nie mam.	
+88	qualcosa	zaim.	coś	Vuoi qualcosa da bere?	Chcesz coś do picia?	
+90	sentire	czas.	słyszeć; czuć	Mi senti?	Słyszysz mnie?	sentirsi = czuć się
+91	nostro	zaim.	nasz	È la nostra casa.	To nasz dom.	
+92	davvero	przysł.	naprawdę	Davvero? Non lo sapevo.	Naprawdę? Nie wiedziałem.	
+93	la casa	rz. ż	dom; mieszkanie	Torno a casa.	Wracam do domu.	a casa = w domu / do domu
+94	ancora	przysł.	jeszcze; wciąż	Sei ancora qui?	Jesteś jeszcze tutaj?	non ancora = jeszcze nie
+95	così	przysł.	tak; w ten sposób	Non parlare così!	Nie mów tak!	
+96	uno	liczeb.	jeden; ktoś	Ne prendo uno.	Wezmę jeden.	też rodzajnik przed s+spółgł., z: uno zaino
+97	dove	przysł.	gdzie; dokąd	Dove abiti?	Gdzie mieszkasz?	
+98	su	przyim.	na; o (temat)	Il libro è su quel tavolo.	Książka jest na tamtym stole.	su + il = sul, sulla, sui…
+99	piacere	czas.	podobać się; lubić	Mi piace questo film.	Podoba mi się ten film.	essere: mi è piaciuto; Piacere! = Miło mi!
+100	noi	zaim.	my; nas	Noi andiamo al mare.	Jedziemy nad morze.	
+101	due	liczeb.	dwa; dwie	Ho due fratelli.	Mam dwóch braci.	
+102	quindi	spój.	więc; zatem	Piove, quindi resto a casa.	Pada, więc zostaję w domu.	
+104	l'anno (m)	rz. m	rok	Ho trent'anni.	Mam trzydzieści lat.	Buon anno! = Szczęśliwego Nowego Roku!
+105	prendere	czas.	brać; wziąć; łapać	Prendo un caffè.	Wezmę kawę.	part. preso
+106	quanto	zaim.	ile; jak bardzo	Quanto costa?	Ile to kosztuje?	quanti anni hai? = ile masz lat?
+109	certo	przym.	pewny; pewien; jasne	Certo, vengo anch'io.	Jasne, też przyjdę.	un certo = pewien, jakiś
+110	l'amico (m)	rz. m	przyjaciel; kolega	È il mio migliore amico.	To mój najlepszy przyjaciel.	pl. gli amici; ż. l'amica, le amiche
+111	dare	czas.	dawać; dać	Mi dai il sale?	Podasz mi sól?	do, dai, dà, danno
+112	aspettare	czas.	czekać; oczekiwać	Aspetta un momento!	Poczekaj chwilę!	bez przyimka: aspetto te = czekam na ciebie
+113	sempre	przysł.	zawsze; ciągle	Arrivi sempre in ritardo.	Zawsze się spóźniasz.	
+114	chiamare	czas.	wołać; dzwonić; nazywać	Ti chiamo stasera.	Zadzwonię do ciebie wieczorem.	Come ti chiami? = Jak masz na imię?
+115	sembrare	czas.	wydawać się	Sembra stanco.	Wygląda na zmęczonego.	essere: è sembrato
+116	capire	czas.	rozumieć; zrozumieć	Non capisco.	Nie rozumiem.	capisco, capisci (-isc-)
+117	ad	przyim.	do; w; na (= a)	Vado ad Assisi.	Jadę do Asyżu.	forma a przed samogłoską
+118	proprio	przysł.	właśnie; naprawdę	È proprio bello!	Jest naprawdę piękny!	też przym.: la propria casa = własny dom
+119	un po'	przysł.	trochę	Aspetta un po'.	Poczekaj trochę.	skrót od poco
+120	il tempo	rz. m	czas; pogoda	Non ho tempo.	Nie mam czasu.	Che tempo fa? = Jaka jest pogoda?
+121	loro	zaim.	oni; one; ich	Loro sono di Roma.	Oni są z Rzymu.	il loro = ich (dzierż.)
+122	guardare	czas.	patrzeć; oglądać	Guardo la televisione.	Oglądam telewizję.	
+123	cercare	czas.	szukać; starać się	Cerco le chiavi.	Szukam kluczy.	cercare di + bezokol. = starać się
+124	forse	przysł.	może; być może	Forse domani piove.	Może jutro będzie padać.	
+125	li	zaim.	ich (biernik, m)	Li conosco bene.	Dobrze ich znam.	ż. le
+126	lasciare	czas.	zostawiać; pozwalać	Lasciami in pace!	Zostaw mnie w spokoju!	
+128	il giorno	rz. m	dzień	Buon giorno!	Dzień dobry!	
+129	la volta	rz. ż	raz	Ci vediamo la prossima volta.	Do zobaczenia następnym razem.	≠ pol. wolta
+130	il ragazzo	rz. m	chłopak; chłopiec	È un ragazzo simpatico.	To sympatyczny chłopak.	ragazzi = dzieciaki, ludzie
+131	poi	przysł.	potem; poza tym	Prima mangio, poi esco.	Najpierw zjem, potem wyjdę.	
+132	vi	zaim.	was; wam	Vi aspetto qui.	Czekam na was tutaj.	
+134	buono	przym.	dobry; smaczny	Questa pizza è buona.	Ta pizza jest dobra.	stopn. migliore; przed rz. m: buon
+135	la vita	rz. ż	życie	La vita è bella.	Życie jest piękne.	
+136	la parte	rz. ż	część; strona; rola	Da che parte vai?	W którą stronę idziesz?	da parte mia = z mojej strony
+137	fuori	przysł.	na zewnątrz; poza	Ti aspetto fuori.	Czekam na ciebie na zewnątrz.	
+138	cui	zaim.	który (po przyim.)	La casa in cui vivo.	Dom, w którym mieszkam.	
+139	nuovo	przym.	nowy	Ho una macchina nuova.	Mam nowy samochód.	di nuovo = znowu
+140	la persona	rz. ż	osoba; człowiek	È una brava persona.	To dobry człowiek.	zawsze ż.: lui è una persona…
+141	il lavoro	rz. m	praca	Vado al lavoro.	Idę do pracy.	
+142	qualcuno	zaim.	ktoś	C'è qualcuno?	Jest tu ktoś?	
+143	voi	zaim.	wy	Voi cosa fate?	A wy co robicie?	
+144	nessuno	zaim.	nikt; żaden	Non c'è nessuno.	Nikogo nie ma.	
+145	ciao	wykrz.	cześć; pa	Ciao, come stai?	Cześć, jak się masz?	
+146	riuscire	czas.	zdołać; udać się	Non riesco a dormire.	Nie mogę zasnąć.	riesco, riesci; essere: sono riuscito
+147	dopo	przysł.	potem; po	Ci vediamo dopo.	Do zobaczenia później.	dopo cena = po kolacji
+148	adesso	przysł.	teraz	Adesso non posso.	Teraz nie mogę.	
+149	l'uomo (m)	rz. m	mężczyzna; człowiek	Quell'uomo è mio zio.	Tamten mężczyzna to mój wujek.	pl. gli uomini
+150	il padre	rz. m	ojciec	Mio padre fa il medico.	Mój ojciec jest lekarzem.	
+151	il bisogno	rz. m	potrzeba	Ho bisogno di aiuto.	Potrzebuję pomocy.	avere bisogno di = potrzebować
+152	il posto	rz. m	miejsce; posada	Questo posto è libero?	Czy to miejsce jest wolne?	≠ pol. postój
+154	stesso	przym.	ten sam; sam	Abbiamo la stessa età.	Jesteśmy w tym samym wieku.	lo stesso = to samo; mimo to
+156	ed	spój.	i (= e)	Tu ed Elena venite?	Ty i Elena przyjdziecie?	forma e przed samogłoską
+157	la via	rz. ż	ulica; droga; precz	Abito in via Roma.	Mieszkam przy ulicy Roma.	Via! = Precz!; andare via = odejść
+158	tornare	czas.	wracać	Torno subito.	Zaraz wracam.	essere: sono tornato
+159	vostro	zaim.	wasz	È la vostra macchina?	To wasz samochód?	
+162	meglio	przysł.	lepiej	Sto meglio, grazie.	Czuję się lepiej, dzięki.	przysł.; przym. = migliore
+163	il modo	rz. m	sposób	Non c'è altro modo.	Nie ma innego sposobu.	in ogni modo = w każdym razie
+164	conoscere	czas.	znać; poznać	Conosci Marco?	Znasz Marca?	part. conosciuto
+165	sicuro	przym.	pewny; bezpieczny	Sei sicuro?	Jesteś pewien?	
+166	giusto	przym.	słuszny; właściwy; racja	Hai ragione, è giusto.	Masz rację, to słuszne.	Giusto! = Racja!
+167	tanto	przysł.	tak bardzo; dużo	Ti voglio tanto bene.	Bardzo cię kocham.	też przym.: tanti amici = wielu przyjaciół
+169	dispiacere	czas.	być przykro; przeszkadzać	Mi dispiace molto.	Bardzo mi przykro.	Ti dispiace se…? = Masz coś przeciw…?
+170	troppo	przysł.	za; zbyt; za dużo	È troppo caro.	To jest za drogie.	
+171	ogni	zaim.	każdy	Lavoro ogni giorno.	Pracuję codziennie.	nieodmienny
+172	servire	czas.	służyć; być potrzebnym	Ti serve aiuto?	Potrzebujesz pomocy?	mi serve = potrzebuję
+173	senza	przyim.	bez	Un caffè senza zucchero.	Kawa bez cukru.	
+174	il problema	rz. m	problem	Nessun problema!	Żaden problem!	rodz. m mimo -a; pl. i problemi
+175	qualche	zaim.	kilka; jakiś	Resto qualche giorno.	Zostaję kilka dni.	zawsze z lp.: qualche giorno
+176	succedere	czas.	zdarzyć się; stać się	Cosa è successo?	Co się stało?	essere; part. successo
+177	ecco	part.	oto; proszę	Ecco il tuo caffè.	Oto twoja kawa.	eccomi = jestem
+178	la donna	rz. ż	kobieta	Quella donna è mia madre.	Ta kobieta to moja mama.	
+179	entrare	czas.	wchodzić; wejść	Posso entrare?	Mogę wejść?	essere: sono entrato
+180	grande	przym.	duży; wielki; dorosły	Ho una casa grande.	Mam duży dom.	stopn. maggiore, massimo
+181	la ragazza	rz. ż	dziewczyna	Lei è la mia ragazza.	To moja dziewczyna.	
+182	male	przysł.	źle; ból; zło	Mi fa male la testa.	Boli mnie głowa.	rz.: il male; mal di testa
+183	la mamma	rz. ż	mama	Ciao, mamma!	Cześć, mamo!	
+184	tra	przyim.	między; wśród; za (czas)	Arrivo tra dieci minuti.	Będę za dziesięć minut.	= fra
+185	già	przysł.	już	Hai già mangiato?	Już jadłeś?	Già! = No właśnie!
+186	mettere	czas.	kłaść; stawiać; wkładać	Metti il latte in frigo.	Wstaw mleko do lodówki.	part. messo
+187	la madre	rz. ż	matka	Mia madre è insegnante.	Moja matka jest nauczycielką.	
+188	ce	zaim.	nam; to (przed lo/la/ne)	Ce l'ho.	Mam to.	forma ci przed lo, la, li, le, ne
+189	il favore	rz. m	przysługa; łaska	Per favore, aiutami.	Proszę, pomóż mi.	per favore = proszę
+190	il successo	rz. m	sukces	Il film ha avuto successo.	Film odniósł sukces.	też part. od succedere: è successo
+191	il momento	rz. m	chwila; moment	Un momento, per favore.	Chwileczkę, proszę.	
+192	uscire	czas.	wychodzić; wyjść	Stasera esco con gli amici.	Wieczorem wychodzę ze znajomymi.	esco, esci, escono; essere
+193	pronto	przym.	gotowy; halo (telefon)	Sei pronta? Andiamo!	Gotowa? Idziemy!	Pronto? = Halo? (przez telefon)
+194	pregare	czas.	modlić się; prosić	Ti prego, aiutami.	Proszę cię, pomóż mi.	prego = proszę (nie ma za co)
+195	arrivare	czas.	przyjeżdżać; przychodzić	Il treno arriva alle otto.	Pociąg przyjeżdża o ósmej.	passato prossimo z essere
+196	il figlio	rz. m	syn; lm dzieci	Ho due figli.	Mam dwoje dzieci.	i figli = synowie lub dzieci
+198	tenere	czas.	trzymać; mieć	Tieni, è per te.	Masz, to dla ciebie.	tengo, tieni; tenuto
+199	il tipo	rz. m	typ; rodzaj; gość	Che tipo di musica ascolti?	Jakiej muzyki słuchasz?	pot. un tipo = jakiś facet
+200	chiedere	czas.	pytać; prosić	Posso chiederti una cosa?	Mogę cię o coś zapytać?	part. chiesto
+201	la mano	rz. ż	ręka; dłoń	Lavati le mani.	Umyj ręce.	pl. le mani; rodz. żeński!
+202	piccolo	przym.	mały	Abito in una piccola città.	Mieszkam w małym mieście.	
+204	il bambino	rz. m	dziecko; chłopczyk	Il bambino dorme.	Dziecko śpi.	
+205	l'idea (f)	rz. ż	pomysł; pojęcie	Che bella idea!	Świetny pomysł!	Non ho idea. = Nie mam pojęcia.
+206	i soldi	rz. lm	pieniądze	Non ho soldi.	Nie mam pieniędzy.	il soldo = grosz
+207	il caso	rz. m	przypadek; sprawa	Per caso hai una penna?	Masz może długopis?	in ogni caso = w każdym razie
+208	appena	przysł.	ledwo; dopiero co	Sono appena arrivato.	Właśnie przyjechałem.	
+209	la forza	rz. ż	siła; dalej!	Forza, ce la fai!	Dalej, dasz radę!	
+210	tre	liczeb.	trzy	Ho tre fratelli.	Mam trzech braci.	
+211	oggi	przysł.	dzisiaj	Oggi fa caldo.	Dziś jest gorąco.	
+212	l'accordo (m)	rz. m	zgoda; umowa	Sono d'accordo con te.	Zgadzam się z tobą.	d'accordo = zgoda, OK
+213	bastare	czas.	wystarczać	Basta così, grazie.	Wystarczy, dziękuję.	Basta! = Dość!; z essere
+214	la gente	rz. ż	ludzie	C'è tanta gente qui.	Jest tu dużo ludzi.	lp.: la gente è…
+215	lavorare	czas.	pracować	Lavoro in un ufficio.	Pracuję w biurze.	
+216	morire	czas.	umierać; umrzeć	Muoio di fame!	Umieram z głodu!	muoio; part. morto; z essere
+217	amare	czas.	kochać	Ti amo tanto.	Bardzo cię kocham.	
+218	il nome	rz. m	imię; nazwa	Qual è il tuo nome?	Jak masz na imię?	cognome = nazwisko
+221	dentro	przysł.	w środku; wewnątrz	Vieni dentro, fa freddo.	Wejdź do środka, zimno.	
+222	diventare	czas.	stać się; zostać	Voglio diventare medico.	Chcę zostać lekarzem.	z essere
+223	la famiglia	rz. ż	rodzina	La mia famiglia è grande.	Moja rodzina jest duża.	
+224	la signora	rz. ż	pani	Buongiorno, signora!	Dzień dobry pani!	
+225	il mondo	rz. m	świat	Il mondo è piccolo.	Świat jest mały.	tutto il mondo = cały świat
+227	la faccia	rz. ż	twarz	Lavati la faccia.	Umyj twarz.	też: (che io) faccia od fare
+228	nulla	zaim.	nic	Non è successo nulla.	Nic się nie stało.	= niente; nullo = nieważny
+229	insieme	przysł.	razem	Ceniamo insieme stasera?	Zjemy razem kolację?	
+230	subito	przysł.	od razu; natychmiast	Torno subito.	Zaraz wracam.	
+231	vivere	czas.	żyć; mieszkać	Vivo a Roma.	Mieszkam w Rzymie.	part. vissuto
+232	la notte	rz. ż	noc	Buona notte!	Dobranoc!	
+233	la scusa	rz. ż	przeprosiny; wymówka	Scusa, che ore sono?	Przepraszam, która godzina?	Scusa! = Przepraszam! (na ty)
+234	bello	przym.	piękny; ładny	Che bella giornata!	Jaki piękny dzień!	bel/bello/bella jak artykuł
+235	la ragione	rz. ż	racja; powód	Hai ragione.	Masz rację.	avere ragione = mieć rację
+236	rimanere	czas.	zostawać; pozostać	Rimango a casa stasera.	Zostaję dziś w domu.	rimango; rimasto; z essere
+237	ascoltare	czas.	słuchać	Ascolta, ho un'idea.	Słuchaj, mam pomysł.	
+241	la storia	rz. ż	historia; opowieść	È una lunga storia.	To długa historia.	
+243	mangiare	czas.	jeść	Cosa mangiamo stasera?	Co jemy dziś wieczorem?	
+244	passare	czas.	przechodzić; spędzać	Mi passi il sale?	Podasz mi sól?	passare il tempo = spędzać czas
+245	morto	przym.	martwy; zmarły	Il pesce è morto.	Ryba nie żyje.	part. od morire
+246	il tesoro	rz. m	skarb; kochanie	Vieni qui, tesoro.	Chodź tu, kochanie.	
+247	finire	czas.	kończyć; skończyć	Ho finito il lavoro.	Skończyłem pracę.	finisco, finisci
+248	la testa	rz. ż	głowa	Mi fa male la testa.	Boli mnie głowa.	
+249	sotto	przyim.	pod; na dole	Il gatto è sotto il letto.	Kot jest pod łóżkiem.	
+252	il dottore	rz. m	lekarz; doktor	Devo andare dal dottore.	Muszę iść do lekarza.	przed nazwiskiem: dottor Rossi
+253	scusare	czas.	przepraszać; wybaczać	Mi scusi, signora.	Przepraszam panią.	Scusi! = Przepraszam! (na pan/pani)
+256	la settimana	rz. ż	tydzień	Ci vediamo la settimana prossima.	Do zobaczenia za tydzień.	
+257	il minuto	rz. m	minuta	Aspetta un minuto.	Poczekaj minutę.	rodz. męski!
+258	la moglie	rz. ż	żona	Questa è mia moglie.	To moja żona.	pl. le mogli
+259	la porta	rz. ż	drzwi	Chiudi la porta, per favore.	Zamknij drzwi, proszę.	lp. = drzwi; też: porta od portare
+260	il fratello	rz. m	brat	Mio fratello è più grande.	Mój brat jest starszy.	fratelli = bracia lub rodzeństwo
+261	secondo	przyim.	według; drugi; sekunda	Secondo me, hai ragione.	Moim zdaniem masz rację.	un secondo = sekunda
+262	ricordare	czas.	pamiętać; przypominać	Non ricordo il suo nome.	Nie pamiętam jego imienia.	ricordarsi di = pamiętać o
+263	portare	czas.	nosić; przynosić; zabrać	Porto il vino stasera.	Przyniosę dziś wino.	
+264	sperare	czas.	mieć nadzieję	Spero di sì.	Mam nadzieję, że tak.	
+266	aiutare	czas.	pomagać	Posso aiutarti?	Mogę ci pomóc?	
+268	quale	zaim.	który; jaki	Quale preferisci?	Który wolisz?	qual è (bez apostrofu)
+269	cambiare	czas.	zmieniać; wymieniać	Hai cambiato casa?	Przeprowadziłeś się?	
+270	perdere	czas.	tracić; gubić; przegrać	Ho perso le chiavi.	Zgubiłem klucze.	part. perso
+271	restare	czas.	zostawać	Resta qui con me.	Zostań tu ze mną.	z essere
+272	l'occhio (m)	rz. m	oko	Ha gli occhi azzurri.	Ma niebieskie oczy.	Occhio! = Uwaga!
+273	l'aiuto (m)	rz. m	pomoc	Grazie per l'aiuto.	Dzięki za pomoc.	Aiuto! = Ratunku!
+274	uccidere	czas.	zabić; zabijać	Il fumo uccide.	Palenie zabija.	part. ucciso
+275	piano	przysł.	powoli; cicho; piętro	Parla piano, per favore.	Mów wolniej, proszę.	il piano = piętro; plan
+276	meno	przysł.	mniej; minus	Costa meno di dieci euro.	Kosztuje mniej niż dziesięć euro.	le tre meno un quarto = za kwadrans trzecia
+277	l'amore (m)	rz. m	miłość; kochanie	Amore, sei pronto?	Kochanie, gotowy?	
+278	alcuni	zaim.	kilka; niektórzy	Ho alcuni amici a Roma.	Mam kilku przyjaciół w Rzymie.	alcune (ż)
+279	avanti	przysł.	naprzód; proszę wejść	Avanti, entra pure!	Proszę, wejdź!	
+280	la macchina	rz. ż	samochód; maszyna	Andiamo in macchina.	Jedziemy samochodem.	≠ pol. machina
+281	provare	czas.	próbować; przymierzać	Posso provare questa giacca?	Mogę przymierzyć tę kurtkę?	
+282	la polizia	rz. ż	policja	Chiama la polizia!	Dzwoń na policję!	
+283	lì	przysł.	tam	Mettilo lì.	Połóż to tam.	
+285	il letto	rz. m	łóżko	Vado a letto.	Idę spać.	też part. od leggere
+287	la morte	rz. ż	śmierć	Mi annoio a morte.	Śmiertelnie się nudzę.	
+288	la paura	rz. ż	strach	Ho paura del buio.	Boję się ciemności.	avere paura di = bać się
+289	fino	przyim.	aż (do); do	Resto qui fino a domani.	Zostaję tu do jutra.	zwykle fino a; fino a quando = dopóki
+290	mentre	spój.	podczas gdy; kiedy	Leggo mentre mangio.	Czytam, kiedy jem.	
+292	la fine	rz. ż	koniec	Alla fine ha vinto lui.	W końcu to on wygrał.	il fine = cel; fine settimana = weekend
+293	felice	przym.	szczęśliwy	Sono felice di vederti.	Cieszę się, że cię widzę.	
+294	usare	czas.	używać	Posso usare il telefono?	Mogę skorzystać z telefonu?	
+295	il capo	rz. m	szef; głowa	Il capo è in ufficio.	Szef jest w biurze.	
+296	bere	czas.	pić	Vuoi bere qualcosa?	Chcesz się czegoś napić?	bevo, bevi; part. bevuto
+298	domani	przysł.	jutro	Ci vediamo domani.	Do zobaczenia jutro.	
+299	la parola	rz. ż	słowo	Non capisco questa parola.	Nie rozumiem tego słowa.	
+300	la domanda	rz. ż	pytanie; podanie	Posso farti una domanda?	Mogę cię o coś zapytać?	
+301	abbastanza	przysł.	dość; wystarczająco	Ho mangiato abbastanza.	Zjadłem dosyć.	
+302	il passato	rz. m	przeszłość	Il passato non torna.	Przeszłość nie wraca.	też part. od passare
+303	poco	przysł.	mało; trochę	Ho poco tempo.	Mam mało czasu.	un po' = trochę; tra poco = zaraz
+304	la prova	rz. ż	dowód; próba	Non abbiamo prove.	Nie mamy dowodów.	
+306	vicino	przysł.	blisko; obok	Abito vicino alla stazione.	Mieszkam blisko dworca.	il vicino = sąsiad
+307	comunque	przysł.	jednak; tak czy inaczej	Grazie comunque.	Mimo wszystko dziękuję.	
+308	presto	przysł.	wcześnie; szybko; zaraz	A presto!	Do zobaczenia wkrótce!	
+309	serio	przym.	poważny	Sei serio?	Mówisz poważnie?	sul serio = naprawdę, na serio
+310	il mese	rz. m	miesiąc	Torno il mese prossimo.	Wracam w przyszłym miesiącu.	
+311	nemmeno	przysł.	nawet nie; też nie	Non lo so nemmeno io.	Ja też tego nie wiem.	
+312	la sera	rz. ż	wieczór	Buona sera!	Dobry wieczór!	
+313	il ricordo	rz. m	wspomnienie; pamiątka	È un bel ricordo.	To miłe wspomnienie.	
+314	il giro	rz. m	przejażdżka; obrót	Facciamo un giro?	Przejdziemy się?	in giro = wokół, po okolicy
+317	importare	czas.	mieć znaczenie	Non importa.	Nieważne.	Non m'importa = nie obchodzi mnie
+319	strano	przym.	dziwny	Che strano!	Jakie to dziwne!	
+320	dormire	czas.	spać	Vado a dormire.	Idę spać.	
+322	neanche	przysł.	nawet nie; też nie	Neanche per sogno!	Nawet o tym nie myśl!	
+323	il punto	rz. m	punkt; kropka	Qual è il punto?	O co właściwie chodzi?	
+324	la strada	rz. ż	ulica; droga	Attraversa la strada.	Przejdź przez ulicę.	
+325	significare	czas.	znaczyć	Cosa significa?	Co to znaczy?	
+326	qua	przysł.	tu; tutaj	Vieni qua!	Chodź tutaj!	
+328	il diavolo	rz. m	diabeł	Che diavolo fai?	Co ty, do diabła, robisz?	
+329	la figlia	rz. ż	córka	Mia figlia ha sei anni.	Moja córka ma sześć lat.	
+330	quasi	przysł.	prawie	Sono quasi pronto.	Jestem prawie gotowy.	
+332	la colpa	rz. ż	wina	Non è colpa mia.	To nie moja wina.	
+333	prossimo	przym.	następny; przyszły	Scendo alla prossima.	Wysiadam na następnym.	
+334	contro	przyim.	przeciw; o	Sono contro la guerra.	Jestem przeciwko wojnie.	
+335	importante	przym.	ważny	È molto importante.	To bardzo ważne.	
+336	fantastico	przym.	fantastyczny	È un'idea fantastica!	To fantastyczny pomysł!	
+338	funzionare	czas.	działać	Il telefono non funziona.	Telefon nie działa.	
+340	immaginare	czas.	wyobrażać sobie	Immagino di sì.	Chyba tak.	
+341	continuare	czas.	kontynuować	Continua a parlare.	Mów dalej.	continuare a + bezokol.
+342	invece	przysł.	natomiast; zamiast tego	Io invece resto qui.	Ja natomiast zostaję.	invece di = zamiast
+343	la terra	rz. ż	ziemia	È caduto per terra.	Upadł na ziemię.	
+345	intendere	czas.	mieć na myśli; zamierzać	Cosa intendi?	Co masz na myśli?	
+346	il dollaro	rz. m	dolar	Costa dieci dollari.	Kosztuje dziesięć dolarów.	
+348	almeno	przysł.	przynajmniej	Almeno prova!	Przynajmniej spróbuj!	
+350	la scuola	rz. ż	szkoła	Vado a scuola a piedi.	Chodzę do szkoły pieszo.	
+351	vecchio	przym.	stary	È un vecchio amico.	To stary przyjaciel.	
+352	possibile	przym.	możliwy	Non è possibile!	To niemożliwe!	
+353	rispondere	czas.	odpowiadać	Rispondi al telefono!	Odbierz telefon!	part. risposto
+354	aprire	czas.	otwierać	Puoi aprire la finestra?	Możesz otworzyć okno?	part. aperto
+355	giocare	czas.	grać; bawić się	I bambini giocano fuori.	Dzieci bawią się na dworze.	giocare a calcio = grać w piłkę
+356	capitare	czas.	zdarzać się	Sono cose che capitano.	Takie rzeczy się zdarzają.	passato prossimo z essere
+357	magari	przysł.	może; oby	Magari domani piove.	Może jutro będzie padać.	Magari! = Oby!
+358	parere	czas.	wydawać się	Mi pare giusto.	Wydaje mi się to słuszne.	il parere = opinia
+359	il cuore	rz. m	serce	Ti amo con tutto il cuore.	Kocham cię całym sercem.	
+360	iniziare	czas.	zaczynać	Il film inizia alle otto.	Film zaczyna się o ósmej.	
+361	difficile	przym.	trudny	Non è difficile.	To nie jest trudne.	
+362	rendere	czas.	oddawać; czynić	Mi rendi felice.	Uszczęśliwiasz mnie.	part. reso; rendersi conto = zdać sobie sprawę
+363	vivo	przym.	żywy	È ancora vivo.	On wciąż żyje.	
+364	cominciare	czas.	zaczynać	Cominciamo subito.	Zaczynajmy od razu.	
+365	forte	przym.	silny; mocny; głośny	Parla più forte!	Mów głośniej!	
+366	il papà	rz. m	tata	Il mio papà cucina bene.	Mój tata dobrze gotuje.	
+367	stasera	przysł.	dziś wieczorem	Che fai stasera?	Co robisz dziś wieczorem?	
+368	pagare	czas.	płacić	Pago io.	Ja płacę.	
+370	l'agente (m)	rz. m	agent; policjant	L'agente mi ha fermato.	Policjant mnie zatrzymał.	
+371	il numero	rz. m	numer; liczba	Mi dai il tuo numero?	Dasz mi swój numer?	
+372	il corpo	rz. m	ciało	Mi fa male tutto il corpo.	Boli mnie całe ciało.	≠ pol. korpus
+374	indietro	przysł.	do tyłu; z powrotem	Torna indietro!	Wróć!	
+375	bravo	przym.	zdolny; dobry; grzeczny	Sei molto bravo!	Świetnie ci idzie!	≠ pol. brawo (tylko okrzyk)
+376	il sangue	rz. m	krew	Ha perso molto sangue.	Stracił dużo krwi.	
+377	mezzo	przym.	pół; połowa	Sono le tre e mezzo.	Jest wpół do czwartej.	in mezzo a = pośrodku
+378	ricevere	czas.	dostawać; otrzymywać	Hai ricevuto il messaggio?	Dostałeś wiadomość?	
+380	la stanza	rz. ż	pokój	La mia stanza è piccola.	Mój pokój jest mały.	≠ pol. stancja
+381	il marito	rz. m	mąż	Mio marito lavora qui.	Mój mąż tu pracuje.	
+382	la traduzione	rz. ż	tłumaczenie; przekład	La traduzione è sbagliata.	Tłumaczenie jest błędne.	
+383	l'acqua (f)	rz. ż	woda	Un bicchiere d'acqua, per favore.	Szklankę wody, proszę.	
+384	pure	przysł.	też; nawet; śmiało	Entra pure!	Wejdź, śmiało!	puro (przym.) = czysty
+385	ieri	przysł.	wczoraj	Ieri ho lavorato tanto.	Wczoraj dużo pracowałem.	
+386	caro	przym.	drogi; kochany	Questo ristorante è caro.	Ta restauracja jest droga.	Caro Marco = Drogi Marku
+387	la festa	rz. ż	impreza; święto	Stasera c'è una festa.	Dziś wieczorem jest impreza.	
+388	l'affare (m)	rz. m	interes; sprawa	È un buon affare.	To dobry interes.	≠ pol. afera; gli affari = biznes
+389	l'auto (f)	rz. ż	samochód; auto	Ho lasciato l'auto qui.	Zostawiłem tu samochód.	pl. le auto
+390	lungo	przym.	długi	È un viaggio lungo.	To długa podróż.	lungo il fiume = wzdłuż rzeki
+391	ciò	zaim.	to	Ciò non è vero.	To nieprawda.	ciò che = to, co
+392	comprare	czas.	kupować; kupić	Devo comprare il pane.	Muszę kupić chleb.	
+393	il piede	rz. m	stopa; noga	Mi fa male il piede.	Boli mnie stopa.	a piedi = pieszo
+394	la sorella	rz. ż	siostra	Mia sorella vive a Roma.	Moja siostra mieszka w Rzymie.	
+395	veramente	przysł.	naprawdę; prawdę mówiąc	Sei veramente gentile.	Jesteś naprawdę miły.	
+396	qualsiasi	zaim.	jakikolwiek; każdy	Chiamami a qualsiasi ora.	Dzwoń o każdej porze.	nieodmienny
+397	incontrare	czas.	spotkać; spotykać	Ho incontrato Luca ieri.	Wczoraj spotkałem Lucę.	
+399	scappare	czas.	uciec; uciekać	Il gatto è scappato.	Kot uciekł.	passato prossimo z essere
+400	il telefono	rz. m	telefon	Ti chiamo al telefono.	Zadzwonię do ciebie.	
+401	il senso	rz. m	sens; zmysł; uczucie	Non ha senso.	To nie ma sensu.	
+402	la roba	rz. ż	rzeczy; coś	Prendi la tua roba.	Weź swoje rzeczy.	≠ pol. robota
+403	chiudere	czas.	zamykać; zamknąć	Chiudi la porta, per favore.	Zamknij drzwi, proszę.	part. chiuso
+404	diverso	przym.	inny; różny	Ora è tutto diverso.	Teraz wszystko jest inne.	diversi = kilka, różne
+405	il sacco	rz. m	worek; mnóstwo	Ho un sacco di lavoro.	Mam mnóstwo pracy.	un sacco di = mnóstwo
+406	entrambi	zaim.	obaj; oboje	Siamo entrambi stanchi.	Oboje jesteśmy zmęczeni.	ż. entrambe
+407	durare	czas.	trwać	Il film dura due ore.	Film trwa dwie godziny.	durante = podczas
+408	dietro	przyim.	za; z tyłu	La scuola è dietro la chiesa.	Szkoła jest za kościołem.	
+409	alto	przym.	wysoki; głośny	Mio fratello è molto alto.	Mój brat jest bardzo wysoki.	ad alta voce = na głos
+410	ultimo	przym.	ostatni	È l'ultimo treno.	To ostatni pociąg.	
+411	la foto	rz. ż	zdjęcie	Facciamo una foto!	Zróbmy zdjęcie!	pl. le foto
+412	controllare	czas.	sprawdzać; kontrolować	Controlla la tua email.	Sprawdź swojego maila.	
+413	mandare	czas.	wysyłać; posyłać	Ti mando un messaggio.	Wyślę ci wiadomość.	≠ pol. mandat
+415	cinque	liczeb.	pięć	Abbiamo cinque minuti.	Mamy pięć minut.	
+416	verso	przyim.	w stronę; około	Andiamo verso casa.	Idziemy w stronę domu.	verso le otto = około ósmej; il verso = wers
+417	la vista	rz. ż	widok; wzrok	Che bella vista!	Jaki piękny widok!	≠ pol. wizyta
+418	l'ufficio (m)	rz. m	biuro; urząd	Sono in ufficio.	Jestem w biurze.	
+419	il genere	rz. m	rodzaj; gatunek	Non è il mio genere.	To nie w moim stylu.	in genere = zazwyczaj
+420	la guerra	rz. ż	wojna	La guerra è finita.	Wojna się skończyła.	
+421	la signorina	rz. ż	panienka; pani	Buongiorno, signorina!	Dzień dobry pani!	
+423	quattro	liczeb.	cztery	Siamo in quattro.	Jest nas czworo.	
+424	l'attimo (m)	rz. m	chwila; moment	Aspetta un attimo.	Poczekaj chwilę.	
+425	il conto	rz. m	rachunek; konto	Il conto, per favore.	Poproszę rachunek.	rendersi conto = zdać sobie sprawę
+426	salvare	czas.	ratować; zapisać	Mi hai salvato la vita.	Uratowałeś mi życie.	
+427	unico	przym.	jedyny; wyjątkowy	Sei l'unico amico.	Jesteś jedynym przyjacielem.	
+428	il film	rz. m	film	Che film vediamo?	Jaki film obejrzymy?	pl. i film
+429	probabilmente	przysł.	prawdopodobnie	Probabilmente pioverà.	Prawdopodobnie będzie padać.	
+430	scoprire	czas.	odkryć; dowiedzieć się	Ho scoperto la verità.	Odkryłem prawdę.	part. scoperto
+432	fermare	czas.	zatrzymać; zatrzymywać	Fermati qui, per favore.	Zatrzymaj się tu, proszę.	fermarsi = zatrzymać się
+434	il gioco	rz. m	gra; zabawa	È solo un gioco.	To tylko gra.	
+435	la squadra	rz. ż	drużyna; zespół	La nostra squadra ha vinto.	Nasza drużyna wygrała.	
+437	il segreto	rz. m	tajemnica; sekret	È un segreto.	To tajemnica.	też przym.: tajny
+438	esatto	przym.	dokładny; właśnie	Esatto, hai ragione.	Właśnie, masz rację.	
+439	divertente	przym.	zabawny; śmieszny	È un film divertente.	To zabawny film.	
+440	il resto	rz. m	reszta	Tenga il resto.	Reszty nie trzeba.	
+441	stupido	przym.	głupi	Che domanda stupida!	Co za głupie pytanie!	
+442	ottimo	przym.	świetny; doskonały	È un'ottima idea.	To świetny pomysł.	
+443	il passo	rz. m	krok	Un passo alla volta.	Krok po kroku.	a due passi = bardzo blisko
+444	il cavolo	rz. m	kapusta; kurczę	Che cavolo fai?	Co ty, do licha, robisz?	potocznie: Cavolo! = Kurczę!
+445	il paio	rz. m	para	Un paio di scarpe nuove.	Para nowych butów.	pl. le paia; un paio di = kilka
+446	il motivo	rz. m	powód	Per quale motivo?	Z jakiego powodu?	≠ pol. motyw (zwykle powód)
+447	l'omicidio (m)	rz. m	zabójstwo	È un caso di omicidio.	To sprawa zabójstwa.	
+449	il pezzo	rz. m	kawałek; część	Vuoi un pezzo di torta?	Chcesz kawałek ciasta?	
+451	scrivere	czas.	pisać	Scrivimi presto!	Napisz do mnie szybko!	part. scritto
+452	fermo	przym.	nieruchomy; stojący	Sta' fermo un attimo!	Nie ruszaj się chwilę!	Fermo! = Stój!
+453	perfetto	przym.	idealny; doskonały	Perfetto, ci vediamo domani.	Świetnie, do jutra.	
+454	il tizio	rz. m	gość; facet	Chi è quel tizio?	Kim jest ten gość?	
+455	seguire	czas.	iść za; śledzić	Seguimi, ti faccio vedere.	Chodź za mną, pokażę ci.	
+457	esattamente	przysł.	dokładnie	È esattamente così.	Dokładnie tak jest.	
+458	lontano	przysł.	daleko; daleki	Abito lontano da qui.	Mieszkam daleko stąd.	
+459	giovane	przym.	młody	È ancora giovane.	On jest jeszcze młody.	i giovani = młodzież
+460	il cane	rz. m	pies	Ho un cane nero.	Mam czarnego psa.	
+461	sopra	przyim.	nad; na; na górze	Il gatto è sopra il letto.	Kot jest na łóżku.	
+462	preoccupare	czas.	martwić; niepokoić	Non preoccuparti!	Nie martw się!	preoccuparsi = martwić się
+463	la pistola	rz. ż	pistolet	Metti giù la pistola!	Odłóż pistolet!	
+464	la notizia	rz. ż	wiadomość; nowina	Ho una bella notizia.	Mam dobrą wiadomość.	le notizie = wiadomości (TV)
+466	la mente	rz. ż	umysł; myśl	Ho in mente un'idea.	Mam pewien pomysł.	≠ mente (od mentire = kłamie)
+467	il capitano	rz. m	kapitan	Sì, capitano!	Tak jest, kapitanie!	
+468	il controllo	rz. m	kontrola	È tutto sotto controllo.	Wszystko jest pod kontrolą.	
+469	sbagliato	przym.	błędny; zły	Hai fatto la scelta sbagliata.	Dokonałeś złego wyboru.	numero sbagliato = pomyłka
+470	facile	przym.	łatwy	Non è facile.	To nie jest łatwe.	
+472	la fortuna	rz. ż	szczęście; los	Buona fortuna!	Powodzenia!	≠ pol. fortuna (majątek)
+473	imparare	czas.	uczyć się; nauczyć się	Voglio imparare il polacco.	Chcę nauczyć się polskiego.	
+474	umano	przym.	ludzki	È un errore umano.	To ludzki błąd.	l'essere umano = człowiek
+475	il matrimonio	rz. m	ślub; małżeństwo	Il matrimonio è a maggio.	Ślub jest w maju.	
+476	il messaggio	rz. m	wiadomość	Ti ho lasciato un messaggio.	Zostawiłem ci wiadomość.	
+477	brutto	przym.	brzydki; zły	Che brutto tempo!	Co za brzydka pogoda!	≠ pol. brutto
+478	sedere	czas.	siedzieć	Siediti qui, per favore.	Usiądź tutaj, proszę.	sedersi = usiąść; il sedere = tyłek
+479	l'aspetto (m)	rz. m	wygląd; aspekt	Ha un aspetto stanco.	Wygląda na zmęczonego.	też aspetto = czekam (aspettare)
+480	il libro	rz. m	książka	Sto leggendo un bel libro.	Czytam dobrą książkę.	
+481	la cena	rz. ż	kolacja	A che ora è la cena?	O której jest kolacja?	≠ pol. cena (cena = prezzo)
+483	il volto	rz. m	twarz	Ha un volto molto dolce.	Ma bardzo łagodną twarz.	
+485	il genitore	rz. m	rodzic	I miei genitori vivono a Roma.	Moi rodzice mieszkają w Rzymie.	
+486	il fuoco	rz. m	ogień	Accendi il fuoco, per favore.	Rozpal ogień, proszę.	
+487	là	przysł.	tam	Mettilo là, sul tavolo.	Połóż to tam, na stole.	
+488	spiacere	czas.	być przykro	Mi spiace, non posso venire.	Przykro mi, nie mogę przyjść.	zwykle mi spiace = przykro mi
+489	la causa	rz. ż	przyczyna; sprawa	Qual è la causa del problema?	Jaka jest przyczyna problemu?	a causa di = z powodu
+490	l'inizio (m)	rz. m	początek	È solo l'inizio.	To dopiero początek.	
+491	interessare	czas.	interesować	Il calcio non mi interessa.	Piłka nożna mnie nie interesuje.	
+493	vincere	czas.	wygrać; zwyciężyć	Chi ha vinto la partita?	Kto wygrał mecz?	imiesł. vinto
+495	la cura	rz. ż	opieka; leczenie	Abbi cura di te.	Dbaj o siebie.	≠ pol. kura (kura = gallina)
+497	colpire	czas.	uderzyć; trafić	La palla mi ha colpito.	Piłka mnie uderzyła.	
+498	l'avvocato (m)	rz. m	adwokat; prawnik	Voglio parlare con un avvocato.	Chcę porozmawiać z adwokatem.	
+499	la vittima	rz. ż	ofiara	È stato vittima di un furto.	Padł ofiarą kradzieży.	zawsze rodz. ż, także o mężczyźnie
+500	nero	przym.	czarny	Ho un gatto nero.	Mam czarnego kota.	
+501	la situazione	rz. ż	sytuacja	La situazione è difficile.	Sytuacja jest trudna.	
+502	buongiorno	wykrz.	dzień dobry	Buongiorno, signora!	Dzień dobry pani!	
+503	davanti	przysł.	z przodu; przed	Ti aspetto davanti al cinema.	Czekam na ciebie przed kinem.	davanti a = przed
+506	la sicurezza	rz. ż	bezpieczeństwo; pewność	Allacciate le cinture di sicurezza.	Zapnijcie pasy bezpieczeństwa.	
+507	libero	przym.	wolny	Sei libero stasera?	Jesteś wolny dziś wieczorem?	
+508	l'ospedale (m)	rz. m	szpital	Mio padre è in ospedale.	Mój tata jest w szpitalu.	
+509	grosso	przym.	duży; gruby	È un problema grosso.	To duży problem.	
+510	salvo	przym.	cały; bezpieczny; oprócz	Sono tornati sani e salvi.	Wrócili cali i zdrowi.	sano e salvo = cały i zdrowy
+512	zitto	przym.	cichy, milczący	Stai zitto un momento!	Bądź cicho przez chwilę!	Zitto! = Cicho!
+513	mancare	czas.	brakować; tęsknić	Mi manchi tanto.	Bardzo za tobą tęsknię.	mi manchi = tęsknię za tobą
+515	correre	czas.	biegać; biec	Corro ogni mattina.	Biegam każdego ranka.	imiesł. corso
+516	il paese	rz. m	kraj; wieś, miasteczko	Vengo da un piccolo paese.	Pochodzę z małej miejscowości.	
+517	l'attenzione (f)	rz. ż	uwaga	Attenzione, il pavimento è bagnato!	Uwaga, podłoga jest mokra!	fare attenzione = uważać
+518	il re	rz. m	król	Il re vive nel castello.	Król mieszka w zamku.	pl. i re (bez zmian)
+519	la voglia	rz. ż	ochota	Non ho voglia di uscire.	Nie mam ochoty wychodzić.	avere voglia di = mieć ochotę na
+522	esistere	czas.	istnieć	I fantasmi non esistono.	Duchy nie istnieją.	passato prossimo z essere
+524	il sesso	rz. m	seks; płeć	Parliamo di sesso.	Porozmawiajmy o seksie.	
+525	il presidente	rz. m	prezes; prezydent	Il presidente arriva domani.	Prezes przyjeżdża jutro.	
+526	chiaro	przym.	jasny; zrozumiały	È tutto chiaro?	Wszystko jasne?	
+527	però	spój.	ale; jednak	È caro, però è bello.	Jest drogi, ale ładny.	
+528	smettere	czas.	przestać	Devi smettere di fumare.	Musisz przestać palić.	imiesł. smesso; smettila! = przestań!
+530	l'idiota (m/f)	rz. m	idiota	Non fare l'idiota!	Nie bądź idiotą!	
+531	preferire	czas.	woleć	Preferisco il tè al caffè.	Wolę herbatę od kawy.	
+532	la voce	rz. ż	głos	Hai una bella voce.	Masz piękny głos.	
+533	il milione	rz. m	milion	Costa un milione di euro.	Kosztuje milion euro.	
+534	la città	rz. ż	miasto	Roma è una città bellissima.	Rzym to przepiękne miasto.	pl. le città (bez zmian)
+536	leggere	czas.	czytać	Mi piace leggere a letto.	Lubię czytać w łóżku.	imiesł. letto
+538	il cliente	rz. m	klient	Il cliente ha sempre ragione.	Klient ma zawsze rację.	
+539	la luce	rz. ż	światło	Spegni la luce, per favore.	Zgaś światło, proszę.	
+540	saltare	czas.	skakać; opuścić	Ho saltato la colazione.	Nie zjadłem śniadania.	
+541	adorare	czas.	uwielbiać	Adoro la pizza napoletana.	Uwielbiam pizzę neapolitańską.	
+542	creare	czas.	tworzyć	Vogliamo creare qualcosa di nuovo.	Chcemy stworzyć coś nowego.	
+543	l'ordine (m)	rz. m	porządek; rozkaz	Metti in ordine la camera!	Posprzątaj pokój!	in ordine = w porządku
+544	partire	czas.	wyjeżdżać; odjeżdżać	Il treno parte alle otto.	Pociąg odjeżdża o ósmej.	passato prossimo z essere
+546	cadere	czas.	upaść; spaść	Attento, non cadere!	Uważaj, nie przewróć się!	passato prossimo z essere
+547	speciale	przym.	specjalny; wyjątkowy	Oggi è un giorno speciale.	Dziś jest wyjątkowy dzień.	
+548	la revisione	rz. ż	przegląd; korekta	La macchina deve fare la revisione.	Auto musi przejść przegląd.	
+549	crescere	czas.	rosnąć; dorastać	Sono cresciuto in Sicilia.	Dorastałem na Sycylii.	passato prossimo z essere
+550	salve	wykrz.	witaj; dzień dobry	Salve, posso entrare?	Dzień dobry, mogę wejść?	lemat błędny: z salve
+551	l'arma (f)	rz. ż	broń	Getta l'arma!	Rzuć broń!	pl. le armi
+552	la scelta	rz. ż	wybór	Non abbiamo scelta.	Nie mamy wyboru.	
+553	la chiamata	rz. ż	połączenie; telefon	Ho una chiamata persa.	Mam nieodebrane połączenie.	
+555	il cielo	rz. m	niebo	Il cielo è azzurro.	Niebo jest błękitne.	
+558	la giornata	rz. ż	dzień (przebieg dnia)	Buona giornata!	Miłego dnia!	
+559	la musica	rz. ż	muzyka	Ascolto musica in macchina.	Słucham muzyki w aucie.	
+560	il medico	rz. m	lekarz	Devo andare dal medico.	Muszę iść do lekarza.	też przym. medyczny
+561	chiunque	zaim.	ktokolwiek; każdy	Chiunque può farlo.	Każdy może to zrobić.	
+562	l'arrivo (m)	rz. m	przyjazd; przybycie	Chiamami al tuo arrivo.	Zadzwoń, jak przyjedziesz.	
+563	il porto	rz. m	port	La nave è in porto.	Statek jest w porcie.	
+564	la pace	rz. ż	pokój (spokój)	Lasciami in pace!	Zostaw mnie w spokoju!	
+565	accettare	czas.	przyjąć; zaakceptować	Accetto il tuo invito.	Przyjmuję twoje zaproszenie.	
+566	l'informazione (f)	rz. ż	informacja	Mi serve qualche informazione.	Potrzebuję kilku informacji.	
+568	pazzo	przym.	szalony	Sei pazzo?	Zwariowałeś?	
+571	spiegare	czas.	wyjaśnić; tłumaczyć	Puoi spiegarmi la regola?	Możesz mi wyjaśnić zasadę?	
+572	il gruppo	rz. m	grupa	Viaggiamo in gruppo.	Podróżujemy w grupie.	
+573	la prigione	rz. ż	więzienie	È finito in prigione.	Trafił do więzienia.	
+577	il colpo	rz. m	cios; uderzenie; strzał	Ho sentito un colpo.	Usłyszałem huk.	colpo di fulmine = miłość od pierwszego wejrzenia
+578	occupare	czas.	zajmować	Questo posto è occupato?	Czy to miejsce jest zajęte?	occuparsi di = zajmować się czymś
+579	ottenere	czas.	uzyskać; otrzymać	Ho ottenuto il lavoro.	Dostałem tę pracę.	odmiana jak tenere: ottengo, ottiene
+580	valere	czas.	być wartym; liczyć się	Ne vale la pena.	Warto.	valgo, vale; pp. valso (essere)
+581	assolutamente	przysł.	absolutnie; koniecznie	Devo assolutamente andare.	Koniecznie muszę iść.	
+582	il futuro	rz. m	przyszłość; przyszły	Pensa al tuo futuro.	Pomyśl o swojej przyszłości.	
+583	il bagno	rz. m	łazienka; kąpiel	Dov'è il bagno?	Gdzie jest łazienka?	fare il bagno = kąpać się
+585	l'intenzione (f)	rz. ż	zamiar	Non ho intenzione di andare.	Nie zamierzam iść.	avere intenzione di = zamierzać
+586	continuo	przym.	ciągły; nieustanny	C'è un rumore continuo.	Jest ciągły hałas.	di continuo = ciągle
+587	piuttosto	przysł.	raczej; dość	Fa piuttosto freddo.	Jest dość zimno.	piuttosto che = zamiast
+588	intero	przym.	cały	Ho mangiato una pizza intera.	Zjadłem całą pizzę.	
+589	il campo	rz. m	pole; boisko; obóz	I bambini giocano nel campo.	Dzieci bawią się na boisku.	
+590	semplice	przym.	prosty	È molto semplice.	To bardzo proste.	
+591	l'aria (f)	rz. ż	powietrze; mina; aria	Apri la finestra, serve aria.	Otwórz okno, trzeba powietrza.	
+592	la carta	rz. ż	papier; karta; mapa	Posso pagare con la carta?	Mogę zapłacić kartą?	
+593	il vestito	rz. m	sukienka; ubranie	Che bel vestito!	Jaka piękna sukienka!	i vestiti = ubrania
+594	sposare	czas.	poślubić	Vuoi sposarmi?	Wyjdziesz za mnie?	sposarsi = pobrać się; la sposa = panna młoda
+595	dieci	liczeb.	dziesięć	Arrivo tra dieci minuti.	Będę za dziesięć minut.	
+596	il sogno	rz. m	sen; marzenie	È il mio sogno.	To moje marzenie.	
+597	scherzare	czas.	żartować	Stai scherzando?	Żartujesz?	
+598	attento	przym.	uważny; ostrożny	Stai attento!	Uważaj!	
+599	scendere	czas.	schodzić; wysiadać	Scendo alla prossima fermata.	Wysiadam na następnym.	pp. sceso (essere)
+601	veloce	przym.	szybki	Questa macchina è veloce.	Ten samochód jest szybki.	
+602	giù	przysł.	w dół; na dole	Vieni giù!	Zejdź na dół!	
+603	la camera	rz. ż	pokój; sypialnia	La mia camera è piccola.	Mój pokój jest mały.	≠ pol. kamera (= la telecamera)
+604	il poliziotto	rz. m	policjant	Il poliziotto mi ha fermato.	Policjant mnie zatrzymał.	
+605	chiuso	przym.	zamknięty	Il negozio è chiuso.	Sklep jest zamknięty.	pp. od chiudere
+606	il sole	rz. m	słońce	Oggi c'è il sole.	Dziś świeci słońce.	
+607	l'errore (m)	rz. m	błąd	È stato un errore.	To był błąd.	
+608	il capello	rz. m	włos	Ha i capelli lunghi.	Ma długie włosy.	zwykle lm: i capelli = włosy
+609	benissimo	przysł.	bardzo dobrze; świetnie	Sto benissimo, grazie.	Czuję się świetnie, dzięki.	
+610	la nave	rz. ż	statek	La nave parte domani.	Statek odpływa jutro.	
+612	piangere	czas.	płakać	Non piangere, amore.	Nie płacz, kochanie.	pp. pianto
+613	solito	przym.	zwykły; zwyczajny	Il solito, grazie.	To co zwykle, poproszę.	di solito = zazwyczaj
+614	il grado	rz. m	stopień	Oggi ci sono trenta gradi.	Dziś jest trzydzieści stopni.	essere in grado di = być w stanie
+617	qualunque	zaim.	jakikolwiek; każdy	Farei qualunque cosa.	Zrobiłbym wszystko.	
+618	svegliare	czas.	budzić	Svegliami alle sette.	Obudź mnie o siódmej.	svegliarsi = budzić się
+619	giurare	czas.	przysięgać	Te lo giuro.	Przysięgam ci.	
+620	fra	przyim.	między; za (o czasie)	Ci vediamo fra un'ora.	Do zobaczenia za godzinę.	= tra
+621	l'odio (m)	rz. m	nienawiść	L'odio non serve a niente.	Nienawiść nic nie daje.	też: (io) odio = nienawidzę
+622	sparare	czas.	strzelać	Non sparare!	Nie strzelaj!	
+623	girare	czas.	kręcić; obracać; skręcać	Gira a destra.	Skręć w prawo.	girare un film = kręcić film
+625	benvenuto	przym.	witamy; mile widziany	Benvenuto a casa!	Witaj w domu!	
+627	l'onore (m)	rz. m	honor; zaszczyt	È un onore conoscerla.	To zaszczyt pana poznać.	
+628	ridere	czas.	śmiać się	Non farmi ridere!	Nie rozśmieszaj mnie!	pp. riso
+629	permettere	czas.	pozwalać	Non te lo permetto.	Nie pozwalam ci.	pp. permesso; permettersi = pozwolić sobie
+630	l'incidente (m)	rz. m	wypadek	Ha avuto un incidente.	Miał wypadek.	≠ pol. incydent
+633	insomma	przysł.	krótko mówiąc; no więc	Insomma, che vuoi?	No więc, czego chcesz?	też: tak sobie
+634	la palla	rz. ż	piłka	Passami la palla.	Podaj mi piłkę.	
+635	il cibo	rz. m	jedzenie; pokarm	Il cibo è buonissimo.	Jedzenie jest pyszne.	
+636	tardi	przysł.	późno	È tardi, andiamo.	Jest późno, chodźmy.	fare tardi = spóźnić się
+637	vendere	czas.	sprzedawać	Vendo la mia macchina.	Sprzedaję samochód.	
+638	la verità	rz. ż	prawda	Dimmi la verità.	Powiedz mi prawdę.	
+639	duro	przym.	twardy; ciężki	È stata una giornata dura.	To był ciężki dzień.	
+641	preparare	czas.	przygotować	Preparo la cena.	Przygotowuję kolację.	prepararsi = szykować się
+642	nascondere	czas.	ukrywać; chować	Dove hai nascosto le chiavi?	Gdzie schowałeś klucze?	pp. nascosto
+644	scegliere	czas.	wybierać	Scegli tu.	Ty wybierz.	scelgo, sceglie; pp. scelto
+645	l'appuntamento (m)	rz. m	spotkanie; randka	Ho un appuntamento dal medico.	Mam wizytę u lekarza.	
+648	il viaggio	rz. m	podróż	Buon viaggio!	Szerokiej drogi!	
+649	preoccuparsi	czas.	martwić się	Non preoccuparti!	Nie martw się!	
+650	il sistema	rz. m	system	Il sistema non funziona.	System nie działa.	rodz. męski mimo -a
+651	personale	przym.	osobisty; personel	È una cosa personale.	To sprawa osobista.	
+652	la fretta	rz. ż	pośpiech	Ho fretta.	Spieszę się.	avere fretta = spieszyć się
+653	finalmente	przysł.	wreszcie; nareszcie	Finalmente sei arrivato!	Nareszcie przyjechałeś!	≠ pol. finalnie (= alla fine)
+654	il fondo	rz. m	dno; koniec; fundusz	In fondo hai ragione.	W gruncie rzeczy masz rację.	in fondo al corridoio = na końcu korytarza
+655	riguardo	przyim.	odnośnie; szacunek	Riguardo a ieri, scusa.	Co do wczoraj, przepraszam.	riguardo a = co do
+656	usato	przym.	używany	Ho comprato una macchina usata.	Kupiłem używany samochód.	
+657	la gamba	rz. ż	noga	Mi fa male la gamba.	Boli mnie noga.	in gamba = zdolny, bystry
+658	il diritto	rz. m	prawo; prosto	Hai il diritto di sapere.	Masz prawo wiedzieć.	sempre diritto = cały czas prosto
+659	santo	przym.	święty	Oggi è Santo Stefano.	Dziś jest św. Szczepana.	przed imieniem: San Marco
+660	decidere	czas.	decydować; postanowić	Decidi tu.	Ty zdecyduj.	pp. deciso
+661	la legge	rz. ż	prawo; ustawa	Nessuno è sopra la legge.	Nikt nie stoi ponad prawem.	też: (lui) legge = czyta
+662	americano	przym.	amerykański; Amerykanin	Mio marito è americano.	Mój mąż jest Amerykaninem.	
+664	la lettera	rz. ż	list; litera	Ti ho scritto una lettera.	Napisałem do ciebie list.	
+665	la bocca	rz. ż	usta	Apri la bocca.	Otwórz usta.	In bocca al lupo! = Powodzenia!
+666	il permesso	rz. m	pozwolenie; zezwolenie	Permesso, posso entrare?	Przepraszam, mogę wejść?	
+667	dimenticare	czas.	zapominać	Non dimenticare le chiavi.	Nie zapomnij kluczy.	dimenticarsi di = zapomnieć o
+668	guidare	czas.	prowadzić; kierować	Sai guidare?	Umiesz prowadzić?	
+669	l'effetto (m)	rz. m	efekt; skutek	In effetti hai ragione.	Faktycznie masz rację.	in effetti = faktycznie
+671	oltre	przyim.	poza; ponad; oprócz	Oltre a te, chi viene?	Kto przyjdzie oprócz ciebie?	oltre a = oprócz
+673	buttare	czas.	wyrzucić; rzucać	Butta via la spazzatura.	Wyrzuć śmieci.	
+675	carino	przym.	ładny; miły; uroczy	Che vestito carino!	Jaka ładna sukienka!	
+676	tirare	czas.	ciągnąć; rzucać	Tira la corda!	Ciągnij linę!	Che aria tira? = Jaka atmosfera?
+678	pieno	przym.	pełny	Il bicchiere è pieno.	Szklanka jest pełna.	
+679	la chiave	rz. ż	klucz	Dove sono le chiavi?	Gdzie są klucze?	
+680	la mattina	rz. ż	rano; poranek	Mi alzo presto la mattina.	Rano wstaję wcześnie.	
+681	tranquillo	przym.	spokojny; cichy	Stai tranquillo, va tutto bene.	Spokojnie, wszystko gra.	
+682	suonare	czas.	grać; dzwonić	Suoni la chitarra?	Grasz na gitarze?	Suona il telefono. = Dzwoni telefon.
+684	indossare	czas.	mieć na sobie; nosić	Indossa una giacca blu.	Ma na sobie niebieską kurtkę.	
+685	il braccio	rz. m	ramię; ręka	Mi fa male il braccio.	Boli mnie ręka.	pl. le braccia
+686	il servizio	rz. m	usługa; obsługa; służba	Il servizio è incluso.	Obsługa jest wliczona.	
+687	normale	przym.	normalny; zwykły	È una giornata normale.	To zwykły dzień.	
+688	temere	czas.	bać się; obawiać się	Temo di sì.	Obawiam się, że tak.	
+689	il Natale	rz. m	Boże Narodzenie	Buon Natale a tutti!	Wesołych Świąt wszystkim!	
+690	circa	przysł.	około; mniej więcej	Ci vogliono circa due ore.	Zajmie to około dwóch godzin.	
+692	ovviamente	przysł.	oczywiście	Ovviamente vengo anch'io.	Oczywiście ja też przyjdę.	
+693	l'aereo (m)	rz. m	samolot	L'aereo parte alle otto.	Samolot odlatuje o ósmej.	też przym.: lotniczy
+695	la risposta	rz. ż	odpowiedź	Aspetto la tua risposta.	Czekam na twoją odpowiedź.	
+696	gentile	przym.	miły; uprzejmy	Sei molto gentile, grazie.	Bardzo miło z twojej strony.	
+697	attraversare	czas.	przejść przez; przebyć	Attraversa la strada qui.	Przejdź tu przez ulicę.	
+699	combattere	czas.	walczyć	Dobbiamo combattere insieme.	Musimy walczyć razem.	
+700	il rapporto	rz. m	relacja; związek; raport	Abbiamo un buon rapporto.	Mamy dobre relacje.	
+701	presentare	czas.	przedstawić; prezentować	Ti presento mia sorella.	Poznaj moją siostrę.	
+703	il consiglio	rz. m	rada; porada	Ho bisogno di un consiglio.	Potrzebuję rady.	
+704	la scena	rz. ż	scena	È una bella scena.	To piękna scena.	Non fare scene! = Nie rób scen!
+705	generale	przym.	ogólny; generał	In generale va bene.	Ogólnie jest dobrze.	il generale = generał
+706	aperto	przym.	otwarty	Il negozio è aperto?	Czy sklep jest otwarty?	imiesłów od aprire
+708	la regola	rz. ż	zasada; reguła	Queste sono le regole.	Takie są zasady.	in regola = w porządku
+709	povero	przym.	biedny	Povero ragazzo!	Biedny chłopak!	
+710	la guardia	rz. ż	straż; strażnik	La guardia dorme.	Strażnik śpi.	stare in guardia = mieć się na baczności
+711	l'assassino (m)	rz. m	zabójca; morderca	Hanno preso l'assassino.	Złapali zabójcę.	
+712	dolce	przym.	słodki; łagodny	Questo vino è dolce.	To wino jest słodkie.	il dolce = deser
+713	la spalla	rz. ż	ramię; bark	Mi fa male la spalla.	Boli mnie bark.	
+715	la ricerca	rz. ż	badanie; poszukiwanie	Fa ricerca all'università.	Prowadzi badania na uczelni.	
+716	promettere	czas.	obiecać	Te lo prometto.	Obiecuję ci.	imiesł. promesso
+717	ringraziare	czas.	dziękować	Ti ringrazio di cuore.	Dziękuję ci z całego serca.	
+718	sistemare	czas.	uporządkować; naprawić	Devo sistemare la camera.	Muszę ogarnąć pokój.	
+719	l'incontro (m)	rz. m	spotkanie	L'incontro è domani.	Spotkanie jest jutro.	andare incontro a = wyjść naprzeciw
+720	accadere	czas.	zdarzyć się; stać się	Cosa è accaduto?	Co się stało?	passato prossimo z essere
+721	soltanto	przysł.	tylko; jedynie	Voglio soltanto dormire.	Chcę tylko spać.	
+724	riguardare	czas.	dotyczyć	Non ti riguarda.	To cię nie dotyczy.	per quanto riguarda = jeśli chodzi o
+726	mostrare	czas.	pokazać	Mostrami la foto.	Pokaż mi zdjęcie.	
+727	muovere	czas.	ruszać; poruszać	Non muovere la testa.	Nie ruszaj głową.	muoversi = ruszać się; imiesł. mosso
+730	incredibile	przym.	niesamowity; niebywały	È incredibile!	To niesamowite!	
+731	caldo	przym.	ciepły; gorący	Oggi fa molto caldo.	Dziś jest bardzo gorąco.	il caldo = upał
+733	raccontare	czas.	opowiadać	Raccontami tutto.	Opowiedz mi wszystko.	
+734	fregare	czas.	oszukać; ukraść	Mi hanno fregato.	Oszukali mnie.	Non me ne frega. = Nic mnie to nie obchodzi.
+736	la lista	rz. ż	lista; spis	Fai una lista della spesa.	Zrób listę zakupów.	
+737	la presa	rz. ż	gniazdko; chwyt	Dov'è la presa?	Gdzie jest gniazdko?	prendere in giro = nabijać się
+738	terribile	przym.	straszny; okropny	Che tempo terribile!	Co za okropna pogoda!	
+739	il detective	rz. m	detektyw	È un bravo detective.	To dobry detektyw.	
+740	scommettere	czas.	założyć się; stawiać	Scommetto che ha ragione.	Założę się, że ma rację.	imiesł. scommesso
+741	lo zio	rz. m	wujek	Mio zio vive a Roma.	Mój wujek mieszka w Rzymie.	la zia = ciocia
+742	pubblico	przym.	publiczny	È un parco pubblico.	To park publiczny.	il pubblico = publiczność
+743	il cavallo	rz. m	koń	Sai andare a cavallo?	Umiesz jeździć konno?	
+744	l'uscita (f)	rz. ż	wyjście	Dov'è l'uscita?	Gdzie jest wyjście?	
+745	il centro	rz. m	centrum; środek	Abito in centro.	Mieszkam w centrum.	
+746	cattivo	przym.	zły; niegrzeczny	Non essere cattivo!	Nie bądź niegrzeczny!	stopn.: peggiore, pessimo
+748	bisognare	czas.	trzeba (bisogna)	Bisogna partire subito.	Trzeba wyjeżdżać od razu.	nieosobowy: bisogna + bezokol.
+749	oppure	spój.	albo; lub	Tè oppure caffè?	Herbata czy kawa?	
+750	completamente	przysł.	całkowicie; zupełnie	Me ne sono completamente scordato.	Zupełnie o tym zapomniałem.	
+751	lo studio	rz. m	nauka; gabinet; studio	Lavora nel suo studio.	Pracuje w swoim gabinecie.	gli studi = studia
+753	liberare	czas.	uwolnić; zwolnić	Liberate i prigionieri!	Uwolnijcie więźniów!	
+754	rovinare	czas.	zniszczyć; zepsuć	Hai rovinato tutto.	Wszystko zepsułeś.	
+756	il programma	rz. m	program; plan	Che programma hai stasera?	Jakie masz plany na wieczór?	rodz. męski mimo -a
+757	finché	spój.	dopóki; aż	Aspetto finché torni.	Poczekam, aż wrócisz.	finché non = dopóki nie
+758	spesso	przysł.	często	Vado spesso al cinema.	Często chodzę do kina.	przym. spesso = gruby
+760	ormai	przysł.	już; teraz już	Ormai è troppo tardi.	Teraz już za późno.	
+761	pericoloso	przym.	niebezpieczny	Questa strada è pericolosa.	Ta droga jest niebezpieczna.	
+763	cantare	czas.	śpiewać	Mi piace cantare.	Lubię śpiewać.	
+764	semplicemente	przysł.	po prostu	È semplicemente perfetto.	Jest po prostu idealny.	
+765	il rispetto	rz. m	szacunek	Ci vuole rispetto.	Potrzebny jest szacunek.	rispetto a = w porównaniu z
+766	la specie	rz. ż	gatunek; rodzaj	È una specie di torta.	To taki rodzaj ciasta.	pl. le specie (bez zmian)
+767	mille	liczeb.	tysiąc	Costa mille euro.	Kosztuje tysiąc euro.	pl. mila: duemila
+768	la compagnia	rz. ż	towarzystwo; firma	Grazie della compagnia.	Dzięki za towarzystwo.	
+769	sbagliare	czas.	mylić się; pomylić	Scusa, ho sbagliato strada.	Przepraszam, pomyliłem drogę.	
+770	la sorpresa	rz. ż	niespodzianka	Che bella sorpresa!	Co za miła niespodzianka!	
+771	il guaio	rz. m	kłopot; tarapaty	Siamo nei guai.	Mamy kłopoty.	essere nei guai = mieć kłopoty
+772	il dolore	rz. m	ból	Ho un dolore alla schiena.	Bolą mnie plecy.	
+773	contento	przym.	zadowolony	Sono contento di vederti.	Cieszę się, że cię widzę.	
+774	glielo	zaim.	mu/jej to	Glielo dico domani.	Powiem mu to jutro.	gli + lo; też gliela, glieli, gliene
+775	proteggere	czas.	chronić; bronić	Devo proteggere la mia famiglia.	Muszę chronić moją rodzinę.	part. protetto
+776	costruire	czas.	budować	Vogliono costruire una casa.	Chcą zbudować dom.	costruisco, costruisci
+779	ve	zaim.	wam (przed lo, la, ne)	Ve lo spiego dopo.	Wyjaśnię wam to później.	vi → ve przed lo/la/ne
+780	salire	czas.	wchodzić; wsiadać	Sali in macchina!	Wsiadaj do auta!	salgo, sali; passato z essere
+782	toccare	czas.	dotykać; ruszać	Non toccare niente!	Niczego nie dotykaj!	Tocca a te. = Twoja kolej.
+783	mentire	czas.	kłamać	Non mentire, per favore.	Nie kłam, proszę.	
+784	insegnare	czas.	uczyć (kogoś)	Mi insegni a nuotare?	Nauczysz mnie pływać?	insegnare a qn = uczyć kogoś; imparare = uczyć się
+787	la relazione	rz. ż	związek; relacja	Hanno una relazione seria.	Są w poważnym związku.	
+788	il biglietto	rz. m	bilet; liścik	Ho perso il biglietto.	Zgubiłem bilet.	
+789	addio	wykrz.	żegnaj	Addio, amico mio.	Żegnaj, przyjacielu.	na zawsze; na co dzień ciao/arrivederci
+790	l'occhiata (f)	rz. ż	spojrzenie; rzut oka	Dai un'occhiata qui.	Rzuć tu okiem.	dare un'occhiata = rzucić okiem
+791	la linea	rz. ż	linia; zasięg	Resta in linea, per favore.	Proszę nie rozłączać się.	
+792	togliere	czas.	zdjąć; usunąć	Togli le scarpe, per favore.	Zdejmij buty, proszę.	tolgo, togli; part. tolto
+793	la posizione	rz. ż	pozycja; położenie	Qual è la tua posizione?	Gdzie dokładnie jesteś?	
+794	l'uso (m)	rz. m	użycie; zwyczaj	È solo per uso personale.	To tylko do użytku osobistego.	
+796	lo schifo	rz. m	obrzydlistwo	Questo film fa schifo.	Ten film jest beznadziejny.	fare schifo = być okropnym (potoczne)
+797	la decisione	rz. ż	decyzja	È una decisione difficile.	To trudna decyzja.	prendere una decisione = podjąć decyzję
+798	terzo	liczeb.	trzeci	Abito al terzo piano.	Mieszkam na trzecim piętrze.	
+799	la questione	rz. ż	kwestia; sprawa	È una questione di tempo.	To kwestia czasu.	
+800	il cervello	rz. m	mózg	Usa il cervello!	Rusz głową!	pl. i cervelli; le cervella (kulin.)
+801	calmare	czas.	uspokajać	Calmati, va tutto bene.	Uspokój się, wszystko dobrze.	calmarsi = uspokoić się
+802	offrire	czas.	oferować; stawiać	Ti offro un caffè.	Stawiam ci kawę.	part. offerto
+804	peggio	przysł.	gorzej	Oggi sto peggio.	Dziś czuję się gorzej.	przym. peggiore
+805	il soldato	rz. m	żołnierz	Mio nonno era soldato.	Mój dziadek był żołnierzem.	
+806	addosso	przysł.	na sobie; na kogoś	Non ho soldi addosso.	Nie mam przy sobie pieniędzy.	lemat błędny: addosso
+807	l'animale (m)	rz. m	zwierzę	Ami gli animali?	Lubisz zwierzęta?	
+808	simile	przym.	podobny	Abbiamo gusti simili.	Mamy podobne gusta.	
+809	la zona	rz. ż	strefa; okolica	Abito in questa zona.	Mieszkam w tej okolicy.	
+810	il crimine	rz. m	przestępstwo; zbrodnia	È un crimine grave.	To poważne przestępstwo.	
+812	il peccato	rz. m	grzech; szkoda	Che peccato!	Jaka szkoda!	
+813	la nonna	rz. ż	babcia	Vado dalla nonna.	Jadę do babci.	
+814	raggiungere	czas.	dogonić; dotrzeć	Ti raggiungo dopo.	Dołączę do ciebie później.	part. raggiunto
+815	la realtà	rz. ż	rzeczywistość	In realtà non lo so.	Właściwie tego nie wiem.	in realtà = w rzeczywistości
+816	la droga	rz. ż	narkotyk	La droga è pericolosa.	Narkotyki są niebezpieczne.	≠ pol. droga (droga = strada)
+817	la fame	rz. ż	głód	Ho una fame da lupi.	Jestem głodny jak wilk.	avere fame = być głodnym
+818	il proposito	rz. m	zamiar; a propos	A proposito, come stai?	A propos, jak się masz?	a proposito = przy okazji
+819	necessario	przym.	konieczny; potrzebny	Non è necessario.	To nie jest konieczne.	
+820	interessante	przym.	ciekawy	È un libro interessante.	To ciekawa książka.	
+821	impossibile	przym.	niemożliwy	Non è impossibile.	To nie jest niemożliwe.	
+822	l'episodio (m)	rz. m	odcinek; wydarzenie	Hai visto l'ultimo episodio?	Widziałeś ostatni odcinek?	
+823	camminare	czas.	chodzić; iść pieszo	Mi piace camminare.	Lubię spacerować.	
+824	scorso	przym.	zeszły; ubiegły	L'anno scorso ero a Roma.	W zeszłym roku byłem w Rzymie.	
+825	sette	liczeb.	siedem	Ci vediamo alle sette.	Widzimy się o siódmej.	lemat błędny: sette (la setta = sekta)
+826	freddo	przym.	zimny; zimno	Oggi fa freddo.	Dziś jest zimno.	avere freddo = marznąć
+827	il ritardo	rz. m	spóźnienie	Scusa, sono in ritardo.	Przepraszam, spóźniłem się.	in ritardo = spóźniony
+831	il casino	rz. m	bałagan; zamieszanie	Che casino in camera tua!	Co za bałagan w twoim pokoju!	≠ pol. kasyno (kasyno = il casinò); potoczne
+832	il luogo	rz. m	miejsce	È un luogo tranquillo.	To spokojne miejsce.	avere luogo = odbywać się
+833	alzare	czas.	podnosić	Alzati, è tardi!	Wstawaj, jest późno!	alzarsi = wstawać
+834	l'appartamento (m)	rz. m	mieszkanie	Cerco un appartamento.	Szukam mieszkania.	≠ pol. apartament (zwykłe mieszkanie)
+835	odiare	czas.	nienawidzić	Odio la pioggia.	Nienawidzę deszczu.	
+836	rubare	czas.	kraść	Mi hanno rubato la bici.	Ukradli mi rower.	
+837	divertire	czas.	bawić	Divertiti alla festa!	Baw się dobrze na imprezie!	divertirsi = bawić się
+838	il bar	rz. m	bar; kawiarnia	Ci vediamo al bar.	Spotkajmy się w kawiarni.	bar = kawiarnia z kawą i przekąskami
+839	l'anima (f)	rz. ż	dusza	Non c'era anima viva.	Nie było żywej duszy.	
+841	la canzone	rz. ż	piosenka	È la mia canzone preferita.	To moja ulubiona piosenka.	
+842	la lezione	rz. ż	lekcja	La lezione inizia alle nove.	Lekcja zaczyna się o dziewiątej.	
+843	la base	rz. ż	podstawa; baza	È la base di tutto.	To podstawa wszystkiego.	in base a = na podstawie
+844	il/la paziente	rz. m	pacjent; cierpliwy	Il paziente sta meglio.	Pacjent czuje się lepiej.	też przym.: cierpliwy
+845	cioè	spój.	czyli; to znaczy	Domani, cioè sabato.	Jutro, czyli w sobotę.	
+847	fin	przyim.	aż; już od	Fin da bambino amo il mare.	Od dziecka kocham morze.	skrót od fino; fin da = od, fin qui = dotąd
+848	il compleanno	rz. m	urodziny	Buon compleanno!	Wszystkiego najlepszego!	
+850	la visita	rz. ż	wizyta; badanie	Grazie della visita.	Dzięki za odwiedziny.	
+851	la serata	rz. ż	wieczór	Buona serata!	Miłego wieczoru!	
+853	vattene	wykrz.	idź sobie; wynoś się	Vattene, non ti voglio vedere!	Idź sobie, nie chcę cię widzieć!	z andarsene: va' + te + ne
+854	riconoscere	czas.	rozpoznać; przyznać	Non ti ho riconosciuto.	Nie poznałem cię.	part. riconosciuto
+855	il negozio	rz. m	sklep	Il negozio chiude alle otto.	Sklep jest czynny do ósmej.	≠ pol. negocjacje
+856	intorno	przysł.	dookoła; wokół	Guardati intorno.	Rozejrzyj się.	intorno a = wokół
+857	il contatto	rz. m	kontakt	Restiamo in contatto.	Bądźmy w kontakcie.	
+858	il video	rz. m	filmik; wideo	Guarda questo video!	Zobacz ten filmik!	
+859	esserci	czas.	być (obecnym); istnieć	Domani non posso esserci.	Jutro nie mogę przyjść.	c'è / ci sono = jest / są
+860	distruggere	czas.	niszczyć; zniszczyć	Il fuoco ha distrutto tutto.	Ogień zniszczył wszystko.	part. distrutto
+861	il coraggio	rz. m	odwaga	Coraggio, ce la fai!	Głowa do góry, dasz radę!	
+862	il nemico	rz. m	wróg	Non sono tuo nemico.	Nie jestem twoim wrogiem.	pl. i nemici
+863	la sala	rz. ż	sala; salon	Ci vediamo in sala.	Widzimy się w sali.	
+864	migliorare	czas.	poprawić; polepszyć	Voglio migliorare il mio inglese.	Chcę poprawić mój angielski.	
+866	la partita	rz. ż	mecz; partia	Guardiamo la partita stasera?	Oglądamy dziś mecz?	
+869	il corso	rz. m	kurs; aleja; bieg	Faccio un corso di inglese.	Chodzę na kurs angielskiego.	nel corso di = w trakcie
+870	reale	przym.	prawdziwy; królewski	Questa storia è reale.	Ta historia jest prawdziwa.	≠ pol. realny tylko częściowo; też: królewski
+871	inglese	przym.	angielski; Anglik	Parli inglese?	Mówisz po angielsku?	
+872	il denaro	rz. m	pieniądze	Non ho abbastanza denaro.	Nie mam dość pieniędzy.	potocznie: i soldi
+873	rosso	przym.	czerwony	Ho comprato un vestito rosso.	Kupiłam czerwoną sukienkę.	
+874	il pranzo	rz. m	obiad; lunch	Il pranzo è pronto!	Obiad gotowy!	a pranzo = na obiad
+875	il regalo	rz. m	prezent	È un regalo per te.	To prezent dla ciebie.	
+876	bloccare	czas.	blokować; zatrzymać	La strada è bloccata.	Droga jest zablokowana.	
+877	bianco	przym.	biały	Vorrei un vino bianco.	Poproszę białe wino.	
+879	triste	przym.	smutny	Perché sei così triste?	Czemu jesteś taki smutny?	lemat błędny: formy triste/tristi
+881	sicuramente	przysł.	na pewno; z pewnością	Sicuramente arriverà domani.	Na pewno przyjedzie jutro.	
+882	la birra	rz. ż	piwo	Una birra, per favore.	Poproszę piwo.	
+883	notare	czas.	zauważyć; zauważać	Hai notato qualcosa di strano?	Zauważyłeś coś dziwnego?	
+884	lo spazio	rz. m	miejsce; przestrzeń; kosmos	Non c'è spazio in macchina.	W aucie nie ma miejsca.	
+885	arrabbiato	przym.	zły; wściekły	Sei ancora arrabbiato con me?	Wciąż jesteś na mnie zły?	arrabbiarsi = zdenerwować się
+886	comportarsi	czas.	zachowywać się	Comportati bene!	Zachowuj się grzecznie!	comportare = pociągać za sobą
+888	il cellulare	rz. m	komórka; telefon	Ho perso il cellulare.	Zgubiłem komórkę.	
+889	la missione	rz. ż	misja	La missione è finita.	Misja zakończona.	
+890	coinvolgere	czas.	wciągać; angażować	Non voglio coinvolgerti.	Nie chcę cię w to wciągać.	part. coinvolto
+891	l'ex	rz. m	były; była (partner)	È uscita con il suo ex.	Wyszła ze swoim byłym.	też la ex
+892	basso	przym.	niski	Mio fratello è basso.	Mój brat jest niski.	in basso = na dole
+893	la dottoressa	rz. ż	pani doktor; lekarka	Grazie, dottoressa.	Dziękuję, pani doktor.	
+894	contare	czas.	liczyć; liczyć na	Puoi contare su di me.	Możesz na mnie liczyć.	i contanti = gotówka
+895	otto	liczeb.	osiem	Ci vediamo alle otto.	Widzimy się o ósmej.	
+896	unire	czas.	łączyć; jednoczyć	Siamo uniti come una famiglia.	Jesteśmy zjednoczeni jak rodzina.	gli Stati Uniti = USA
+897	la forma	rz. ż	kształt; forma	Oggi sono in forma.	Dziś jestem w formie.	
+898	la fronte	rz. ż	czoło; front	Abito di fronte alla banca.	Mieszkam naprzeciwko banku.	di fronte a = naprzeciwko; il fronte = front
+899	tale	zaim.	taki	Non ho detto una tale cosa.	Nie powiedziałem czegoś takiego.	tale e quale = taki sam
+900	la salute	rz. ż	zdrowie	Salute! Alla nostra!	Na zdrowie! Za nas!	≠ pol. salut; i saluti = pozdrowienia
+901	meraviglioso	przym.	wspaniały; cudowny	È una giornata meravigliosa.	Jest cudowny dzień.	
+902	la scarpa	rz. ż	but	Queste scarpe sono comode.	Te buty są wygodne.	
+903	evitare	czas.	unikać	Cerco di evitare il traffico.	Staram się unikać korków.	
+904	interno	przym.	wewnętrzny; wnętrze	Aspettiamo all'interno.	Poczekajmy w środku.	l'interno = wnętrze
+905	riprendere	czas.	wznowić; odzyskać; nagrać	Riprendiamo domani.	Wrócimy do tego jutro.	part. ripreso
+906	la tv	rz. ż	telewizja; telewizor	Stasera guardo la tv.	Wieczorem oglądam telewizję.	czyt. też tivù
+909	il mostro	rz. m	potwór	Non ci sono mostri qui.	Nie ma tu żadnych potworów.	
+911	la borsa	rz. ż	torba; torebka; giełda	Ho dimenticato la borsa.	Zapomniałam torebki.	≠ pol. bursa
+912	l'attacco	rz. m	atak	È stato un attacco di panico.	To był atak paniki.	
+913	sognare	czas.	śnić; marzyć	Ho sognato di volare.	Śniło mi się, że latam.	
+915	il mare	rz. m	morze	Andiamo al mare?	Jedziemy nad morze?	
+916	intelligente	przym.	inteligentny; mądry	È una ragazza intelligente.	To mądra dziewczyna.	
+918	il silenzio	rz. m	cisza; milczenie	Silenzio, per favore!	Proszę o ciszę!	
+919	la calma	rz. ż	spokój	Calma, va tutto bene.	Spokojnie, wszystko gra.	
+920	preoccupato	przym.	zmartwiony; zaniepokojony	Sono preoccupato per te.	Martwię się o ciebie.	
+921	sposato	przym.	żonaty; zamężna	Sei sposato?	Jesteś żonaty?	sposarsi = wziąć ślub
+922	risolvere	czas.	rozwiązać	Risolveremo il problema insieme.	Razem rozwiążemy problem.	part. risolto
+923	la pena	rz. ż	kara; litość; żal	Ne vale la pena.	Warto.	vale la pena = warto; mi fa pena = żal mi
+924	perdonare	czas.	wybaczać	Mi perdoni?	Wybaczysz mi?	
+925	meritare	czas.	zasługiwać	Te lo meriti.	Zasłużyłeś na to.	
+926	il pericolo	rz. m	niebezpieczeństwo	Sei in pericolo.	Jesteś w niebezpieczeństwie.	
+927	la stella	rz. ż	gwiazda	Guarda quante stelle!	Popatrz, ile gwiazd!	
+928	altrimenti	przysł.	inaczej; bo inaczej	Sbrigati, altrimenti facciamo tardi.	Pospiesz się, bo się spóźnimy.	
+929	il segno	rz. m	znak; ślad	È un buon segno.	To dobry znak.	
+930	il vento	rz. m	wiatr	Oggi c'è molto vento.	Dziś mocno wieje.	
+931	il nonno	rz. m	dziadek	Mio nonno ha novant'anni.	Mój dziadek ma dziewięćdziesiąt lat.	i nonni = dziadkowie
+932	la bomba	rz. ż	bomba	Hanno trovato una bomba.	Znaleźli bombę.	
+934	il ragazzino	rz. m	chłopiec; dzieciak	È solo un ragazzino.	To tylko dzieciak.	
+935	il livello	rz. m	poziom	Il mio italiano è di livello B1.	Mój włoski jest na poziomie B1.	
+936	mantenere	czas.	utrzymywać; dotrzymać	Mantengo sempre le promesse.	Zawsze dotrzymuję obietnic.	odmiana jak tenere: mantengo, mantieni
+937	il ballo	rz. m	taniec; bal	Mi concedi questo ballo?	Zatańczysz ze mną?	
+938	ammazzare	czas.	zabić	Mi ammazzi se lo dico.	Zabijesz mnie, jak to powiem.	potoczne; neutralnie: uccidere
+939	né	spój.	ani	Non bevo né vino né birra.	Nie piję ani wina, ani piwa.	né… né… = ani… ani…
+940	impazzire	czas.	zwariować	Sto impazzendo!	Wariuję!	passato prossimo z essere
+941	la chiesa	rz. ż	kościół	La chiesa è chiusa oggi.	Kościół jest dziś zamknięty.	
+943	stamattina	przysł.	dziś rano	Stamattina ho bevuto un caffè.	Dziś rano wypiłem kawę.	
+945	il test	rz. m	test	Domani ho un test.	Jutro mam test.	
+946	l'occasione	rz. ż	okazja; szansa	È un'occasione unica.	To wyjątkowa okazja.	
+949	ufficiale	przym.	oficjalny; oficer	È la versione ufficiale.	To oficjalna wersja.	l'ufficiale = oficer
+950	il metro	rz. m	metr	È alto due metri.	Ma dwa metry wzrostu.	la metro = metro (kolej)
+951	il testimone	rz. m	świadek	C'è un testimone.	Jest świadek.	też la testimone
+952	desiderare	czas.	pragnąć; życzyć sobie	Desidera qualcos'altro?	Życzy pan sobie coś jeszcze?	
+953	l'esercito	rz. m	armia; wojsko	Mio padre era nell'esercito.	Mój ojciec był w wojsku.	
+954	il computer	rz. m	komputer	Il computer non funziona.	Komputer nie działa.	
+956	il codice	rz. m	kod; kodeks	Qual è il codice?	Jaki jest kod?	
+958	il cambio	rz. m	zmiana; wymiana; kurs	Mi serve un cambio d'aria.	Potrzebuję zmiany otoczenia.	in cambio = w zamian
+959	agire	czas.	działać	Dobbiamo agire subito.	Musimy działać od razu.	
+960	il professore	rz. m	nauczyciel; profesor	Il professore è molto severo.	Nauczyciel jest bardzo surowy.	≠ pol. profesor: też nauczyciel w szkole
+962	il lato	rz. m	strona; bok	Da che lato sei?	Z której strony jesteś?	
+963	la fila	rz. ż	rząd; kolejka	C'è una lunga fila.	Jest długa kolejka.	in fila = w rzędzie, gęsiego
+964	fortunato	przym.	szczęśliwy (mający fart)	Sei proprio fortunato!	Ale masz szczęście!	
+965	il dito	rz. m	palec	Mi sono tagliato un dito.	Skaleczyłem się w palec.	pl. le dita
+967	il dubbio	rz. m	wątpliwość	Non ho dubbi.	Nie mam wątpliwości.	senza dubbio = bez wątpienia
+968	lo spettacolo	rz. m	spektakl; widowisko	Lo spettacolo inizia alle nove.	Przedstawienie zaczyna się o dziewiątej.	
+969	il tavolo	rz. m	stół	Il tavolo è pronto.	Stół jest gotowy.	
+970	ballare	czas.	tańczyć	Ti piace ballare?	Lubisz tańczyć?	≠ pol. balować
+971	la speranza	rz. ż	nadzieja	Non perdere la speranza.	Nie trać nadziei.	
+972	dunque	spój.	więc; zatem	Dunque, cosa facciamo?	No więc, co robimy?	
+973	il governo	rz. m	rząd (władza)	Il governo ha deciso.	Rząd zdecydował.	
+974	l'operazione (f)	rz. ż	operacja	L'operazione è andata bene.	Operacja się udała.	
+976	la cucina	rz. ż	kuchnia	Sono in cucina.	Jestem w kuchni.	
+977	infatti	przysł.	właśnie; rzeczywiście	Infatti, hai ragione.	No właśnie, masz rację.	≠ pol. „w fakcie”; potwierdza coś
+980	l'esempio (m)	rz. m	przykład	Fammi un esempio.	Podaj mi przykład.	per esempio = na przykład
+981	buonanotte	wykrz.	dobranoc	Buonanotte, a domani!	Dobranoc, do jutra!	
+982	la caccia	rz. ż	polowanie; pościg	Andiamo a caccia.	Idziemy na polowanie.	dare la caccia a = ścigać
+984	l'oro (m)	rz. m	złoto	È un anello d'oro.	To złoty pierścionek.	
+985	fidarsi	czas.	ufać	Fidati di me.	Zaufaj mi.	fidarsi di qualcuno = ufać komuś
+986	la data	rz. ż	data	Qual è la data di oggi?	Jaka jest dzisiaj data?	
+987	dimostrare	czas.	udowodnić; okazać	Posso dimostrarlo.	Mogę to udowodnić.	
+988	trasferire	czas.	przenieść	Mi hanno trasferito a Roma.	Przenieśli mnie do Rzymu.	trasferirsi = przeprowadzić się
+990	certamente	przysł.	na pewno; oczywiście	Certamente, nessun problema.	Oczywiście, żaden problem.	
+991	lo scherzo	rz. m	żart	È solo uno scherzo.	To tylko żart.	Scherzi? = Żartujesz?
+993	la traccia	rz. ż	ślad	Non c'è traccia di lui.	Nie ma po nim śladu.	
+994	il porco	rz. m	wieprz; świnia	Mangia come un porco.	Je jak świnia.	porca miseria! = cholera!
+995	ovunque	przysł.	wszędzie; gdziekolwiek	Ti seguirò ovunque.	Pójdę za tobą wszędzie.	
+997	ricco	przym.	bogaty	Lui è molto ricco.	On jest bardzo bogaty.	
+998	tentare	czas.	próbować; kusić	Vale la pena tentare.	Warto spróbować.	
+1000	urlare	czas.	krzyczeć; wrzeszczeć	Non urlare, ti sento.	Nie krzycz, słyszę cię.	
+1001	la regina	rz. ż	królowa	La regina è arrivata.	Królowa przybyła.	
+1003	responsabile	przym.	odpowiedzialny	Sei tu il responsabile?	Czy to ty jesteś odpowiedzialny?	
+1005	il danno	rz. m	szkoda; uszkodzenie	Il danno è grave.	Szkoda jest poważna.	też forma: danno = dają (dare)
+1006	presente	przym.	obecny	Tutti sono presenti.	Wszyscy są obecni.	il presente = teraźniejszość
+1008	la finestra	rz. ż	okno	Apri la finestra, per favore.	Otwórz okno, proszę.	
+1009	stanotte	przysł.	dziś w nocy; tej nocy	Dove dormi stanotte?	Gdzie śpisz dziś w nocy?	
+1010	avvicinarsi	czas.	zbliżać się	Non avvicinarti!	Nie zbliżaj się!	
+1011	la possibilità	rz. ż	możliwość; szansa	Non c'è altra possibilità.	Nie ma innej możliwości.	
+1012	supporre	czas.	przypuszczać	Suppongo di sì.	Przypuszczam, że tak.	suppongo; part. supposto
+1013	il rischio	rz. m	ryzyko	È un rischio enorme.	To ogromne ryzyko.	
+1014	ordinare	czas.	zamówić; rozkazać	Vuoi ordinare la pizza?	Chcesz zamówić pizzę?	
+1015	affatto	przysł.	wcale; zupełnie	Non sono affatto stanco.	Wcale nie jestem zmęczony.	non… affatto = wcale nie
+1017	la barca	rz. ż	łódź; łódka	Andiamo in barca.	Płyniemy łódką.	≠ pol. barka
+1018	il processo	rz. m	proces (sądowy)	Il processo inizia domani.	Proces zaczyna się jutro.	
+1019	la classe	rz. ż	klasa	Siamo nella stessa classe.	Jesteśmy w tej samej klasie.	
+1020	l'inferno (m)	rz. m	piekło	Questo posto è un inferno.	To miejsce to piekło.	
+1022	la differenza	rz. ż	różnica	Qual è la differenza?	Jaka jest różnica?	
+1023	il tenente	rz. m	porucznik	Sì, tenente.	Tak jest, poruczniku.	
+1024	incinta	przym.	w ciąży	Sono incinta.	Jestem w ciąży.	
+1025	affrontare	czas.	stawić czoła	Dobbiamo affrontare il problema.	Musimy zmierzyć się z problemem.	
+1026	locale	przym.	miejscowy; lokalny	Prendiamo il treno locale.	Pojedźmy pociągiem lokalnym.	il locale = lokal, knajpa
+1028	comune	przym.	wspólny; zwykły	Abbiamo amici in comune.	Mamy wspólnych znajomych.	il comune = gmina, ratusz
+1029	l'accusa (f)	rz. ż	oskarżenie	È un'accusa grave.	To poważne oskarżenie.	
+1031	il volo	rz. m	lot	Il volo è in ritardo.	Lot jest opóźniony.	
+1032	il direttore	rz. m	dyrektor	Voglio parlare col direttore.	Chcę rozmawiać z dyrektorem.	
+1033	guadagnare	czas.	zarabiać; zyskać	Quanto guadagni?	Ile zarabiasz?	
+1034	considerare	czas.	rozważać; uważać za	Considera la mia offerta.	Rozważ moją ofertę.	
+1035	respirare	czas.	oddychać	Respira profondamente.	Oddychaj głęboko.	
+1037	il pensiero	rz. m	myśl	È solo un pensiero.	To tylko taka myśl.	
+1038	volare	czas.	latać; lecieć	Ho paura di volare.	Boję się latać.	
+1040	preferito	przym.	ulubiony	È il mio film preferito.	To mój ulubiony film.	
+1041	gestire	czas.	zarządzać; radzić sobie	Posso gestire la situazione.	Poradzę sobie z sytuacją.	gestisco, gestisci
+1042	la sinistra	rz. ż	lewa strona; lewica	Gira a sinistra.	Skręć w lewo.	a sinistra = w lewo, po lewej
+1043	maggiore	przym.	większy; starszy	È mio fratello maggiore.	To mój starszy brat.	il maggiore = major
+1044	la stagione	rz. ż	pora roku; sezon	Qual è la tua stagione preferita?	Jaka jest twoja ulubiona pora roku?	
+1045	mica	part.	wcale (nie); chyba nie	Non è mica facile.	Wcale nie jest łatwo.	potoczne; wzmacnia przeczenie
+1046	il treno	rz. m	pociąg	Il treno parte alle otto.	Pociąg odjeżdża o ósmej.	
+1049	la banca	rz. ż	bank	Vado in banca.	Idę do banku.	≠ pol. banka (= barattolo)
+1051	riportare	czas.	odnieść; odwieźć	Ti riporto a casa.	Odwiozę cię do domu.	
+1052	il giudice	rz. m	sędzia	Il giudice è severo.	Sędzia jest surowy.	
+1053	orribile	przym.	okropny; straszny	Che tempo orribile!	Co za okropna pogoda!	
+1056	trattare	czas.	traktować; dotyczyć	Non trattarmi così.	Nie traktuj mnie tak.	si tratta di = chodzi o
+1057	enorme	przym.	ogromny; olbrzymi	È una casa enorme.	To ogromny dom.	
+1059	il sergente	rz. m	sierżant	Sì, sergente!	Tak jest, sierżancie!	
+1061	il compagno	rz. m	kolega; towarzysz	È un mio compagno di classe.	To mój kolega z klasy.	compagno di stanza = współlokator
+1062	parecchio	zaim.	sporo; wiele; dość długo	Ci vuole parecchio tempo.	To zajmie sporo czasu.	
+1063	il vino	rz. m	wino	Un bicchiere di vino rosso?	Kieliszek czerwonego wina?	
+1064	ritornare	czas.	wracać; powrócić	Quando ritorni a casa?	Kiedy wracasz do domu?	passato prossimo z essere
+1066	battere	czas.	bić; uderzać; pokonać	Il cuore mi batte forte.	Serce mi mocno bije.	
+1067	la dannazione	wykrz.	cholera!; potępienie	Dannazione, è tardi!	Cholera, już późno!	
+1068	stanco	przym.	zmęczony	Sono molto stanco oggi.	Jestem dziś bardzo zmęczony.	
+1069	il fiore	rz. m	kwiat	Ti ho comprato dei fiori.	Kupiłem ci kwiaty.	
+1070	sveglio	przym.	obudzony; bystry	Sei ancora sveglio?	Jeszcze nie śpisz?	la sveglia = budzik
+1071	la carne	rz. ż	mięso	Non mangio carne.	Nie jem mięsa.	
+1072	l'energia (f)	rz. ż	energia	Non ho più energia.	Nie mam już energii.	
+1073	la pelle	rz. ż	skóra	Ha la pelle molto chiara.	Ma bardzo jasną skórę.	
+1074	il pesce	rz. m	ryba	Stasera mangiamo pesce.	Dziś wieczorem jemy rybę.	rodz. męski!
+1075	soffrire	czas.	cierpieć	Non voglio vederti soffrire.	Nie chcę, żebyś cierpiał.	part. sofferto
+1076	la portata	rz. ż	zasięg; danie (w menu)	È fuori dalla mia portata.	To poza moim zasięgiem.	a portata di mano = pod ręką
+1077	la luna	rz. ż	księżyc	Stanotte c'è la luna piena.	Dziś w nocy jest pełnia.	
+1078	l'esperienza (f)	rz. ż	doświadczenie; przeżycie	Ho molta esperienza.	Mam duże doświadczenie.	
+1079	l'eroe (m)	rz. m	bohater	Sei il mio eroe!	Jesteś moim bohaterem!	ż. l'eroina
+1080	il figliolo	rz. m	synek; synu	Vieni qui, figliolo.	Chodź tu, synu.	
+1081	il seguito	rz. m	ciąg dalszy; świta	Ne parliamo in seguito.	Porozmawiamy o tym później.	in seguito = później; di seguito = z rzędu
+1082	il progetto	rz. m	projekt; plan	Abbiamo un nuovo progetto.	Mamy nowy projekt.	
+1083	l'hotel (m)	rz. m	hotel	L'hotel è vicino alla stazione.	Hotel jest blisko dworca.	
+1084	ferito	przym.	ranny; zraniony	È ferito alla gamba.	Jest ranny w nogę.	też rz.: il ferito = ranny
+1085	rilassarsi	czas.	odprężyć się; relaksować	Rilassati, va tutto bene.	Wyluzuj, wszystko gra.	
+1087	lo spirito	rz. m	duch; dowcip	Ha molto spirito.	Jest bardzo dowcipny.	persona di spirito = dowcipna
+1089	il comandante	rz. m	dowódca; kapitan	Sì, comandante.	Tak jest, kapitanie.	
+1090	il pianeta	rz. m	planeta	La Terra è un pianeta.	Ziemia jest planetą.	rodz. męski!
+1092	la pressione	rz. ż	ciśnienie; presja	Sono sotto pressione.	Jestem pod presją.	
+1093	il cadavere	rz. m	zwłoki; trup	Hanno trovato un cadavere.	Znaleźli zwłoki.	
+1094	migliore	przym.	lepszy; najlepszy	È il mio migliore amico.	To mój najlepszy przyjaciel.	skrócone: miglior amico
+1095	il pomeriggio	rz. m	popołudnie	Ci vediamo nel pomeriggio.	Widzimy się po południu.	
+1099	rischiare	czas.	ryzykować	Non voglio rischiare.	Nie chcę ryzykować.	
+1100	la scatola	rz. ż	pudełko; puszka	Cosa c'è nella scatola?	Co jest w pudełku?	≠ pol. szkatułka (tylko ozdobna)
+1101	innocente	przym.	niewinny	Lui è innocente.	On jest niewinny.	
+1102	richiedere	czas.	wymagać; prosić o	Richiede molto tempo.	To wymaga dużo czasu.	part. richiesto
+1103	il giornale	rz. m	gazeta	Leggo il giornale ogni mattina.	Co rano czytam gazetę.	dziennik (pamiętnik) = diario
+1104	la maledizione	wykrz.	klątwa; cholera!	Maledizione, ho perso il treno!	Cholera, uciekł mi pociąg!	
+1105	il colore	rz. m	kolor	Qual è il tuo colore preferito?	Jaki jest twój ulubiony kolor?	
+1106	dipendere	czas.	zależeć	Dipende da te.	To zależy od ciebie.	passato prossimo z essere
+1107	il prezzo	rz. m	cena	Qual è il prezzo?	Ile to kosztuje?	
+1108	il muro	rz. m	mur; ściana	Il quadro è sul muro.	Obraz wisi na ścianie.	pl. le mura = mury miejskie
+1109	la destra	rz. ż	prawa strona; prawica	Gira a destra.	Skręć w prawo.	a destra = w prawo/na prawo
+1112	privato	przym.	prywatny	È una festa privata.	To prywatna impreza.	
+1113	l'edificio (m)	rz. m	budynek	Lavoro in quell'edificio.	Pracuję w tamtym budynku.	
+1115	il membro	rz. m	członek	È un membro della famiglia.	To członek rodziny.	
+1116	colpevole	przym.	winny	Mi sento colpevole.	Czuję się winny.	
+1117	ripetere	czas.	powtarzać	Può ripetere, per favore?	Może pan powtórzyć?	
+1118	arrivederci	wykrz.	do widzenia	Arrivederci e grazie!	Do widzenia i dziękuję!	formalnie: ArrivederLa
+1119	l'entrata (f)	rz. ż	wejście	Ci vediamo all'entrata.	Widzimy się przy wejściu.	
+1120	il caffè	rz. m	kawa; kawiarnia	Prendiamo un caffè?	Pójdziemy na kawę?	rodz. męski!
+1121	attaccare	czas.	atakować; przyczepić	Il cane mi ha attaccato.	Pies mnie zaatakował.	
+1122	l'azione (f)	rz. ż	działanie; akcja; czyn	È un film d'azione.	To film akcji.	
+1123	l'albero (m)	rz. m	drzewo	C'è un gatto sull'albero.	Na drzewie jest kot.	albero di Natale = choinka
+1124	arrabbiarsi	czas.	złościć się	Non arrabbiarti con me.	Nie złość się na mnie.	arrabbiato = zły, wściekły
+1126	costringere	czas.	zmuszać	Mi hanno costretto a farlo.	Zmusili mnie do tego.	part. costretto
+1127	rompere	czas.	łamać; psuć; tłuc	Ho rotto il telefono.	Zepsułem telefon.	part. rotto; rompere le scatole = wkurzać
+1128	nascere	czas.	urodzić się; powstać	Sono nato a Roma.	Urodziłem się w Rzymie.	part. nato; z essere
+1129	la coppia	rz. ż	para	Sono una bella coppia.	To ładna para.	
+1130	l'accidente (m)	wykrz.	cholera!; wypadek	Accidenti, che freddo!	Cholera, ale zimno!	zwykle Accidenti!
+1131	l'indagine (f)	rz. ż	śledztwo; badanie	La polizia ha aperto un'indagine.	Policja wszczęła śledztwo.	
+1132	studiare	czas.	uczyć się; studiować	Devo studiare per l'esame.	Muszę się uczyć do egzaminu.	
+1133	beccare	czas.	przyłapać; złapać	Mi hanno beccato!	Przyłapali mnie!	pot.
+1134	il maestro	rz. m	nauczyciel; mistrz	Il maestro è molto bravo.	Nauczyciel jest bardzo dobry.	w szkole podst.; ż. la maestra
+1135	il nord	rz. m	północ	Vivo nel nord Italia.	Mieszkam na północy Włoch.	
+1136	il rumore	rz. m	hałas; szum	Cos'è questo rumore?	Co to za hałas?	≈ pol. rumor (łoskot, zamieszanie)
+1137	la riunione	rz. ż	zebranie; spotkanie	Ho una riunione alle dieci.	Mam zebranie o dziesiątej.	
+1138	il gatto	rz. m	kot	Il mio gatto dorme sempre.	Mój kot ciągle śpi.	
+1141	il periodo	rz. m	okres; czas	È un brutto periodo.	To trudny okres.	
+1142	perciò	spój.	więc; dlatego	Piove, perciò resto a casa.	Pada, więc zostaję w domu.	
+1143	assicurare	czas.	zapewniać; ubezpieczać	Ti assicuro che è vero.	Zapewniam cię, że to prawda.	assicurarsi = upewnić się
+1144	il fantasma	rz. m	duch; zjawa	Credi ai fantasmi?	Wierzysz w duchy?	rodz. męski!
+1145	le congratulazioni	rz. lm	gratulacje	Congratulazioni per il nuovo lavoro!	Gratulacje z okazji nowej pracy!	
+1146	vestire	czas.	ubierać	Vestiti, è tardi!	Ubierz się, już późno!	vestirsi = ubierać się; il vestito
+1148	la radio	rz. ż	radio	Accendi la radio.	Włącz radio.	rodz. żeński!
+1149	massimo	przym.	największy; maksymalny	Al massimo un'ora.	Najwyżej godzinę.	al massimo = najwyżej
+1151	la zia	rz. ż	ciocia	Mia zia vive a Roma.	Moja ciocia mieszka w Rzymie.	
+1153	l'offerta (f)	rz. ż	oferta; propozycja	È un'offerta speciale.	To oferta specjalna.	
+1154	apprezzare	czas.	doceniać; cenić	Apprezzo il tuo aiuto.	Doceniam twoją pomoc.	
+1156	farcela	czas.	dać radę; poradzić sobie	Ce la puoi fare!	Dasz radę!	ce la faccio, ce l'ho fatta
+1157	l'anello (m)	rz. m	pierścionek; obrączka	Le ha dato un anello.	Dał jej pierścionek.	
+1158	il turno	rz. m	zmiana; kolej	Stanotte ho il turno.	Dziś w nocy mam zmianę.	è il tuo turno = twoja kolej
+1159	l'esame (m)	rz. m	egzamin; badanie	Domani ho un esame.	Jutro mam egzamin.	
+1160	il ritorno	rz. m	powrót	Il viaggio di ritorno è lungo.	Podróż powrotna jest długa.	
+1161	il discorso	rz. m	przemówienie; rozmowa	Ha fatto un bel discorso.	Wygłosił piękne przemówienie.	≠ pol. dyskurs
+1162	il segnale	rz. m	sygnał; znak	Qui non c'è segnale.	Tu nie ma zasięgu.	
+1163	francese	przym.	francuski; Francuz	Parla bene il francese.	Dobrze mówi po francusku.	
+1165	bruciare	czas.	palić; spalić; piec	La minestra brucia.	Zupa parzy.	
+1166	l'arte (f)	rz. ż	sztuka	Amo l'arte moderna.	Kocham sztukę nowoczesną.	
+1167	inutile	przym.	bezużyteczny; zbędny	È inutile aspettare.	Nie ma sensu czekać.	
+1168	lo sbaglio	rz. m	błąd; pomyłka	Ho fatto uno sbaglio.	Popełniłem błąd.	per sbaglio = przez pomyłkę
+1170	l'indirizzo (m)	rz. m	adres	Qual è il tuo indirizzo?	Jaki jest twój adres?	
+1171	la vite	rz. ż	śruba; winorośl	Manca una vite.	Brakuje jednej śruby.	też lm. od la vita
+1172	legale	przym.	prawny; legalny	È tutto legale.	Wszystko jest legalne.	il legale = prawnik
+1173	bellissimo	przym.	przepiękny	È un posto bellissimo.	To przepiękne miejsce.	
+1174	il laboratorio	rz. m	laboratorium; pracownia	Lavora in laboratorio.	Pracuje w laboratorium.	
+1175	registrare	czas.	nagrywać; rejestrować	Sto registrando la lezione.	Nagrywam wykład.	
+1177	vuoto	przym.	pusty; próżnia	Il frigo è vuoto.	Lodówka jest pusta.	
+1178	soprattutto	przysł.	przede wszystkim	Mi piace soprattutto il mare.	Lubię przede wszystkim morze.	
+1179	la ferita	rz. ż	rana	La ferita non è grave.	Rana nie jest poważna.	
+1180	la medicina	rz. ż	lekarstwo; medycyna	Hai preso la medicina?	Wziąłeś lekarstwo?	
+1181	il passaggio	rz. m	przejście; podwózka	Ti do un passaggio?	Podwieźć cię?	
+1182	fuggire	czas.	uciekać; uciec	Il ladro è fuggito.	Złodziej uciekł.	essere: è fuggito
+1183	appartenere	czas.	należeć	Questo libro appartiene a me.	Ta książka należy do mnie.	appartengo, appartieni
+1184	la lingua	rz. ż	język	Parli qualche lingua straniera?	Mówisz w jakimś obcym języku?	
+1185	il criminale	rz. m	przestępca; kryminalny	È un criminale pericoloso.	To niebezpieczny przestępca.	
+1187	il sentimento	rz. m	uczucie	Rispetto i tuoi sentimenti.	Szanuję twoje uczucia.	≠ pol. sentyment
+1188	accompagnare	czas.	towarzyszyć; odprowadzać	Ti accompagno a casa.	Odprowadzę cię do domu.	
+1189	la finta	rz. ż	udawanie; zwód	Fa finta di dormire.	Udaje, że śpi.	far finta di = udawać
+1190	litigare	czas.	kłócić się	Litigano sempre per i soldi.	Ciągle kłócą się o pieniądze.	
+1191	baciare	czas.	całować	L'ha baciata sulla guancia.	Pocałował ją w policzek.	
+1192	verde	przym.	zielony	Ha gli occhi verdi.	Ma zielone oczy.	
+1194	la guida	rz. ż	przewodnik; jazda	La guida ci aspetta.	Przewodnik na nas czeka.	patente di guida = prawo jazdy
+1195	la mossa	rz. ż	ruch; posunięcie	È stata una buona mossa.	To był dobry ruch.	
+1196	innamorato	przym.	zakochany	Sono innamorato di te.	Jestem w tobie zakochany.	innamorato di = zakochany w
+1197	ammettere	czas.	przyznawać; przyjmować	Ammetto di avere torto.	Przyznaję, że się mylę.	part. ammesso
+1199	la malattia	rz. ż	choroba	È una malattia rara.	To rzadka choroba.	
+1200	la battaglia	rz. ż	bitwa; walka	Abbiamo vinto la battaglia.	Wygraliśmy bitwę.	
+1201	il comando	rz. m	rozkaz; dowództwo	Chi è al comando qui?	Kto tu dowodzi?	
+1202	utile	przym.	pożyteczny; przydatny	Questo libro è molto utile.	Ta książka jest bardzo przydatna.	
+1203	sopportare	czas.	znosić; tolerować	Non sopporto il rumore.	Nie znoszę hałasu.	
+1204	indovinare	czas.	zgadywać; zgadnąć	Indovina chi è arrivato!	Zgadnij, kto przyjechał!	
+1205	famoso	przym.	sławny; słynny	È un attore molto famoso.	To bardzo sławny aktor.	
+1206	il ristorante	rz. m	restauracja	Ceniamo al ristorante stasera.	Jemy dziś kolację w restauracji.	
+1207	occupato	przym.	zajęty	Il bagno è occupato.	Łazienka jest zajęta.	
+1208	l'emergenza (f)	rz. ż	nagły wypadek	Chiama in caso di emergenza.	Dzwoń w nagłym wypadku.	
+1209	l'opera (f)	rz. ż	dzieło; opera	È un'opera di Leonardo.	To dzieło Leonarda.	
+1211	la telecamera	rz. ż	kamera	C'è una telecamera all'ingresso.	Przy wejściu jest kamera.	
+1212	debole	przym.	słaby	Mi sento ancora debole.	Wciąż czuję się słaby.	
+1214	la messa	rz. ż	msza	La messa inizia alle dieci.	Msza zaczyna się o dziesiątej.	też part. od mettere
+1218	il sud	rz. m	południe (kierunek)	Vivo nel sud d'Italia.	Mieszkam na południu Włoch.	
+1220	nervoso	przym.	zdenerwowany; nerwowy	Perché sei così nervoso?	Dlaczego jesteś taki zdenerwowany?	
+1222	matto	przym.	szalony; wariat	Sei matto?	Zwariowałeś?	
+1223	inoltre	przysł.	ponadto; poza tym	Inoltre, è troppo caro.	Poza tym jest za drogie.	
+1224	la difesa	rz. ż	obrona	Ha agito per legittima difesa.	Działał w obronie własnej.	
+1227	grave	przym.	poważny; ciężki	Non è niente di grave.	To nic poważnego.	≠ pol. grawerować
+1228	il dente	rz. m	ząb	Mi fa male un dente.	Boli mnie ząb.	
+1230	contrario	przym.	przeciwny	Sono contrario a questa idea.	Jestem przeciwny temu pomysłowi.	al contrario = przeciwnie
+1231	il destino	rz. m	los; przeznaczenie	Era il nostro destino.	Taki był nasz los.	≠ pol. destynacja
+1232	sbrigarsi	czas.	pospieszyć się	Sbrigati, è tardi!	Pospiesz się, jest późno!	
+1233	il compito	rz. m	zadanie	Hai fatto i compiti?	Odrobiłeś lekcje?	i compiti = praca domowa
+1236	naturalmente	przysł.	oczywiście; naturalnie	Naturalmente puoi venire.	Oczywiście możesz przyjść.	
+1238	la colazione	rz. ż	śniadanie	Facciamo colazione insieme.	Zjedzmy razem śniadanie.	≠ pol. kolacja (= la cena)
+1239	grandioso	przym.	wspaniały; okazały	È stato uno spettacolo grandioso.	To był wspaniały spektakl.	
+1242	la stazione	rz. ż	stacja; dworzec	Dov'è la stazione?	Gdzie jest dworzec?	
+1243	il collo	rz. m	szyja	Ho mal di collo.	Boli mnie szyja.	
+1244	la carriera	rz. ż	kariera	Pensa solo alla sua carriera.	Myśli tylko o swojej karierze.	
+1245	la scala	rz. ż	schody; drabina; skala	Prendo le scale.	Pójdę schodami.	le scale = schody
+1247	la torta	rz. ż	ciasto; tort	Ho fatto una torta.	Upiekłam ciasto.	
+1248	lo studente	rz. m	student; uczeń	Sono uno studente di medicina.	Jestem studentem medycyny.	ż. la studentessa
+1249	la fiducia	rz. ż	zaufanie	Ho fiducia in te.	Ufam ci.	
+1252	malato	przym.	chory	Mio figlio è malato.	Mój syn jest chory.	
+1253	falso	przym.	fałszywy; nieprawdziwy	Questa notizia è falsa.	Ta wiadomość jest nieprawdziwa.	
+1254	causare	czas.	powodować; wywołać	La pioggia ha causato ritardi.	Deszcz spowodował opóźnienia.	
+1255	l'odore (m)	rz. m	zapach; woń	Che buon odore!	Co za piękny zapach!	
+1256	il documento	rz. m	dokument	Ho perso i documenti.	Zgubiłem dokumenty.	
+1257	l'immagine (f)	rz. ż	obraz; wizerunek	L'immagine è molto chiara.	Obraz jest bardzo wyraźny.	
+1258	il bacio	rz. m	pocałunek; buziak	Dammi un bacio.	Daj mi buziaka.	
+1259	l'angelo (m)	rz. m	anioł	Sei un angelo!	Jesteś aniołem!	
+1260	il quartiere	rz. m	dzielnica; osiedle	Abito in un quartiere tranquillo.	Mieszkam w spokojnej dzielnicy.	≠ pol. kwatera
+1261	convinto	przym.	przekonany	Sono convinto che abbia ragione.	Jestem przekonany, że ma rację.	part. od convincere
+1262	la metà	rz. ż	połowa	Ne voglio la metà.	Chcę połowę.	la meta = cel podróży
+1263	ubriaco	przym.	pijany	Era completamente ubriaco.	Był kompletnie pijany.	
+1264	precedente	przym.	poprzedni; wcześniejszy	La settimana precedente ero a Roma.	Tydzień wcześniej byłem w Rzymie.	
+1265	l'arresto (m)	rz. m	aresztowanie; areszt	È in arresto da ieri.	Jest zatrzymany od wczoraj.	
+1266	il tocco	rz. m	dotyk; muśnięcie	Basta un tocco leggero.	Wystarczy lekki dotyk.	
+1267	nove	liczeb.	dziewięć	Ci vediamo alle nove.	Widzimy się o dziewiątej.	
+1269	il furgone	rz. m	furgonetka; dostawczak	Il furgone è nel cortile.	Furgonetka stoi na podwórku.	
+1270	l'isola (f)	rz. ż	wyspa	Andiamo su un'isola greca.	Jedziemy na grecką wyspę.	
+1271	spaventare	czas.	straszyć; przestraszyć	Non spaventare il bambino!	Nie strasz dziecka!	spaventarsi = przestraszyć się
+1272	lo sceriffo	rz. m	szeryf	Lo sceriffo è arrivato.	Przyjechał szeryf.	
+1273	la memoria	rz. ż	pamięć	Ho una buona memoria.	Mam dobrą pamięć.	a memoria = na pamięć
+1274	il fidanzato	rz. m	narzeczony; chłopak	Ti presento il mio fidanzato.	Przedstawiam ci mojego chłopaka.	la fidanzata = dziewczyna
+1275	superiore	przym.	wyższy; górny; lepszy	Abito al piano superiore.	Mieszkam piętro wyżej.	
+1276	blu	przym.	niebieski; granatowy	Ho una giacca blu.	Mam granatową kurtkę.	nieodmienny
+1277	assurdo	przym.	absurdalny; niedorzeczny	È un'idea assurda.	To absurdalny pomysł.	
+1278	il dipartimento	rz. m	departament; wydział	Lavora nel dipartimento di fisica.	Pracuje na wydziale fizyki.	
+1279	la sensazione	rz. ż	uczucie; wrażenie	Ho una strana sensazione.	Mam dziwne przeczucie.	≠ pol. sensacja
+1280	il coltello	rz. m	nóż	Passami il coltello, per favore.	Podaj mi nóż, proszę.	
+1281	militare	przym.	wojskowy	Ha fatto il servizio militare.	Odbył służbę wojskową.	il militare = żołnierz
+1282	l'obiettivo (m)	rz. m	cel; obiektyw	Il nostro obiettivo è vincere.	Naszym celem jest wygrać.	
+1283	la pausa	rz. ż	przerwa	Facciamo una pausa.	Zróbmy przerwę.	
+1285	tranne	przyim.	oprócz; poza	Vengono tutti tranne Marco.	Przychodzą wszyscy oprócz Marka.	
+1287	spostare	czas.	przesuwać; przenosić	Puoi spostare la macchina?	Możesz przestawić samochód?	spostarsi = przesunąć się
+1288	il nipote	rz. m	wnuk; siostrzeniec	Mio nipote ha tre anni.	Mój wnuk ma trzy lata.	la nipote = wnuczka; siostrzenica
+1289	la giustizia	rz. ż	sprawiedliwość	Vogliamo giustizia.	Chcemy sprawiedliwości.	
+1290	immediatamente	przysł.	natychmiast	Vieni qui immediatamente!	Chodź tu natychmiast!	
+1291	la pagina	rz. ż	strona (w książce)	Apri il libro a pagina dieci.	Otwórz książkę na stronie dziesiątej.	
+1292	la costa	rz. ż	wybrzeże	Abitiamo sulla costa.	Mieszkamy na wybrzeżu.	
+1294	sopravvivere	czas.	przeżyć; przetrwać	Sono sopravvissuti all'incidente.	Przeżyli wypadek.	essere: è sopravvissuto
+1295	il risultato	rz. m	wynik; rezultat	Aspetto i risultati dell'esame.	Czekam na wyniki egzaminu.	
+1296	la vacanza	rz. ż	wakacje; urlop	Siamo in vacanza al mare.	Jesteśmy na wakacjach nad morzem.	zwykle lm: le vacanze
+1297	il valore	rz. m	wartość	Questo anello ha un grande valore.	Ten pierścionek ma dużą wartość.	
+1298	discutere	czas.	dyskutować; kłócić się	Ne discutiamo domani.	Porozmawiamy o tym jutro.	part. discusso
+1300	l'orecchio (m)	rz. m	ucho	Mi fa male l'orecchio.	Boli mnie ucho.	pl. le orecchie
+1301	capace	przym.	zdolny; w stanie	Sei capace di farlo?	Potrafisz to zrobić?	essere capace di = umieć
+1302	particolare	przym.	szczególny; osobliwy	È un caso particolare.	To szczególny przypadek.	in particolare = zwłaszcza
+1303	principale	przym.	główny	Questa è la strada principale.	To jest główna ulica.	
+1304	la razza	rz. ż	rasa	Che razza di cane è?	Jakiej rasy jest ten pies?	
+1305	contattare	czas.	kontaktować się z	Ti contatto domani.	Skontaktuję się z tobą jutro.	
+1307	consegnare	czas.	dostarczać; oddawać	Devo consegnare il pacco.	Muszę dostarczyć paczkę.	
+1308	ovvio	przym.	oczywisty	Mi sembra ovvio.	Wydaje mi się to oczywiste.	
+1309	il merito	rz. m	zasługa	È tutto merito tuo.	To wszystko twoja zasługa.	in merito a = w sprawie
+1310	scorrere	czas.	płynąć; przewijać	Il fiume scorre lento.	Rzeka płynie powoli.	essere; part. scorso; scorso = ubiegły
+1311	praticamente	przysł.	praktycznie; właściwie	Ho praticamente finito.	Właściwie skończyłem.	
+1312	l'osso (m)	rz. m	kość	Il cane mangia un osso.	Pies je kość.	pl. le ossa (ludzkie)
+1313	il naso	rz. m	nos	Mi fa male il naso.	Boli mnie nos.	
+1314	la bottiglia	rz. ż	butelka	Una bottiglia d'acqua, per favore.	Butelkę wody, proszę.	
+1316	accanto	przysł.	obok	Abito accanto alla stazione.	Mieszkam obok dworca.	accanto a = obok
+1317	il tribunale	rz. m	sąd	Ci vediamo in tribunale.	Do zobaczenia w sądzie.	
+1318	la minaccia	rz. ż	groźba; zagrożenie	È una minaccia seria.	To poważne zagrożenie.	
+1319	organizzare	czas.	organizować	Organizziamo una festa.	Organizujemy przyjęcie.	
+1320	fingere	czas.	udawać	Fingi di non sapere.	Udajesz, że nie wiesz.	part. finto
+1321	completo	przym.	pełny; kompletny	L'albergo è completo.	Hotel jest pełny.	
+1322	il campione	rz. m	mistrz; próbka	È il campione del mondo.	To mistrz świata.	≠ pol. kampania
+1326	persino	przysł.	nawet	Persino lui ha riso.	Nawet on się śmiał.	
+1327	salutare	czas.	pozdrawiać; witać	Saluta tua madre!	Pozdrów mamę!	
+1328	lo scopo	rz. m	cel	Qual è lo scopo?	Jaki jest cel?	allo scopo di = w celu
+1329	pulire	czas.	czyścić; sprzątać	Devo pulire la cucina.	Muszę posprzątać kuchnię.	pulisco, pulisci (-isc-)
+1330	il principe	rz. m	książę	Il principe vive nel castello.	Książę mieszka w zamku.	
+1331	breve	przym.	krótki	Sarò breve.	Będę się streszczać.	in breve = krótko mówiąc
+1335	improvviso	przym.	nagły	All'improvviso ha cominciato a piovere.	Nagle zaczęło padać.	all'improvviso = nagle
+1336	la faccenda	rz. ż	sprawa; obowiązek	È una faccenda seria.	To poważna sprawa.	faccende di casa = obowiązki domowe
+1337	il colonnello	rz. m	pułkownik	Il colonnello è arrivato.	Pułkownik przyjechał.	
+1338	peggiore	przym.	gorszy; najgorszy	È il giorno peggiore.	To najgorszy dzień.	il peggiore = najgorszy
+1339	la corte	rz. ż	sąd; dwór	La corte si ritira.	Sąd udaje się na naradę.	fare la corte = zalecać się
+1341	la conoscenza	rz. ż	wiedza; znajomość	Ha una buona conoscenza del tedesco.	Dobrze zna niemiecki.	fare la conoscenza = poznać
+1342	laggiù	przysł.	tam (w dole, daleko)	Guarda laggiù!	Spójrz tam!	
+1343	la richiesta	rz. ż	prośba; żądanie	Ho una richiesta.	Mam prośbę.	
+1345	la soluzione	rz. ż	rozwiązanie	C'è sempre una soluzione.	Zawsze jest jakieś rozwiązanie.	
+1347	condividere	czas.	dzielić; podzielać	Condivido la tua opinione.	Podzielam twoje zdanie.	part. condiviso
+1348	festeggiare	czas.	świętować	Stasera festeggiamo!	Dziś wieczorem świętujemy!	
+1349	il desiderio	rz. m	pragnienie; życzenie	Esprimi un desiderio!	Pomyśl życzenie!	
+1350	la natura	rz. ż	natura; przyroda	Amo la natura.	Kocham przyrodę.	

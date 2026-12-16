@@ -1,0 +1,26 @@
+topic	Czas przeszły	A1
+rule	Prościej niż w polskim:
+rule	brak osób, tylko rodzaj
+rule	i liczba. Temat + -л:
+rule	  он был, читал
+rule	  она была, читала
+rule	  оно было, читало
+rule	  они были, читали
+page
+rule	я/ты – wg rodzaju osoby:
+rule	  я был (mężczyzna)
+rule	  я была (kobieta)
+rule	  (pol. byłem / byłam)
+rule	мы/вы – zawsze -ли:
+rule	  мы были, вы читали
+rule	Nieregularne:
+rule	  идти → шёл, шла, шли
+rule	  мочь → мог, могла
+choice	Вчера он ___ до'ма.	был	была;было;были	он – rodzaj męski: -л
+choice	А'нна ___ книгу.	читала	читал;читало;читали	А'нна – rodzaj żeński: -ла
+choice	Мы ___ в кино.	были	был;была;было	мы – liczba mnoga: -ли
+choice	Мама, где ты ___?	была	был;было;были	ты = mama (kobieta): -ла
+choice	Папа, ты ___ письмо?	написал	написала;написало;написали	ты = tata (mężczyzna): -л
+choice	Вчера ___ холодно.	было	был;была;были	bezosobowe: rodzaj nijaki -ло
+choice	Дети ___ в па'рке.	гуляли	гулял;гуляла;гуляло	дети – liczba mnoga: -ли
+choice	Он ___ по улице.	шёл	шла;шло;шли	идти: он шёл, она шла

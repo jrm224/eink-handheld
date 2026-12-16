@@ -1,0 +1,25 @@
+topic	Biernik (кого'? что?)	A1
+rule	Jak w polskim: dopełnienie
+rule	po czasowniku = biernik.
+rule	Żeńskie: -а → -у, -я → -ю
+rule	  книга → книгу
+rule	  неделя → неделю
+rule	Męskie i nijakie rzeczy:
+rule	bez zmian (= mianownik)
+rule	  стол → стол
+rule	  окно → окно
+page
+rule	Męskie żywotne (osoby,
+rule	zwierzęta) = dopełniacz:
+rule	  брат → брата
+rule	  друг → друга
+rule	Pytania: кого'? (kogo?)
+rule	i что? (co?)
+choice	Я читаю ___.	книгу	книга;книге;книгой	czytam co? – żeńskie -а → -у
+choice	Мы ждём ___.	маму	мама;маме;мамой	czekać na kogo? – tu biernik: -а → -у
+choice	Ты видишь ___?	брата	брат;брату;братом	męski żywotny: biernik = dopełniacz
+choice	Я люблю ___.	музыку	музыка;музыке;музыкой	kocham co? – -а → -у
+choice	Она купила ___.	стол	стола;столу;столе	męski nieżywotny: bez zmian
+choice	Он знает ___.	А'нну	А'нна;А'нне;А'нной	imię żeńskie: -а → -у
+choice	Я пью ___.	во'ду	вода';воды';воде'	piję co? – -а → -у
+flip	неделя → biernik	неделю		-я → -ю

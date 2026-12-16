@@ -1,0 +1,26 @@
+topic	es gibt, es ist, man	A2
+rule	es gibt + Akk. = jest/są
+rule	(istnieje, w ogóle):
+rule	  Es gibt hier einen Park.
+rule	  Gibt es noch Brot?
+rule	Po niem. zdanie musi mieć
+rule	podmiot – stąd es:
+rule	  Es ist kalt. Es regnet.
+rule	  (zimno; pada)
+rule	  Es ist 8 Uhr.
+page
+rule	man = polskie „się”,
+rule	bezosobowo, z 3. os. lp:
+rule	  Hier spricht man Deutsch.
+rule	  (tu mówi się po niem.)
+rule	  Man darf hier nicht
+rule	  rauchen.
+rule	man – nie der Mann!
+choice	In der Stadt ___ es viele Cafés.	gibt	ist;sind	są (istnieją) → es gibt
+choice	Heute ___ es sehr kalt.	ist	gibt;hat	pogoda, stan → es ist
+choice	___ es hier einen Supermarkt?	Gibt	Ist;Hat	czy jest (istnieje)? → Gibt es…?
+choice	Hier spricht ___ Englisch.	man	Mann;es	mówi się = man spricht
+choice	Was ___ es heute zum Essen?	gibt	ist;hat	co jest do jedzenia? → es gibt
+choice	Man ___ hier nicht parken.	darf	dürfen;darfst	man + 3. os. lp: man darf
+choice	Wie ___ man das auf Deutsch?	sagt	sagen;sagst	man + 3. os. lp: man sagt
+choice	Es ___. (pada deszcz)	regnet	regnen;Regen	pogoda: es + czasownik

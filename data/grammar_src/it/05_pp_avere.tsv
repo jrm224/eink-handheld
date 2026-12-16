@@ -1,0 +1,33 @@
+topic	Czas przeszły z avere	A2
+rule	Polski czas przeszły
+rule	(zrobiłem) = zwykle
+rule	passato prossimo:
+rule	avere + imiesłów
+rule	  ho mangiato – zjadłem
+rule	Imiesłów regularny:
+rule	  -are → -ato: parlato
+rule	  -ere → -uto: venduto
+rule	  -ire → -ito: dormito
+page
+rule	Nieregularne (częste):
+rule	  fare → fatto
+rule	  dire → detto
+rule	  vedere → visto
+rule	  prendere → preso
+rule	  leggere → letto
+rule	  scrivere → scritto
+rule	  aprire → aperto
+page
+rule	Z avere imiesłów się
+rule	nie zmienia:
+rule	  Anna ha mangiato.
+rule	Przeczenie przed avere:
+rule	  Non ho visto Marco.
+choice	Ieri io ___ mangiato la pizza.	ho	sono;ha;abbiamo	io + avere: ho
+choice	Hai ___ il film?	visto	vedere;vedendo	vedere → visto (nieregularny)
+choice	Abbiamo ___ con Maria. (parlare)	parlato	parlare;parla	-are → -ato
+choice	Marco ha ___ bene. (dormire)	dormito	dormire;dorme	-ire → -ito
+choice	Cosa avete ___ ieri? (fare)	fatto	fare;fatte	fare → fatto (nieregularny)
+choice	Loro ___ venduto la casa.	hanno	ha;sono;avete	loro: hanno
+choice	Ho ___ una lettera. (scrivere)	scritto	scrivere;scrive	scrivere → scritto (nieregularny)
+choice	Chi ha ___ questo? (dire)	detto	dire;dice	dire → detto (nieregularny)

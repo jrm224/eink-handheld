@@ -1,0 +1,35 @@
+topic	Dopełniacz lm	A2
+rule	Po много, ма'ло, сколько,
+rule	нет i 5+ – dopełniacz lm.
+rule	Męskie: -ов/-ев lub -ей:
+rule	  стол → столов
+rule	  музей → музеев
+rule	  врач → врачей
+rule	  (po ж, ш, ч, щ i -ь)
+page
+rule	Żeńskie i nijakie: bez
+rule	końcówki, jak w polskim:
+rule	  книга → книг
+rule	  место → мест
+rule	Wtrącone -о-/-е-:
+rule	  ручка → ручек
+rule	  окно → окон
+rule	Na -ь: ночь → ночей
+page
+rule	Nieregularne:
+rule	  люди → людей
+rule	  дети → детей
+rule	  друзья → друзей
+rule	  брат → братьев
+rule	  деньги → денег
+rule	Po liczebniku: человек
+rule	  пять человек, ale
+rule	  много людей
+choice	В классе много ___.	студентов	студенты;студента;студентам	много + D. lm: męskie -ов
+choice	В городе много ___.	музеев	музеи;музея;музеям	-й → -ев
+choice	В сумке много ___.	ручек	ручки;ручка;ручкам	ż.: bez końcówki, wtrącone -е-
+choice	В доме десять ___.	окон	о'кна;окно;окнах	10 + D. lm: окно → окон
+choice	Здесь пять ___.	человек	людей;люди;человека	po liczebniku: пять человек
+choice	На улице много ___.	людей	люди;людям;людьми	много людей (nie человек)
+choice	Сколько у вас ___?	детей	дети;детям;детях	сколько + D. lm: дети → детей
+choice	На это нужно много ___.	денег	деньги;деньгам;деньгами	деньги → денег (pol. pieniędzy)

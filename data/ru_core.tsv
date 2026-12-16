@@ -1,0 +1,1021 @@
+rank	headword	pos	pl	ru	pl_ex	note
+1	я	zaim.	ja	Я живу́ в Москве́.	Mieszkam w Moskwie.	меня́, мне, мной = mnie, mi, mną
+2	не	part.	nie	Я не зна́ю.	Nie wiem.	
+3	ты	zaim.	ty	Ты говори́шь по-ру́сски?	Mówisz po rosyjsku?	тебя́, тебе́, тобо́й
+4	что	zaim./spój.	co; że	Что э́то?	Co to jest?	czyt. [szto]. Też „że”: Я зна́ю, что…
+5	в	przyim.	w; do	Он в шко́ле.	On jest w szkole.	+ biernik = kierunek: в шко́лу (do szkoły)
+6	и	spój.	i	Ма́ма и па́па до́ма.	Mama i tata są w domu.	
+7	э́то	zaim.	to	Э́то мой брат.	To mój brat.	
+8	он	zaim.	on	Он врач.	On jest lekarzem.	его́ [jewo], ему́, им, о нём
+9	мы	zaim.	my	Мы до́ма.	Jesteśmy w domu.	нас, нам, на́ми
+10	вы	zaim.	wy; Pan/Pani	Вы зна́ете его́?	Zna go Pan? / Znacie go?	Вы = forma grzecznościowa
+11	быть	czas. ndk.	być	За́втра я бу́ду до́ма.	Jutro będę w domu.	W czasie teraźniejszym zwykle pomijane: Я врач.
+12	на	przyim.	na	Кни́га на столе́.	Książka jest na stole.	
+13	весь	zaim.	cały; wszyscy	Я рабо́тал весь день.	Pracowałem cały dzień.	вся, всё, все
+14	с	przyim.	z	Я пью чай с молоко́м.	Piję herbatę z mlekiem.	
+15	э́тот	zaim.	ten	Э́тот дом о́чень ста́рый.	Ten dom jest bardzo stary.	э́та, э́то, э́ти
+16	как	przysł.	jak	Как тебя́ зову́т?	Jak masz na imię?	
+17	мочь	czas. ndk.	móc	Я могу́ тебе́ помо́чь.	Mogę ci pomóc.	могу́, мо́жешь, мо́гут
+18	да	part.	tak	Да, я понима́ю.	Tak, rozumiem.	
+19	у	przyim.	u, przy	У меня́ есть брат.	Mam brata.	у меня́ есть = mam (dosł. „u mnie jest”)
+20	нет	part.	nie; nie ma	Нет, спаси́бо.	Nie, dziękuję.	нет + dopełniacz = nie ma: нет вре́мени
+21	она́	zaim.	ona	Она́ моя́ сестра́.	Ona jest moją siostrą.	её, ей, о ней
+22	так	przysł.	tak; w ten sposób	Не говори́ так!	Nie mów tak!	
+23	но	spój.	ale	Я уста́л, но сча́стлив.	Jestem zmęczony, ale szczęśliwy.	
+24	знать	czas. ndk.	wiedzieć; znać	Я зна́ю э́того челове́ка.	Znam tego człowieka.	
+25	а	spój.	a	Я до́ма, а ты?	Jestem w domu, a ty?	
+26	они́	zaim.	oni, one	Они́ живу́т в Варша́ве.	Oni mieszkają w Warszawie.	их, им, и́ми
+27	хоте́ть	czas. ndk.	chcieć	Я хочу́ пить.	Chce mi się pić.	хочу́, хо́чешь, хоти́м, хотя́т
+28	мой	zaim.	mój	Э́то мой дом.	To mój dom.	моя́, моё, мои́
+29	о	przyim.	o	Мы говори́ли о рабо́те.	Rozmawialiśmy o pracy.	Przed samogłoską об: об э́том
+30	е́сли	spój.	jeśli	Е́сли хо́чешь, приходи́.	Jeśli chcesz, przyjdź.	
+31	за	przyim.	za	Спаси́бо за по́мощь.	Dziękuję za pomoc.	
+32	сказа́ть	czas. dk.	powiedzieć	Что ты сказа́л?	Co powiedziałeś?	ndk. говори́ть
+33	бы	part.	by	Я бы хоте́л ко́фе.	Chciałbym kawę.	
+34	ду́мать	czas. ndk.	myśleć	Я ду́маю, что ты прав.	Myślę, że masz rację.	≠ pol. dumać (rozmyślać)
+35	что́бы	spój.	żeby	Я пришёл, что́бы помо́чь.	Przyszedłem, żeby pomóc.	
+36	же	part.	przecież; -że	Я же тебе́ говори́л!	Przecież ci mówiłem!	
+37	про́сто	przysł.	po prostu; łatwo	Э́то про́сто шу́тка.	To po prostu żart.	Też „łatwo”: Э́то о́чень про́сто.
+38	тот	zaim.	tamten; ten	Тот дом бо́льше.	Tamten dom jest większy.	та, то, те
+39	из	przyim.	z (ze środka)	Я из По́льши.	Jestem z Polski.	
+40	до́лжен	przym. krótki	musi; powinien	Я до́лжен идти́.	Muszę iść.	должна́, должно́, должны́
+41	твой	zaim.	twój	Где твой телефо́н?	Gdzie jest twój telefon?	
+42	к	przyim.	do, ku	Я иду́ к врачу́.	Idę do lekarza.	+ celownik; do osoby: к ма́ме
+43	свой	zaim.	swój	Он лю́бит свою́ рабо́ту.	On kocha swoją pracę.	
+44	говори́ть	czas. ndk.	mówić	Он говори́т по-по́льски.	On mówi po polsku.	dk. сказа́ть
+45	для	przyim.	dla	Э́то пода́рок для тебя́.	To prezent dla ciebie.	
+46	ну	part.	no; cóż	Ну, пойдём!	No, chodźmy!	
+47	когда́	przysł.	kiedy	Когда́ ты придёшь?	Kiedy przyjdziesz?	
+48	хорошо́	przysł.	dobrze	Всё хорошо́.	Wszystko w porządku.	
+49	здесь	przysł.	tu, tutaj	Я живу́ здесь.	Mieszkam tutaj.	czyt. [zdieś]
+50	тако́й	zaim.	taki	Он тако́й до́брый!	On jest taki dobry!	
+51	по	przyim.	po; przez; według	Мы гуля́ем по па́рку.	Spacerujemy po parku.	+ celownik; по телефо́ну = przez telefon
+52	кото́рый	zaim.	który	Кото́рый час?	Która godzina?	кото́рая, кото́рое, кото́рые
+53	то	spój.	to; wtedy	Е́сли ты за́нят, то я пойду́.	Jeśli jesteś zajęty, to pójdę.	Też zaim.: то, что… = to, co…
+54	то́лько	przysł.	tylko; dopiero	То́лько не сего́дня.	Tylko nie dzisiaj.	то́лько что = dopiero co
+55	сде́лать	czas. dk.	zrobić	Что мне сде́лать?	Co mam zrobić?	ndk. де́лать
+56	челове́к	rz. m	człowiek; osoba	Он хоро́ший челове́к.	To dobry człowiek.	lm лю́ди; пять челове́к = pięć osób
+57	де́лать	czas. ndk.	robić	Что ты де́лаешь?	Co robisz?	dk. сде́лать
+58	вот	part.	oto; tu jest	Вот мой дом.	Oto mój dom.	Вот и всё. = I to wszystko.
+59	от	przyim.	od	Э́то письмо́ от ма́мы.	To list od mamy.	+ dopełniacz
+60	кто	zaim.	kto	Кто э́то?	Kto to jest?	кого́ czyt. [kawo], кому́, кем
+61	ви́деть	czas. ndk.	widzieć	Я тебя́ ви́жу.	Widzę cię.	ви́жу, ви́дишь; dk. уви́деть
+62	почему́	przysł.	dlaczego	Почему́ ты молчи́шь?	Dlaczego milczysz?	
+63	о́чень	przysł.	bardzo	О́чень прия́тно!	Bardzo mi miło!	
+64	уже́	przysł.	już	Уже́ по́здно.	Już późno.	уже́ не = już nie; ≠ у́же (węższy)
+65	вре́мя	rz. n	czas	У меня́ нет вре́мени.	Nie mam czasu.	rodz. nijaki! dop. вре́мени
+66	спаси́бо	part.	dziękuję; dzięki	Большо́е спаси́бо!	Bardzo dziękuję!	Odpowiedź: Пожа́луйста. / Не́ за что.
+67	и́ли	spój.	albo; lub; czy	Чай и́ли ко́фе?	Herbata czy kawa?	W pytaniach = czy
+68	себя́	zaim.	siebie; się	Как ты себя́ чу́вствуешь?	Jak się czujesz?	себе́, собо́й; „się” zwykle = -ся: мы́ться
+69	там	przysł.	tam	Там о́чень краси́во.	Tam jest bardzo pięknie.	
+70	ну́жно	przysł.	trzeba; potrzeba	Мне ну́жно идти́.	Muszę iść.	+ celownik: мне ну́жно = muszę, potrzebuję
+71	сейча́с	przysł.	teraz; zaraz	Я сейча́с приду́.	Zaraz przyjdę.	Też „teraz”: Где ты сейча́с?
+72	где	przysł.	gdzie	Где ты живёшь?	Gdzie mieszkasz?	
+73	де́ло	rz. n	sprawa; rzecz; interes	Э́то не твоё де́ло.	To nie twoja sprawa.	Как дела́? = Co słychać? ≠ pol. dzieło
+74	есть	czas. ndk.	jeść	Я хочу́ есть.	Chce mi się jeść.	ем, ешь, ест, еди́м, едя́т; dk. съесть
+75	ничего́	zaim.	nic; nic nie szkodzi	Я ничего́ не зна́ю.	Nic nie wiem.	czyt. [niczewo]; Ничего́! = Nic nie szkodzi!
+76	ла́дно	przysł.	dobra; w porządku	Ла́дно, я согла́сен.	Dobra, zgadzam się.	
+77	есть	czas. ndk.	jest; są (istnieje)	Здесь есть кафе́?	Jest tu jakaś kawiarnia?	forma быть: у меня́ есть = mam
+78	до	przyim.	do; przed	Я рабо́таю до шести́.	Pracuję do szóstej.	+ dopełniacz; też „przed”: до обе́да
+79	потому́	przysł.	bo, ponieważ; dlatego	Я не пришёл, потому́ что боле́л.	Nie przyszedłem, bo byłem chory.	Zwykle потому́ что = bo, ponieważ
+80	тепе́рь	przysł.	teraz (odtąd)	Тепе́рь я живу́ в По́льше.	Teraz mieszkam w Polsce.	Teraz w odróżnieniu od dawniej; ≈ сейча́с
+81	како́й	zaim.	jaki; który	Како́й сего́дня день?	Jaki dziś dzień?	кака́я, како́е, каки́е
+82	раз	rz. m	raz	Скажи́ ещё раз.	Powiedz jeszcze raz.	lm разы́; пять раз
+83	бо́льше	przysł.	więcej; większy	Мне ну́жно бо́льше вре́мени.	Potrzebuję więcej czasu.	бо́льше не… = już nie…: Я бо́льше не курю́
+84	день	rz. m	dzień	До́брый день!	Dzień dobry!	dop. дня, lm дни; rano: До́брое у́тро
+85	друг	rz. m	przyjaciel; kolega	Он мой лу́чший друг.	To mój najlepszy przyjaciel.	lm друзья́; ≠ pol. drugi (= второ́й)
+86	идти́	czas. ndk.	iść	Я иду́ домо́й.	Idę do domu.	иду́, идёшь; шёл, шла; dk. пойти́
+87	сам	zaim.	sam; osobiście	Я сде́лаю э́то сам.	Zrobię to sam.	сама́, само́, са́ми
+88	жизнь	rz. ż	życie	Э́то моя́ жизнь.	To moje życie.	rodz. żeński (pol. życie – nijaki)
+89	на́до	przysł.	trzeba	Мне на́до рабо́тать.	Muszę pracować.	= ну́жно, bardziej potoczne; + celownik
+90	пра́вда	rz. ż	prawda	Э́то пра́вда?	Czy to prawda?	Пра́вда? = Naprawdę?
+91	ли	part.	czy	Не зна́ю, придёт ли он.	Nie wiem, czy on przyjdzie.	Stoi po słowie, o które pytamy
+92	ещё	przysł.	jeszcze; więcej	Хо́чешь ещё ча́ю?	Chcesz jeszcze herbaty?	ещё не = jeszcze nie; ещё раз = jeszcze raz
+93	пока́	przysł.	pa!; na razie; dopóki	Пока́! До за́втра!	Pa! Do jutra!	пока́ не… = dopóki nie…
+94	да́же	part.	nawet	Он да́же не позвони́л.	Nawet nie zadzwonił.	
+95	приве́т	rz. m	cześć; pozdrowienia	Приве́т! Как дела́?	Cześć! Co słychać?	Переда́й приве́т ма́ме. = Pozdrów mamę.
+96	то́же	przysł.	też; także	Я то́же тебя́ люблю́.	Ja też cię kocham.	
+97	друго́й	przym.	inny	Дай мне другу́ю кни́гу.	Daj mi inną książkę.	≠ pol. drugi (= второ́й)
+98	дава́й	part.	no dalej; dawaj	Дава́й поговори́м.	Porozmawiajmy.	дава́й + 1. os. lm = zróbmy…: дава́й пое́дем
+99	понима́ть	czas. ndk.	rozumieć	Я не понима́ю.	Nie rozumiem.	dk. поня́ть
+100	что́-то	zaim.	coś	Я что́-то слы́шал.	Coś słyszałem.	czyt. [szto-ta]
+101	никогда́	przysł.	nigdy	Я никогда́ не́ был в Пари́же.	Nigdy nie byłem w Paryżu.	Podwójne przeczenie jak w polskim
+102	эй	wykrz.	hej	Эй, подожди́!	Hej, zaczekaj!	
+103	люби́ть	czas. ndk.	kochać; lubić	Я люблю́ тебя́.	Kocham cię.	Też „lubić”: Я люблю́ чай. люблю́, лю́бишь
+104	па́рень	rz. m	chłopak; facet	Он хоро́ший па́рень.	To fajny chłopak.	lm па́рни
+105	найти́	czas. dk.	znaleźć	Я не могу́ найти́ ключи́.	Nie mogę znaleźć kluczy.	найду́; нашёл, нашла́; ndk. находи́ть
+106	тогда́	przysł.	wtedy; w takim razie	Тогда́ я был студе́нтом.	Wtedy byłem studentem.	Тогда́ пока́! = No to pa!
+107	дать	czas. dk.	dać	Дай мне воды́, пожа́луйста.	Daj mi wody, proszę.	дам, дашь, даст, дади́м; ndk. дава́ть
+108	ни	part.	ani	Я ни ра́зу не́ был в Москве́.	Ani razu nie byłem w Moskwie.	ни… ни… = ani… ani…
+109	коне́чно	przysł.	oczywiście; jasne	Коне́чно, я помогу́.	Oczywiście, pomogę.	czyt. [kanieszna]
+110	об	przyim.	o	Мы говори́ли об э́том.	Rozmawialiśmy o tym.	= о przed samogłoską: об э́том, об отце́
+111	рабо́та	rz. ż	praca	Я иду́ на рабо́ту.	Idę do pracy.	на рабо́ту / на рабо́те (nie в!)
+112	ну́жный	przym.	potrzebny	Э́то о́чень ну́жная вещь.	To bardzo potrzebna rzecz.	Krótka forma: ну́жен, нужна́, ну́жно
+113	ме́сто	rz. n	miejsce	Э́то ме́сто свобо́дно?	Czy to miejsce jest wolne?	≠ pol. miasto (= го́род)
+114	оте́ц	rz. m	ojciec	Мой оте́ц врач.	Mój ojciec jest lekarzem.	dop. отца́, lm отцы́
+115	ма́ма	rz. ż	mama	Я позвоню́ ма́ме.	Zadzwonię do mamy.	звони́ть + celownik: ма́ме (nie „do”)
+116	пожа́луйста	part.	proszę; proszę bardzo	Чай, пожа́луйста.	Poproszę herbatę.	czyt. [pażałsta]
+117	име́ть	czas. ndk.	mieć	Я име́ю пра́во знать.	Mam prawo wiedzieć.	Posiadanie zwykle: у меня́ есть = mam
+118	взять	czas. dk.	wziąć	Я возьму́ такси́.	Wezmę taksówkę.	возьму́, возьмёшь; ndk. брать
+119	сего́дня	przysł.	dzisiaj, dziś	Сего́дня хо́лодно.	Dziś jest zimno.	czyt. [siewodnia]
+120	хоро́ший	przym.	dobry; ładny	Сего́дня хоро́шая пого́да.	Dziś jest ładna pogoda.	przysł. хорошо́ = dobrze
+121	оди́н	liczeb.	jeden; sam	У меня́ оди́н брат.	Mam jednego brata.	одна́, одно́; Он оди́н. = Jest sam.
+122	рабо́тать	czas. ndk.	pracować	Где ты рабо́таешь?	Gdzie pracujesz?	
+123	зна́чить	czas. ndk.	znaczyć	Что э́то зна́чит?	Co to znaczy?	Зна́чит… = czyli, a więc
+124	лу́чше	przysł.	lepiej; lepszy	Тебе́ лу́чше отдохну́ть.	Lepiej odpocznij.	Stopień wyższy od хорошо́ i хоро́ший
+125	поря́док	rz. m	porządek; kolejność	Всё в поря́дке.	Wszystko w porządku.	dop. поря́дка
+126	пойти́	czas. dk.	pójść	Пойдём в кино́?	Idziemy do kina?	пойду́; пошёл, пошла́; ndk. идти́
+127	сюда́	przysł.	tu, tutaj (dokąd?)	Иди́ сюда́!	Chodź tutaj!	Kierunek; gdzie? = здесь
+128	са́мый	przym.	naj- (+ przym.); ten sam	Э́то са́мый большо́й го́род.	To największe miasto.	са́мый + przym. = stopień najwyższy
+129	помо́чь	czas. dk.	pomóc	Ты мо́жешь мне помо́чь?	Możesz mi pomóc?	+ celownik; помогу́, помо́жешь; ndk. помога́ть
+130	уби́ть	czas. dk.	zabić	Он уби́л му́ху.	Zabił muchę.	убью́, убьёшь; ndk. убива́ть
+131	всегда́	przysł.	zawsze	Он всегда́ опа́здывает.	On zawsze się spóźnia.	
+132	год	rz. m	rok	С Но́вым го́дом!	Szczęśliwego Nowego Roku!	dop. lm лет: пять лет; в э́том году́
+133	смотре́ть	czas. ndk.	patrzeć; oglądać	Мы смо́трим фильм.	Oglądamy film.	смотрю́, смо́тришь; dk. посмотре́ть
+134	стать	czas. dk.	stać się; zostać; zacząć	Он стал врачо́м.	Został lekarzem.	+ narzędnik; ≠ pol. stać (= стоя́ть)
+135	мо́жно	przysł.	można; wolno	Мо́жно войти́?	Czy mogę wejść?	Мо́жно…? = Czy mogę…?
+136	смочь	czas. dk.	móc; dać radę	Я не смогу́ прийти́.	Nie dam rady przyjść.	смогу́, смо́жешь; ndk. мочь
+137	без	przyim.	bez	Ко́фе без са́хара, пожа́луйста.	Kawę bez cukru, proszę.	+ dopełniacz
+138	поня́ть	czas. dk.	zrozumieć	Я всё по́нял.	Wszystko zrozumiałem.	по́нял, поняла́, по́няли; ndk. понима́ть
+139	верну́ться	czas. dk.	wrócić	Я ско́ро верну́сь.	Niedługo wrócę.	ndk. возвраща́ться
+140	посмотре́ть	czas. dk.	popatrzeć; obejrzeć	Посмотри́ на меня́.	Popatrz na mnie.	ndk. смотре́ть
+141	слы́шать	czas. ndk.	słyszeć	Ты меня́ слы́шишь?	Słyszysz mnie?	слы́шу, слы́шишь; dk. услы́шать
+142	слу́шать	czas. ndk.	słuchać	Я люблю́ слу́шать му́зыку.	Lubię słuchać muzyki.	+ biernik (pol. dop.): слу́шать му́зыку; Слу́шаю! = Słucham!
+143	собира́ться	czas. ndk.	zamierzać; zbierać się	Что ты собира́ешься де́лать?	Co zamierzasz robić?	dk. собра́ться
+144	де́ньги	rz. lm	pieniądze	У меня́ нет де́нег.	Nie mam pieniędzy.	Tylko lm; dop. де́нег
+145	ребёнок	rz. m	dziecko	Ребёнок спит.	Dziecko śpi.	rodz. męski; lm де́ти
+146	нра́виться	czas. ndk.	podobać się	Мне нра́вится э́та пе́сня.	Podoba mi się ta piosenka.	мне нра́вится = lubię; dk. понра́виться
+147	мно́го	przysł.	dużo; wiele	У меня́ мно́го рабо́ты.	Mam dużo pracy.	+ dopełniacz
+148	по́сле	przyim.	po; potem	По́сле рабо́ты я иду́ домо́й.	Po pracy idę do domu.	+ dopełniacz
+149	рука́	rz. ż	ręka; ramię	Дай мне ру́ку.	Daj mi rękę.	lm ру́ки
+150	случи́ться	czas. dk.	zdarzyć się; stać się	Что случи́лось?	Co się stało?	ndk. случа́ться
+151	пе́рвый	liczeb.	pierwszy	Э́то мой пе́рвый день.	To mój pierwszy dzień.	
+152	поговори́ть	czas. dk.	porozmawiać	Нам на́до поговори́ть.	Musimy porozmawiać.	с + narzędnik: поговори́ть с бра́том
+153	ка́ждый	zaim.	każdy	Я гуля́ю ка́ждый день.	Codziennie chodzę na spacer.	ка́ждая, ка́ждое, ка́ждые
+154	уве́рен	przym. krótki	pewny; pewien	Ты уве́рен?	Jesteś pewien?	уве́рена, уве́рены; уве́ренный = pewny siebie
+155	бо́же	wykrz.	Boże!	Бо́же мой, что случи́лось?	Boże, co się stało?	Dawny wołacz od бог, jak pol. Boże!
+156	получи́ть	czas. dk.	dostać; otrzymać	Я получи́л твоё письмо́.	Dostałem twój list.	ndk. получа́ть; получу́, полу́чишь
+157	ведь	part.	przecież; bo	Ты ведь мой друг.	Przecież jesteś moim przyjacielem.	
+158	проси́ть	czas. ndk.	prosić	Он про́сит по́мощи.	Prosi o pomoc.	+ dopełniacz/biernik bez „o”; dk. попроси́ть
+159	узна́ть	czas. dk.	dowiedzieć się; poznać	Я узна́л об э́том вчера́.	Dowiedziałem się o tym wczoraj.	≠ pol. uznać! Też „rozpoznać”; ndk. узнава́ть
+160	дом	rz. m	dom	Э́то наш но́вый дом.	To nasz nowy dom.	lm. дома́
+161	пото́м	przysł.	potem; później	Снача́ла рабо́та, пото́м о́тдых.	Najpierw praca, potem odpoczynek.	
+162	пыта́ться	czas. ndk.	próbować; starać się	Я пыта́юсь поня́ть.	Próbuję zrozumieć.	dk. попыта́ться; ≠ pol. pytać (= спра́шивать)
+163	но́вый	przym.	nowy	У меня́ но́вая маши́на.	Mam nowy samochód.	
+164	маши́на	rz. ż	samochód; maszyna	Где ты оста́вил маши́ну?	Gdzie zostawiłeś samochód?	стира́льная маши́на = pralka
+165	че́рез	przyim.	przez; za (o czasie)	Я верну́сь че́рез час.	Wrócę za godzinę.	+ biernik; че́рез час = za godzinę (nie „przez”)
+166	пробле́ма	rz. ż	problem	Нет пробле́м!	Żaden problem!	Rodzaj żeński, inaczej niż pol. problem
+167	возмо́жно	przysł.	możliwe; być może	Возмо́жно, он прав.	Być może ma rację.	
+168	каза́ться	czas. ndk.	wydawać się	Мне ка́жется, он уста́л.	Wydaje mi się, że jest zmęczony.	≠ pol. kazać (= веле́ть); dk. показа́ться
+169	же́нщина	rz. ż	kobieta	Кто э́та же́нщина?	Kim jest ta kobieta?	
+170	немно́го	przysł.	trochę; niewiele	Я немно́го говорю́ по-ру́сски.	Mówię trochę po rosyjsku.	
+171	оста́ться	czas. dk.	zostać; pozostać	Я оста́нусь до́ма.	Zostanę w domu.	оста́нусь, оста́нешься; ndk. остава́ться
+172	сли́шком	przysł.	zbyt; za	Э́то сли́шком до́рого.	To za drogie.	
+173	прийти́	czas. dk.	przyjść; przyjechać	Он пришёл по́здно.	Przyszedł późno.	приду́, придёшь; пришёл; ndk. приходи́ть
+174	после́дний	przym.	ostatni; najnowszy	Э́то мой после́дний шанс.	To moja ostatnia szansa.	
+175	уви́деть	czas. dk.	zobaczyć	Я хочу́ уви́деть мо́ре.	Chcę zobaczyć morze.	уви́жу, уви́дишь; ndk. ви́деть
+176	заче́м	przysł.	po co; dlaczego	Заче́м ты э́то сде́лал?	Po co to zrobiłeś?	заче́м = po co (cel), почему́ = dlaczego
+177	до́ктор	rz. m	lekarz; doktor	Мне ну́жен до́ктор.	Potrzebuję lekarza.	lm. доктора́; częściej врач
+178	па́па	rz. m	tata; papież	Мой па́па рабо́тает в ба́нке.	Mój tata pracuje w banku.	Rodzaj męski, ale odmiana jak ма́ма
+179	рассказа́ть	czas. dk.	opowiedzieć	Расскажи́ мне о себе́.	Opowiedz mi o sobie.	расскажу́, расска́жешь; ndk. расска́зывать
+180	дава́ть	czas. ndk.	dawać	Ма́ма даёт мне де́ньги.	Mama daje mi pieniądze.	даю́, даёшь; dk. дать; Дава́й! = No to…!, Chodź!
+181	то́чно	przysł.	dokładnie; na pewno	Ты то́чно придёшь?	Na pewno przyjdziesz?	То́чно! = Właśnie tak!
+182	оста́вить	czas. dk.	zostawić	Оста́вь меня́ в поко́е!	Zostaw mnie w spokoju!	оста́влю, оста́вишь; ndk. оставля́ть
+183	под	przyim.	pod	Ко́шка спит под столо́м.	Kot śpi pod stołem.	Jak w pol.: + narzędnik (gdzie), + biernik (dokąd)
+184	наза́д	przysł.	temu; z powrotem	Я был там год наза́д.	Byłem tam rok temu.	Też „do tyłu, z powrotem”: иди́ наза́д
+185	из-за	przyim.	z powodu; zza	Мы опозда́ли из-за дождя́.	Spóźniliśmy się przez deszcz.	+ dopełniacz; из-за угла́ = zza rogu
+186	вме́сте	przysł.	razem	Мы живём вме́сте.	Mieszkamy razem.	
+187	прости́ть	czas. dk.	wybaczyć	Прости́ меня́, пожа́луйста.	Wybacz mi, proszę.	прощу́, прости́шь; ndk. проща́ть
+188	и́мя	rz. n	imię	Како́е краси́вое и́мя!	Jakie piękne imię!	и́мени, lm. имена́ (jak вре́мя)
+189	куда́	przysł.	dokąd; gdzie	Куда́ ты идёшь?	Dokąd idziesz?	куда́ = dokąd (kierunek), где = gdzie (miejsce)
+190	никто́	zaim.	nikt	Никто́ не зна́ет.	Nikt nie wie.	никого́, никому́; podwójne przeczenie jak w pol.
+191	большо́й	przym.	duży; wielki	У них большо́й дом.	Mają duży dom.	stopień wyższy: бо́льше
+192	вопро́с	rz. m	pytanie; sprawa	У меня́ есть вопро́с.	Mam pytanie.	зада́ть вопро́с = zadać pytanie
+193	поэ́тому	przysł.	dlatego; więc	Я уста́л, поэ́тому иду́ спать.	Jestem zmęczony, więc idę spać.	≠ почему́ (dlaczego)
+194	сло́во	rz. n	słowo	Что зна́чит э́то сло́во?	Co znaczy to słowo?	lm. слова́
+195	поду́мать	czas. dk.	pomyśleć; zastanowić się	Дай мне поду́мать.	Daj mi się zastanowić.	ndk. ду́мать
+196	тут	przysł.	tu, tutaj	Тут о́чень краси́во.	Bardzo tu ładnie.	Potoczniej niż здесь
+197	подожда́ть	czas. dk.	poczekać; zaczekać	Подожди́ мину́ту!	Poczekaj chwilę!	подожду́, подождёшь; ndk. ждать
+198	два	liczeb.	dwa	У меня́ два бра́та.	Mam dwóch braci.	ż. две: две сестры́; + dopełniacz lp.
+199	чу́вствовать	czas. ndk.	czuć	Как ты себя́ чу́вствуешь?	Jak się czujesz?	Pierwsze в nieme: [czustw-]; dk. почу́вствовать
+200	ско́лько	zaim.	ile	Ско́лько э́то сто́ит?	Ile to kosztuje?	+ dopełniacz: ско́лько вре́мени? = która godzina?
+201	по́мнить	czas. ndk.	pamiętać	Ты по́мнишь меня́?	Pamiętasz mnie?	вспо́мнить = przypomnieć sobie
+202	сно́ва	przysł.	znowu; ponownie	Сно́ва идёт дождь.	Znowu pada deszcz.	
+203	ночь	rz. ż	noc	Споко́йной но́чи!	Dobranoc!	но́чью = w nocy
+204	умере́ть	czas. dk.	umrzeć	Его́ де́душка у́мер.	Jego dziadek zmarł.	у́мер, умерла́; ndk. умира́ть
+205	жить	czas. ndk.	żyć; mieszkać	Где ты живёшь?	Gdzie mieszkasz?	живу́, живёшь, живу́т
+206	сын	rz. m	syn	У них есть сын.	Mają syna.	lm. сыновья́
+207	сто́ить	czas. ndk.	kosztować; być wartym	Ско́лько сто́ит биле́т?	Ile kosztuje bilet?	≠ стоя́ть (stać); не сто́ит = nie warto
+208	стоя́ть	czas. ndk.	stać	Маши́на стои́т у до́ма.	Samochód stoi pod domem.	стою́, стои́шь; ≠ сто́ить (kosztować)
+209	ждать	czas. ndk.	czekać; oczekiwać	Я жду тебя́ у вхо́да.	Czekam na ciebie przy wejściu.	жду, ждёшь; ждать кого́ = czekać na kogo
+210	забы́ть	czas. dk.	zapomnieć	Я забы́л твой но́мер.	Zapomniałem twojego numeru.	забу́ду, забу́дешь; ndk. забыва́ть
+211	кто́-то	zaim.	ktoś	Кто́-то стучи́т в дверь.	Ktoś puka do drzwi.	кто́-нибудь = ktokolwiek (w pytaniach)
+212	отли́чно	przysł.	świetnie; doskonale	Отли́чно, спаси́бо!	Świetnie, dziękuję!	
+213	похо́же	przysł.	chyba; wygląda na to	Похо́же, бу́дет дождь.	Wygląda na to, że będzie padać.	похо́же на = podobne do
+214	домо́й	przysł.	do domu	Я иду́ домо́й.	Idę do domu.	домо́й = do domu (dokąd), до́ма = w domu (gdzie)
+215	де́вушка	rz. ż	dziewczyna	У тебя́ есть де́вушка?	Masz dziewczynę?	Zwrot do młodej kobiety: Де́вушка! = Proszę pani!
+216	коне́ц	rz. m	koniec	Э́то коне́ц фи́льма.	To koniec filmu.	в конце́ = na końcu; наконе́ц = wreszcie
+217	никако́й	zaim.	żaden	У меня́ нет никаки́х пробле́м.	Nie mam żadnych problemów.	никака́я, никако́е, никаки́е
+218	жена́	rz. ż	żona	Моя́ жена́ — учи́тельница.	Moja żona jest nauczycielką.	lm. жёны
+219	вы́йти	czas. dk.	wyjść; ukazać się	Он вы́шел из до́ма.	Wyszedł z domu.	вы́йду, вы́йдешь; вы́йти за́муж = wyjść za mąż
+220	вы́глядеть	czas. ndk.	wyglądać	Ты отли́чно вы́глядишь!	Świetnie wyglądasz!	Akcent zawsze na вы́-: вы́гляжу, вы́глядишь
+221	брат	rz. m	brat	Мой брат ста́рше меня́.	Mój brat jest starszy ode mnie.	lm. бра́тья
+222	наде́яться	czas. ndk.	mieć nadzieję; liczyć	Наде́юсь, ты прав.	Mam nadzieję, że masz rację.	наде́юсь; наде́яться на = liczyć na
+223	вид	rz. m	wygląd; widok	Из окна́ краси́вый вид.	Z okna jest piękny widok.	Też aspekt: соверше́нный вид = dokonany
+224	послу́шать	czas. dk.	posłuchać	Послу́шай меня́!	Posłuchaj mnie!	ndk. слу́шать
+225	до́ма	przysł.	w domu	Ве́чером я бу́ду до́ма.	Wieczorem będę w domu.	до́ма = w domu, домо́й = do domu
+226	и́менно	part.	właśnie; dokładnie	И́менно э́то я и хоте́л.	Właśnie o to mi chodziło.	
+227	уйти́	czas. dk.	odejść; wyjść	Он ушёл без меня́.	Wyszedł beze mnie.	уйду́, уйдёшь; ушёл; ndk. уходи́ть
+228	неде́ля	rz. ż	tydzień	Уви́димся на сле́дующей неде́ле.	Do zobaczenia w przyszłym tygodniu.	≠ pol. niedziela (= воскресе́нье)
+229	иска́ть	czas. ndk.	szukać	Я ищу́ свои́ очки́.	Szukam okularów.	ищу́, и́щешь
+230	пря́мо	przysł.	prosto; wprost	Иди́те пря́мо, пото́м напра́во.	Proszę iść prosto, potem w prawo.	Też „szczerze”: скажи́ пря́мо
+231	ра́зве	part.	czyżby; czy naprawdę	Ра́зве ты не знал?	Czyżbyś nie wiedział?	Wyraża zdziwienie lub wątpliwość
+232	лишь	part.	tylko; zaledwie	Э́то лишь нача́ло.	To dopiero początek.	Bardziej książkowe niż то́лько
+233	голова́	rz. ż	głowa	У меня́ боли́т голова́.	Boli mnie głowa.	biernik го́лову, lm. го́ловы
+234	прости́те	wykrz.	przepraszam	Прости́те, где метро́?	Przepraszam, gdzie jest metro?	Grzecznie; do znajomego: прости́
+235	боя́ться	czas. ndk.	bać się	Я бою́сь соба́к.	Boję się psów.	бою́сь, бои́шься; + dopełniacz jak w pol.
+236	позвони́ть	czas. dk.	zadzwonić	Позвони́ мне за́втра.	Zadzwoń do mnie jutro.	+ celownik: позвони́ мне; ndk. звони́ть
+237	что́-нибудь	zaim.	coś; cokolwiek	Хо́чешь что́-нибудь вы́пить?	Napijesz się czegoś?	czyt. [szto-]
+238	до́брый	przym.	dobry; życzliwy	До́брый день!	Dzień dobry!	Zwykle o człowieku; dobry jakościowo = хоро́ший
+239	реши́ть	czas. dk.	zdecydować; rozwiązać	Я реши́л оста́ться.	Postanowiłem zostać.	ndk. реша́ть; реши́ть зада́чу = rozwiązać zadanie
+240	происходи́ть	czas. ndk.	dziać się; zdarzać się	Что здесь происходи́т?	Co tu się dzieje?	dk. произойти́; też „pochodzić (od)”
+241	дорого́й	przym.	drogi; kochany	Э́то о́чень дорого́й пода́рок.	To bardzo drogi prezent.	Jak w pol. też „kochany”: дорого́й друг
+242	гото́в	przym. krótki	gotowy	У́жин гото́в!	Kolacja gotowa!	гото́ва, гото́вы; pełna forma гото́вый
+243	счита́ть	czas. ndk.	uważać; liczyć	Я счита́ю его́ дру́гом.	Uważam go za przyjaciela.	kogo + narzędnik = uważać za; dk. посчита́ть
+244	бог	rz. m	Bóg; bóg	Сла́ва бо́гу!	Dzięki Bogu!	czyt. [boch]; Бо́же мой! = Mój Boże!
+245	час	rz. m	godzina	Кото́рый час?	Która godzina?	≠ pol. czas (= вре́мя); два часа́, пять часо́в
+246	слу́чай	rz. m	przypadek; wypadek	Э́то был смешно́й слу́чай.	To była zabawna historia.	на вся́кий слу́чай = na wszelki wypadek
+247	три	liczeb.	trzy	Я жил там три го́да.	Mieszkałem tam trzy lata.	+ dopełniacz lp.: три го́да, три часа́
+248	ве́рить	czas. ndk.	wierzyć	Я тебе́ ве́рю.	Wierzę ci.	ве́рить в бо́га = wierzyć w Boga; dk. пове́рить
+249	мир	rz. m	świat; pokój	Он хо́чет уви́деть мир.	Chce zobaczyć świat.	Też „pokój” (≠ wojna): война́ и мир
+250	совсе́м	przysł.	całkiem; wcale	Я совсе́м не уста́л.	Wcale nie jestem zmęczony.	совсе́м не = wcale nie
+251	смерть	rz. ż	śmierć	Э́то вопро́с жи́зни и сме́рти.	To kwestia życia i śmierci.	
+252	игра́ть	czas. ndk.	grać; bawić się	Де́ти игра́ют в па́рке.	Dzieci bawią się w parku.	в футбо́л (sport), на гита́ре (instrument)
+253	го́род	rz. m	miasto	Э́то о́чень краси́вый го́род.	To bardzo piękne miasto.	≠ pol. gród; lm. города́
+254	глаз	rz. m	oko	У неё голубы́е глаза́.	Ona ma niebieskie oczy.	lm. глаза́; ≠ pol. głaz (= ка́мень)
+255	держа́ть	czas. ndk.	trzymać	Держи́ меня́ за ру́ку.	Trzymaj mnie za rękę.	держу́, де́ржишь, де́ржат
+256	не́сколько	liczeb.	kilka	Я был там не́сколько раз.	Byłem tam kilka razy.	+ dopełniacz lm.: не́сколько дней
+257	семья́	rz. ż	rodzina	У меня́ больша́я семья́.	Mam dużą rodzinę.	lm. се́мьи
+258	уходи́ть	czas. ndk.	odchodzić; wychodzić	Ты уже́ ухо́дишь?	Już wychodzisz?	dk. уйти́; ухожу́, ухо́дишь
+259	мать	rz. ż	matka	Мать гото́вит у́жин.	Matka gotuje kolację.	dop. ма́тери; na co dzień ма́ма
+260	пове́рить	czas. dk.	uwierzyć	Я не могу́ в э́то пове́рить.	Nie mogę w to uwierzyć.	ndk. ве́рить; + celownik: пове́рить ему́
+261	про	przyim.	o (kimś, czymś)	Э́то фильм про любо́вь.	To film o miłości.	+ biernik; potoczne „о”: про него́ = о нём
+262	ребя́та	rz. lm	chłopaki; dzieci	Ребя́та, пойдём в кино́!	Chłopaki, chodźmy do kina!	potocznie też do grupy mieszanej („ludzie”)
+263	по́мощь	rz. ż	pomoc	Мне нужна́ твоя́ по́мощь.	Potrzebuję twojej pomocy.	
+264	позво́лить	czas. dk.	pozwolić	Ма́ма не позво́лила мне пойти́.	Mama nie pozwoliła mi pójść.	ndk. позволя́ть; + celownik
+265	жаль	przysł.	szkoda; żal	Жаль, что ты не пришёл.	Szkoda, że nie przyszedłeś.	мне жаль = szkoda mi; przykro mi
+266	туда́	przysł.	tam (dokąd?)	Я не хочу́ идти́ туда́.	Nie chcę tam iść.	kierunek (dokąd?); там = gdzie?
+267	действи́тельно	przysł.	naprawdę; rzeczywiście	Э́то действи́тельно ва́жно.	To naprawdę ważne.	
+268	любо́й	zaim.	każdy; dowolny	Звони́ в любо́е вре́мя.	Dzwoń o każdej porze.	≠ pol. luby (= ми́лый)
+269	за́втра	przysł.	jutro	Уви́димся за́втра!	Do zobaczenia jutro!	Uwaga: за́втрак = śniadanie
+270	показа́ть	czas. dk.	pokazać	Покажи́ мне фотогра́фии.	Pokaż mi zdjęcia.	ndk. пока́зывать; покажу́, пока́жешь
+271	хвати́ть	czas. dk.	wystarczyć	Нам хва́тит вре́мени?	Wystarczy nam czasu?	Хва́тит! = Dość!; ndk. хвата́ть; + dopełniacz
+272	мужчи́на	rz. m	mężczyzna	Кто э́тот мужчи́на?	Kim jest ten mężczyzna?	rodz. m, choć na -а (jak w polskim)
+273	оно́	zaim.	ono	Где письмо́? Вот оно́.	Gdzie jest list? O, tu jest.	его́ [jewo], ему́ – jak он
+274	пое́хать	czas. dk.	pojechać	Ле́том мы пое́дем на мо́ре.	Latem pojedziemy nad morze.	ndk. е́хать; пое́ду, пое́дешь
+275	поли́ция	rz. ż	policja	На́до вы́звать поли́цию.	Trzeba wezwać policję.	
+276	шко́ла	rz. ż	szkoła	Мой сын хо́дит в шко́лу.	Mój syn chodzi do szkoły.	
+277	отсю́да	przysł.	stąd	Э́то далеко́ отсю́да?	Czy to daleko stąd?	
+278	сторона́	rz. ż	strona (kierunek)	Он живёт на друго́й стороне́ у́лицы.	Mieszka po drugiej stronie ulicy.	lm. сто́роны; strona w książce = страни́ца
+279	лу́чший	przym.	najlepszy; lepszy	Ты мой лу́чший друг.	Jesteś moim najlepszym przyjacielem.	od хоро́ший; лу́чше = lepiej
+280	нача́ть	czas. dk.	zacząć	Дава́й начнём снача́ла.	Zacznijmy od początku.	ndk. начина́ть; начну́, начнёшь; на́чал, начала́
+281	исто́рия	rz. ż	historia; opowieść	Э́то дли́нная исто́рия.	To długa historia.	
+282	еди́нственный	przym.	jedyny	Э́то еди́нственный вы́ход.	To jedyne wyjście.	
+283	ве́рно	przysł.	słusznie; prawda	Да, э́то соверше́нно ве́рно.	Tak, to absolutna prawda.	Ве́рно! = Zgadza się!
+284	пра́вый	przym.	prawy; mający rację	Он пи́шет пра́вой руко́й.	On pisze prawą ręką.	прав = ma rację: ты прав
+285	пра́во	rz. n	prawo (uprawnienie)	Ты име́ешь пра́во знать.	Masz prawo wiedzieć.	права́ = prawo jazdy; prawo (ustawa) = зако́н
+286	ме́сяц	rz. m	miesiąc; księżyc	Я был там ме́сяц наза́д.	Byłem tam miesiąc temu.	lm. ме́сяцы; „księżyc” zwykle луна́
+287	испо́льзовать	czas. ndk./dk.	używać; wykorzystać	Мо́жно испо́льзовать твой компью́тер?	Mogę skorzystać z twojego komputera?	испо́льзую, испо́льзуешь
+288	про́тив	przyim.	przeciw(ko)	Я не про́тив.	Nie mam nic przeciwko.	+ dopełniacz: про́тив войны́
+289	занима́ться	czas. ndk.	zajmować się; uczyć się	Чем ты занима́ешься?	Czym się zajmujesz?	+ narzędnik: занима́ться спо́ртом = uprawiać sport
+290	кое-что́	zaim.	coś (konkretnego)	Я хочу́ тебе́ кое-что́ сказа́ть.	Chcę ci coś powiedzieć.	ко́е- = coś konkretnego, znanego mówiącemu
+291	лицо́	rz. n	twarz; osoba	У неё краси́вое лицо́.	Ona ma ładną twarz.	por. pol. lico; lm. ли́ца
+292	спать	czas. ndk.	spać	Я хочу́ спать.	Chce mi się spać.	сплю, спишь, спят
+293	любо́вь	rz. ż	miłość	Э́то любо́вь с пе́рвого взгля́да.	To miłość od pierwszego wejrzenia.	dop. любви́, narz. любо́вью
+294	спроси́ть	czas. dk.	zapytać	Мо́жно спроси́ть?	Mogę o coś zapytać?	ndk. спра́шивать; спрошу́, спро́сишь
+295	пройти́	czas. dk.	przejść; minąć	Как пройти́ к метро́?	Jak dojść do metra?	ndk. проходи́ть; прошёл, прошла́
+296	ра́ньше	przysł.	wcześniej; dawniej	Ра́ньше я жил в Ки́еве.	Dawniej mieszkałem w Kijowie.	
+297	бо́лее	przysł.	bardziej; więcej	Э́то бо́лее сло́жная зада́ча.	To trudniejsze zadanie.	stopień wyższy: бо́лее интере́сный = ciekawszy
+298	ита́к	spój.	a więc; zatem	Ита́к, начнём!	A więc zaczynajmy!	
+299	при	przyim.	przy; w obecności	Не говори́ так при де́тях.	Nie mów tak przy dzieciach.	+ miejscownik
+300	ко́мната	rz. ż	pokój (pomieszczenie)	Э́то моя́ ко́мната.	To mój pokój.	rodz. ż! pokój (spokój) = мир
+301	вообще́	przysł.	w ogóle; ogólnie	Я вообще́ не понима́ю.	W ogóle nie rozumiem.	czyt. [wapszcze]
+302	звони́ть	czas. ndk.	dzwonić	Кто звони́л?	Kto dzwonił?	dk. позвони́ть; + celownik: звони́ть ма́ме
+303	уби́йство	rz. n	zabójstwo; morderstwo	Поли́ция рассле́дует уби́йство.	Policja wyjaśnia sprawę zabójstwa.	
+304	нельзя́	przysł.	nie wolno; nie można	Здесь нельзя́ кури́ть.	Tu nie wolno palić.	
+305	наве́рное	przysł.	pewnie; chyba	Он, наве́рное, уже́ до́ма.	Pewnie jest już w domu.	= chyba, nie „na pewno” (= то́чно)
+306	вещь	rz. ż	rzecz	Собери́ свои́ ве́щи.	Spakuj swoje rzeczy.	
+307	кровь	rz. ż	krew	У меня́ идёт кровь из но́са.	Leci mi krew z nosa.	dop. кро́ви
+308	ра́ди	przyim.	dla; ze względu na	Я сде́лаю э́то ра́ди тебя́.	Zrobię to dla ciebie.	+ dopełniacz
+309	смысл	rz. m	sens; znaczenie	В э́том нет смы́сла.	To nie ma sensu.	
+310	сле́дующий	przym.	następny	Уви́димся на сле́дующей неде́ле.	Do zobaczenia w przyszłym tygodniu.	
+311	игра́	rz. ż	gra; gra aktorska	Э́то о́чень интере́сная игра́.	To bardzo ciekawa gra.	lm. и́гры
+312	мину́та	rz. ż	minuta; chwila	Подожди́ мину́ту!	Poczekaj chwilę!	
+313	чёрт	rz. m	diabeł; cholera!	Чёрт, я опозда́л!	Cholera, spóźniłem się!	potoczne, łagodne przekleństwo
+314	ста́рый	przym.	stary	Э́то мой ста́рый друг.	To mój stary przyjaciel.	
+315	но́мер	rz. m	numer; pokój w hotelu	Како́й у тебя́ но́мер телефо́на?	Jaki masz numer telefonu?	lm. номера́
+317	прие́хать	czas. dk.	przyjechać	Когда́ ты прие́дешь?	Kiedy przyjedziesz?	ndk. приезжа́ть; прие́ду, прие́дешь
+318	е́хать	czas. ndk.	jechać	Я е́ду на рабо́ту.	Jadę do pracy.	е́ду, е́дешь, е́дут; dk. пое́хать
+319	хотя́	spój.	chociaż	Я пойду́, хотя́ я уста́л.	Pójdę, chociaż jestem zmęczony.	
+320	те́ло	rz. n	ciało	У меня́ боли́т всё те́ло.	Boli mnie całe ciało.	lm. тела́
+321	иде́я	rz. ż	pomysł; idea	Хоро́шая иде́я!	Dobry pomysł!	
+322	отку́да	przysł.	skąd	Отку́да ты?	Skąd jesteś?	
+323	муж	rz. m	mąż	Мой муж рабо́тает врачо́м.	Mój mąż jest lekarzem.	lm. мужья́
+324	произойти́	czas. dk.	zdarzyć się; stać się	Что произошло́?	Co się stało?	ndk. происходи́ть
+325	пора́	rz. ż	pora; czas (na coś)	Мне пора́ идти́.	Muszę już iść.	пора́ + bezokol. = czas, żeby…; jak pol. „pora”
+326	бро́сить	czas. dk.	rzucić	Он бро́сил кури́ть.	Rzucił palenie.	ndk. броса́ть; бро́шу, бро́сишь
+327	план	rz. m	plan	Каки́е у тебя́ пла́ны на выходны́е?	Jakie masz plany na weekend?	
+328	я́сно	przysł.	jasno; jasne	Всё я́сно.	Wszystko jasne.	Я́сно! = Jasne! / Rozumiem.
+329	извини́те	wykrz.	przepraszam	Извини́те, где метро́?	Przepraszam, gdzie jest metro?	forma grzeczn.; do jednej osoby na ty: извини́
+330	телефо́н	rz. m	telefon	Мой телефо́н не рабо́тает.	Mój telefon nie działa.	
+331	потеря́ть	czas. dk.	zgubić; stracić	Я потеря́л ключи́.	Zgubiłem klucze.	ndk. теря́ть
+332	часть	rz. ż	część	Э́то часть пла́на.	To część planu.	
+333	се́рдце	rz. n	serce	У него́ до́брое се́рдце.	On ma dobre serce.	czyt. [sierce], д nieme
+334	плохо́й	przym.	zły; kiepski	У меня́ плохо́е настрое́ние.	Mam kiepski nastrój.	пло́хо = źle
+335	купи́ть	czas. dk.	kupić	Мне на́до купи́ть хлеб.	Muszę kupić chleb.	ndk. покупа́ть; куплю́, ку́пишь
+336	моме́нт	rz. m	moment; chwila	В э́тот моме́нт зазвони́л телефо́н.	W tym momencie zadzwonił telefon.	
+337	сестра́	rz. ż	siostra	У меня́ есть мла́дшая сестра́.	Mam młodszą siostrę.	lm. сёстры; медсестра́ = pielęgniarka
+338	де́вочка	rz. ż	dziewczynka	Э́та де́вочка – моя́ дочь.	Ta dziewczynka to moja córka.	≠ pol. dziewczyna (= де́вушка)
+339	путь	rz. m	droga; podróż	Счастли́вого пути́!	Szczęśliwej podróży!	rodz. m; dop./cel./miejsc. пути́ (jak ż), ale narz. путём
+340	над	przyim.	nad	Ла́мпа виси́т над столо́м.	Lampa wisi nad stołem.	+ narzędnik
+341	равно́	przysł.	jednakowo; równo	Мне всё равно́.	Wszystko mi jedno.	всё равно́ = wszystko jedno; i tak
+342	у́тро	rz. n	rano; poranek	До́брое у́тро!	Dzień dobry!	у́тром = rano (kiedy?)
+343	ско́ро	przysł.	wkrótce; niedługo	Я ско́ро верну́сь.	Niedługo wrócę.	≠ pol. skoro (= раз)
+344	бу́дто	spój.	jakby; jak gdyby	Ты вы́глядишь, бу́дто не спал.	Wyglądasz, jakbyś nie spał.	częściej: как бу́дто
+345	дочь	rz. ż	córka	Мое́й до́чери пять лет.	Moja córka ma pięć lat.	dop. до́чери; lm. до́чери
+346	си́ла	rz. ż	siła; moc	У меня́ нет сил.	Nie mam siły.	lm. си́лы
+347	счастли́вый	przym.	szczęśliwy	Я о́чень счастли́вый челове́к.	Jestem bardzo szczęśliwym człowiekiem.	сч czyt. jak щ [szcz], т nieme
+348	ме́жду	przyim.	między	Ме́жду на́ми ничего́ нет.	Między nami nic nie ma.	+ narzędnik
+349	извини́ть	czas. dk.	wybaczyć; usprawiedliwić	Извини́ меня́, пожа́луйста.	Wybacz mi, proszę.	ndk. извиня́ть; Извини́! = Przepraszam!
+350	сиде́ть	czas. ndk.	siedzieć	Мы сиди́м в кафе́.	Siedzimy w kawiarni.	сижу́, сиди́шь; dk. посиде́ть
+351	почти́	przysł.	prawie	Я почти́ гото́в.	Jestem prawie gotowy.	≠ pol. poczta (= по́чта)
+352	ходи́ть	czas. ndk.	chodzić	Я хожу́ в спортза́л.	Chodzę na siłownię.	хожу́, хо́дишь; ruch wielokrotny, por. идти́
+353	причи́на	rz. ż	przyczyna; powód	В чём причи́на?	Jaki jest powód?	
+354	настоя́щий	przym.	prawdziwy; obecny	Он настоя́щий друг.	To prawdziwy przyjaciel.	Też „obecny”: настоя́щее вре́мя (czas teraźniejszy)
+355	живо́й	przym.	żywy	Ры́ба ещё жива́я.	Ryba jeszcze żyje.	krótko: жив, жива́, жи́вы
+356	норма́льно	przysł.	normalnie; w porządku	— Как дела́? — Норма́льно.	— Jak leci? — W porządku.	
+357	отноше́ние	rz. n	stosunek; relacja	У нас хоро́шие отноше́ния.	Mamy dobre relacje.	lm. отноше́ния = relacje, związek
+358	земля́	rz. ż	ziemia; Ziemia; ląd	Кни́га упа́ла на зе́млю.	Książka spadła na ziemię.	biernik: зе́млю
+359	ма́льчик	rz. m	chłopiec	Э́тот ма́льчик — мой сын.	Ten chłopiec to mój syn.	
+360	зако́нчить	czas. dk.	skończyć; zakończyć	Я зако́нчил рабо́ту.	Skończyłem pracę.	ndk. зака́нчивать
+361	нога́	rz. ż	noga; stopa	У меня́ боли́т нога́.	Boli mnie noga.	lm. но́ги, biernik но́гу
+362	хоть	part.	choć; chociaż; nawet	Отдохни́ хоть немно́го.	Odpocznij choć trochę.	
+363	прове́рить	czas. dk.	sprawdzić	Я прове́рю по́чту.	Sprawdzę pocztę.	ndk. проверя́ть
+364	дверь	rz. ż	drzwi	Закро́й дверь, пожа́луйста.	Zamknij drzwi, proszę.	lp., rodzaj ż (pol. drzwi – lm.)
+365	доста́точно	przysł.	wystarczająco; dość	Э́того доста́точно.	To wystarczy.	+ dopełniacz: доста́точно вре́мени
+366	го́споди	wykrz.	Boże!; Panie!	Го́споди, как я уста́л!	Boże, ale jestem zmęczony!	wołacz od госпо́дь (Pan Bóg)
+367	приня́ть	czas. dk.	przyjąć; wziąć	Мы при́няли приглаше́ние.	Przyjęliśmy zaproszenie.	ndk. принима́ть; приня́ть душ = wziąć prysznic
+368	бы́стро	przysł.	szybko	Вре́мя лети́т бы́стро.	Czas szybko leci.	
+369	попро́бовать	czas. dk.	spróbować	Попро́буй э́тот торт!	Spróbuj tego ciasta!	попро́бую, попро́буешь; ndk. про́бовать
+370	забра́ть	czas. dk.	zabrać; odebrać	Я заберу́ дете́й из шко́лы.	Odbiorę dzieci ze szkoły.	заберу́, заберёшь; ndk. забира́ть
+371	рад	przym. krótki	rad; zadowolony	Рад тебя́ ви́деть!	Miło cię widzieć!	ра́да, ра́ды; tylko forma krótka
+372	ве́чер	rz. m	wieczór; wieczorek	До́брый ве́чер!	Dobry wieczór!	lm. вечера́
+373	ле́то	rz. n	lato	Я люблю́ ле́то.	Kocham lato.	ле́том = latem
+374	шанс	rz. m	szansa	Дай мне ещё оди́н шанс.	Daj mi jeszcze jedną szansę.	rz. m (pol. szansa – ż)
+375	продолжа́ть	czas. ndk.	kontynuować	Продолжа́й, я слу́шаю.	Mów dalej, słucham.	dk. продо́лжить
+376	приходи́ть	czas. ndk.	przychodzić	Он всегда́ прихо́дит во́время.	On zawsze przychodzi na czas.	прихожу́, прихо́дишь; dk. прийти́
+377	по́лный	przym.	pełny; całkowity	Авто́бус был по́лный.	Autobus był pełny.	Też „tęgi” (o człowieku): по́лный мужчи́на
+378	принести́	czas. dk.	przynieść	Принеси́ мне воды́, пожа́луйста.	Przynieś mi wody, proszę.	принесу́, принёс; ndk. приноси́ть
+379	пусть	part.	niech	Пусть он войдёт.	Niech wejdzie.	pot. też пуска́й
+380	верну́ть	czas. dk.	oddać; zwrócić	Верни́ мне кни́гу!	Oddaj mi książkę!	ndk. возвраща́ть; верну́ться = wrócić
+381	пло́хо	przysł.	źle	Мне пло́хо.	Źle się czuję.	
+382	мно́гие	liczeb.	wielu; liczni	Мно́гие лю́ди так ду́мают.	Wielu ludzi tak myśli.	мно́го = dużo
+383	попроси́ть	czas. dk.	poprosić	Я попроси́л его́ помо́чь.	Poprosiłem go o pomoc.	попрошу́, попро́сишь; ndk. проси́ть
+384	про́шлый	przym.	zeszły; przeszły	Мы бы́ли там в про́шлом году́.	Byliśmy tam w zeszłym roku.	
+385	волнова́ться	czas. ndk.	martwić się; niepokoić	Не волну́йся, всё бу́дет хорошо́.	Nie martw się, wszystko będzie dobrze.	волну́юсь, волну́ешься
+386	ма́ленький	przym.	mały	У меня́ ма́ленькая кварти́ра.	Mam małe mieszkanie.	
+387	пять	liczeb.	pięć	Мне пять лет.	Mam pięć lat.	пяти́ – dopełniacz, celownik, miejscownik
+388	свет	rz. m	światło; świat	Вы́ключи свет, пожа́луйста.	Zgaś światło, proszę.	Też „świat”: на всём све́те
+389	отда́ть	czas. dk.	oddać; dać	Я отда́м тебе́ де́ньги за́втра.	Oddam ci jutro pieniądze.	отда́м, отда́шь; ndk. отдава́ть
+390	па́ра	rz. ż	para; parę	Они́ краси́вая па́ра.	Są piękną parą.	па́ра мину́т = parę minut
+391	откры́ть	czas. dk.	otworzyć; odkryć	Откро́й окно́, пожа́луйста.	Otwórz okno, proszę.	откро́ю, откро́ешь; ndk. открыва́ть
+393	кома́нда	rz. ż	drużyna; zespół; rozkaz	На́ша кома́нда вы́играла.	Nasza drużyna wygrała.	Też „rozkaz” (jak pol. komenda)
+394	обеща́ть	czas. ndk.	obiecywać; obiecać	Я обеща́ю, что приду́.	Obiecuję, że przyjdę.	dk. пообеща́ть
+396	второ́й	liczeb.	drugi	Я живу́ на второ́м этаже́.	Mieszkam na pierwszym piętrze.	второ́й эта́ж = pol. pierwsze piętro (1. эта́ж = parter)
+397	иногда́	przysł.	czasami; czasem	Иногда́ я рабо́таю до́ма.	Czasami pracuję w domu.	
+398	вро́де	part.	jakby; chyba	Вро́де всё гото́во.	Chyba wszystko gotowe.	вро́де + dop. = w rodzaju: что́-то вро́де
+399	начина́ть	czas. ndk.	zaczynać	Я начина́ю понима́ть.	Zaczynam rozumieć.	dk. нача́ть
+400	ря́дом	przysł.	obok; blisko	Сядь ря́дом со мной.	Usiądź obok mnie.	+ с + narzędnik: ря́дом с до́мом
+402	сле́довать	czas. ndk.	należy; iść za	Тебе́ сле́дует отдохну́ть.	Powinieneś odpocząć.	сле́дуй за мной = idź za mną; dk. после́довать
+403	встре́титься	czas. dk.	spotkać się	Дава́й встре́тимся за́втра.	Spotkajmy się jutro.	встре́чусь, встре́тишься; ndk. встреча́ться
+404	капита́н	rz. m	kapitan	Он капита́н кома́нды.	Jest kapitanem drużyny.	
+405	но́вость	rz. ż	wiadomość; nowina	У меня́ хоро́шая но́вость!	Mam dobrą wiadomość!	но́вости = wiadomości (w TV)
+406	встреча́ться	czas. ndk.	spotykać się; chodzić z	Они́ встреча́ются уже́ год.	Chodzą ze sobą już rok.	встреча́ться с + narz. = chodzić z kimś; dk. встре́титься
+407	вести́	czas. ndk.	prowadzić	Он ведёт маши́ну.	On prowadzi samochód.	веду́, ведёшь; вёл, вела́
+409	переста́ть	czas. dk.	przestać	Переста́нь пла́кать!	Przestań płakać!	переста́ну, переста́нешь; ndk. перестава́ть
+411	встре́ча	rz. ż	spotkanie	У меня́ встре́ча в два часа́.	Mam spotkanie o drugiej.	
+412	прекрати́ть	czas. dk.	przestać; przerwać	Прекрати́те шуме́ть!	Przestańcie hałasować!	ndk. прекраща́ть
+413	заста́вить	czas. dk.	zmusić; kazać	Он заста́вил меня́ ждать.	Kazał mi na siebie czekać.	ndk. заставля́ть
+414	вчера́	przysł.	wczoraj	Вчера́ был дождь.	Wczoraj padało.	
+415	кни́га	rz. ż	książka	Я чита́ю интере́сную кни́гу.	Czytam ciekawą książkę.	
+417	отли́чный	przym.	świetny; doskonały	Отли́чная иде́я!	Świetny pomysł!	Też „różny”: отли́чный от + dopełniacz
+418	ненави́деть	czas. ndk.	nienawidzić	Я ненави́жу понеде́льники.	Nienawidzę poniedziałków.	ненави́жу, ненави́дишь; + biernik (pol. + dop.)
+419	ору́жие	rz. n	broń	У него́ нет ору́жия.	On nie ma broni.	rz. n (pol. broń – ż)
+420	остава́ться	czas. ndk.	zostawać; pozostawać	Я остаю́сь до́ма.	Zostaję w domu.	остаю́сь, остаёшься; dk. оста́ться
+421	пра́вильно	przysł.	poprawnie; słusznie	Ты всё де́лаешь пра́вильно.	Wszystko robisz dobrze.	Пра́вильно! = Racja!
+422	ум	rz. m	rozum; umysł	У него́ о́стрый ум.	Ma bystry umysł.	сойти́ с ума́ = zwariować
+423	до́лго	przysł.	długo	Я до́лго ждал.	Długo czekałem.	
+424	ва́жно	przysł.	ważne; ważnie	Э́то о́чень ва́жно.	To bardzo ważne.	
+425	оказа́ться	czas. dk.	okazać się; znaleźć się	Он оказа́лся хоро́шим челове́ком.	Okazał się dobrym człowiekiem.	+ narzędnik, jak w pol.; ndk. ока́зываться
+426	кро́ме	przyim.	oprócz; poza	Все пришли́, кро́ме него́.	Wszyscy przyszli oprócz niego.	+ dopełniacz
+427	попа́сть	czas. dk.	trafić; dostać się	Как попа́сть на вокза́л?	Jak dojść na dworzec?	попаду́, попадёшь; ndk. попада́ть
+428	здо́рово	przysł.	świetnie; super	Э́то здо́рово!	To świetnie!	здо́рово = świetnie; здоро́во = cześć (pot.)
+429	захоте́ть	czas. dk.	zechcieć; zachcieć się	Он захоте́л пить.	Zachciało mu się pić.	jak хоте́ть: захочу́, захо́чешь
+430	бо́льший	przym.	większy	Бо́льшую часть дня я рабо́таю.	Większość dnia pracuję.	≠ большо́й (duży); бо́льшая часть = większość
+431	ага́	wykrz.	aha; no; yhm	Ага́, поня́тно.	Aha, jasne.	pot. = да
+432	внима́ние	rz. n	uwaga	Спаси́бо за внима́ние!	Dziękuję za uwagę!	Внима́ние! = Uwaga!
+433	чува́к	rz. m	koleś; stary	Приве́т, чува́к!	Cześć, stary!	slang, potoczne
+434	компа́ния	rz. ż	firma; towarzystwo	Он рабо́тает в большо́й компа́нии.	Pracuje w dużej firmie.	Też „towarzystwo”: в компа́нии друзе́й
+435	чу́вство	rz. n	uczucie; poczucie; zmysł	У него́ хоро́шее чу́вство ю́мора.	Ma dobre poczucie humoru.	czyt. [czustwo] – pierwsze в nieme
+436	война́	rz. ż	wojna	Мой дед был на войне́.	Mój dziadek był na wojnie.	
+437	да́льше	przysł.	dalej	Что бы́ло да́льше?	Co było dalej?	
+438	краси́вый	przym.	piękny; ładny	Како́й краси́вый го́род!	Jakie piękne miasto!	
+439	давно́	przysł.	dawno; od dawna	Я давно́ здесь живу́.	Mieszkam tu od dawna.	давно́ + czas teraźn. = od dawna
+440	же́ртва	rz. ż	ofiara	Он стал же́ртвой обма́на.	Padł ofiarą oszustwa.	
+441	посла́ть	czas. dk.	wysłać; posłać	Я посла́л тебе́ письмо́.	Wysłałem ci list.	пошлю́, пошлёшь; ndk. посыла́ть
+442	уби́йца	rz. m	zabójca; morderca	Поли́ция и́щет уби́йцу.	Policja szuka zabójcy.	rz. m i ż, odmienia się jak rz. ż na -а
+443	свида́ние	rz. n	randka; widzenie	У меня́ сего́дня свида́ние.	Mam dziś randkę.	До свида́ния = Do widzenia
+444	называ́ть	czas. ndk.	nazywać	Друзья́ называ́ют меня́ Са́шей.	Przyjaciele mówią na mnie Sasza.	dk. назва́ть
+445	уе́хать	czas. dk.	wyjechać; odjechać	Он уе́хал в Москву́.	Wyjechał do Moskwy.	уе́ду, уе́дешь; ndk. уезжа́ть
+446	та́кже	przysł.	także; również	Я та́кже говорю́ по-по́льски.	Mówię także po polsku.	та́кже ≠ так же (tak samo)
+447	ве́чером	przysł.	wieczorem	Позвони́ мне ве́чером.	Zadzwoń do mnie wieczorem.	
+448	опя́ть	przysł.	znowu; znów	Опя́ть дождь!	Znowu pada!	= сно́ва
+449	вообще́-то	part.	właściwie; w sumie	Вообще́-то я за́нят.	Właściwie jestem zajęty.	
+450	понра́виться	czas. dk.	spodobać się	Тебе́ понра́вился фильм?	Podobał ci się film?	ndk. нра́виться; komu + mianownik, jak w pol.
+451	вы́пить	czas. dk.	wypić; napić się	Дава́й вы́пьем ко́фе.	Napijmy się kawy.	вы́пью, вы́пьешь; ndk. пить
+452	вечери́нка	rz. ż	impreza	Приходи́ на вечери́нку!	Przyjdź na imprezę!	
+453	снача́ла	przysł.	najpierw; od początku	Снача́ла поду́май, пото́м говори́.	Najpierw pomyśl, potem mów.	
+454	разгова́ривать	czas. ndk.	rozmawiać	Мы до́лго разгова́ривали.	Długo rozmawialiśmy.	+ с + narz.: разгова́ривать с дру́гом
+455	ва́жный	przym.	ważny	Э́то о́чень ва́жный вопро́с.	To bardzo ważne pytanie.	
+456	секу́нда	rz. ż	sekunda; chwila	Подожди́ секу́нду!	Zaczekaj sekundę!	
+457	спасти́	czas. dk.	uratować; ocalić	Врач спас ему́ жизнь.	Lekarz uratował mu życie.	ndk. спаса́ть; cz. przeszły: спас, спасла́
+458	уви́деться	czas. dk.	zobaczyć się	Уви́димся за́втра!	Do zobaczenia jutro!	ndk. ви́деться; Уви́димся! = Do zobaczenia!
+459	брать	czas. ndk.	brać	Я всегда́ беру́ зо́нтик.	Zawsze biorę parasol.	беру́, берёшь, беру́т; dk. взять
+460	убива́ть	czas. ndk.	zabijać	Куре́ние убива́ет.	Palenie zabija.	dk. уби́ть
+461	получи́ться	czas. dk.	udać się; wyjść	У меня́ получи́лось!	Udało mi się!	ndk. получа́ться; у меня́ получи́лось = udało mi się
+462	тип	rz. m	typ; facet	Он не мой тип.	On nie jest w moim typie.	Pot. też „facet”: стра́нный тип
+463	спра́шивать	czas. ndk.	pytać	Почему́ ты спра́шиваешь?	Czemu pytasz?	dk. спроси́ть; + biernik: спра́шивать ма́му
+464	написа́ть	czas. dk.	napisać	Я написа́л письмо́ ма́ме.	Napisałem list do mamy.	ndk. писа́ть
+465	прекра́сный	przym.	piękny; wspaniały	Како́й прекра́сный день!	Jaki piękny dzień!	
+466	возвраща́ться	czas. ndk.	wracać	Я возвраща́юсь домо́й.	Wracam do domu.	dk. верну́ться
+467	останови́ть	czas. dk.	zatrzymać	Поли́ция останови́ла маши́ну.	Policja zatrzymała samochód.	ndk. остана́вливать
+468	полага́ть	czas. ndk.	sądzić; przypuszczać	Я полага́ю, вы пра́вы.	Sądzę, że ma Pan rację.	Bardziej oficjalne niż ду́мать
+469	бежа́ть	czas. ndk.	biec; uciekać	Куда́ ты бежи́шь?	Dokąd biegniesz?	бегу́, бежи́шь, бегу́т
+470	у́лица	rz. ż	ulica	На у́лице хо́лодно.	Na dworze jest zimno.	на у́лице = na ulicy, ale też „na dworze”
+471	находи́ться	czas. ndk.	znajdować się	Где нахо́дится вокза́л?	Gdzie jest dworzec?	
+472	связь	rz. ż	łączność; związek	Здесь нет свя́зи.	Tu nie ma zasięgu.	быть на свя́зи = być w kontakcie
+473	но́чью	przysł.	w nocy	Но́чью я пло́хо сплю.	W nocy źle śpię.	
+474	фильм	rz. m	film	Мы смотре́ли но́вый фильм.	Oglądaliśmy nowy film.	
+475	сра́зу	przysł.	od razu; zaraz	Я сра́зу его́ узна́л.	Od razu go poznałem.	
+476	у́тром	przysł.	rano	У́тром я пью ко́фе.	Rano piję kawę.	Też днём, ве́чером, но́чью
+477	страна́	rz. ż	kraj	По́льша — краси́вая страна́.	Polska to piękny kraj.	≠ pol. strona (strona = сторона́)
+478	тюрьма́	rz. ż	więzienie	Он сиди́т в тюрьме́.	On siedzi w więzieniu.	
+479	похо́жий	przym.	podobny	Ты похо́ж на ма́му.	Jesteś podobny do mamy.	похо́ж на + biernik = podobny do
+480	доро́га	rz. ż	droga	Я зна́ю доро́гу.	Znam drogę.	Uwaga: дорога́ = droga (kosztowna)
+481	реше́ние	rz. n	decyzja; rozwiązanie	Э́то тру́дное реше́ние.	To trudna decyzja.	приня́ть реше́ние = podjąć decyzję
+482	помога́ть	czas. ndk.	pomagać	Он всегда́ мне помога́ет.	Zawsze mi pomaga.	dk. помо́чь; + celownik, jak po polsku
+483	прекра́сно	przysł.	świetnie; doskonale	Я прекра́сно тебя́ понима́ю.	Doskonale cię rozumiem.	
+484	провести́	czas. dk.	spędzić; przeprowadzić	Мы провели́ ле́то на мо́ре.	Spędziliśmy lato nad morzem.	ndk. проводи́ть; провести́ вре́мя = spędzić czas
+485	услы́шать	czas. dk.	usłyszeć	Я услы́шал шум.	Usłyszałem hałas.	ndk. слы́шать
+486	аге́нт	rz. m	agent	Он секре́тный аге́нт.	Jest tajnym agentem.	
+487	ты́сяча	rz. ż	tysiąc	Э́то сто́ит ты́сячу рубле́й.	To kosztuje tysiąc rubli.	rodz. ż: одна́ ты́сяча, две ты́сячи
+488	отве́тить	czas. dk.	odpowiedzieć	Он не отве́тил на вопро́с.	Nie odpowiedział na pytanie.	ndk. отвеча́ть; отве́тить на + biernik
+489	представля́ть	czas. ndk.	wyobrażać sobie	Ты не представля́ешь!	Nie masz pojęcia!	dk. предста́вить; też „przedstawiać”
+490	ми́лая	rz. ż	kochanie (do kobiety)	Ми́лая, ты где?	Kochanie, gdzie jesteś?	Od ми́лый; do mężczyzny: ми́лый
+491	спо́соб	rz. m	sposób	Есть друго́й спо́соб.	Jest inny sposób.	
+492	гру́ппа	rz. ż	grupa; zespół	Э́то моя́ люби́мая гру́ппа.	To mój ulubiony zespół.	Też zespół muzyczny: рок-гру́ппа
+493	здра́вствуйте	wykrz.	dzień dobry	Здра́вствуйте, до́ктор!	Dzień dobry, panie doktorze!	czyt. [zdrastwujtie]; na ty: здра́вствуй
+494	скоре́е	przysł.	szybciej; raczej	Иди́ скоре́е домо́й!	Szybko wracaj do domu!	скоре́е всего́ = najprawdopodobniej
+495	ох	wykrz.	och	Ох, как я уста́л!	Och, ale jestem zmęczony!	
+496	чита́ть	czas. ndk.	czytać	Я люблю́ чита́ть кни́ги.	Lubię czytać książki.	dk. прочита́ть
+497	вы́бор	rz. m	wybór	У меня́ нет вы́бора.	Nie mam wyboru.	
+498	со́бственный	przym.	własny	У него́ со́бственный дом.	Ma własny dom.	
+499	це́лый	przym.	cały	Я ждал це́лый час.	Czekałem całą godzinę.	цел и невреди́м = cały i zdrowy
+500	спра́виться	czas. dk.	poradzić sobie	Я спра́влюсь сам.	Poradzę sobie sam.	ndk. справля́ться; спра́виться с + narzędnik
+501	кто́-нибудь	zaim.	ktoś; ktokolwiek	Здесь кто́-нибудь есть?	Jest tu ktoś?	Też что́-нибудь = coś
+502	си́льно	przysł.	mocno; bardzo	Он си́льно измени́лся.	Bardzo się zmienił.	
+503	отве́т	rz. m	odpowiedź	Я жду отве́та.	Czekam na odpowiedź.	Rodz. m (pol. odpowiedź – ż)
+504	появи́ться	czas. dk.	pojawić się	Наконе́ц он появи́лся.	W końcu się pojawił.	ndk. появля́ться
+505	оши́бка	rz. ż	błąd; pomyłka	Э́то была́ оши́бка.	To był błąd.	сде́лать оши́бку = popełnić błąd
+506	останови́ться	czas. dk.	zatrzymać się	Маши́на останови́лась.	Samochód się zatrzymał.	ndk. остана́вливаться
+508	ах	wykrz.	ach	Ах, вот оно́ что!	Ach, więc o to chodzi!	
+509	президе́нт	rz. m	prezydent	Президе́нт вы́ступит сего́дня.	Prezydent dziś przemówi.	
+510	пе́ред	przyim.	przed	Я жду пе́ред до́мом.	Czekam przed domem.	+ narzędnik, jak po polsku: пе́ред до́мом
+512	господи́н	rz. m	pan	Господи́н Ивано́в здесь?	Czy pan Iwanow tu jest?	lm. господа́ = panowie; państwo
+513	беспоко́иться	czas. ndk.	martwić się	Не беспоко́йтесь!	Proszę się nie martwić!	беспоко́иться о + miejscownik
+514	отпусти́ть	czas. dk.	puścić; wypuścić	Отпусти́ меня́!	Puść mnie!	ndk. отпуска́ть
+515	отпра́вить	czas. dk.	wysłać	Я отпра́вил тебе́ письмо́.	Wysłałem ci list.	ndk. отправля́ть
+516	секс	rz. m	seks	В фи́льме нет се́кса.	W filmie nie ma seksu.	
+518	вода́	rz. ż	woda	Мо́жно стака́н воды́?	Mogę prosić szklankę wody?	Akcent ruchomy: вода́, ale во́ду, во́ды (lm)
+519	больни́ца	rz. ż	szpital	Он лежи́т в больни́це.	Leży w szpitalu.	Od больно́й = chory
+520	сто́лько	przysł.	tyle	У меня́ сто́лько рабо́ты!	Mam tyle pracy!	+ dopełniacz, jak po polsku
+521	поня́тно	przysł.	jasne; zrozumiałe	Поня́тно, спаси́бо.	Jasne, dzięki.	Поня́тно? = Rozumiesz?
+522	хоте́ться	czas. ndk.	chcieć się	Мне хо́чется спать.	Chce mi się spać.	Bezosobowe + celownik: мне хо́чется
+523	дово́льно	przysł.	dość; dosyć	Э́то дово́льно сло́жно.	To dość trudne.	дово́льный = zadowolony
+524	принима́ть	czas. ndk.	przyjmować; brać	Я принима́ю душ.	Biorę prysznic.	dk. приня́ть; принима́ть лека́рство = brać lek
+525	о́ба	liczeb.	obaj; oba	Мы о́ба врачи́.	Obaj jesteśmy lekarzami.	Rodz. ż: о́бе сестры́
+526	безопа́сность	rz. ż	bezpieczeństwo	Э́то вопро́с безопа́сности.	To kwestia bezpieczeństwa.	
+527	пре́жде	przysł.	wcześniej; najpierw	Пре́жде всего́, спаси́бо.	Przede wszystkim dziękuję.	пре́жде чем = zanim
+528	предста́вить	czas. dk.	wyobrazić sobie	Предста́вь себе́!	Wyobraź sobie!	ndk. представля́ть; też „przedstawić”: предста́вить дру́га
+529	возмо́жность	rz. ż	możliwość; okazja	Э́то хоро́шая возмо́жность.	To dobra okazja.	
+530	кора́бль	rz. m	statek; okręt	Мы плы́ли на корабле́.	Płynęliśmy statkiem.	
+531	ми́лый	przym.	słodki; uroczy; kochany	Како́й ми́лый ребёнок!	Jakie słodkie dziecko!	Częściej „słodki, uroczy” niż „miły”
+532	не́которые	zaim.	niektórzy; niektóre	Не́которые лю́ди не лю́бят ко́фе.	Niektórzy ludzie nie lubią kawy.	lp. не́который = pewien
+533	объясни́ть	czas. dk.	wyjaśnić; wytłumaczyć	Мо́жешь объясни́ть ещё раз?	Możesz wytłumaczyć jeszcze raz?	ndk. объясня́ть
+534	информа́ция	rz. ż	informacja	Спаси́бо за информа́цию.	Dziękuję za informację.	
+535	ка́мера	rz. ż	kamera; cela	Ка́мера не рабо́тает.	Kamera nie działa.	Też cela: тюре́мная ка́мера
+536	познако́миться	czas. dk.	poznać się	Прия́тно познако́миться!	Bardzo mi miło!	ndk. знако́миться; с + narzędnik
+537	интере́сно	przysł.	ciekawe; ciekawie	Как интере́сно!	Ale ciekawe!	Интере́сно, где он? = Ciekawe, gdzie jest?
+538	зате́м	przysł.	potem; następnie	Снача́ла у́жин, зате́м кино́.	Najpierw kolacja, potem kino.	
+539	вы́брать	czas. dk.	wybrać	Вы́бери что́-нибудь.	Wybierz coś.	ndk. выбира́ть; akcent zawsze na вы-
+540	обо	przyim.	o	Он говори́л о́бо мне.	Mówił o mnie.	Wariant о: обо мне́, обо всём
+541	вон	part.	tam; o, tam	Вон наш авто́бус!	O, tam jest nasz autobus!	Też „wynocha!”: Вон отсю́да!
+542	уж	part.	aż tak; przecież	Э́то не так уж тру́дно.	To nie jest aż tak trudne.	Ну уж нет! = O, nie!
+544	переда́ть	czas. dk.	przekazać; podać	Переда́й мне соль, пожа́луйста.	Podaj mi sól, proszę.	ndk. передава́ть; Переда́й приве́т! = Pozdrów!
+545	расска́зывать	czas. ndk.	opowiadać	Де́душка расска́зывает ска́зку.	Dziadek opowiada bajkę.	dk. рассказа́ть
+546	суд	rz. m	sąd	Де́ло переда́ли в суд.	Sprawa trafiła do sądu.	
+547	сон	rz. m	sen	Мне присни́лся стра́нный сон.	Miałem dziwny sen.	Dop. сна, lm. сны
+548	быва́ть	czas. ndk.	bywać; zdarzać się	Тако́е быва́ет.	Zdarza się.	Я ча́сто быва́ю в Москве́ = często bywam
+549	сей	zaim.	ten (przestarz.)	Он до сих пор спит.	Wciąż jeszcze śpi.	Żywe w: до сих по́р = wciąż, do dziś
+550	роди́тели	rz. lm	rodzice	Мои́ роди́тели живу́т в По́льше.	Moi rodzice mieszkają w Polsce.	lp. роди́тель = rodzic
+551	держа́ться	czas. ndk.	trzymać się	Держи́сь за меня́!	Trzymaj się mnie!	Держи́сь! = Trzymaj się! (otucha)
+552	заме́тить	czas. dk.	zauważyć	Я не заме́тил оши́бку.	Nie zauważyłem błędu.	ndk. замеча́ть
+553	стра́нно	przysł.	dziwnie; dziwne	Э́то о́чень стра́нно.	To bardzo dziwne.	
+555	ой	wykrz.	oj; ojej	Ой, извини́те!	Oj, przepraszam!	
+556	успоко́иться	czas. dk.	uspokoić się	Успоко́йся, всё бу́дет хорошо́.	Uspokój się, wszystko będzie dobrze.	ndk. успока́иваться
+557	часы́	rz. lm	zegarek; zegar	У меня́ нет часо́в.	Nie mam zegarka.	Tylko lm: часы́, часо́в
+558	одна́жды	przysł.	pewnego razu; kiedyś	Одна́жды я был в Москве́.	Kiedyś byłem w Moskwie.	
+559	привести́	czas. dk.	przyprowadzić; doprowadzić	Мо́жно я приведу́ дру́га?	Mogę przyprowadzić kolegę?	ndk. приводи́ть; приведу́, приведёшь
+560	обы́чно	przysł.	zwykle, zazwyczaj	Я обы́чно встаю́ в семь.	Zwykle wstaję o siódmej.	
+561	снять	czas. dk.	zdjąć; wynająć; nakręcić	Сними́ ку́ртку, здесь тепло́.	Zdejmij kurtkę, tu jest ciepło.	ndk. снима́ть; сниму́, сни́мешь
+562	миллио́н	rz. m	milion	Здесь живёт миллио́н челове́к.	Mieszka tu milion ludzi.	+ dopełniacz lm: миллио́н рубле́й
+563	стра́нный	przym.	dziwny	Э́то о́чень стра́нный челове́к.	To bardzo dziwny człowiek.	
+565	адвока́т	rz. m	adwokat; prawnik	Мне ну́жен адвока́т.	Potrzebuję adwokata.	
+566	алло́	wykrz.	halo (w telefonie)	Алло́, кто э́то?	Halo, kto mówi?	Tylko w telefonie; „cześć” = приве́т
+567	ина́че	przysł.	inaczej; bo inaczej	Я ду́маю ина́че.	Myślę inaczej.	Też „bo inaczej”: Иди́, ина́че опозда́ешь.
+568	ужа́сный	przym.	straszny, okropny	Кака́я ужа́сная пого́да!	Co za okropna pogoda!	por. у́жас = przerażenie, koszmar
+569	систе́ма	rz. ż	system	Э́та систе́ма не рабо́тает.	Ten system nie działa.	Rodzaj żeński: э́та систе́ма
+570	назва́ть	czas. dk.	nazwać	Как вы назва́ли сы́на?	Jak nazwaliście syna?	ndk. называ́ть; назову́, назовёшь
+571	пар	rz. m	para (wodna)	От ча́я идёт пар.	Herbata paruje.	≠ па́ра = para (dwoje, np. para butów)
+572	согла́сен	przym. krótki	zgadzam się; zgodny	Я с тобо́й согла́сен.	Zgadzam się z tobą.	согла́сна, согла́сны; с + narzędnik
+573	еда́	rz. ż	jedzenie	Еда́ о́чень вку́сная.	Jedzenie jest bardzo smaczne.	por. есть = jeść
+574	прия́тно	przysł.	miło; przyjemnie	Прия́тно познако́миться!	Miło cię poznać!	Też: О́чень прия́тно! = Bardzo mi miło!
+575	сообще́ние	rz. n	wiadomość; komunikat	Я получи́л твоё сообще́ние.	Dostałem twoją wiadomość.	por. сообщи́ть = poinformować
+576	пить	czas. ndk.	pić	Я не пью ко́фе.	Nie piję kawy.	пью, пьёшь, пьют; dk. вы́пить
+577	детекти́в	rz. m	detektyw; kryminał	Я люблю́ чита́ть детекти́вы.	Lubię czytać kryminały.	Też powieść lub film kryminalny
+578	встре́тить	czas. dk.	spotkać; odebrać (kogoś)	Я встре́тил его́ на у́лице.	Spotkałem go na ulicy.	ndk. встреча́ть; też: odebrać z lotniska
+579	пойма́ть	czas. dk.	złapać	Ко́шка пойма́ла мышь.	Kot złapał mysz.	ndk. лови́ть; por. pol. pojmać
+580	мозг	rz. m	mózg	Мозг рабо́тает как компью́тер.	Mózg działa jak komputer.	pot. выноси́ть мозг = suszyć głowę
+581	немо́й	przym.	niemy	Э́то ста́рый немо́й фильм.	To stary niemy film.	por. не́мец – jak pol. Niemiec (od „niemy”)
+582	обра́тно	przysł.	z powrotem	Положи́ кни́гу обра́тно.	Odłóż książkę na miejsce.	туда́ и обра́тно = tam i z powrotem
+584	заплати́ть	czas. dk.	zapłacić	Я заплачу́ за у́жин.	Zapłacę za kolację.	ndk. плати́ть; заплачу́, запла́тишь
+586	измени́ть	czas. dk.	zmienić; zdradzić	Я измени́л план.	Zmieniłem plan.	ndk. изменя́ть; измени́ть кому́ = zdradzić
+587	присла́ть	czas. dk.	przysłać	Пришли́ мне фо́то, пожа́луйста.	Wyślij mi zdjęcie, proszę.	ndk. присыла́ть; пришлю́, пришлёшь
+588	кварти́ра	rz. ż	mieszkanie	У нас больша́я кварти́ра.	Mamy duże mieszkanie.	≠ pol. kwatera; po prostu mieszkanie
+589	да́ма	rz. ż	pani; dama (w kartach)	Кто э́та да́ма?	Kim jest ta pani?	
+590	прия́тель	rz. m	kolega; kumpel	Э́то мой ста́рый прия́тель.	To mój stary kumpel.	≠ pol. przyjaciel (= друг)
+591	ключ	rz. m	klucz; źródło	Я потеря́л ключи́.	Zgubiłem klucze.	ключа́, ключи́
+592	доверя́ть	czas. ndk.	ufać; powierzać	Я тебе́ доверя́ю.	Ufam ci.	+ celownik; dk. дове́рить
+593	наско́лько	przysł.	o ile; jak bardzo	Наско́лько я зна́ю, он до́ма.	O ile wiem, jest w domu.	
+594	письмо́	rz. n	list; pismo	Я написа́л письмо́ ма́ме.	Napisałem list do mamy.	Głównie „list”; lm пи́сьма
+595	по́здно	przysł.	późno	Уже́ по́здно, пора́ спать.	Już późno, czas spać.	czyt. [pozna] – д nieme
+596	ситуа́ция	rz. ż	sytuacja	Э́то сло́жная ситуа́ция.	To trudna sytuacja.	
+597	соба́ка	rz. ż	pies	У меня́ есть соба́ка.	Mam psa.	Rodzaj żeński: моя́ соба́ка
+598	о́бщий	przym.	wspólny; ogólny	У нас о́бщие друзья́.	Mamy wspólnych znajomych.	
+599	станови́ться	czas. ndk.	stawać się	Стано́вится хо́лодно.	Robi się zimno.	dk. стать; + narzędnik: стал врачо́м
+600	отвеча́ть	czas. ndk.	odpowiadać	Почему́ ты не отвеча́ешь?	Dlaczego nie odpowiadasz?	dk. отве́тить; на вопро́с = na pytanie
+601	о́браз	rz. m	wizerunek; sposób	Э́то здоро́вый о́браз жи́зни.	To zdrowy styl życia.	≠ pol. obraz (= карти́на); таки́м о́бразом = w ten sposób
+603	мёртвый	przym.	martwy	Э́то мёртвый язы́к.	To martwy język.	
+604	како́й-то	zaim.	jakiś	Тебе́ звони́л како́й-то челове́к.	Dzwonił do ciebie jakiś pan.	
+605	магази́н	rz. m	sklep	Я иду́ в магази́н.	Idę do sklepu.	≠ pol. magazyn (= склад)
+606	клие́нт	rz. m	klient	Клие́нт всегда́ прав.	Klient ma zawsze rację.	
+607	доста́ть	czas. dk.	wyjąć; zdobyć; dosięgnąć	Он доста́л телефо́н из карма́на.	Wyjął telefon z kieszeni.	ndk. достава́ть; pot. Ты меня́ доста́л! = Mam cię dość!
+608	го́лос	rz. m	głos	У неё краси́вый го́лос.	Ona ma piękny głos.	lm голоса́; też głos w wyborach
+609	разгово́р	rz. m	rozmowa	У нас был до́лгий разгово́р.	Mieliśmy długą rozmowę.	por. разгова́ривать = rozmawiać
+610	боль	rz. ż	ból	У меня́ головна́я боль.	Boli mnie głowa.	Rodzaj żeński: си́льная боль
+611	кста́ти	przysł.	a właśnie; przy okazji	Кста́ти, ты уже́ обе́дал?	A właśnie, jadłeś już obiad?	
+612	стреля́ть	czas. ndk.	strzelać	Он хорошо́ стреля́ет.	On dobrze strzela.	dk. вы́стрелить
+613	перево́д	rz. m	tłumaczenie; przelew	Э́то хоро́ший перево́д.	To dobre tłumaczenie.	≠ pol. przewód (= про́вод)
+614	шути́ть	czas. ndk.	żartować	Я не шучу́!	Nie żartuję!	шучу́, шу́тишь; dk. пошути́ть
+615	когда́-нибудь	przysł.	kiedyś; kiedykolwiek	Ты когда́-нибудь был в По́льше?	Byłeś kiedyś w Polsce?	
+616	погоди́ть	czas. dk.	zaczekać (chwilę)	Погоди́, я сейча́с приду́.	Zaczekaj, zaraz przyjdę.	Zwykle: Погоди́! = Chwileczkę!
+617	ко́фе	rz. m	kawa	Я пью ко́фе без са́хара.	Piję kawę bez cukru.	Rodzaj męski, nieodmienne: чёрный ко́фе
+618	опера́ция	rz. ż	operacja	Опера́ция прошла́ хорошо́.	Operacja przebiegła dobrze.	
+619	курс	rz. m	kurs; rok studiów	Я хожу́ на ку́рсы ру́сского.	Chodzę na kurs rosyjskiego.	Też kurs walut; на второ́м ку́рсе = na 2. roku
+620	заткну́ться	czas. dk.	zamknąć się (pot.)	Заткни́сь и слу́шай!	Zamknij się i słuchaj!	Niegrzeczne! ndk. затыка́ться
+621	врач	rz. m	lekarz	Мне ну́жно к врачу́.	Muszę iść do lekarza.	≠ pol. wróż; dop. врача́
+622	по́зже	przysł.	później	Позвони́ мне по́зже.	Zadzwoń do mnie później.	por. по́здно = późno
+623	проходи́ть	czas. ndk.	przechodzić; mijać	Вре́мя бы́стро прохо́дит.	Czas szybko mija.	dk. пройти́; Проходи́те! = Proszę wejść!
+624	преступле́ние	rz. n	przestępstwo	Э́то серьёзное преступле́ние.	To poważne przestępstwo.	Rdzeń jak pol. przestępstwo
+625	звуча́ть	czas. ndk.	brzmieć	Э́то звучи́т стра́нно.	To brzmi dziwnie.	звучи́т, звуча́т
+626	спи́сок	rz. m	lista; spis	Вот спи́сок поку́пок.	Oto lista zakupów.	≠ pol. spisek (= за́говор)
+627	ху́же	przysł.	gorzej; gorszy	Сего́дня пого́да ещё ху́же.	Dziś pogoda jest jeszcze gorsza.	Stopień wyższy od пло́хо / плохо́й
+628	следи́ть	czas. ndk.	pilnować; śledzić	Следи́ за ребёнком!	Pilnuj dziecka!	за + narzędnik
+629	коро́ль	rz. m	król	Лев – коро́ль звере́й.	Lew jest królem zwierząt.	короля́, короли́
+630	зако́нчиться	czas. dk.	skończyć się	Фильм зако́нчился по́здно.	Film skończył się późno.	ndk. зака́нчиваться
+631	четы́ре	liczeb.	cztery	У меня́ четы́ре сестры́.	Mam cztery siostry.	2–4 + dopełniacz lp: четы́ре бра́та
+632	ужа́сно	przysł.	strasznie, okropnie	Я ужа́сно уста́л.	Jestem strasznie zmęczony.	
+633	подо́бный	przym.	podobny; taki	Ничего́ подо́бного я не ви́дел.	Nigdy nie widziałem czegoś takiego.	„podobny do kogoś” = zwykle похо́жий
+634	о́фис	rz. m	biuro	Я рабо́таю в о́фисе.	Pracuję w biurze.	
+635	шту́ка	rz. ż	rzecz; sztuka (szt.)	Что э́то за шту́ка?	Co to za rzecz?	≠ sztuka-art (= иску́сство); пять штук = 5 szt.
+636	пона́добиться	czas. dk.	przydać się	Мне пона́добится твоя́ по́мощь.	Będę potrzebować twojej pomocy.	Z celownikiem: мне понадо́бится
+637	получа́ть	czas. ndk.	dostawać, otrzymywać	Я получа́ю мно́го пи́сем.	Dostaję dużo listów.	dk. получи́ть
+638	молодо́й	przym.	młody	Он ещё о́чень молодо́й.	On jest jeszcze bardzo młody.	Молодо́й челове́к! = Proszę pana! (do młodego)
+639	соверше́нно	przysł.	zupełnie, całkowicie	Ты соверше́нно прав.	Masz całkowitą rację.	Соверше́нно ве́рно! = Dokładnie tak!
+640	добро́	rz. n	dobro	Добро́ всегда́ побежда́ет зло.	Dobro zawsze zwycięża zło.	Добро́ пожа́ловать! = Witamy!
+641	си́льный	przym.	silny; mocny	Сего́дня си́льный ве́тер.	Dziś wieje silny wiatr.	
+642	уме́ть	czas. ndk.	umieć	Ты уме́ешь пла́вать?	Umiesz pływać?	уме́ю, уме́ешь
+643	свобо́дный	przym.	wolny; swobodny	Э́то ме́сто свобо́дно?	Czy to miejsce jest wolne?	свобо́дное вре́мя = wolny czas
+644	за́пись	rz. ż	nagranie; zapis	Послу́шай э́ту за́пись.	Posłuchaj tego nagrania.	Też: за́пись к врачу́ = wizyta u lekarza
+645	мужи́к	rz. m	facet; chłop	Он норма́льный мужи́к.	To porządny facet.	Potoczne; neutralnie: мужчи́на
+646	где́-то	przysł.	gdzieś	Мои́ ключи́ где́-то здесь.	Moje klucze są gdzieś tutaj.	
+647	плати́ть	czas. ndk.	płacić	Кто пла́тит за у́жин?	Kto płaci za kolację?	плачу́, пла́тишь; dk. заплати́ть
+648	огро́мный	przym.	ogromny	У них огро́мный дом.	Mają ogromny dom.	
+649	заня́ться	czas. dk.	zająć się	Я займу́сь э́тим за́втра.	Zajmę się tym jutro.	+ narzędnik; ndk. занима́ться
+650	умира́ть	czas. ndk.	umierać	Я умира́ю от го́лода!	Umieram z głodu!	dk. умере́ть
+651	за́дница	rz. ż	tyłek (pot.)	Я упа́л пря́мо на за́дницу.	Upadłem prosto na tyłek.	Potoczne, dość niegrzeczne
+652	небольшо́й	przym.	niewielki; mały	У нас небольша́я пробле́ма.	Mamy mały problem.	
+653	вы́яснить	czas. dk.	ustalić; dowiedzieć się	На́до вы́яснить, что случи́лось.	Trzeba ustalić, co się stało.	ndk. выясня́ть; ≠ wyjaśnić komuś (объясни́ть)
+654	сесть	czas. dk.	usiąść; wsiąść	Мо́жно сесть здесь?	Mogę tu usiąść?	ся́ду, ся́дешь; ndk. сади́ться
+655	цель	rz. ż	cel	Кака́я у тебя́ цель?	Jaki jest twój cel?	Rodzaj żeński: моя́ цель
+656	взгляну́ть	czas. dk.	spojrzeć, zerknąć	Мо́жно взгляну́ть на фо́то?	Mogę zerknąć na zdjęcie?	на + biernik; ndk. взгля́дывать
+657	пода́рок	rz. m	prezent; podarunek	Спаси́бо за пода́рок!	Dziękuję za prezent!	lm пода́рки
+658	рожде́ние	rz. n	narodziny; urodzenie	С днём рожде́ния!	Wszystkiego najlepszego z okazji urodzin!	день рожде́ния = urodziny
+659	зако́н	rz. m	prawo; ustawa	Э́то про́тив зако́на.	To jest niezgodne z prawem.	
+660	поступи́ть	czas. dk.	postąpić; dostać się	Он поступи́л в университе́т.	Dostał się na studia.	ndk. поступа́ть. Też: поступи́ть пло́хо = postąpić źle
+661	проводи́ть	czas. ndk.	spędzać; przeprowadzać	Где вы прово́дите о́тпуск?	Gdzie spędzacie urlop?	dk. провести́
+662	стол	rz. m	stół; biurko	Ключи́ на столе́.	Klucze są na stole.	Akcent: стола́, на столе́
+663	устро́ить	czas. dk.	urządzić; zorganizować	Дава́й устро́им пра́здник!	Urządźmy przyjęcie!	ndk. устра́ивать. Меня́ устра́ивает = pasuje mi
+664	че́стно	przysł.	uczciwie; szczerze	Че́стно говоря́, я уста́л.	Szczerze mówiąc, jestem zmęczony.	че́стно говоря́ = szczerze mówiąc; czyt. [czesno]
+665	уго́дно	part.	-kolwiek	Спра́шивай что уго́дно.	Pytaj, o co chcesz.	что уго́дно = cokolwiek, где уго́дно = gdziekolwiek
+666	ка́к-то	przysł.	jakoś; kiedyś	Ка́к-то я был в Пари́же.	Kiedyś byłem w Paryżu.	Też „jakoś”: Ка́к-то стра́нно.
+667	вы́звать	czas. dk.	wezwać; wywołać	Вы́зовите врача́!	Proszę wezwać lekarza!	ndk. вызыва́ть; вы́зову, вы́зовешь
+669	член	rz. m	członek	Он член на́шей кома́нды.	On jest członkiem naszej drużyny.	
+670	вы́играть	czas. dk.	wygrać	Мы вы́играли матч!	Wygraliśmy mecz!	ndk. выи́грывать
+671	пе́сня	rz. ż	piosenka; pieśń	Мне нра́вится э́та пе́сня.	Podoba mi się ta piosenka.	
+672	му́зыка	rz. ż	muzyka	Я люблю́ слу́шать му́зыку.	Lubię słuchać muzyki.	Akcent na 1. sylabę: му́зыка
+673	состоя́ние	rz. n	stan; majątek	Маши́на в хоро́шем состоя́нии.	Samochód jest w dobrym stanie.	Też „majątek”: Он потеря́л состоя́ние.
+674	споко́йный	przym.	spokojny	Он о́чень споко́йный челове́к.	To bardzo spokojny człowiek.	Споко́йной но́чи! = Dobranoc!
+675	измени́ться	czas. dk.	zmienić się	Ты совсе́м не измени́лся.	W ogóle się nie zmieniłeś.	ndk. изменя́ться
+676	сове́т	rz. m	rada	Спаси́бо за сове́т.	Dzięki za radę.	Też rada (organ); сове́тский = radziecki
+677	проще́ние	rz. n	przebaczenie	Прошу́ проще́ния!	Przepraszam!	проси́ть проще́ния = przepraszać
+678	подру́га	rz. ż	przyjaciółka; koleżanka	Э́то моя́ лу́чшая подру́га.	To moja najlepsza przyjaciółka.	моя́ де́вушка = moja dziewczyna (partnerka)
+679	писа́ть	czas. ndk.	pisać	Я пишу́ письмо́ ма́ме.	Piszę list do mamy.	пишу́, пи́шешь; dk. написа́ть
+680	внутри́	przysł.	wewnątrz; w środku	Внутри́ бы́ло тепло́.	W środku było ciepło.	Też przyim. + dopełniacz: внутри́ до́ма
+681	сва́дьба	rz. ż	wesele; ślub	Когда́ ва́ша сва́дьба?	Kiedy jest wasz ślub?	
+682	босс	rz. m	szef; boss	Мой босс сего́дня злой.	Mój szef jest dziś zły.	Neutralnie: нача́льник
+683	сбежа́ть	czas. dk.	uciec; zbiec	Соба́ка сбежа́ла из до́ма.	Pies uciekł z domu.	ndk. сбега́ть; сбегу́, сбежи́шь
+684	положи́ть	czas. dk.	położyć; włożyć	Положи́ кни́гу на стол.	Połóż książkę na stole.	ndk. класть (!)
+685	нача́ло	rz. n	początek	Нача́ло фи́льма бы́ло ску́чным.	Początek filmu był nudny.	с са́мого нача́ла = od samego początku
+686	сообщи́ть	czas. dk.	poinformować; zawiadomić	Сообщи́ мне, когда́ прие́дешь.	Daj mi znać, kiedy przyjedziesz.	ndk. сообща́ть; + celownik: сообщи́ть ему́
+687	класс	rz. m	klasa	Мы учи́лись в одно́м кла́ссе.	Chodziliśmy do jednej klasy.	Pot. Класс! = Super!
+688	гла́вный	przym.	główny; najważniejszy	Э́то гла́вная у́лица го́рода.	To główna ulica miasta.	Гла́вное, что… = Najważniejsze, że…
+689	сади́ться	czas. ndk.	siadać; wsiadać	Сади́тесь, пожа́луйста.	Proszę usiąść.	dk. сесть; сажу́сь, сади́шься
+690	далеко́	przysł.	daleko	Э́то далеко́ отсю́да?	Czy to daleko stąd?	Akcent na końcu: далеко́
+691	вокру́г	przyim.	wokół; dookoła	Мы гуля́ли вокру́г о́зера.	Spacerowaliśmy wokół jeziora.	+ dopełniacz
+692	предложи́ть	czas. dk.	zaproponować	Он предложи́л мне рабо́ту.	Zaproponował mi pracę.	ndk. предлага́ть
+693	пистоле́т	rz. m	pistolet	У него́ есть пистоле́т?	Czy on ma pistolet?	
+694	малы́ш	rz. m	maluch; dziecko	Малы́ш уже́ спит.	Maluch już śpi.	Też czule: малы́ш = kochanie
+695	заходи́ть	czas. ndk.	wchodzić; wpadać (do)	Заходи́ к нам в го́сти!	Wpadnij do nas!	dk. зайти́; też o słońcu: zachodzić
+696	согласи́ться	czas. dk.	zgodzić się	Она́ согласи́лась мне помо́чь.	Zgodziła się mi pomóc.	ndk. соглаша́ться; согла́сен = zgadzam się
+697	убра́ть	czas. dk.	sprzątnąć; zabrać	Убери́ свою́ ко́мнату!	Posprzątaj swój pokój!	ndk. убира́ть; уберу́, уберёшь
+698	мысль	rz. ż	myśl	Хоро́шая мысль!	Dobry pomysł!	
+699	за́нят	przym. krótki	zajęty	Я сейча́с за́нят.	Jestem teraz zajęty.	занята́, за́нято, за́няты
+700	прийти́сь	czas. dk.	musieć (bezosob.)	Мне придётся подожда́ть.	Będę musiał poczekać.	мне придётся = będę musiał; пришло́сь = musiałem
+702	приду́мать	czas. dk.	wymyślić	Я приду́мал план.	Wymyśliłem plan.	ndk. приду́мывать
+703	разобра́ться	czas. dk.	zrozumieć; rozeznać się	Я сам разберу́сь.	Sam sobie z tym poradzę.	ndk. разбира́ться; разобра́ться в + miejscownik
+704	уда́ча	rz. ż	szczęście; powodzenie	Уда́чи на экза́мене!	Powodzenia na egzaminie!	Уда́чи! = Powodzenia!
+705	дво́е	liczeb.	dwoje; dwóch	У них дво́е дете́й.	Mają dwoje dzieci.	Liczebnik zbiorowy, jak pol. dwoje
+706	зайти́	czas. dk.	wejść; wpaść (do)	Я зайду́ к тебе́ ве́чером.	Wpadnę do ciebie wieczorem.	ndk. заходи́ть; зайду́, зайдёшь
+707	пол	rz. m	podłoga; płeć	Ключи́ упа́ли на пол.	Klucze spadły na podłogę.	Też „płeć”. Uwaga: пол- = pół (полчаса́)
+708	речь	rz. ż	mowa; przemówienie	О чём идёт речь?	O co chodzi?	rz. ż; речь идёт о… = chodzi o…
+709	носи́ть	czas. ndk.	nosić	Она́ но́сит очки́.	Ona nosi okulary.	ношу́, но́сишь; nieukierunkowany (por. нести́)
+710	во́лос	rz. m	włos	У неё дли́нные во́лосы.	Ona ma długie włosy.	lm во́лосы, dop. lm воло́с
+711	фотогра́фия	rz. ż	zdjęcie; fotografia	Покажи́ мне фотогра́фии.	Pokaż mi zdjęcia.	Pot. фо́тка
+712	пригласи́ть	czas. dk.	zaprosić	Я хочу́ пригласи́ть тебя́ в кино́.	Chcę cię zaprosić do kina.	ndk. приглаша́ть; приглашу́, пригласи́шь
+713	неуже́ли	part.	naprawdę?; czyżby	Неуже́ли э́то пра́вда?	Czyżby to była prawda?	
+714	о́коло	przyim.	koło, obok; około	Я живу́ о́коло па́рка.	Mieszkam koło parku.	+ dopełniacz; też „około”: о́коло ча́са
+716	кру́то	przysł.	super; stromo	Э́то о́чень кру́то!	To jest super!	Pot.; dosł. „stromo”
+717	скуча́ть	czas. ndk.	nudzić się; tęsknić	Я скуча́ю по тебе́.	Tęsknię za tobą.	скуча́ть по + celownik = tęsknić za
+718	вдруг	przysł.	nagle	Вдруг пога́с свет.	Nagle zgasło światło.	Też „a jeśli”: А вдруг он не придёт?
+719	вся́кий	zaim.	każdy; wszelki	На вся́кий слу́чай.	Na wszelki wypadek.	
+720	укра́сть	czas. dk.	ukraść	У меня́ укра́ли телефо́н.	Ukradli mi telefon.	ndk. красть; украду́, украдёшь
+721	попыта́ться	czas. dk.	spróbować	Попыта́йся ещё раз.	Spróbuj jeszcze raz.	ndk. пыта́ться; ≠ pol. pytać (= спра́шивать)
+722	идио́т	rz. m	idiota	Я был идио́том.	Byłem idiotą.	
+723	мину́тка	rz. ż	chwilka; minutka	Подожди́ мину́тку!	Poczekaj chwilkę!	
+724	подходи́ть	czas. ndk.	podchodzić; pasować	Э́то пла́тье тебе́ подхо́дит.	Ta sukienka do ciebie pasuje.	dk. подойти́; pasować komuś = + celownik
+726	шо́у	rz. n	show; program	Ты смо́тришь э́то шо́у?	Oglądasz ten program?	Nieodmienne, rodzaj nijaki
+727	па́лец	rz. m	palec	Я поре́зал па́лец.	Skaleczyłem się w palec.	lm па́льцы; też palec u nogi
+728	бо́льно	przysł.	boli; boleśnie	Мне о́чень бо́льно.	Bardzo mnie boli.	мне бо́льно = boli mnie
+729	исче́знуть	czas. dk.	zniknąć	Ко́шка куда́-то исче́зла.	Kot gdzieś zniknął.	ndk. исчеза́ть; cz. przeszły: исче́з
+730	тру́дно	przysł.	trudno	Мне тру́дно э́то поня́ть.	Trudno mi to zrozumieć.	
+731	предложе́ние	rz. n	zdanie; propozycja	У меня́ есть предложе́ние.	Mam propozycję.	Też „oświadczyny”: сде́лать предложе́ние
+732	существова́ть	czas. ndk.	istnieć	Тако́й пробле́мы не существу́ет.	Taki problem nie istnieje.	существу́ю, существу́ешь
+733	бы́вший	przym.	były	Э́то мой бы́вший муж.	To mój były mąż.	Pot. мой бы́вший = mój eks
+734	дя́дя	rz. m	wujek; pan	Мой дя́дя живёт в Ки́еве.	Mój wujek mieszka w Kijowie.	Rodzaj męski mimo -я; u dzieci дя́дя = pan
+735	постоя́нно	przysł.	ciągle; stale	Он постоя́нно опа́здывает.	On ciągle się spóźnia.	
+736	звоно́к	rz. m	dzwonek; telefon	Жду твоего́ звонка́.	Czekam na twój telefon.	Akcent: звоно́к, звонка́
+737	наприме́р	przysł.	na przykład	Я люблю́ фру́кты, наприме́р, я́блоки.	Lubię owoce, na przykład jabłka.	
+738	наро́д	rz. m	naród; ludzie	Сего́дня в па́рке мно́го наро́ду.	Dziś w parku jest dużo ludzi.	Pot. „ludzie”: мно́го наро́ду = tłum
+739	учи́ться	czas. ndk.	uczyć się; studiować	Я учу́сь в университе́те.	Studiuję na uniwersytecie.	учу́сь, у́чишься; por. изуча́ть + biernik
+740	ка́рта	rz. ż	mapa; karta	Покажи́ на ка́рте, где э́то.	Pokaż na mapie, gdzie to jest.	Najczęściej „mapa”! Też karta (kredytowa, do gry)
+741	про́шлое	rz. n	przeszłość	Забу́дь о про́шлом.	Zapomnij o przeszłości.	Odmiana przymiotnikowa: в про́шлом
+742	след	rz. m	ślad	На снегу́ оста́лись следы́.	Na śniegu zostały ślady.	Też: сле́дует = należy
+743	обы́чный	przym.	zwykły; zwyczajny	Э́то был обы́чный день.	To był zwykły dzień.	обы́чно = zwykle
+744	явля́ться	czas. ndk.	być; zjawiać się	Варша́ва явля́ется столи́цей По́льши.	Warszawa jest stolicą Polski.	Książk. „jest” + narzędnik; dk. яви́ться
+745	кра́йний	przym.	skrajny; ostatni	В кра́йнем слу́чае позвони́.	W ostateczności zadzwoń.	Кто кра́йний? = Kto ostatni w kolejce?
+746	винова́т	przym. krótki	winny	Э́то я винова́т.	To moja wina.	винова́та, винова́ты; Винова́т! = Przepraszam!
+747	означа́ть	czas. ndk.	oznaczać	Что означа́ет э́то сло́во?	Co oznacza to słowo?	
+748	ча́сто	przysł.	często	Я ча́сто хожу́ в кино́.	Często chodzę do kina.	
+749	ми́ло	przysł.	miło; uroczo	Как ми́ло с твое́й стороны́!	Jak miło z twojej strony!	
+750	встать	czas. dk.	wstać	Я встал в семь часо́в.	Wstałem o siódmej.	ndk. встава́ть; вста́ну, вста́нешь
+751	центр	rz. m	centrum; środek	Мы живём в це́нтре го́рода.	Mieszkamy w centrum miasta.	rz. m (pol. centrum – n)
+752	де́тка	rz. ż	skarbie; maleńka	Не плачь, де́тка.	Nie płacz, skarbie.	Pot. czułe zwrócenie się (jak ang. baby)
+753	по́лностью	przysł.	całkowicie; w pełni	Я по́лностью согла́сен.	Całkowicie się zgadzam.	
+754	оде́жда	rz. ż	ubranie; odzież	Где моя́ оде́жда?	Gdzie są moje ubrania?	Rzeczownik zbiorowy, tylko lp
+755	ле́ди	rz. ż	dama; lady	Она́ настоя́щая ле́ди.	Ona jest prawdziwą damą.	Nieodmienne
+756	войти́	czas. dk.	wejść	Мо́жно войти́?	Czy mogę wejść?	ndk. входи́ть; войду́, войдёшь; вошёл
+757	серьёзно	przysł.	poważnie	Ты серьёзно?	Mówisz poważnie?	
+759	хвата́ть	czas. ndk.	wystarczać; łapać	Мне не хвата́ет вре́мени.	Brakuje mi czasu.	не хвата́ет + dopełniacz = brakuje; dk. хвати́ть
+760	результа́т	rz. m	wynik; rezultat	Како́й результа́т?	Jaki jest wynik?	
+762	вспо́мнить	czas. dk.	przypomnieć sobie	Я не могу́ вспо́мнить его́ и́мя.	Nie mogę sobie przypomnieć jego imienia.	ndk. вспомина́ть
+763	непло́хо	przysł.	nieźle; całkiem dobrze	Ты непло́хо говори́шь по-ру́сски.	Nieźle mówisz po rosyjsku.	
+764	ожида́ть	czas. ndk.	oczekiwać; czekać	Я не ожида́л тебя́ здесь уви́деть.	Nie spodziewałem się ciebie tu zobaczyć.	+ dopełniacz: ожида́ть по́езда
+765	клуб	rz. m	klub	Пойдём ве́чером в клуб.	Chodźmy wieczorem do klubu.	
+766	стара́ться	czas. ndk.	starać się	Я о́чень стара́юсь.	Bardzo się staram.	dk. постара́ться
+767	чуть	przysł.	trochę; ledwo	Подожди́ чуть-чу́ть.	Poczekaj chwilkę.	чуть не = o mało nie: Я чуть не упа́л.
+768	вели́кий	przym.	wielki	Э́то был вели́кий писа́тель.	To był wielki pisarz.	Пётр Вели́кий = Piotr Wielki
+769	невозмо́жно	przysł.	niemożliwe	Э́то невозмо́жно!	To niemożliwe!	
+770	поня́тие	rz. n	pojęcie	Я не име́ю поня́тия.	Nie mam pojęcia.	Pot. поня́тия не име́ю = nie mam pojęcia
+772	позабо́титься	czas. dk.	zatroszczyć się	Я позабо́чусь о де́тях.	Zaopiekuję się dziećmi.	+ o + miejscownik; ndk. забо́титься
+773	звать	czas. ndk.	wołać; nazywać się	Как тебя́ зову́т?	Jak masz na imię?	зову́, зовёшь; Меня́ зову́т А́нна = Mam na imię Anna
+775	отказа́ться	czas. dk.	odmówić; zrezygnować	Он отказа́лся от по́мощи.	Odmówił pomocy.	+ от + dopełniacz; ndk. отка́зываться
+776	секре́т	rz. m	sekret; tajemnica	Э́то секре́т.	To tajemnica.	
+777	вы́ход	rz. m	wyjście	Где вы́ход?	Gdzie jest wyjście?	Też „rozwiązanie”: Есть вы́ход!
+779	бу́дущее	rz. n	przyszłość	Никто́ не зна́ет бу́дущее.	Nikt nie zna przyszłości.	Odmiana jak przym.: в бу́дущем = w przyszłości
+780	шесть	liczeb.	sześć	Мне шесть лет.	Mam sześć lat.	шестна́дцать = 16, шестьдеся́т = 60
+781	ме́ньше	przysł.	mniej; mniejszy	На́до ме́ньше рабо́тать.	Trzeba mniej pracować.	Stopień wyższy od ма́ло i ма́ленький
+782	легко́	przysł.	łatwo; lekko	Э́то о́чень легко́.	To bardzo łatwe.	
+783	пропусти́ть	czas. dk.	opuścić; przepuścić	Я пропусти́л авто́бус.	Uciekł mi autobus.	ndk. пропуска́ть
+784	офице́р	rz. m	oficer	Мой оте́ц был офице́ром.	Mój ojciec był oficerem.	
+785	пла́кать	czas. ndk.	płakać	Не плачь!	Nie płacz!	пла́чу, пла́чешь; dk. запла́кать
+786	свиде́тель	rz. m	świadek	Он был свиде́телем ава́рии.	Był świadkiem wypadku.	
+787	нача́ться	czas. dk.	zacząć się	Фильм уже́ начался́.	Film już się zaczął.	ndk. начина́ться
+788	ма́ло	przysł.	mało	У меня́ ма́ло вре́мени.	Mam mało czasu.	+ dopełniacz
+789	уда́ться	czas. dk.	udać się	Мне удало́сь сдать экза́мен.	Udało mi się zdać egzamin.	Мне удало́сь = udało mi się; ndk. удава́ться
+790	сде́лка	rz. ż	umowa; transakcja	Э́то хоро́шая сде́лка.	To dobry interes.	заключи́ть сде́лку = zawrzeć umowę
+791	насчёт	przyim.	co do; w sprawie	А насчёт де́нег?	A co do pieniędzy?	+ dopełniacz
+792	жела́ть	czas. ndk.	życzyć; pragnąć	Жела́ю тебе́ сча́стья!	Życzę ci szczęścia!	+ dopełniacz; dk. пожела́ть
+793	благодари́ть	czas. ndk.	dziękować	Благодарю́ вас за по́мощь.	Dziękuję panu za pomoc.	+ biernik (кого́?) ≠ pol. celownik; dk. поблагодари́ть
+794	вме́сто	przyim.	zamiast	Пей во́ду вме́сто ко́фе.	Pij wodę zamiast kawy.	+ dopełniacz
+795	уда́р	rz. m	cios; uderzenie	Э́то был си́льный уда́р.	To był mocny cios.	со́лнечный уда́р = udar słoneczny
+796	насто́лько	przysł.	do tego stopnia; tak	Он насто́лько уста́л, что усну́л.	Był tak zmęczony, że zasnął.	наско́лько = na ile
+797	пожа́ловать	czas. dk.	witamy (w zwrocie)	Добро́ пожа́ловать в Москву́!	Witamy w Moskwie!	Prawie tylko w добро́ пожа́ловать = witamy
+798	прода́ть	czas. dk.	sprzedać	Я хочу́ прода́ть маши́ну.	Chcę sprzedać samochód.	прода́м, прода́шь; ndk. продава́ть
+800	поги́бнуть	czas. dk.	zginąć	Он поги́б на войне́.	Zginął na wojnie.	ndk. погиба́ть
+801	выходи́ть	czas. ndk.	wychodzić	Я выхожу́ из до́ма в во́семь.	Wychodzę z domu o ósmej.	dk. вы́йти; выходи́ть за́муж = wychodzić za mąż
+802	окно́	rz. n	okno	Откро́й окно́, пожа́луйста.	Otwórz okno, proszę.	lm о́кна
+803	зда́ние	rz. n	budynek	Э́то ста́рое зда́ние.	To stary budynek.	≠ pol. zdanie (zdanie = предложе́ние)
+804	повезти́	czas. dk.	mieć szczęście; zawieźć	Тебе́ повезло́!	Masz szczęście!	Мне повезло́ = udało mi się, miałem fart
+805	очеви́дно	przysł.	oczywiście; najwyraźniej	Очеви́дно, он опозда́л.	Najwyraźniej się spóźnił.	
+806	перево́дчик	rz. m	tłumacz	Мне ну́жен перево́дчик.	Potrzebuję tłumacza.	
+807	уничто́жить	czas. dk.	zniszczyć	Ого́нь уничто́жил дом.	Ogień zniszczył dom.	ndk. уничтожа́ть
+808	ли́бо	spój.	albo; lub	Ли́бо да, ли́бо нет.	Albo tak, albo nie.	Książk.; potocznie и́ли
+809	пацие́нт	rz. m	pacjent	Врач осма́тривает пацие́нта.	Lekarz bada pacjenta.	
+810	обе́д	rz. m	obiad	Что у нас на обе́д?	Co mamy na obiad?	обе́дать = jeść obiad
+811	осо́бенно	przysł.	szczególnie; zwłaszcza	Я люблю́ фру́кты, осо́бенно я́блоки.	Lubię owoce, zwłaszcza jabłka.	
+812	шу́тка	rz. ż	żart	Э́то была́ шу́тка.	To był żart.	шути́ть = żartować
+814	подойти́	czas. dk.	podejść; pasować	Подойди́ ко мне!	Podejdź do mnie!	ndk. подходи́ть; Мне подойдёт = Pasuje mi
+815	полови́на	rz. ż	połowa	Сейча́с полови́на тре́тьего.	Jest wpół do trzeciej.	
+816	доказа́тельство	rz. n	dowód	У нас нет доказа́тельств.	Nie mamy dowodów.	
+817	би́знес	rz. m	biznes	У него́ свой би́знес.	Ma własny biznes.	czyt. [biznes], akcent na 1. sylabę
+818	гла́вное	przysł.	najważniejsze	Гла́вное — не волну́йся.	Najważniejsze, nie denerwuj się.	Odmiana jak przym. гла́вный
+819	ра́зный	przym.	różny	У нас ра́зные вку́сы.	Mamy różne gusta.	
+820	люби́мый	przym.	ulubiony; ukochany	Э́то мой люби́мый фильм.	To mój ulubiony film.	
+821	обяза́тельно	przysł.	koniecznie; na pewno	Я обяза́тельно приду́.	Na pewno przyjdę.	
+822	оте́ль	rz. m	hotel	Мы живём в оте́ле.	Mieszkamy w hotelu.	Też гости́ница
+823	глу́пый	przym.	głupi	Э́то глу́пый вопро́с.	To głupie pytanie.	
+824	фо́рма	rz. ż	forma; kształt; mundur	Он в хоро́шей фо́рме.	Jest w dobrej formie.	Też mundur: шко́льная фо́рма
+825	язы́к	rz. m	język	Я изуча́ю ру́сский язы́к.	Uczę się języka rosyjskiego.	Akcent: языка́, языки́
+826	ме́ра	rz. ż	miara; środek	По кра́йней ме́ре, он жив.	Przynajmniej żyje.	по кра́йней ме́ре = przynajmniej
+827	шаг	rz. m	krok	Э́то пе́рвый шаг.	To pierwszy krok.	ша́гом = krokiem; шага́ть = kroczyć
+828	знако́мый	przym.	znajomy	Твоё лицо́ мне знако́мо.	Twoja twarz wydaje mi się znajoma.	Też rz.: мой знако́мый = mój znajomy
+829	подня́ть	czas. dk.	podnieść	Подними́ ру́ку.	Podnieś rękę.	подниму́, подни́мешь; ndk. поднима́ть
+831	кля́сться	czas. ndk.	przysięgać	Кляну́сь, э́то пра́вда!	Przysięgam, to prawda!	кляну́сь, клянёшься; dk. покля́сться
+832	заставля́ть	czas. ndk.	zmuszać	Не заставля́й меня́ ждать.	Nie każ mi czekać.	dk. заста́вить
+833	мада́м	rz. ż	madame; pani	Мада́м, прошу́ вас.	Proszę, madame.	Nieodmienne
+834	не́бо	rz. n	niebo	Не́бо сего́дня голубо́е.	Niebo jest dziś błękitne.	lm небеса́
+835	неме́дленно	przysł.	natychmiast	Иди́ сюда́ неме́дленно!	Chodź tu natychmiast!	
+836	отпра́виться	czas. dk.	wyruszyć; udać się	Мы отпра́вились в путь.	Wyruszyliśmy w drogę.	ndk. отправля́ться
+837	рот	rz. m	usta	Откро́й рот.	Otwórz usta.	Ruchome о: во рту = w ustach
+838	снима́ть	czas. ndk.	zdejmować; wynajmować	Мы снима́ем кварти́ру.	Wynajmujemy mieszkanie.	Też filmować; dk. снять
+839	удово́льствие	rz. n	przyjemność	С удово́льствием!	Z przyjemnością!	
+840	молоде́ц	rz. m	zuch; brawo	Молоде́ц, хоро́шая рабо́та!	Brawo, dobra robota!	Też do kobiet: Ты молоде́ц!
+841	спосо́бный	przym.	zdolny	Он о́чень спосо́бный студе́нт.	To bardzo zdolny student.	спосо́бный на + biernik = zdolny do
+842	счёт	rz. m	rachunek; konto; wynik	Счёт, пожа́луйста.	Rachunek poproszę.	Też wynik meczu: Како́й счёт?
+843	наконе́ц	przysł.	w końcu; nareszcie	Наконе́ц ты пришёл!	Nareszcie przyszedłeś!	
+844	девчо́нка	rz. ż	dziewczyna; dziewczynka	Она́ весёлая девчо́нка.	To wesoła dziewczyna.	Pot.; neutr. де́вочка, де́вушка
+845	чи́стый	przym.	czysty	Вода́ здесь чи́стая.	Woda jest tu czysta.	
+846	защи́та	rz. ż	obrona; ochrona	Ему́ нужна́ защи́та.	On potrzebuje ochrony.	
+847	штат	rz. m	stan; etat	Он живёт в шта́те Теха́с.	Mieszka w stanie Teksas.	Też etat, personel: в шта́те
+848	доказа́ть	czas. dk.	udowodnić	Ты мо́жешь э́то доказа́ть?	Możesz to udowodnić?	докажу́, дока́жешь; ndk. дока́зывать
+849	сла́ва	rz. ż	sława; chwała	Сла́ва бо́гу!	Chwała Bogu!	
+850	докуме́нт	rz. m	dokument	Ва́ши докуме́нты, пожа́луйста.	Pana dokumenty, proszę.	
+851	смешно́	przysł.	śmiesznie; śmieszne	Э́то о́чень смешно́.	To bardzo śmieszne.	Мне смешно́ = śmieszy mnie to
+852	абсолю́тно	przysł.	absolutnie; zupełnie	Ты абсолю́тно прав.	Masz całkowitą rację.	
+853	враг	rz. m	wróg	Он мой враг.	On jest moim wrogiem.	Akcent: врага́, враги́
+854	ба́бушка	rz. ż	babcia	Я е́ду к ба́бушке.	Jadę do babci.	
+855	защити́ть	czas. dk.	obronić; ochronić	Я тебя́ защищу́.	Obronię cię.	защищу́, защити́шь; ndk. защища́ть
+856	срабо́тать	czas. dk.	zadziałać	План срабо́тал!	Plan zadziałał!	ndk. сраба́тывать
+857	предлага́ть	czas. ndk.	proponować	Что ты предлага́ешь?	Co proponujesz?	dk. предложи́ть
+858	жела́ние	rz. n	życzenie; chęć	Загада́й жела́ние!	Pomyśl życzenie!	
+859	пережива́ть	czas. ndk.	martwić się; przeżywać	Не пережива́й, всё бу́дет хорошо́.	Nie martw się, wszystko będzie dobrze.	dk. пережи́ть
+860	у́мный	przym.	mądry; inteligentny	Она́ о́чень у́мная де́вушка.	To bardzo mądra dziewczyna.	ум = rozum
+861	жени́ться	czas. ndk./dk.	żenić się	Он жени́лся на А́нне.	Ożenił się z Anną.	o mężczyźnie; kobieta: вы́йти за́муж за + biernik
+862	защища́ть	czas. ndk.	bronić; chronić	Соба́ка защища́ет дом.	Pies pilnuje domu.	dk. защити́ть
+863	рассле́дование	rz. n	śledztwo; dochodzenie	Поли́ция ведёт рассле́дование.	Policja prowadzi śledztwo.	
+864	изве́стно	przysł.	wiadomo	Э́то всем изве́стно.	Wszyscy to wiedzą.	как изве́стно = jak wiadomo
+865	роль	rz. ż	rola	Он игра́ет гла́вную роль.	Gra główną rolę.	
+866	замеча́тельно	przysł.	wspaniale; świetnie	Э́то про́сто замеча́тельно!	To po prostu wspaniale!	
+867	душа́	rz. ż	dusza	У неё до́брая душа́.	Ona ma dobre serce.	lm. ду́ши
+868	у́ровень	rz. m	poziom	У него́ хоро́ший у́ровень.	Ma dobry poziom.	у́ровень → у́ровня (e ruchome)
+869	оке́й	wykrz.	okej	Оке́й, договори́лись.	Okej, umowa stoi.	
+870	мне́ние	rz. n	zdanie; opinia	Э́то моё мне́ние.	Takie jest moje zdanie.	по-мо́ему / по моему́ мне́нию = moim zdaniem
+871	дух	rz. m	duch; odwaga	Не па́дай ду́хом!	Nie trać ducha!	
+872	ого́нь	rz. m	ogień; światło	Не игра́й с огнём!	Nie igraj z ogniem!	ого́нь → огня́ (e ruchome)
+873	власть	rz. ż	władza	У него́ мно́го вла́сти.	Ma dużo władzy.	≠ pol. własność (= со́бственность)
+874	гото́вить	czas. ndk.	gotować; przygotowywać	Ма́ма гото́вит у́жин.	Mama gotuje kolację.	dk. пригото́вить
+875	де́йствовать	czas. ndk.	działać	Лека́рство уже́ де́йствует.	Lekarstwo już działa.	де́йствую, де́йствуешь
+876	сча́стье	rz. n	szczęście	Жела́ю тебе́ сча́стья!	Życzę ci szczęścia!	czyt. [szczaście]; к сча́стью = na szczęście
+877	поко́й	rz. m	spokój	Оста́вь меня́ в поко́е!	Zostaw mnie w spokoju!	≠ pol. pokój (= ко́мната; мир)
+878	собра́ться	czas. dk.	zebrać się; zamierzać	Наконе́ц все собрали́сь.	Wreszcie wszyscy się zebrali.	ndk. собира́ться; я собира́юсь + bezok. = zamierzam
+879	дире́ктор	rz. m	dyrektor	Дире́ктор шко́лы о́чень стро́гий.	Dyrektor szkoły jest bardzo surowy.	lm. директора́
+880	съесть	czas. dk.	zjeść	Кто съел мой торт?	Kto zjadł mój tort?	съем, съешь, съедя́т; ndk. есть
+881	упа́сть	czas. dk.	upaść; spaść	Ребёнок упа́л с дива́на.	Dziecko spadło z kanapy.	упаду́, упадёшь; ndk. па́дать
+882	де́сять	liczeb.	dziesięć	Мне ну́жно де́сять мину́т.	Potrzebuję dziesięciu minut.	
+883	называ́ться	czas. ndk.	nazywać się	Как называ́ется э́та у́лица?	Jak nazywa się ta ulica?	o rzeczach; o ludziach: меня́ зову́т
+884	добра́ться	czas. dk.	dotrzeć; dostać się	Как добра́ться до вокза́ла?	Jak dojechać na dworzec?	до + dopełniacz; ndk. добира́ться
+885	поста́вить	czas. dk.	postawić; położyć	Поста́вь ча́шку на стол.	Postaw filiżankę na stole.	ndk. ста́вить
+886	ти́хо	przysł.	cicho; spokojnie	Ти́хо, ребёнок спит!	Cicho, dziecko śpi!	
+887	прика́з	rz. m	rozkaz; zarządzenie	Э́то прика́з!	To rozkaz!	
+888	сомнева́ться	czas. ndk.	wątpić	Я в э́том не сомнева́юсь.	Nie wątpię w to.	в + miejscownik
+889	факт	rz. m	fakt	Э́то факт.	To fakt.	
+890	пропа́сть	czas. dk.	zaginąć; zniknąć	Мой кот пропа́л.	Zaginął mi kot.	пропаду́, пропадёшь; rz. про́пасть = przepaść
+891	сло́жно	przysł.	trudno; skomplikowanie	Э́то сло́жно объясни́ть.	Trudno to wyjaśnić.	
+892	блин	rz. m	naleśnik; kurczę!	На за́втрак у нас блины́.	Na śniadanie mamy naleśniki.	Potocznie wykrz. „kurczę!”: Блин, опя́ть!
+893	уезжа́ть	czas. ndk.	wyjeżdżać	За́втра я уезжа́ю.	Jutro wyjeżdżam.	dk. уе́хать
+894	свобо́да	rz. ż	wolność; swoboda	Свобо́да – э́то гла́вное.	Wolność jest najważniejsza.	
+895	костю́м	rz. m	garnitur; kostium	Он в но́вом костю́ме.	Ma na sobie nowy garnitur.	zwykle = garnitur
+896	о́чередь	rz. ż	kolejka; kolej	Тут больша́я о́чередь.	Tu jest długa kolejka.	Też „kolej”: Твоя́ о́чередь.
+897	учи́тель	rz. m	nauczyciel	Мой оте́ц – учи́тель.	Mój ojciec jest nauczycielem.	lm. учителя́; ż. учи́тельница
+898	сексуа́льный	przym.	seksowny; seksualny	Она́ о́чень сексуа́льная.	Jest bardzo seksowna.	
+899	ра́но	przysł.	wcześnie; za wcześnie	Я встаю́ ра́но.	Wstaję wcześnie.	≠ pol. rano (= у́тром)
+900	сло́вно	spój.	jakby; niczym	Он спит, сло́вно ребёнок.	Śpi jak dziecko.	
+901	спина́	rz. ż	plecy	У меня́ боли́т спина́.	Bolą mnie plecy.	W ros. lp.: спина́ = plecy
+903	мечта́	rz. ż	marzenie	Э́то моя́ мечта́.	To moje marzenie.	мечта́ть = marzyć
+904	споко́йно	przysł.	spokojnie	Споко́йно, всё хорошо́.	Spokojnie, wszystko w porządku.	
+905	убира́ться	czas. ndk.	sprzątać; wynosić się	В суббо́ту я убира́юсь.	W sobotę sprzątam.	Убира́йся! = Wynoś się!; dk. убра́ться
+906	забо́титься	czas. ndk.	dbać; troszczyć się	Она́ забо́тится о де́тях.	Ona opiekuje się dziećmi.	о + miejscownik; dk. позабо́титься
+907	честь	rz. ż	honor; zaszczyt	Э́то больша́я честь.	To wielki zaszczyt.	≠ pol. cześć! (= приве́т!)
+908	вы́тащить	czas. dk.	wyciągnąć	Он вы́тащил телефо́н.	Wyciągnął telefon.	ndk. выта́скивать
+909	сумасше́дший	przym.	szalony; wariat	Ты что, сумасше́дший?	Zwariowałeś?	czyt. [sumaszetszyj]
+910	встава́ть	czas. ndk.	wstawać	Я встаю́ в семь.	Wstaję o siódmej.	встаю́, встаёшь; dk. встать
+911	ра́зница	rz. ż	różnica	Кака́я ра́зница?	Co za różnica?	
+912	договори́ться	czas. dk.	umówić się; dogadać się	Договори́лись, встре́тимся в пять.	Umówione, widzimy się o piątej.	ndk. догова́риваться
+913	се́рия	rz. ż	odcinek; seria	Вчера́ вы́шла но́вая се́рия.	Wczoraj wyszedł nowy odcinek.	o serialu = odcinek
+914	плане́та	rz. ż	planeta	Земля́ – на́ша плане́та.	Ziemia to nasza planeta.	
+915	шеф	rz. m	szef	Шеф сего́дня злой.	Szef jest dziś zły.	
+916	обнару́жить	czas. dk.	odkryć; wykryć	Врачи́ обнару́жили пробле́му.	Lekarze wykryli problem.	ndk. обнару́живать
+917	созда́ть	czas. dk.	stworzyć; założyć	Он со́здал свою́ компа́нию.	Założył własną firmę.	созда́м, созда́шь (jak дать); ndk. создава́ть
+918	входи́ть	czas. ndk.	wchodzić	Входи́те, пожа́луйста!	Proszę wejść!	вхожу́, вхо́дишь; dk. войти́
+919	ввиду́	przyim.	ze względu na	Ввиду́ плохо́й пого́ды матч отмени́ли.	Ze względu na złą pogodę mecz odwołano.	+ dopełniacz; ≠ име́ть в виду́ (mieć na myśli)
+921	тре́тий	liczeb.	trzeci	Мы живём на тре́тьем этаже́.	Mieszkamy na trzecim piętrze.	тре́тья, тре́тье, тре́тьи
+922	по-мо́ему	przysł.	moim zdaniem	По-мо́ему, э́то оши́бка.	Moim zdaniem to błąd.	czyt. [pa-mojemu]
+923	остально́е	rz. n	reszta; pozostałe	Остально́е сде́лаю за́втра.	Resztę zrobię jutro.	
+924	победи́ть	czas. dk.	zwyciężyć; pokonać	На́ша кома́нда победи́ла.	Nasza drużyna wygrała.	brak 1. os. lp.; ndk. побежда́ть
+925	принадлежа́ть	czas. ndk.	należeć	Э́тот дом принадлежи́т мне.	Ten dom należy do mnie.	+ celownik (komu)
+926	теря́ть	czas. ndk.	tracić; gubić	Я всегда́ теря́ю ключи́.	Ciągle gubię klucze.	dk. потеря́ть
+928	связа́ться	czas. dk.	skontaktować się	Я свяжу́сь с ва́ми за́втра.	Skontaktuję się z Panem jutro.	с + narzędnik; ndk. свя́зываться
+929	тро́гать	czas. ndk.	dotykać; wzruszać	Не тро́гай мои́ ве́щи!	Nie ruszaj moich rzeczy!	dk. тро́нуть
+931	обвине́ние	rz. n	oskarżenie; zarzut	Э́то серьёзное обвине́ние.	To poważne oskarżenie.	
+932	програ́мма	rz. ż	program	Э́то моя́ люби́мая програ́мма.	To mój ulubiony program.	
+933	то́чка	rz. ż	kropka; punkt	В конце́ ста́вим то́чку.	Na końcu stawiamy kropkę.	то́чка зре́ния = punkt widzenia
+934	уда́рить	czas. dk.	uderzyć	Он уда́рил кулако́м по столу́.	Uderzył pięścią w stół.	ndk. ударя́ть
+935	да́нный	przym.	dany; niniejszy	В да́нный моме́нт я за́нят.	W tej chwili jestem zajęty.	
+936	лежа́ть	czas. ndk.	leżeć	Кни́га лежи́т на столе́.	Książka leży na stole.	лежу́, лежи́шь
+937	намно́го	przysł.	o wiele; znacznie	Так намно́го лу́чше.	Tak jest o wiele lepiej.	
+938	геро́й	rz. m	bohater	Он настоя́щий геро́й.	To prawdziwy bohater.	też postać w filmie lub książce
+939	тяжело́	przysł.	ciężko; trudno	Мне тяжело́ э́то сказа́ть.	Ciężko mi to powiedzieć.	
+940	опа́сный	przym.	niebezpieczny	Э́то опа́сный райо́н.	To niebezpieczna dzielnica.	опа́сность = niebezpieczeństwo
+941	де́рево	rz. n	drzewo; drewno	Во дворе́ растёт де́рево.	Na podwórku rośnie drzewo.	lm. дере́вья
+942	пи́во	rz. n	piwo	Два пи́ва, пожа́луйста.	Poproszę dwa piwa.	
+943	во́здух	rz. m	powietrze	Здесь све́жий во́здух.	Tu jest świeże powietrze.	
+945	крича́ть	czas. ndk.	krzyczeć	Не кричи́ на меня́!	Nie krzycz na mnie!	кричу́, кричи́шь; dk. кри́кнуть
+946	звезда́	rz. ż	gwiazda	На не́бе мно́го звёзд.	Na niebie jest dużo gwiazd.	lm. звёзды
+947	тече́ние	rz. n	nurt; prąd	Я позвоню́ в тече́ние ча́са.	Zadzwonię w ciągu godziny.	в тече́ние + dopełniacz = w ciągu
+948	пока́зывать	czas. ndk.	pokazywać	Он пока́зывает нам го́род.	Pokazuje nam miasto.	dk. показа́ть
+949	судьба́	rz. ż	los; przeznaczenie	Така́я у него́ судьба́.	Taki już jego los.	≠ судья́ (sędzia)
+950	бе́дный	przym.	biedny	Бе́дный ма́льчик!	Biedny chłopiec!	
+951	отде́л	rz. m	dział; wydział	Он рабо́тает в отде́ле прода́ж.	Pracuje w dziale sprzedaży.	
+952	а́рмия	rz. ż	armia; wojsko	Мой брат слу́жит в а́рмии.	Mój brat służy w wojsku.	
+953	среди́	przyim.	wśród; pośrodku	Среди́ нас есть врач.	Jest wśród nas lekarz.	+ dopełniacz
+954	до́лгий	przym.	długi (o czasie)	Э́то был до́лгий день.	To był długi dzień.	o długości: дли́нный
+955	це́рковь	rz. ż	cerkiew; kościół	В воскресе́нье мы идём в це́рковь.	W niedzielę idziemy do kościoła.	це́рковь → це́ркви
+956	душ	rz. m	prysznic	Я принима́ю душ.	Biorę prysznic.	принима́ть душ = brać prysznic
+958	брак	rz. m	małżeństwo; wada	У них счастли́вый брак.	Są szczęśliwym małżeństwem.	Też wada, towar wadliwy; ≠ pol. brak (= нехва́тка)
+959	вероя́тно	przysł.	prawdopodobnie	Он, вероя́тно, опозда́ет.	Pewnie się spóźni.	
+960	па́мять	rz. ż	pamięć	У меня́ плоха́я па́мять на имена́.	Mam słabą pamięć do imion.	на па́мять = na pamiątkę
+961	изба́виться	czas. dk.	pozbyć się	Как изба́виться от э́той привы́чки?	Jak pozbyć się tego nawyku?	+ от + dopełniacz; ndk. избавля́ться
+962	дви́гаться	czas. ndk.	ruszać się; poruszać się	Не дви́гайся!	Nie ruszaj się!	dk. дви́нуться
+963	рождество́	rz. n	Boże Narodzenie	С Рождество́м!	Wesołych Świąt!	W Rosji obchodzone 7 stycznia
+964	изве́стный	przym.	znany; słynny	Он изве́стный писа́тель.	To znany pisarz.	czyt. [izwiesnyj] – т nieme
+965	а́дрес	rz. m	adres	Како́й у тебя́ а́дрес?	Jaki masz adres?	lm. адреса́ (akcent na końcu!)
+966	по́ле	rz. n	pole	За до́мом большо́е по́ле.	Za domem jest duże pole.	lm. поля́
+967	уби́тый	przym.	zabity; przybity	Почему́ у тебя́ тако́й уби́тый вид?	Czemu jesteś taki przybity?	imiesłów od уби́ть; pot. „załamany”
+968	врать	czas. ndk.	kłamać	Не ври мне!	Nie okłamuj mnie!	вру, врёшь, врут; dk. совра́ть
+969	танцева́ть	czas. ndk.	tańczyć	Ты лю́бишь танцева́ть?	Lubisz tańczyć?	танцу́ю, танцу́ешь, танцу́ют
+970	гость	rz. m	gość	Сего́дня у нас го́сти.	Dziś mamy gości.	в го́сти – w odwiedziny; в гостя́х – w gościach
+971	оставля́ть	czas. ndk.	zostawiać	Не оставля́й меня́ одного́!	Nie zostawiaj mnie samego!	dk. оста́вить
+972	нева́жно	przysł.	nieważne; kiepsko	Нева́жно, что он сказа́л.	Nieważne, co powiedział.	Też „kiepsko”: Я нева́жно себя́ чу́вствую.
+973	призна́ть	czas. dk.	przyznać; uznać	Я до́лжен призна́ть, что ты прав.	Muszę przyznać, że masz rację.	ndk. признава́ть (признаю́, признаёшь)
+974	де́йствие	rz. n	działanie; akcja	Де́йствие фи́льма происходи́т в Москве́.	Akcja filmu toczy się w Moskwie.	
+975	успе́ть	czas. dk.	zdążyć	Мы успе́ли на по́езд.	Zdążyliśmy na pociąg.	ndk. успева́ть; успе́ю, успе́ешь
+976	сожале́ть	czas. ndk.	żałować	Я ни о чём не сожале́ю.	Niczego nie żałuję.	+ о + miejscownik
+977	петь	czas. ndk.	śpiewać	Она́ прекра́сно поёт.	Ona pięknie śpiewa.	пою́, поёшь, пою́т; dk. спеть
+978	цена́	rz. ż	cena	Цена́ сли́шком высо́кая.	Cena jest za wysoka.	lm. це́ны
+981	высо́кий	przym.	wysoki	Мой брат о́чень высо́кий.	Mój brat jest bardzo wysoki.	st. wyższy: вы́ше
+982	до́ллар	rz. m	dolar	Э́то сто́ит сто до́лларов.	To kosztuje sto dolarów.	
+983	ка́мень	rz. m	kamień	Он бро́сил ка́мень в во́ду.	Rzucił kamień do wody.	lm. ка́мни
+984	почу́вствовать	czas. dk.	poczuć	Я почу́вствовал себя́ лу́чше.	Poczułem się lepiej.	ndk. чу́вствовать; pierwsze в nieme: [чу́ствовать]
+985	наде́жда	rz. ż	nadzieja	Есть ещё наде́жда.	Jest jeszcze nadzieja.	
+986	стра́шный	przym.	straszny; przerażający	Э́то был стра́шный сон.	To był straszny sen.	Не стра́шно! = Nic nie szkodzi!
+988	больно́й	przym.	chory; pacjent	Я уха́живаю за больно́й ма́мой.	Opiekuję się chorą mamą.	Też rzecz. „pacjent”; forma krótka: бо́лен
+989	солда́т	rz. m	żołnierz	Солда́т верну́лся домо́й.	Żołnierz wrócił do domu.	D. lm. солда́т (bez końcówki)
+990	поки́нуть	czas. dk.	opuścić; porzucić	Он поки́нул родно́й го́род.	Opuścił rodzinne miasto.	ndk. покида́ть
+991	пла́тье	rz. n	sukienka; suknia	Како́е краси́вое пла́тье!	Jaka piękna sukienka!	lm. пла́тья
+992	ку́ча	rz. ż	sterta; mnóstwo (pot.)	У меня́ ку́ча дел.	Mam masę roboty.	
+993	уро́к	rz. m	lekcja; nauczka	Уро́к начина́ется в де́вять.	Lekcja zaczyna się o dziewiątej.	де́лать уро́ки = odrabiać lekcje
+994	интере́сный	przym.	ciekawy; interesujący	Э́то о́чень интере́сная кни́га.	To bardzo ciekawa książka.	
+995	пригото́вить	czas. dk.	przygotować; ugotować	Ма́ма пригото́вила вку́сный обе́д.	Mama ugotowała pyszny obiad.	ndk. гото́вить
+996	вниз	przysł.	w dół; na dół	Мы спусти́лись вниз.	Zeszliśmy na dół.	вниз = dokąd?; внизу́ = gdzie?
+997	броса́ть	czas. ndk.	rzucać; porzucać	Не броса́й му́сор на зе́млю!	Nie rzucaj śmieci na ziemię!	dk. бро́сить; бро́сить кури́ть = rzucić palenie
+998	компью́тер	rz. m	komputer	Мой компью́тер не рабо́тает.	Mój komputer nie działa.	
+999	убеди́ться	czas. dk.	upewnić się; przekonać się	Я хочу́ убеди́ться, что всё в поря́дке.	Chcę się upewnić, że wszystko gra.	ndk. убежда́ться
+1000	судья́	rz. m	sędzia	Судья́ при́нял реше́ние.	Sędzia podjął decyzję.	rodz. m, ale odmiana jak rz. ż: судьи́, судье́
+1001	наверняка́	przysł.	na pewno; z pewnością	Он наверняка́ опозда́ет.	On na pewno się spóźni.	
+1002	не́чего	zaim.	nie ma czego; nie ma co	Мне не́чего сказа́ть.	Nie mam nic do powiedzenia.	≠ ничего́ (nic); akcent na не-
+1003	ста́рший	przym.	starszy; najstarszy	Э́то мой ста́рший брат.	To mój starszy brat.	o wieku/randze; „starszy niż” = ста́рше
+1004	крова́ть	rz. ż	łóżko	Крова́ть сто́ит у окна́.	Łóżko stoi przy oknie.	
+1005	вое́нный	przym.	wojskowy	Мой оте́ц вое́нный.	Mój ojciec jest wojskowym.	też rzecz.: wojskowy (żołnierz)
+1006	каса́ться	czas. ndk.	dotykać; dotyczyć	Э́то тебя́ не каса́ется.	To cię nie dotyczy.	dk. косну́ться; что каса́ется… = co do…
+1007	осо́бенный	przym.	szczególny; wyjątkowy	Сего́дня осо́бенный день.	Dziś jest wyjątkowy dzień.	
+1008	кра́сный	przym.	czerwony	Она́ купи́ла кра́сное пла́тье.	Kupiła czerwoną sukienkę.	≠ краси́вый (piękny)
+1009	бар	rz. m	bar	Пойдём в бар!	Chodźmy do baru!	
+1010	нос	rz. m	nos	У него́ большо́й нос.	Ma duży nos.	на носу́ = tuż-tuż (dosł. na nosie)
+1011	ве́село	przysł.	wesoło; fajnie	Нам бы́ло о́чень ве́село.	Świetnie się bawiliśmy.	
+1012	гора́здо	przysł.	o wiele; znacznie	Сего́дня гора́здо тепле́е.	Dziś jest o wiele cieplej.	tylko ze st. wyższym: гора́здо лу́чше
+1013	со́лнце	rz. n	słońce	Сего́дня све́тит со́лнце.	Dziś świeci słońce.	czyt. [sonce] – л nieme
+1014	впервы́е	przysł.	po raz pierwszy	Я впервы́е в Москве́.	Jestem w Moskwie pierwszy raz.	
+1015	собра́ть	czas. dk.	zebrać; spakować	Мне ну́жно собра́ть ве́щи.	Muszę się spakować.	ndk. собира́ть; соберу́, соберёшь
+1016	получа́ться	czas. ndk.	wychodzić; udawać się	У меня́ ничего́ не получа́ется.	Nic mi nie wychodzi.	dk. получи́ться
+1017	не́который	zaim.	niektóry; pewien	Не́которые лю́ди не лю́бят ко́фе.	Niektórzy ludzie nie lubią kawy.	zwykle lm.: не́которые
+1018	дыша́ть	czas. ndk.	oddychać	Дыши́ глубоко́ и споко́йно.	Oddychaj głęboko i spokojnie.	дышу́, ды́шишь, ды́шат
+1019	закры́ть	czas. dk.	zamknąć; zakryć	Закро́й, пожа́луйста, окно́.	Zamknij, proszę, okno.	ndk. закрыва́ть; закро́ю, закро́ешь
+1020	бума́га	rz. ż	papier; dokument	Дай мне лист бума́ги.	Daj mi kartkę papieru.	lm. бума́ги = dokumenty, papiery
+1021	ка́чество	rz. n	jakość; cecha	Мне ва́жно ка́чество, а не цена́.	Liczy się dla mnie jakość, nie cena.	в ка́честве = jako (w charakterze)
+1023	арестова́ть	czas. dk.	aresztować	Поли́ция арестова́ла во́ра.	Policja aresztowała złodzieja.	ndk. аресто́вывать
+1024	яйцо́	rz. n	jajko; jajo	Я съел яйцо́ на за́втрак.	Zjadłem jajko na śniadanie.	lm. я́йца, D. lm. яи́ц
+1026	откры́тый	przym.	otwarty	Он о́чень откры́тый челове́к.	To bardzo otwarty człowiek.	
+1028	род	rz. m	ród; rodzaj	Како́го ро́да э́то сло́во?	Jakiego rodzaju jest to słowo?	своего́ ро́да = swego rodzaju
+1029	боро́ться	czas. ndk.	walczyć; zmagać się	Мы бу́дем боро́ться до конца́.	Będziemy walczyć do końca.	борю́сь, бо́решься; + с + narzędnik
+1030	ме́стный	przym.	miejscowy; lokalny	Я купи́л ме́стную газе́ту.	Kupiłem lokalną gazetę.	czyt. [miesnyj] – т nieme
+1031	сигна́л	rz. m	sygnał	Здесь нет сигна́ла.	Tu nie ma zasięgu.	
+1032	о́стров	rz. m	wyspa	Они́ живу́т на о́строве.	Mieszkają na wyspie.	por. pol. ostrów; lm. острова́
+1033	сыно́к	rz. m	synek; synku	Сыно́к, иди́ у́жинать!	Synku, chodź na kolację!	
+1034	реша́ть	czas. ndk.	decydować; rozwiązywać	Э́то реша́ть тебе́.	To twoja decyzja.	dk. реши́ть; реша́ть зада́чу = rozwiązywać zadanie
+1035	отвезти́	czas. dk.	zawieźć; odwieźć	Я отвезу́ тебя́ домо́й.	Odwiozę cię do domu.	отвезу́, отвезёшь; ndk. отвози́ть
+1036	по́езд	rz. m	pociąg	По́езд опа́здывает на час.	Pociąg ma godzinę spóźnienia.	lm. поезда́; ≠ pol. pojazd
+1037	во́зраст	rz. m	wiek	В моём во́зрасте э́то норма́льно.	W moim wieku to normalne.	wiek osoby; ≠ век (stulecie)
+1038	ошиба́ться	czas. ndk.	mylić się	Е́сли я не ошиба́юсь, он врач.	Jeśli się nie mylę, on jest lekarzem.	dk. ошиби́ться
+1039	отойти́	czas. dk.	odejść; odsunąć się	Отойди́ от две́ри!	Odsuń się od drzwi!	отойду́, отойдёшь; ndk. отходи́ть
+1040	че́стный	przym.	uczciwy	Он че́стный челове́к.	To uczciwy człowiek.	czyt. [czesnyj] – т nieme
+1041	научи́ться	czas. dk.	nauczyć się	Я хочу́ научи́ться пла́вать.	Chcę się nauczyć pływać.	ndk. учи́ться
+1042	настоя́щее	rz. n	teraźniejszość	Ду́май о настоя́щем, а не о про́шлом.	Myśl o teraźniejszości, nie o przeszłości.	przym. настоя́щий = prawdziwy
+1043	цвет	rz. m	kolor; barwa	Како́й твой люби́мый цвет?	Jaki jest twój ulubiony kolor?	≠ pol. kwiat (kwiat = цвето́к)
+1044	обя́зан	przym. krótki	zobowiązany; musi	Ты не обя́зан мне помога́ть.	Nie musisz mi pomagać.	обя́зана, обя́заны; + bezokolicznik
+1045	биле́т	rz. m	bilet	Два биле́та до Москвы́, пожа́луйста.	Dwa bilety do Moskwy, poproszę.	
+1046	горди́ться	czas. ndk.	być dumnym	Я горжу́сь тобо́й.	Jestem z ciebie dumny.	горжу́сь, горди́шься; + narzędnik
+1047	нож	rz. m	nóż	Дай мне, пожа́луйста, нож.	Podaj mi, proszę, nóż.	lm. ножи́
+1048	стари́к	rz. m	starzec; staruszek	Стари́к сиде́л на скаме́йке.	Staruszek siedział na ławce.	pot. też „stary” (do kolegi)
+1049	опа́сность	rz. ż	niebezpieczeństwo	Мы в опа́сности!	Jesteśmy w niebezpieczeństwie!	опа́сно = niebezpiecznie
+1050	рассла́биться	czas. dk.	odprężyć się; wyluzować	Рассла́бься, всё бу́дет хорошо́.	Wyluzuj, wszystko będzie dobrze.	ndk. расслабля́ться
+1051	вызыва́ть	czas. ndk.	wzywać; wywoływać	Кто вызыва́л такси́?	Kto zamawiał taksówkę?	dk. вы́звать; вы́звать врача́ = wezwać lekarza
+1052	кольцо́	rz. n	pierścionek; obrączka	Он подари́л ей кольцо́.	Dał jej pierścionek.	lm. ко́льца
+1053	полице́йский	przym.	policyjny; policjant	Полице́йский прове́рил докуме́нты.	Policjant sprawdził dokumenty.	jako rzecz. = policjant
+1054	ли́ния	rz. ż	linia	Нарису́й пряму́ю ли́нию.	Narysuj prostą linię.	
+1055	поздравля́ть	czas. ndk.	gratulować; składać życzenia	Поздравля́ю с днём рожде́ния!	Wszystkiego najlepszego z okazji urodzin!	dk. поздра́вить; + с + narzędnik
+1056	смея́ться	czas. ndk.	śmiać się	Почему́ ты смеёшься?	Czemu się śmiejesz?	смею́сь, смеёшься; над + narzędnik
+1057	пу́ля	rz. ż	kula; pocisk	Пу́ля попа́ла в сте́ну.	Kula trafiła w ścianę.	
+1058	короле́ва	rz. ż	królowa	Короле́ва живёт во дворце́.	Królowa mieszka w pałacu.	
+1059	ложь	rz. ż	kłamstwo	Э́то ложь!	To kłamstwo!	D. лжи, N. ло́жью
+1060	обсуди́ть	czas. dk.	omówić; przedyskutować	Нам на́до э́то обсуди́ть.	Musimy to omówić.	ndk. обсужда́ть; обсужу́, обсу́дишь

@@ -1,0 +1,796 @@
+T	Der, die, das	A1
+R	Każdy rzeczownik ma rodzaj
+R	i rodzajnik – uczymy się
+R	go razem ze słowem.
+R	  der Tisch (m)
+R	  die Lampe (ż)
+R	  das Buch (n)
+R	  die Bücher (lm = die)
+R	Rodzaj często inny niż po
+R	polsku: das Mädchen (n)!
+R
+R	Nieokreślony (jakiś):
+R	  ein Tisch, ein Buch
+R	  eine Lampe
+R	W lm brak: Bücher.
+R	Przeczenie: kein / keine
+R	  Das ist kein Buch.
+R	Pomoc: -ung, -heit, -keit,
+R	-schaft = die; -chen = das
+C	___ Zeitung liegt hier.	Die	Der;Das	-ung = zawsze die
+C	___ Mädchen spielt.	Das	Die;Der	-chen = das (nawet dziewczyna)
+C	Das ist ___ Lampe.	eine	ein;einen	die Lampe → eine
+C	___ Mann ist mein Vater.	Der	Die;Das	der Mann (m)
+C	Ich habe ___ Auto.	kein	keine;nicht	das Auto → kein
+C	___ Kinder sind laut.	Die	Der;Das	liczba mnoga = die
+C	Das ist ___ Freundin.	meine	mein;meinen	die Freundin → meine (jak eine)
+F	Buch → rodzajnik	das Buch	-	das Buch, die Bücher
+T	Biernik (Akkusativ)	A1
+R	Akkusativ = polski biernik:
+R	kogo? co? (Wen? Was?)
+R	Zmienia się TYLKO rodzaj
+R	męski – reszta bez zmian:
+R	  der → den
+R	  ein → einen
+R	kein/mein → keinen/meinen
+R	  die, das, eine, ein (n)
+R	  = jak w mianowniku
+R
+R	Ich habe einen Bruder.
+R	Ich sehe den Mann.
+R	Ich habe eine Schwester.
+R	Po „es gibt” też biernik:
+R	  Es gibt einen Park.
+R	Po sein – mianownik:
+R	  Das ist der Mann.
+C	Ich habe ___ Bruder.	einen	ein;einem	der Bruder, biernik: ein → einen
+C	Ich sehe ___ Mann.	den	der;dem	der Mann, biernik: der → den
+C	Ich kaufe ___ Tasche.	eine	einen;einer	die Tasche: żeński bez zmian
+C	Er hat ___ Hund.	keinen	kein;keine	der Hund, biernik: kein → keinen
+C	Wir trinken ___ Kaffee.	den	der;dem	der Kaffee, biernik: der → den
+C	Das ist ___ Vater.	mein	meinen;meinem	po sein mianownik: mein Vater
+C	Es gibt hier ___ Park.	einen	ein;einem	es gibt + biernik: einen Park
+C	Ich lese ___ Buch.	das	den;dem	das Buch: nijaki bez zmian
+T	Celownik (Dativ)	A2
+R	Dativ = komu? czemu? (Wem?)
+R	  der → dem   (m)
+R	  die → der   (ż)
+R	  das → dem   (n)
+R	  die → den + -n (lm)
+R	ein → einem, eine → einer
+R	Ich gebe dem Kind ein Buch.
+R
+R	Zawsze z Dativ:
+R	  mit, bei, von, zu, nach,
+R	  aus, seit
+R	Uwaga: mit = z (kimś),
+R	a po polsku narzędnik!
+R	  mit dem Bus (autobusem)
+R	Skróty: zum = zu dem,
+R	zur = zu der, vom = von dem
+R	nach Berlin, zu Anna
+C	Ich fahre mit ___ Bus.	dem	den;der	mit + Dativ: der Bus → dem
+C	Ich wohne bei ___ Mutter.	meiner	meine;meinem	bei + Dativ: die Mutter → meiner
+C	Er kommt aus ___ Schule.	der	die;dem	aus + Dativ: die → der
+C	Ich gebe ___ Kind Wasser.	dem	das;den	komu? – Dativ: das Kind → dem
+C	Wir gehen ___ Arzt.	zum	zur;zu	der Arzt: zu dem → zum
+C	Das ist von ___ Freund.	einem	einen;ein	von + Dativ: ein → einem
+C	Ich spiele mit ___ Kindern.	den	die;der	lm w Dativ: den + -n (Kindern)
+C	___ hilfst du?	Wem	Wen;Wer	helfen + Dativ: Wem? (komu?)
+T	Szyk zdania (V2)	A1
+R	Czasownik odmieniony stoi
+R	ZAWSZE na 2. miejscu.
+R	Po polsku szyk jest wolny,
+R	po niemiecku nie!
+R	  Ich gehe heute ins Kino.
+R	  Heute gehe ich ins Kino.
+R	Gdy zdanie zaczyna coś
+R	innego, podmiot idzie za
+R	czasownikiem.
+R
+R	Miejsce 1 może być dłuższe:
+R	  Am Montag arbeite ich.
+R	Pytanie W-: W + czasownik:
+R	  Wo wohnst du?
+R	Tak/nie: czasownik na 1.:
+R	  Hast du Zeit?
+C	Morgen ___ nach Berlin.	fahre ich	ich fahre	Morgen = 1. miejsce, czasownik 2., potem ich
+C	Wo ___?	wohnst du	du wohnst	pytanie W-: Wo + czasownik + podmiot
+C	___ heute Zeit?	Hast du	Du hast	pytanie tak/nie: czasownik na 1. miejscu
+C	Am Abend ___ Musik.	höre ich	ich höre	Am Abend = 1. miejsce, czasownik 2.
+C	Heute ___ Pizza.	essen wir	wir essen	Heute = 1. miejsce, potem czasownik
+C	Was ___ am Wochenende?	machst du	du machst	pytanie W-: Was + czasownik + du
+C	In Polen ___ kalt.	ist es	es ist	In Polen = 1. miejsce, ist na 2.
+T	Czasownik na końcu	A2
+R	Po weil, dass, wenn, ob
+R	czasownik odmieniony idzie
+R	na SAM KONIEC zdania.
+R	  Ich bleibe zu Hause,
+R	  weil ich müde bin.
+R	Przed spójnikiem przecinek
+R	(jak w polskim).
+R	  weil = bo, ponieważ
+R	  dass = że
+R
+R	  wenn = jeśli, kiedy
+R	  ob = czy
+R	„Czy” w środku zdania = ob:
+R	  Ich frage, ob er kommt.
+R	Z modalnym na końcu stoi
+R	czasownik modalny:
+R	  …, dass er kommen kann.
+C	Ich bleibe hier, weil ___.	ich müde bin	ich bin müde	weil: czasownik na końcu
+C	Ich glaube, dass ___.	er Zeit hat	er hat Zeit	dass: czasownik na końcu
+C	Ich frage, ___ du Hunger hast.	ob	dass	pytam, czy… – „czy” = ob
+C	___ es regnet, bleibe ich hier.	Wenn	Ob;Dass	jeśli = wenn
+C	Ich denke, dass er ___.	kommen kann	kann kommen	odmieniony modalny (kann) na końcu
+C	Ich lerne Deutsch, ___ es wichtig ist.	weil	ob;dass	bo = weil
+C	Ich bin froh, ___ du da bist.	dass	ob	cieszę się, że… = froh, dass…
+F	Ich bin müde. (weil)	…, weil ich müde bin.	-	po weil czasownik na koniec
+T	Czasowniki rozdzielne	A2
+R	Przedrostek: auf-, an-,
+R	ein-, mit-, fern- odrywa
+R	się i idzie na KONIEC:
+R	  aufstehen → Ich stehe
+R	  um 7 Uhr auf.
+R	  anrufen → Ich rufe
+R	  dich an.
+R	einkaufen → Er kauft ein.
+R
+R	Akcent na przedrostku:
+R	  AUFstehen, ANrufen
+R	Z modalnym i po weil razem:
+R	  Ich muss früh aufstehen.
+R	  …, weil er einkauft.
+R	Nierozdzielne: be-, ver-,
+R	er-, ent-, ge-, zer-:
+R	  Ich verstehe dich.
+C	Ich ___ jeden Tag um 7 auf.	stehe	aufstehe;stehen	aufstehen: stehe … auf
+C	Er ruft seine Mutter ___.	an	ein;fern	anrufen = dzwonić: ruft … an
+C	Wir ___ heute im Supermarkt ein.	kaufen	einkaufen;kauft	einkaufen: kaufen … ein
+C	Ich möchte morgen früh ___.	aufstehen	stehe auf;auf stehen	po modalnym bezokolicznik razem
+C	Am Abend ___ ich fern.	sehe	fernsehe;sehen	fernsehen: sehe … fern
+C	Kommst du heute ___?	mit	ein;fern	mitkommen = iść z kimś
+C	Er ist nicht da, weil er ___.	einkauft	kauft ein	po weil przedrostek razem: einkauft
+T	Czasowniki modalne	A2
+R	Modalny na 2. miejscu,
+R	bezokolicznik na KOŃCU:
+R	  Ich kann gut schwimmen.
+R	  können – móc, umieć
+R	  müssen – musieć
+R	  wollen – chcieć
+R	  dürfen – wolno (mi)
+R	  sollen – mieć (powinien)
+R	  möchten – chciałbym
+R
+R	Odmiana: ich = er, bez -t:
+R	  ich kann, du kannst,
+R	  er kann, wir können
+R	  ich/er: muss, will, darf,
+R	  soll, möchte
+R	Uwaga: nicht müssen = nie
+R	musieć; nie wolno = nicht
+R	dürfen.
+C	Ich ___ gut schwimmen.	kann	kannst;können	ich kann – bez końcówki
+C	Du ___ heute arbeiten.	musst	muss;müssen	du musst
+C	Er will ins Kino ___.	gehen	geht;gegangen	bezokolicznik na końcu
+C	Hier ___ man nicht rauchen.	darf	dürfen;darfst	nie wolno = nicht dürfen; man darf
+C	Ich ___ einen Kaffee, bitte.	möchte	möchten;möchtest	grzecznie: ich möchte (chciałbym)
+C	Wir ___ morgen früh aufstehen.	müssen	muss;müsst	wir müssen
+C	___ du mir helfen?	Kannst	Kann;Können	pytanie: modalny na 1. miejscu; du kannst
+F	musieć → er	er muss	-	ich/er bez końcówki
+T	Perfekt – przeszły	A2
+R	Mówiony czas przeszły:
+R	haben/sein (2. miejsce) +
+R	imiesłów na KOŃCU.
+R	  Ich habe Pizza gegessen.
+R	Regularne: ge- + temat + -t
+R	  machen → gemacht
+R	Nieregularne: ge- … -en
+R	  sehen → gesehen
+R	  trinken → getrunken
+R
+R	Zwykle haben. SEIN przy:
+R	  ruchu: Ich bin gefahren.
+R	  zmianie stanu: aufwachen,
+R	  einschlafen, werden
+R	  oraz sein, bleiben
+R	Rozdzielne: ge w środku:
+R	  aufstehen → aufgestanden
+R	Bez ge-: -ieren, be-, ver-:
+R	  studiert, besucht
+C	Ich ___ nach Berlin gefahren.	bin	habe;hat	fahren = ruch → sein
+C	Wir ___ Pizza gegessen.	haben	sind;hat	essen → haben
+C	Er hat gestern viel ___.	gearbeitet	arbeitet;arbeiten	regularny: ge- … -t
+C	Hast du den Film ___?	gesehen	sah;sieht	sehen → gesehen (nieregularny)
+C	Sie ___ um 6 Uhr aufgestanden.	ist	hat;haben	zmiana stanu (wstać) → sein
+C	Ich habe Deutsch ___.	studiert	studierte;studieren	-ieren: bez ge-
+C	Was hast du gestern ___?	gemacht	machen;macht	machen → gemacht (regularny)
+C	Ich bin zu Hause ___.	geblieben	blieb;bleiben	bleiben → geblieben (z sein)
+T	In, an, auf: wo/wohin	A2
+R	in, an, auf (i unter, über,
+R	vor, hinter, neben…):
+R	Wo? (gdzie?) → Dativ
+R	  Ich bin im Park.
+R	Wohin? (dokąd?) → Akk.
+R	  Ich gehe in den Park.
+R	Jak polskie: na stole –
+R	na stół (dokąd?).
+R
+R	Skróty:
+R	in dem → im, an dem → am
+R	  in das → ins
+R	Czasowniki: liegen, stehen,
+R	sein → Wo? (Dativ)
+R	gehen, legen, stellen →
+R	Wohin? (Akk.)
+C	Das Buch liegt auf ___ Tisch.	dem	den;der	liegen: wo? → Dativ (der → dem)
+C	Ich lege das Buch auf ___ Tisch.	den	dem;der	legen: wohin? → Akk. (der → den)
+C	Wir gehen heute ___ Kino.	ins	im;in	wohin? → in das = ins
+C	Ich bin heute ___ Kino.	im	ins;in	wo? → in dem = im
+C	Das Bild hängt an ___ Wand.	der	die;den	wisi – wo? → Dativ (die → der)
+C	Stell die Milch in ___ Kühlschrank!	den	dem;der	stellen: wohin? → Akk. (der → den)
+C	Die Kinder spielen ___ Garten.	im	in den;ins	wo? → Dativ: im Garten
+C	Wir sitzen ___ Tisch.	am	an den;ans	sitzen: wo? → an dem = am
+T	Odmiana przymiotnika	B1
+R	Przed rzeczownikiem
+R	przymiotnik ma końcówkę.
+R	Po der/die/das – zwykle -e:
+R	  der gute Mann
+R	  die gute Frau
+R	  das gute Kind
+R	Biernik m. i lm: -en
+R	  den guten Mann
+R	  die guten Kinder
+R
+R	Po ein rodzaj pokazuje
+R	końcówka przymiotnika:
+R	  ein guter Mann (-er, m)
+R	  eine gute Frau (-e, ż)
+R	  ein gutes Kind (-es, n)
+R	Biernik m: einen guten Mann
+R	Tak samo po kein, mein…
+R	Po sein bez końcówki:
+R	  Der Mann ist gut.
+C	Das ist ein ___ Mann.	guter	gute;gutes	ein + rodzaj męski (mianownik): -er
+C	Der ___ Tisch ist neu.	alte	alter;alten	po der (mianownik): -e
+C	Ich habe einen ___ Hund.	kleinen	kleiner;kleine	biernik m: einen … -en
+C	Das ist ein ___ Auto.	neues	neue;neuer	ein + rodzaj nijaki: -es
+C	Ich kaufe die ___ Jacke.	rote	roten;roter	ż: biernik = mianownik: die rote
+C	Sie hat eine ___ Wohnung.	schöne	schönen;schöner	eine + ż: -e (biernik jak mianownik)
+C	Ich sehe den ___ Mann.	alten	alte;alter	po den: -en
+C	Die ___ Kinder spielen.	kleinen	kleine;kleiner	lm po die: -en
+T	Präteritum: war, hatte	A2
+R	sein, haben i modalne w
+R	przeszłym: zwykle
+R	Präteritum, nie Perfekt.
+R	  ich war     wir waren
+R	  du warst    ihr wart
+R	  er war      sie waren
+R	ich = er (bez końcówki)!
+R
+R	  ich hatte   wir hatten
+R	  du hattest  er hatte
+R	Modalne: bez umlautu + -te:
+R	  können → konnte
+R	  müssen → musste
+R	  wollen → wollte
+R	  dürfen → durfte
+R	  Ich konnte nicht kommen.
+C	Ich ___ gestern krank.	war	bin;warst	gestern → przeszły: ich war
+C	Wo ___ du am Wochenende?	warst	war;wart	du warst
+C	Gestern ___ wir keine Zeit.	hatten	hatte;hattet	wir hatten
+C	Er ___ gestern Fieber.	hatte	hattest;hatten	er hatte (= ich hatte)
+C	Gestern ___ ich früh aufstehen.	musste	muss;müssen	przeszłość: müssen → musste
+C	Als Kind ___ ich gut schwimmen.	konnte	kann;konntest	przeszłość: können → konnte (bez umlautu)
+C	Das Wetter ___ gestern schön.	war	waren;warst	das Wetter = es → war
+C	Er ___ nicht mitkommen.	wollte	wolltest;wollten	er wollte (bez końcówki)
+T	Konjunktiv II	B1
+R	Tryb przypuszczający
+R	(polskie -by):
+R	  würde + bezokolicznik
+R	  Ich würde gern reisen.
+R	  = Chętnie bym podróżował.
+R	Krótkie formy (częstsze):
+R	  wäre (byłbym)
+R	  hätte (miałbym)
+R	  könnte (mógłbym)
+R
+R	Grzeczne prośby:
+R	  Könnten Sie mir helfen?
+R	  Ich hätte gern ein Bier.
+R	Gdybanie (wenn = gdyby):
+R	  Wenn ich Zeit hätte,
+R	  würde ich kommen.
+R	Odmiana: ich = er:
+R	  ich/er wäre, du wärst
+C	___ Sie mir bitte helfen?	Könnten	Konnten;Könnte	grzeczna prośba: Könnten Sie…?
+C	Ich ___ gern einen Kaffee.	hätte	hätten;hättest	ich hätte gern = poproszę
+C	Wenn ich reich ___, würde ich reisen.	wäre	bin;wären	gdybym był = wenn ich wäre
+C	Ich ___ gern nach Italien fahren.	würde	würdest;würden	ich würde + bezokolicznik
+C	Wenn ich Zeit ___, würde ich kommen.	hätte	habe;hätten	gdybym miał = wenn ich hätte
+C	___ du mir das Salz geben?	Könntest	Könnte;Konntest	prośba: du könntest
+C	An deiner Stelle ___ ich gehen.	würde	würdest;wird	na twoim miejscu poszedłbym = würde
+F	byłbym	ich wäre	-	sein → wäre
+T	Liczba mnoga	A1
+R	Liczbę mnogą uczymy się
+R	razem ze słowem; w lm
+R	rodzajnik zawsze die.
+R	  -e:  Tag → Tage
+R	  -er: Kind → Kinder
+R	  -n:  Frau → Frauen
+R	  -s:  Auto → Autos
+R	  –:   Lehrer → Lehrer
+R
+R	Często dochodzi umlaut:
+R	  Stadt → Städte
+R	  Buch → Bücher
+R	  Vater → Väter
+R	Żeńskie zwykle -(e)n:
+R	  Zeitung → Zeitungen
+R	Obce i na -a, -o, -i: -s
+R	  Hotel → Hotels
+R	Celownik lm: +n (Kindern)
+C	Ich habe zwei ___. (Kind)	Kinder	Kinde;Kinds	das Kind → die Kinder (-er)
+C	Die ___ sind alt. (Buch)	Bücher	Buche;Buchs	das Buch → die Bücher (-er + umlaut)
+C	Wir haben drei ___. (Auto)	Autos	Auto	na -o → -s: die Autos
+C	Hier wohnen viele ___. (Frau)	Frauen	Frau	żeńskie: die Frau → die Frauen
+C	In Polen gibt es viele ___. (Stadt)	Städte	Stadt;Städten	die Stadt → die Städte (umlaut + -e)
+C	Meine ___ sind nett. (Lehrer)	Lehrer	Lehrers;Lehrern	-er: lm bez końcówki: die Lehrer
+C	Ich esse zwei ___. (Apfel)	Äpfel	Apfel;Äpfeln	der Apfel → die Äpfel (tylko umlaut)
+C	Ich spiele mit den ___. (Kind)	Kindern	Kinder;Kinde	celownik lm: + -n: mit den Kindern
+T	Zaimki: mich, mir	A2
+R	Mian.  Akk.   Dat.
+R	ich    mich   mir
+R	du     dich   dir
+R	er     ihn    ihm
+R	sie    sie    ihr
+R	es     es     ihm
+R	wir    uns    uns
+R	ihr    euch   euch
+R	sie/Sie sie/Sie ihnen/Ihnen
+R
+R	Przypadek zwykle jak po
+R	polsku: widzę cię (Akk.),
+R	pomagam ci (Dat.).
+R	Inaczej: anrufen + Akk.
+R	  Ich rufe dich an.
+R	  (dzwonię do ciebie)
+R	Dat. ihr = jej, ale
+R	ihr = wy (mianownik)!
+C	Ich liebe ___. (ty)	dich	dir;du	lieben + Akk.: kocham cię = dich
+C	Kannst du ___ helfen? (ja)	mir	mich;ich	helfen + Dat.: pomóc mi = mir
+C	Ich sehe ___ jeden Tag. (on)	ihn	ihm;er	sehen + Akk.: widzę go = ihn
+C	Das Buch gefällt ___. (ona)	ihr	sie;ihm	gefallen + Dat.: podoba się jej = ihr
+C	Ich rufe ___ morgen an. (wy)	euch	ihr;uns	anrufen + Akk.: dzwonię do was = euch
+C	Wir danken ___. (Pan/Pani)	Ihnen	Sie;ihnen	danken + Dat.; forma grzecznościowa wielką literą
+C	Ist das Geschenk für ___? (ja)	mich	mir;ich	für + Akk.: dla mnie = für mich
+C	Ich gehe mit ___ ins Kino. (on)	ihm	ihn;er	mit + Dat.: z nim = mit ihm
+T	Czasowniki zwrotne	A2
+R	„Się” zmienia się z osobą:
+R	  ich wasche mich
+R	  du wäschst dich
+R	  er/sie/es wäscht sich
+R	  wir waschen uns
+R	  ihr wascht euch
+R	  sie/Sie waschen sich
+R	Tylko 3. os. i Sie = sich!
+R
+R	Z drugim dopełnieniem
+R	zaimek w celowniku (mir):
+R	  Ich wasche mir die Hände.
+R	  (myję sobie ręce)
+R	mich/mir różni się tylko
+R	przy ich i du.
+R	Nie zawsze jak w polskim:
+R	  lernen = uczyć się
+R	  sich setzen = siadać
+C	Ich freue ___ auf das Wochenende.	mich	mir;sich	ich → mich
+C	Wir treffen ___ um acht.	uns	euch;sich	wir → uns
+C	Sie fühlt ___ heute nicht gut.	sich	ihr;uns	3. osoba → sich
+C	Ich putze ___ die Zähne.	mir	mich;sich	jest dopełnienie (die Zähne) → celownik: mir
+C	Setz ___ bitte!	dich	dir;sich	du → dich (siadaj)
+C	Kannst du ___ die Hände waschen?	dir	dich;sich	jest dopełnienie (die Hände) → celownik: dir
+C	Freut ihr ___ auf die Ferien?	euch	uns;sich	ihr → euch
+C	Ich muss ___ beeilen.	mich	mir;sich	sich beeilen = śpieszyć się; ich → mich
+T	Przyimki: Akk. i Dat.	A2
+R	Zawsze z Akk.:
+R	  für – dla
+R	  ohne – bez
+R	  durch – przez (park)
+R	  gegen – przeciwko
+R	  um – wokół; o (godz.)
+R	Uwaga: ohne + Akk., a po
+R	polsku bez + dopełniacz!
+R	  ohne meinen Bruder
+R
+R	Zawsze z Dativ:
+R	  aus, bei, mit, nach,
+R	  seit, von, zu
+R	Mylące pary:
+R	  nach Hause – do domu
+R	  zu Hause – w domu
+R	  bei Anna – u Anny
+R	  für dich – dla ciebie
+R	Rodzaj męski: den / dem!
+C	Das Geschenk ist für ___ Vater.	meinen	meinem;mein	für + Akk.: der Vater → meinen
+C	Ich gehe nicht ohne ___ Hund.	meinen	meinem;mein	ohne + Akk. (po polsku dopełniacz!)
+C	Wir gehen durch ___ Park.	den	dem;der	durch + Akk.: der Park → den
+C	Ich fahre mit ___ Freund nach Berlin.	meinem	meinen;mein	mit + Dat.: der Freund → meinem
+C	Ich bin gegen ___ Idee.	diese	dieser;diesem	gegen + Akk.: die Idee → diese
+C	Er wohnt bei ___ Eltern.	seinen	seine;seiner	bei + Dat., lm: seinen Eltern
+C	Nach der Arbeit gehe ich ___ Hause.	nach	zu;bei	dokąd? do domu = nach Hause
+C	Am Abend bin ich ___ Hause.	zu	nach;bei	gdzie? w domu = zu Hause
+T	Stopniowanie	A2
+R	Wyższy: + -er (pol. -szy):
+R	  klein → kleiner
+R	Najwyższy: am + -sten:
+R	  am kleinsten
+R	Krótkie często z umlautem:
+R	  alt – älter – am ältesten
+R	  groß – größer
+R	  jung – jünger
+R
+R	Nieregularne:
+R	  gut – besser – am besten
+R	  viel – mehr – am meisten
+R	  gern – lieber (chętniej)
+R	Porównanie:
+R	  größer als (niż)
+R	  so groß wie (tak … jak)
+R	  Er ist älter als ich.
+R	  Ich bin so alt wie du.
+C	Mein Bruder ist ___ als ich.	älter	alter;am ältesten	wyższy + umlaut: alt → älter
+C	Berlin ist größer ___ Hamburg.	als	wie;so	po stopniu wyższym: als (niż)
+C	Anna ist so alt ___ Tom.	wie	als;dann	so … wie = tak … jak
+C	Ich trinke ___ Tee als Saft. (chętniej)	lieber	gern;am liebsten	gern → lieber (chętniej)
+C	Das Essen hier ist ___ als dort.	besser	guter;gut	gut → besser (nieregularne)
+C	Im Juli ist es ___. (najcieplej)	am wärmsten	wärmer;warm	najwyższy: am + -sten (z umlautem)
+C	Er kann ___ schwimmen. (najlepiej)	am besten	besser;gut	gut → am besten
+C	Ich habe ___ Zeit als du.	mehr	viel;meisten	viel → mehr (więcej)
+T	Czas przyszły (Futur)	A2
+R	Czas przyszły:
+R	werden (2. miejsce) +
+R	bezokolicznik na KOŃCU.
+R	  Ich werde dich anrufen.
+R	  ich werde   wir werden
+R	  du wirst    ihr werdet
+R	  er wird     sie werden
+R	Uwaga: du wirst, er wird!
+R
+R	Najczęściej jednak Präsens
+R	+ określenie czasu:
+R	  Morgen fahre ich weg.
+R	(jak polskie „jutro jadę”)
+R	Futur: plany, obietnice,
+R	przypuszczenia:
+R	  Er wird krank sein.
+R	  (pewnie jest chory)
+R	werden = też „stawać się”
+C	Ich ___ dich morgen anrufen.	werde	wird;wirst	ich werde
+C	___ du am Samstag kommen?	Wirst	Wird;Werdet	du wirst (pytanie: na 1. miejscu)
+C	Er ___ nächstes Jahr 30.	wird	werde;wirst	er wird (tu: skończy 30 lat)
+C	Wir werden im Sommer nach Spanien ___.	fahren	fahre;gefahren	po werden bezokolicznik na końcu
+C	Es ___ morgen regnen.	wird	werdet;werden	es wird
+C	Ihr ___ das schaffen!	werdet	werden;wird	ihr werdet
+C	Morgen ___ ich nach Hause.	fahre	werde;fahren	Präsens + morgen = przyszłość
+C	Ich glaube, er ___ nicht kommen.	wird	werde;wirst	przypuszczenie: er wird + bezokolicznik
+T	Bezokolicznik z zu	B1
+R	Po wielu wyrażeniach:
+R	zu + bezokolicznik na końcu
+R	  Ich habe keine Zeit,
+R	  ins Kino zu gehen.
+R	Typowe: Lust/Zeit haben,
+R	versuchen, vergessen,
+R	anfangen, Es ist schwer…
+R	Rozdzielne: zu w środku:
+R	  anzurufen, aufzustehen
+R
+R	BEZ zu po modalnych:
+R	  Ich kann schwimmen.
+R	  (nie: kann zu schwimmen)
+R	um … zu = żeby (cel):
+R	  Ich lerne Deutsch, um
+R	  in Berlin zu arbeiten.
+R	Ten sam podmiot w obu
+R	częściach zdania.
+C	Ich habe keine Lust, ___.	aufzuräumen	aufräumen;zu aufräumen	rozdzielne: zu w środku: auf-zu-räumen
+C	Ich habe vergessen, dich ___.	anzurufen	anrufen;zu anrufen	rozdzielne: an-zu-rufen
+C	Es ist schwer, Deutsch zu ___.	lernen	lernt;gelernt	po zu: bezokolicznik
+C	Ich kann gut ___.	kochen	zu kochen;kocht	po modalnym bez zu
+C	Ich spare Geld, ___ ein Auto zu kaufen.	um	für;damit	cel (żeby) → um … zu
+C	Er versucht, pünktlich ___.	zu sein	sein;ist	versuchen + zu + bezokolicznik
+C	Ich fahre nach Berlin, um Oma zu ___.	besuchen	besucht;zu besuchen	um … zu + bezokolicznik (zu już jest)
+C	Hast du Zeit, mir zu ___?	helfen	hilfst;geholfen	po zu: bezokolicznik
+T	Zdania względne	B1
+R	Zaimek względny (który) =
+R	zwykle der/die/das. Rodzaj
+R	od rzeczownika, przypadek
+R	od roli w zdaniu.
+R	Czasownik na KOŃCU:
+R	  Der Mann, der dort steht…
+R	  Die Frau, die ich kenne…
+R	Przypadek jak w polskim:
+R	który/którego/któremu.
+R
+R	      m    ż    n    lm
+R	Mian. der  die  das  die
+R	Akk.  den  die  das  die
+R	Dat.  dem  der  dem  denen
+R	Uwaga: lm w Dat. = denen!
+R	Przyimek przed zaimkiem:
+R	  die Frau, mit der ich…
+C	Der Mann, ___ dort steht, ist Arzt.	der	den;dem	kto stoi? mianownik, m: der
+C	Die Frau, ___ ich liebe, heißt Eva.	die	der;den	kogo kocham? Akk., ż: die
+C	Das Buch, ___ ich lese, ist gut.	das	den;dem	co czytam? Akk., n: das
+C	Der Film, ___ ich sehe, ist gut.	den	der;dem	co oglądam? Akk., m: den
+C	Der Freund, ___ ich helfe, ist krank.	dem	den;der	helfen + Dat., m: dem
+C	Die Kinder, ___ hier spielen, sind laut.	die	denen;der	kto się bawi? mianownik lm: die
+C	Das ist die Frau, mit ___ ich arbeite.	der	die;dem	mit + Dat., ż: der
+C	Die Leute, mit ___ ich wohne, sind nett.	denen	den;die	mit + Dat., lm: denen
+T	wenn czy als?	B1
+R	„Kiedy” po niemiecku:
+R	als – jeden raz lub okres
+R	w przeszłości:
+R	  Als ich Kind war, …
+R	  Als ich ankam, …
+R	wenn – za każdym razem,
+R	gdy (też w przeszłości):
+R	  Immer wenn ich kam, …
+R	Teraz i w przyszłości: wenn
+R
+R	wenn = też „jeśli”.
+R	Pytanie „kiedy?” = wann:
+R	  Wann kommst du?
+R	  Ich weiß nicht, wann…
+R	Po als/wenn czasownik na
+R	końcu, potem od razu drugi
+R	czasownik:
+R	  Wenn es regnet, bleibe
+R	  ich zu Hause.
+C	___ ich Kind war, wohnte ich in Polen.	Als	Wenn;Wann	okres w przeszłości (dzieciństwo) → als
+C	___ ich nach Hause komme, esse ich.	Wenn	Als;Wann	teraźniejszość, za każdym razem → wenn
+C	Immer ___ er kam, brachte er Blumen.	wenn	als;wann	powtarzalnie w przeszłości → wenn
+C	___ kommt der Bus?	Wann	Wenn;Als	pytanie „kiedy?” → wann
+C	___ ich gestern ankam, war es dunkel.	Als	Wenn;Wann	jeden raz (wczoraj) → als
+C	___ es morgen regnet, bleiben wir hier.	Wenn	Als;Wann	przyszłość (jeśli) → wenn
+C	Ich weiß nicht, ___ er kommt.	wann	als;wenn	pytanie zależne „kiedy” → wann
+C	___ wir 2020 in Rom waren, war es heiß.	Als	Wenn;Wann	jeden pobyt w przeszłości → als
+T	Tryb rozkazujący	A2
+R	Trzy formy:
+R	  du: Komm! (bez du)
+R	  ihr: Kommt!
+R	  Sie: Kommen Sie!
+R	du: bez końcówki -st:
+R	  du machst → Mach!
+R	  du gehst → Geh!
+R	e → i zostaje: Nimm! Lies!
+R	Ale bez umlautu: Fahr!
+R
+R	Rozdzielne: przedrostek
+R	na końcu: Ruf mich an!
+R	sein – nieregularne:
+R	  Sei leise! Seid leise!
+R	  Seien Sie leise!
+R	Zwrotne: Setz dich!
+R	Grzecznie z bitte:
+R	  Komm bitte!
+C	___ bitte! (du, kommen)	Komm	Kommst;Kommt	du: bez -st i bez du
+C	___ leise, Kinder!	Seid	Sei;Seien	ihr: Seid! (sein – nieregularne)
+C	___ Sie bitte Platz!	Nehmen	Nimm;Nehmt	Sie: bezokolicznik + Sie
+C	___ das Buch! (du, lesen)	Lies	Lest;Liest	e → i: du liest → Lies!
+C	Ruf mich morgen ___!	an	auf;mit	anrufen: an na końcu
+C	___ langsam, Papa! (fahren)	Fahr	Fährst;Fahrt	du: bez umlautu: Fahr!
+C	___ Sie mir bitte! (helfen)	Helfen	Hilf;Helft	Sie: bezokolicznik + Sie
+C	___ dich, bitte! (setzen)	Setz	Setzt;Setzen	du + dich: Setz dich!
+T	Dopełniacz (Genitiv)	B1
+R	Genitiv: wessen? (czyj?)
+R	  m/n: des … -(e)s
+R	  das Auto des Mannes
+R	  ż/lm: der (bez końcówki)
+R	  die Tasche der Frau
+R	  eines (m/n), einer (ż)
+R	Imiona: + s bez apostrofu:
+R	  Annas Buch, Peters Auto
+R	W mowie częściej von+Dat.
+R
+R	Po wegen (z powodu),
+R	trotz (mimo), während
+R	(podczas) – Genitiv:
+R	  wegen des Wetters
+R	  trotz des Regens
+R	Jednosylabowe m/n: -es
+R	  (Mannes), inne: -s
+R	  (Vaters)
+C	Das ist das Auto ___ Vaters.	meines	meinem;meinen	m: des/eines → meines + -s
+C	Die Tasche ___ Frau ist rot.	der	die;des	ż: Genitiv = der
+C	Das ist ___ Buch. (Anna)	Annas	Anna	imię + s, bez apostrofu
+C	Wegen ___ Regens bleiben wir hier.	des	dem;den	wegen + Genitiv: des Regens
+C	Trotz ___ Kälte gehen wir raus.	der	die;den	trotz + Genitiv, ż: der
+C	Das ist die Farbe des ___.	Hauses	Haus;Häuser	n: des + -es
+C	Am Ende ___ Films weinte ich.	des	dem;der	m: des Films
+C	Während ___ Arbeit trinke ich Kaffee.	der	die;dem	während + Genitiv, ż: der
+T	nicht czy kein?	A2
+R	Polskie „nie” to dwa słowa:
+R	kein – przed rzeczownikiem
+R	bez rodzajnika lub z ein:
+R	  Ich habe ein Auto. →
+R	  Ich habe kein Auto.
+R	  Ich trinke Kaffee. →
+R	  Ich trinke keinen Kaffee.
+R	kein odmienia się jak ein.
+R
+R	nicht – w pozostałych:
+R	czasownik, przymiotnik,
+R	der/die/das, mein, imię:
+R	  Ich komme nicht.
+R	  Das ist nicht gut.
+R	  Das ist nicht mein Auto.
+R	nicht zwykle na końcu lub
+R	przed tym, co neguje:
+R	  Ich sehe den Film nicht.
+C	Ich habe ___ Zeit.	keine	nicht;kein	die Zeit bez rodzajnika → keine
+C	Das ist ___ gut.	nicht	kein;keine	przymiotnik → nicht
+C	Er hat ___ Bruder.	keinen	kein;nicht	der Bruder, Akk. → keinen
+C	Ich verstehe das ___.	nicht	kein;keine	czasownik → nicht na końcu
+C	Das ist ___ mein Auto.	nicht	kein;keine	przed mein → nicht
+C	Hier gibt es ___ Supermarkt.	keinen	kein;nicht	es gibt + Akk.: keinen
+C	Das ist ___ Problem.	kein	keine;nicht	das Problem bez rodzajnika → kein
+C	Ich kenne den Mann ___.	nicht	kein;keinen	z rodzajnikiem der/den → nicht
+T	Godzina i daty	A2
+R	Godzina: um + Uhr:
+R	  um 8 Uhr (o ósmej)
+R	halb drei = 2:30 (jak
+R	polskie „wpół do trzeciej”)
+R	  Viertel nach zwei = 2:15
+R	  Viertel vor drei = 2:45
+R	  zehn nach vier = 4:10
+R	  fünf vor sechs = 5:55
+R	Wie spät ist es? (Która?)
+R
+R	Dni i pory dnia: am
+R	  am Montag, am Abend
+R	  ale: in der Nacht
+R	Miesiące, pory roku: im
+R	  im Mai, im Winter
+R	Data: am + porządkowy:
+R	  am 3. (dritten) Mai
+R	Rok bez przyimka:
+R	  Ich bin 1990 geboren.
+C	Der Kurs beginnt ___ 9 Uhr.	um	am;im	godzina → um
+C	Wir treffen uns ___ Freitag.	am	im;um	dzień tygodnia → am
+C	Mein Geburtstag ist ___ Juli.	im	am;um	miesiąc → im
+C	Es ist 2:30 = halb ___.	drei	zwei;vier	halb drei = wpół do trzeciej
+C	Es ist 7:45 = Viertel ___ acht.	vor	nach;halb	za kwadrans ósma → Viertel vor acht
+C	___ Winter ist es kalt.	Im	Am;Um	pora roku → im
+C	Ich arbeite ___ Abend.	am	im;um	pora dnia → am Abend
+C	Ich schlafe gut ___ der Nacht.	in	an;am	wyjątek: in der Nacht
+T	Strona bierna	B1
+R	werden + Partizip II
+R	na końcu (polskie „jest
+R	robiony”, ale z werden!):
+R	  Das Haus wird gebaut.
+R	  (dom jest budowany)
+R	  wird (lp), werden (lm)
+R	Kto robi? von + Dat.:
+R	  …von meinem Vater
+R
+R	Przeszły: wurde + Part. II
+R	  Das Haus wurde 1990
+R	  gebaut.
+R	Bez sprawcy (polskie
+R	„się”, „-no”):
+R	  Hier wird Deutsch
+R	  gesprochen.
+R	  (tu mówi się po niem.)
+C	Das Auto ___ repariert.	wird	werden;wirst	das Auto (lp) → wird + Partizip II
+C	Die Fenster werden morgen ___.	geputzt	putzen;putzt	werden + Partizip II
+C	Hier ___ Deutsch gesprochen.	wird	werden;wirst	lp → wird (mówi się)
+C	Das Haus wurde 1990 ___.	gebaut	bauen;baute	wurde + Partizip II
+C	Die Briefe ___ gestern geschickt.	wurden	wurde;werden	lm + przeszłość → wurden
+C	Das Essen wird ___ Mama gekocht. (przez)	von	aus;bei	sprawca: von + Dat.
+C	Die Kinder werden vom Vater ___.	abgeholt	abholen;holt ab	rozdzielne: ab-ge-holt
+C	Wann ___ das Museum geöffnet?	wird	werden;wurden	das Museum (lp, teraz) → wird
+T	Pytania zależne	B1
+R	Pytanie w zdaniu = zdanie
+R	podrzędne: czasownik na
+R	KOŃCU, przecinek przed.
+R	  Wo wohnt er? →
+R	  Weißt du, wo er wohnt?
+R	Słowo pytające zostaje:
+R	wo, wann, was, wie, warum
+R	Tak/nie → ob (czy):
+R	  Ich frage, ob er kommt.
+R
+R	Grzecznie:
+R	  Können Sie mir sagen,
+R	  wie spät es ist?
+R	Nie mylić: ob (czy) –
+R	wenn (jeśli, kiedy)!
+R	Rozdzielne razem na końcu:
+R	  …, wann der Zug ankommt.
+C	Weißt du, wo ___?	er wohnt	wohnt er	pytanie zależne: czasownik na końcu
+C	Ich weiß nicht, ___ er heute kommt.	ob	wenn;was	pytanie tak/nie → ob (czy)
+C	Kannst du mir sagen, wie spät ___?	es ist	ist es	czasownik na końcu
+C	Ich frage ihn, ___ er Zeit hat.	ob	wenn;dass	pytam, czy… → ob
+C	Weißt du, ___ der Zug kommt? (kiedy)	wann	wenn;als	pytanie „kiedy?” → wann
+C	Ich verstehe nicht, ___ er sagt.	was	dass;ob	co mówi? → was
+C	Weißt du, wann der Bus ___?	abfährt	fährt ab	rozdzielne razem na końcu
+C	Wissen Sie, wo ___?	die Post ist	ist die Post	czasownik na końcu
+T	Czasownik lassen	B1
+R	lassen + bezokolicznik =
+R	zlecić komuś, kazać, dać:
+R	  Ich lasse mein Auto
+R	  reparieren.
+R	  (oddaję auto do naprawy)
+R	Bezokolicznik na KOŃCU,
+R	bez zu.
+R	Odmiana: ich lasse,
+R	du lässt, er lässt (umlaut)
+R
+R	Też: pozwolić:
+R	  Lass mich schlafen!
+R	I: zostawić:
+R	  Ich lasse das Handy
+R	  zu Hause.
+R	Perfekt z bezokolicznikiem:
+R	  Ich habe es reparieren
+R	  lassen. (nie: gelassen)
+C	Ich ___ mein Auto reparieren.	lasse	lässt;lassen	ich lasse
+C	Er ___ sich die Haare schneiden.	lässt	lasst;lasse	er lässt (z umlautem)
+C	Wir lassen das Haus ___.	putzen	zu putzen;geputzt	po lassen bezokolicznik bez zu
+C	___ mich bitte schlafen! (du)	Lass	Lässt;Lasst	rozkaz do du: Lass!
+C	Ich habe mein Handy zu Hause ___.	gelassen	lassen;lasse	bez bezokolicznika: gelassen (zostawiłem)
+C	Ich habe das Auto reparieren ___.	lassen	gelassen;lässt	z bezokolicznikiem: … reparieren lassen
+C	___ du dir die Haare schneiden?	Lässt	Lasst;Lass	pytanie: du lässt
+C	Die Mutter lässt die Kinder lange ___.	spielen	zu spielen;spielt	pozwala: lassen + bezokolicznik
+T	Przyimki czasu	A2
+R	vor + Dat.: przed / temu
+R	  vor dem Essen
+R	  vor 3 Tagen = 3 dni temu
+R	nach + Dat.: po
+R	  nach der Arbeit
+R	seit + Dat.: od (i trwa!)
+R	– z czasem teraźniejszym:
+R	  Ich wohne seit 2 Jahren
+R	  hier. (mieszkam od 2 lat)
+R
+R	ab: od (start, przyszłość)
+R	  ab Montag, ab 8 Uhr
+R	bis: do
+R	  bis Freitag, bis 17 Uhr
+R	  von 9 bis 17 Uhr
+R	  Bis morgen! (Do jutra!)
+C	Ich lerne ___ einem Jahr Deutsch.	seit	vor;ab	trwa do dziś → seit + Präsens
+C	Ich war ___ zwei Wochen in Rom. (temu)	vor	seit;ab	temu = vor + Dat.
+C	___ dem Essen putze ich die Zähne.	Nach	Bis;Um	po jedzeniu = nach + Dat.
+C	Ich arbeite von 9 ___ 17 Uhr.	bis	seit;nach	od … do = von … bis
+C	___ nächsten Montag habe ich Urlaub.	Ab	Seit;Vor	od (w przyszłości) → ab
+C	Ich bleibe ___ Sonntag in Berlin.	bis	seit;vor	do niedzieli → bis
+F	2 lata temu	vor zwei Jahren	-	vor + Dat. lm
+T	es gibt, es ist, man	A2
+R	es gibt + Akk. = jest/są
+R	(istnieje, w ogóle):
+R	  Es gibt hier einen Park.
+R	  Gibt es noch Brot?
+R	Po niem. zdanie musi mieć
+R	podmiot – stąd es:
+R	  Es ist kalt. Es regnet.
+R	  (zimno; pada)
+R	  Es ist 8 Uhr.
+R
+R	man = polskie „się”,
+R	bezosobowo, z 3. os. lp:
+R	  Hier spricht man Deutsch.
+R	  (tu mówi się po niem.)
+R	  Man darf hier nicht
+R	  rauchen.
+R	man – nie der Mann!
+C	In der Stadt ___ es viele Cafés.	gibt	ist;sind	są (istnieją) → es gibt
+C	Heute ___ es sehr kalt.	ist	gibt;hat	pogoda, stan → es ist
+C	___ es hier einen Supermarkt?	Gibt	Ist;Hat	czy jest (istnieje)? → Gibt es…?
+C	Hier spricht ___ Englisch.	man	Mann;es	mówi się = man spricht
+C	Was ___ es heute zum Essen?	gibt	ist;hat	co jest do jedzenia? → es gibt
+C	Man ___ hier nicht parken.	darf	dürfen;darfst	man + 3. os. lp: man darf
+C	Wie ___ man das auf Deutsch?	sagt	sagen;sagst	man + 3. os. lp: man sagt
+C	Es ___. (pada deszcz)	regnet	regnen;Regen	pogoda: es + czasownik

@@ -1,0 +1,26 @@
+topic	Strona bierna	B1
+rule	werden + Partizip II
+rule	na końcu (polskie „jest
+rule	robiony”, ale z werden!):
+rule	  Das Haus wird gebaut.
+rule	  (dom jest budowany)
+rule	  wird (lp), werden (lm)
+rule	Kto robi? von + Dat.:
+rule	  …von meinem Vater
+page
+rule	Przeszły: wurde + Part. II
+rule	  Das Haus wurde 1990
+rule	  gebaut.
+rule	Bez sprawcy (polskie
+rule	„się”, „-no”):
+rule	  Hier wird Deutsch
+rule	  gesprochen.
+rule	  (tu mówi się po niem.)
+choice	Das Auto ___ repariert.	wird	werden;wirst	das Auto (lp) → wird + Partizip II
+choice	Die Fenster werden morgen ___.	geputzt	putzen;putzt	werden + Partizip II
+choice	Hier ___ Deutsch gesprochen.	wird	werden;wirst	lp → wird (mówi się)
+choice	Das Haus wurde 1990 ___.	gebaut	bauen;baute	wurde + Partizip II
+choice	Die Briefe ___ gestern geschickt.	wurden	wurde;werden	lm + przeszłość → wurden
+choice	Das Essen wird ___ Mama gekocht. (przez)	von	aus;bei	sprawca: von + Dat.
+choice	Die Kinder werden vom Vater ___.	abgeholt	abholen;holt ab	rozdzielne: ab-ge-holt
+choice	Wann ___ das Museum geöffnet?	wird	werden;wurden	das Museum (lp, teraz) → wird

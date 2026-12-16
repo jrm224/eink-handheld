@@ -1,0 +1,28 @@
+topic	essere i avere	A1
+rule	essere = być, avere = mieć
+rule	  io sono – io ho
+rule	  tu sei – tu hai
+rule	  lui/lei è – ha
+rule	  noi siamo – abbiamo
+rule	  voi siete – avete
+rule	  loro sono – hanno
+rule	h się nie czyta: ho = (o)
+rule	Zaimek zwykle pomijamy.
+page
+rule	Inaczej niż po polsku –
+rule	avere zamiast „być”:
+rule	  ho fame – jestem głodny
+rule	  ho sete – chce mi się pić
+rule	  ho freddo – zimno mi
+rule	  ho caldo – gorąco mi
+rule	  ho ragione – mam rację
+rule	Wiek zawsze z avere:
+rule	  ho 30 anni – mam 30 lat
+choice	Io ___ stanco.	sono	ho;è;sei	zmęczony = cecha/stan: essere
+choice	Tu ___ fame?	hai	sei;ha;è	głód: avere fame; tu: hai
+choice	Mia madre ___ 50 anni.	ha	è;hanno	wiek: avere
+choice	Noi ___ italiani.	siamo	abbiamo;sono;siete	narodowość: essere; noi: siamo
+choice	Loro ___ due figli.	hanno	sono;ha;avete	mieć dzieci: avere; loro: hanno
+choice	Voi ___ di Varsavia?	siete	avete;siamo;sei	pochodzenie: essere di; voi: siete
+choice	Lei ___ medico.	è	ha;sei	zawód: essere (bez rodzajnika)
+choice	Ho ___, apri la finestra.	caldo	fame;sete	gorąco mi: ho caldo

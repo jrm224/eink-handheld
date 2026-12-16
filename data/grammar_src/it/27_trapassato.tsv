@@ -1,0 +1,29 @@
+topic	Trapassato prossimo	B1
+rule	Czas zaprzeszły: coś
+rule	stało się PRZED inną
+rule	przeszłą czynnością.
+rule	Po polsku zwykle „już”:
+rule	  Quando sono arrivato,
+rule	  Anna era già uscita.
+rule	  – Anna już wyszła.
+page
+rule	Budowa: imperfetto od
+rule	avere/essere + imiesłów:
+rule	  avevo mangiato
+rule	  ero andato/andata
+rule	avere czy essere, zgoda
+rule	– jak w passato prossimo:
+rule	  Le ragazze erano partite.
+page
+rule	avevo, avevi, aveva,
+rule	  avevamo, avevate, avevano
+rule	ero, eri, era,
+rule	  eravamo, eravate, erano
+choice	Quando è arrivata, ___ già mangiato.	avevo	ero;avrò	wcześniej niż przyjście: trapassato
+choice	Anna era già ___ quando ho chiamato.	uscita	uscito;usciti	essere: zgoda – Anna: -a
+choice	Non avevo mai ___ Roma prima.	visto	vista;vedere	vedere → visto
+choice	Alle otto i ragazzi ___ già partiti.	erano	avevano;era	partire: essere; loro: erano
+choice	Ho perso il libro che ___ comprato. (io)	avevo	ero;eri	comprare: avere; io: avevo
+choice	Ero stanco perché ___ dormito poco.	avevo	ero;avessi	wcześniej niż zmęczenie: avevo + imiesłów
+choice	Paola ha detto che era già ___.	tornata	tornato;tornate	essere: zgoda – Paola: -a
+choice	Ieri sera Luca ___ già cenato.	aveva	era;avevi	cenare: avere; lui: aveva

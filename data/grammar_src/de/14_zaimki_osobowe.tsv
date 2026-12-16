@@ -1,0 +1,27 @@
+topic	Zaimki: mich, mir	A2
+rule	Mian.  Akk.   Dat.
+rule	ich    mich   mir
+rule	du     dich   dir
+rule	er     ihn    ihm
+rule	sie    sie    ihr
+rule	es     es     ihm
+rule	wir    uns    uns
+rule	ihr    euch   euch
+rule	sie/Sie sie/Sie ihnen/Ihnen
+page
+rule	Przypadek zwykle jak po
+rule	polsku: widzę cię (Akk.),
+rule	pomagam ci (Dat.).
+rule	Inaczej: anrufen + Akk.
+rule	  Ich rufe dich an.
+rule	  (dzwonię do ciebie)
+rule	Dat. ihr = jej, ale
+rule	ihr = wy (mianownik)!
+choice	Ich liebe ___. (ty)	dich	dir;du	lieben + Akk.: kocham cię = dich
+choice	Kannst du ___ helfen? (ja)	mir	mich;ich	helfen + Dat.: pomóc mi = mir
+choice	Ich sehe ___ jeden Tag. (on)	ihn	ihm;er	sehen + Akk.: widzę go = ihn
+choice	Das Buch gefällt ___. (ona)	ihr	sie;ihm	gefallen + Dat.: podoba się jej = ihr
+choice	Ich rufe ___ morgen an. (wy)	euch	ihr;uns	anrufen + Akk.: dzwonię do was = euch
+choice	Wir danken ___. (Pan/Pani)	Ihnen	Sie;ihnen	danken + Dat.; forma grzecznościowa wielką literą
+choice	Ist das Geschenk für ___? (ja)	mich	mir;ich	für + Akk.: dla mnie = für mich
+choice	Ich gehe mit ___ ins Kino. (on)	ihm	ihn;er	mit + Dat.: z nim = mit ihm

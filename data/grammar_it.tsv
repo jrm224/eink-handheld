@@ -1,0 +1,945 @@
+T	Rodzajniki il, lo, la	A1
+R	Po polsku brak – po włosku
+R	rodzajnik prawie zawsze.
+R	Męski:
+R	  il libro, i libri
+R	  lo: s+spółgł., z, gn, ps
+R	  lo studente, gli studenti
+R	  l' + samogłoska: l'amico
+R	  → lm: gli amici
+R
+R	Żeński:
+R	  la casa, le case
+R	  l' + samogłoska: l'amica
+R	  → lm: le amiche
+R	Zwykle -o męski, -a żeński,
+R	-e: trzeba zapamiętać
+R	  il pane, la notte
+C	___ libro è nuovo.	Il	Lo;La	męski, zwykła spółgłoska: il
+C	___ studente legge.	Lo	Il;La	s + spółgłoska: lo
+C	___ amica di Marco.	L'	La;Lo	samogłoska: l'
+C	Dove sono ___ chiavi?	le	gli;i	żeńskie lm: le
+C	___ zaino è pesante.	Lo	Il;L'	z-: lo zaino
+C	Ecco ___ amici.	gli	i;le	męskie lm przed samogłoską: gli
+C	___ casa è grande.	La	Il;Lo	żeński: la
+C	Compro ___ pane.	il	la;lo	il pane (męski, -e)
+F	l'amico → lm	gli amici	-	l' (m) → gli
+T	Rodzajnik un, uno, una	A1
+R	Polskie „jakiś, pewien” –
+R	po włosku un/uno/una.
+R	Męski:
+R	  un libro, un amico
+R	  uno: s+spółgł., z, gn, ps
+R	  uno studente, uno zaino
+R	Żeński:
+R	  una casa, una ragazza
+R	  un' + samogł.: un'amica
+R
+R	Męski + samogłoska: un
+R	bez apostrofu: un amico
+R	Liczba mnoga: brak un/una,
+R	ewentualnie dei/degli/delle
+R	(= kilka, trochę):
+R	  dei libri, degli amici
+R	  delle case
+C	Ho ___ fratello.	un	uno;una	męski, zwykła spółgłoska: un
+C	È ___ studente bravo.	uno	un;una	s + spółgłoska: uno
+C	Ho ___ amica a Roma.	un'	un;una	żeński + samogłoska: un'
+C	Vorrei ___ caffè.	un	uno;una	il caffè – męski: un
+C	C'è ___ zaino sulla sedia.	uno	un;un'	z-: uno zaino
+C	Lei è ___ ragazza simpatica.	una	un;uno	żeński + spółgłoska: una
+C	Marco è ___ amico.	un	un';uno	męski + samogłoska: un (bez apostrofu)
+C	Compro ___ pizza.	una	un;uno	la pizza – żeński: una
+T	essere i avere	A1
+R	essere = być, avere = mieć
+R	  io sono – io ho
+R	  tu sei – tu hai
+R	  lui/lei è – ha
+R	  noi siamo – abbiamo
+R	  voi siete – avete
+R	  loro sono – hanno
+R	h się nie czyta: ho = (o)
+R	Zaimek zwykle pomijamy.
+R
+R	Inaczej niż po polsku –
+R	avere zamiast „być”:
+R	  ho fame – jestem głodny
+R	  ho sete – chce mi się pić
+R	  ho freddo – zimno mi
+R	  ho caldo – gorąco mi
+R	  ho ragione – mam rację
+R	Wiek zawsze z avere:
+R	  ho 30 anni – mam 30 lat
+C	Io ___ stanco.	sono	ho;è;sei	zmęczony = cecha/stan: essere
+C	Tu ___ fame?	hai	sei;ha;è	głód: avere fame; tu: hai
+C	Mia madre ___ 50 anni.	ha	è;hanno	wiek: avere
+C	Noi ___ italiani.	siamo	abbiamo;sono;siete	narodowość: essere; noi: siamo
+C	Loro ___ due figli.	hanno	sono;ha;avete	mieć dzieci: avere; loro: hanno
+C	Voi ___ di Varsavia?	siete	avete;siamo;sei	pochodzenie: essere di; voi: siete
+C	Lei ___ medico.	è	ha;sei	zawód: essere (bez rodzajnika)
+C	Ho ___, apri la finestra.	caldo	fame;sete	gorąco mi: ho caldo
+T	Przyimki ściągnięte	A1
+R	Przyimek + rodzajnik
+R	łączą się w jedno słowo:
+R	  di + il = del
+R	  a + il = al
+R	  da + il = dal
+R	  in + il = nel
+R	  su + il = sul
+R	Tak samo z lo, la, l', i,
+R	gli, le: dello, alla, nei…
+R
+R	di – czyj?, z czego:
+R	  il libro del professore
+R	a – do, o godzinie:
+R	  al cinema, alle otto
+R	da – do/u kogoś, od:
+R	  vado dal medico
+R	in – w, do:
+R	  nel cassetto, nella borsa
+R	su – na: sul tavolo
+R
+R	Miasta, kraje: zwykle bez
+R	rodzajnika – bez ściągania:
+R	  a Roma, in Italia
+R	con – zwykle osobno:
+R	  con il, con la
+C	Il libro è ___ tavolo.	sul	sulla;sui;sullo	su + il = sul
+C	Domani vado ___ medico.	dal	dalla;dallo;dai	da + il = dal (do osoby: da)
+C	Le chiavi sono ___ borsa.	nella	nel;nello;nelle	in + la = nella
+C	Ci vediamo ___ otto.	alle	al;agli;alla	godzina: a + le (ore) = alle
+C	È la macchina ___ professore.	del	dello;della;dei	di + il = del
+C	Torno ___ ufficio alle sei.	dall'	dal;dalla;dallo	da + l' (samogłoska) = dall'
+C	Vado ___ stazione.	alla	al;allo;all'	a + la = alla
+C	Il latte è ___ frigo.	nel	nello;nella;negli	in + il = nel
+T	Czas przeszły z avere	A2
+R	Polski czas przeszły
+R	(zrobiłem) = zwykle
+R	passato prossimo:
+R	avere + imiesłów
+R	  ho mangiato – zjadłem
+R	Imiesłów regularny:
+R	  -are → -ato: parlato
+R	  -ere → -uto: venduto
+R	  -ire → -ito: dormito
+R
+R	Nieregularne (częste):
+R	  fare → fatto
+R	  dire → detto
+R	  vedere → visto
+R	  prendere → preso
+R	  leggere → letto
+R	  scrivere → scritto
+R	  aprire → aperto
+R
+R	Z avere imiesłów się
+R	nie zmienia:
+R	  Anna ha mangiato.
+R	Przeczenie przed avere:
+R	  Non ho visto Marco.
+C	Ieri io ___ mangiato la pizza.	ho	sono;ha;abbiamo	io + avere: ho
+C	Hai ___ il film?	visto	vedere;vedendo	vedere → visto (nieregularny)
+C	Abbiamo ___ con Maria. (parlare)	parlato	parlare;parla	-are → -ato
+C	Marco ha ___ bene. (dormire)	dormito	dormire;dorme	-ire → -ito
+C	Cosa avete ___ ieri? (fare)	fatto	fare;fatte	fare → fatto (nieregularny)
+C	Loro ___ venduto la casa.	hanno	ha;sono;avete	loro: hanno
+C	Ho ___ una lettera. (scrivere)	scritto	scrivere;scrive	scrivere → scritto (nieregularny)
+C	Chi ha ___ questo? (dire)	detto	dire;dice	dire → detto (nieregularny)
+T	Czas przeszły z essere	A2
+R	Niektóre czasowniki mają
+R	essere zamiast avere:
+R	ruch: andare, venire,
+R	  arrivare, partire, uscire
+R	zmiana stanu: nascere,
+R	  morire, diventare
+R	też: stare, restare, essere
+R	i wszystkie na -si:
+R	  alzarsi → mi sono alzato
+R
+R	Imiesłów zgadza się jak
+R	przymiotnik z podmiotem:
+R	  Marco è andato
+R	  Anna è andata
+R	  Noi siamo andati
+R	  Le ragazze sono andate
+R	Jak polskie poszedł/poszła.
+R	Nieregularne: venuto,
+R	  nato, morto, stato
+C	Ieri Anna ___ andata al mare.	è	ha;sono	andare (ruch): essere
+C	Maria è ___ a casa tardi.	tornata	tornato;tornati;tornate	Maria – żeński lp: -a
+C	I ragazzi sono ___ alle sei.	partiti	partito;partita;partite	ragazzi – męskie lm: -i
+C	Noi ___ usciti ieri sera.	siamo	abbiamo;sono;siete	uscire (ruch): essere; noi: siamo
+C	Mia nonna è ___ nel 1940.	nata	nato;nate;nati	nascere → nato; nonna: nata
+C	Luca si è ___ presto.	alzato	alzata;alzati	-si: essere; Luca – męski lp
+C	Le amiche sono ___ a Roma.	venute	venuto;venuti;venite	venire → venuto; żeńskie lm: -e
+C	Paolo ___ mangiato tanto.	ha	è;sono	mangiare (nie ruch): avere
+T	Zaimki: lo, la, li, le	A2
+R	Jak polskie go, ją, je:
+R	  lo – go (on, to)
+R	  la – ją
+R	  li – ich, je (męskie lm)
+R	  le – je (żeńskie lm)
+R	mi, ti, ci, vi – mnie, cię,
+R	  nas, was
+R
+R	Pozycja: PRZED odmienionym
+R	czasownikiem:
+R	  Lo vedo. – Widzę go.
+R	  Non la conosco.
+R	Przed samogłoską/h: l'
+R	  L'ho visto.
+R	Bezokolicznik: na końcu,
+R	razem: Voglio vederlo.
+C	Il libro? ___ leggo stasera.	Lo	La;Li;Le	il libro – męski lp: lo
+C	Conosci Anna? Sì, ___ conosco.	la	lo;le;li	Anna – ją: la
+C	Dove sono le chiavi? Non ___ trovo.	le	li;la;lo	le chiavi – żeńskie lm: le
+C	Compri i biglietti? Sì, ___ compro.	li	le;lo;la	i biglietti – męskie lm: li
+C	Marco ___ chiama ogni giorno. (mnie)	mi	ti;ci;lo	mnie: mi
+C	Ragazzi, ___ aspetto qui!	vi	ti;lo	was (ragazzi): vi
+C	La pizza? Voglio ___.	mangiarla	la mangiare;mangiarlo	bezokolicznik: zaimek na końcu; la pizza → la
+C	Il caffè? Non ___ bevo.	lo	la;li;le	il caffè – męski lp: lo
+T	Piacere: mi piace	A2
+R	Jak „podoba mi się”:
+R	to, co lubię, jest
+R	podmiotem!
+R	mi piace + lp / bezokol.
+R	mi piacciono + lm
+R	  Mi piace il caffè.
+R	  Mi piace leggere.
+R	  Mi piacciono i gatti.
+R
+R	Komu? – zaimek przed:
+R	  mi – mnie, ti – tobie
+R	  gli – jemu (i im)
+R	  le – jej
+R	  Le – Panu/Pani
+R	  ci – nam, vi – wam
+R	  A Marco piace il calcio.
+R	Non mi piace. – Nie lubię.
+C	Mi ___ la musica italiana.	piace	piacciono;piaccio	la musica – lp: piace
+C	Mi ___ gli spaghetti.	piacciono	piace;piaci	gli spaghetti – lm: piacciono
+C	Ti ___ ballare?	piace	piacciono;piaci	bezokolicznik: piace
+C	A Marco ___ il calcio.	piace	piacciono;piacere	il calcio – lp: piace
+C	Marco? ___ piace il vino.	Gli	Le;Lo;La	komu? jemu: gli (nie lo)
+C	Anna? ___ piacciono i fiori.	Le	Gli;La;Lo	komu? jej: le (nie la)
+C	Signora, ___ piace il caffè?	Le	La;Gli	Pani (komu?): Le
+C	Non mi ___ i film tristi.	piacciono	piace;piaci	i film – lm: piacciono
+T	Imperfetto vs passato	B1
+R	Imperfetto – tło, opis,
+R	zwyczaj (jak polski
+R	niedokonany: robiłem):
+R	  parlare → parlavo
+R	  avere → avevo
+R	  dormire → dormivo
+R	  fare → facevo
+R	  essere → ero (nieregul.)
+R	Końcówki: -vo, -vi, -va…
+R
+R	Passato prossimo – jedno
+R	zakończone zdarzenie
+R	(zwykle: zrobiłem).
+R	Razem: tło + zdarzenie:
+R	  Leggevo, quando è
+R	  arrivato Marco.
+R	Sygnały imperfetto:
+R	  ogni giorno, sempre,
+R	  da bambino, mentre
+C	Da bambino ___ a calcio ogni giorno.	giocavo	ho giocato;gioco	zwyczaj w przeszłości: imperfetto
+C	Mentre ___, è arrivato Marco.	dormivo	ho dormito;dormo	tło (mentre): imperfetto
+C	All'improvviso ___ il telefono.	ha suonato	suonava;suona	nagłe, jednorazowe zdarzenie: passato prossimo
+C	Quando ero piccolo, ___ a Milano.	abitavo	ho abitato;abito	stan/tło w przeszłości: imperfetto
+C	Da piccola Anna ___ i capelli lunghi.	aveva	ha avuto;ha	opis w przeszłości: imperfetto
+C	Sabato scorso ___ a Roma per un giorno.	siamo andati	andavamo;andiamo	jedno zakończone zdarzenie: passato prossimo
+C	Da bambini ogni estate ___ al mare.	andavamo	siamo andati;andremo	zwyczaj (ogni estate): imperfetto
+C	Mentre io cucinavo, Luca ___ la TV.	guardava	ha guardato;guarda	dwie czynności w tle (mentre): imperfetto
+T	Czas przyszły (futuro)	A2
+R	Jedno słowo zamiast
+R	„będę robić / zrobię”:
+R	  parlare → parlerò
+R	  (-are: a → e!)
+R	  prendere → prenderò
+R	  dormire → dormirò
+R	Końcówki: -ò, -ai, -à,
+R	  -emo, -ete, -anno
+R
+R	Nieregularne:
+R	  essere → sarò
+R	  avere → avrò
+R	  andare → andrò
+R	  fare → farò
+R	  venire → verrò
+R	  potere → potrò
+R	  volere → vorrò
+R
+R	Też przypuszczenie:
+R	  Sarà vero. – Pewnie
+R	  to prawda.
+R	  Avrà 40 anni. – Ma
+R	  chyba z 40 lat.
+C	Domani ___ con Marco. (io, parlare)	parlerò	parlerei;parlerà	pewny plan: futuro; -are: a → e; io: -ò
+C	L'anno prossimo ___ in Italia. (io)	andrò	andrei;andrà	andare → andrò (nieregularny)
+C	Stasera ___ a casa. (noi, essere)	saremo	sarete;saranno	essere → sarò; noi: saremo
+C	Che cosa ___ domani? (tu, fare)	farai	farà;farò	fare → farò; tu: farai
+C	Fra un mese ___ 30 anni. (io)	avrò	avrei;avrà	avere → avrò (nieregularny)
+C	Marco non risponde: ___ stanco.	sarà	sarò;saranno	przypuszczenie (pewnie jest): sarà
+C	I miei amici ___ domani. (venire)	verranno	verrebbero;verrà	venire → verrò; loro: verranno
+C	Se ___ bel tempo, andremo al mare.	farà	farò;faranno	fare bel tempo; 3 os. lp: farà
+T	Tryb warunkowy	A2
+R	Jak polskie „-bym”:
+R	  parlare → parlerei
+R	Końcówki: -ei, -esti,
+R	  -ebbe, -emmo, -este,
+R	  -ebbero
+R	Rdzeń jak w futuro:
+R	  sarò → sarei
+R	  avrò → avrei
+R	  vorrò → vorrei
+R
+R	Grzeczne prośby:
+R	  Vorrei un caffè.
+R	  – Chciałbym kawę.
+R	  Potrebbe aiutarmi?
+R	  – Czy mógłby Pan…?
+R	  Sarebbe bello.
+R	  – Byłoby fajnie.
+R	Uwaga: -emmo (warunkowy)
+R	vs -emo (futuro)!
+C	___ un cappuccino, per favore.	Vorrei	Vorrò;Vorresti	chciałbym: vorrei
+C	___ aprire la finestra? (tu)	Potresti	Potrei;Potrebbe	tu: potresti
+C	Scusi, ___ aiutarmi? (Lei)	potrebbe	potresti;potrei	Lei (Pan/Pani) = 3 os.: potrebbe
+C	___ bello andare al mare.	Sarebbe	Sarei;Saresti	byłoby: sarebbe (3 os.)
+C	___ volentieri, ma non possiamo.	Verremmo	Verremo;Verrebbero	przyszlibyśmy (ale nie możemy): -emmo
+C	Al tuo posto io ___ a casa.	starei	starò;staresti	na twoim miejscu: tryb warunkowy; io: -ei
+C	Mi ___ un bicchiere d'acqua? (Lei)	darebbe	daresti;darei	grzeczna prośba do Pana/Pani: darebbe
+C	___ una casa, ma non hanno soldi.	Vorrebbero	Vorranno;Vorrebbe	chcieliby (ale nie mają): loro: vorrebbero
+T	Ci i ne	B1
+R	ci – tam (miejsce):
+R	  Vai a Roma? Sì, ci vado.
+R	  – Tak, jadę tam.
+R	ci + lo/la → ce l':
+R	  Hai la chiave? – Ce l'ho.
+R	  – Mam (ją).
+R	ci i ne stoją przed
+R	czasownikiem jak lo, la.
+R
+R	ne – „tego, z tego, o tym”:
+R	  ilość: Quanti ne vuoi?
+R	  Ne voglio due. – Chcę
+R	  dwa (z nich).
+R	Po polsku często nic:
+R	  Hai fratelli? Ne ho uno.
+R	ne = di + coś:
+R	  Ne parliamo domani.
+R	  – Porozmawiamy o tym.
+C	Vai spesso al mare? Sì, ___ vado.	ci	ne;lo;la	al mare = tam: ci
+C	Quante mele vuoi? ___ voglio tre.	Ne	Ci;Le;Li	ilość (tre): ne
+C	Hai il biglietto? Sì, ___ l'ho.	ce	ci;ne	ci + l' → ce l'ho
+C	Parliamo del film? Sì, ___ parliamo.	ne	ci;lo;la	parlare di qualcosa: ne
+C	Quanti figli hai? ___ ho due.	Ne	Ci;Li;Gli	ilość (due): ne
+C	Sei stato a Napoli? Sì, ___ sono stato.	ci	ne;lo	a Napoli = tam: ci
+C	Vuoi del caffè? Sì, ___ prendo un po'.	ne	ci;lo;la	część (un po'): ne
+C	Vieni a Roma? Sì, ___ vengo.	ci	ne;la;lo	a Roma = tam: ci
+T	Liczba mnoga	A1
+R	Zamiast wielu polskich
+R	końcówek – prosty schemat:
+R	  -o → -i: libro → libri
+R	  -a → -e: casa → case
+R	  -e → -i: notte → notti
+R	  (m. i ż.: padre → padri)
+R	Przymiotnik tak samo:
+R	  libri nuovi, case nuove
+R	  case grandi (-e → -i)
+R
+R	-ca/-ga → -che/-ghe:
+R	  amica → amiche
+R	-co/-go → -chi/-ghi
+R	  (zwykle): lago → laghi
+R	  ale: amico → amici,
+R	  medico → medici
+R	Bez zmian: akcent na końcu
+R	i słowa obce:
+R	  città, caffè, film, bar
+R
+R	Wyjątki:
+R	  uomo → uomini
+R	  la mano → le mani (ż.!)
+R	Rodzajnik też w lm:
+R	  il → i, lo/l' → gli,
+R	  la/l' → le
+C	Ho comprato due ___.	libri	libro	-o → -i
+C	Le ___ sono care. (casa)	case	casa;casi	-a → -e
+C	Lavoro tre ___ a settimana.	notti	notte;note	la notte: -e → -i
+C	Ho due ___ italiane. (amica)	amiche	amici;amica	-ca → -che (h zachowuje dźwięk k)
+C	I miei amici sono ___. (simpatico)	simpatici	simpatico;simpatiche	simpatico → simpatici (jak amico, medico)
+C	In centro ci sono due ___. (bar)	bar	bari;bare	słowo obce: bez zmian
+C	Le ragazze sono ___. (alto)	alte	alti;alta	żeńskie lm: -e
+C	Ho le mani ___. (freddo)	fredde	freddi;fredda	la mano – żeńska: le mani fredde
+T	Czas teraźniejszy	A1
+R	-are (parlare):
+R	  parlo, parli, parla,
+R	  parliamo, parlate,
+R	  parlano
+R	-ere (prendere):
+R	  prendo, prendi, prende,
+R	  -iamo, -ete, -ono
+R	-ire (dormire):
+R	  dormo, dormi, dorme,
+R
+R	  -iamo, -ite, -ono
+R	Wiele -ire ma -isc-:
+R	  capisco, capisci,
+R	  capisce, capiamo,
+R	  capite, capiscono
+R	(bez -isc- w noi i voi)
+R	Tak też: finire, pulire,
+R	  preferire
+R
+R	Presente też o bliskiej
+R	przyszłości (jak w pl):
+R	  Domani parto.
+R	-care/-gare: h przed i:
+R	  cerco, cerchi, cerchiamo
+R	-iare: jedno i:
+R	  mangiare → tu mangi
+R	Akcent loro: PARlano
+C	Io ___ italiano. (parlare)	parlo	parla;parli	io: -o
+C	Tu ___ il treno? (prendere)	prendi	prende;prendo	tu: -i
+C	Marco ___ fino alle dieci. (dormire)	dorme	dormi;dormo	-ire, lui: -e
+C	Noi ___ a Milano. (abitare)	abitiamo	abitano;abitate	noi: -iamo
+C	Non ___ la domanda. (io, capire)	capisco	capisci;capisce	capire: -isc-; io: capisco
+C	Voi ___ alle otto? (finire)	finite	finisce;finiscono	-isc- nie w voi: finite
+C	Loro ___ il tè. (preferire)	preferiscono	preferite;preferisce	loro: -iscono
+C	Che cosa ___? (tu, cercare)	cerchi	cerco;cerca	-care: h przed i (cerchi)
+T	andare, fare, volere…	A1
+R	andare – iść, jechać:
+R	  vado, vai, va,
+R	  andiamo, andate, vanno
+R	fare – robić:
+R	  faccio, fai, fa,
+R	  facciamo, fate, fanno
+R	venire – przychodzić:
+R	  vengo, vieni, viene,
+R	  veniamo, venite, vengono
+R
+R	volere – chcieć:
+R	  voglio, vuoi, vuole,
+R	  vogliamo, volete,
+R	  vogliono
+R	potere – móc:
+R	  posso, puoi, può,
+R	  possiamo, potete,
+R	  possono
+R
+R	dovere – musieć:
+R	  devo, devi, deve,
+R	  dobbiamo, dovete,
+R	  devono
+R	Po volere/potere/dovere
+R	bezokolicznik, jak w pl:
+R	  Devo lavorare.
+R	andare a + bezokolicznik:
+R	  Vado a mangiare.
+C	Domani ___ a Roma. (io, andare)	vado	va;vanno	andare: io vado
+C	Che lavoro ___? (tu, fare)	fai	fa;faccio	fare: tu fai
+C	Stasera ___ anche Luca? (venire)	viene	vieni;vengono	venire: lui viene
+C	Cosa ___ mangiare? (tu)	vuoi	vuole;voglio	volere: tu vuoi
+C	___ aprire la finestra? (io)	Posso	Può;Puoi	potere: io posso
+C	Noi ___ partire presto. (dovere)	dobbiamo	dovete;devono	dovere: noi dobbiamo
+C	I ragazzi ___ al cinema. (andare)	vanno	vado;andate	andare: loro vanno
+C	Che cosa ___ stasera? (voi, fare)	fate	fanno;fai	fare: voi fate
+T	Czasowniki zwrotne	A2
+R	Jak polskie „się”, ale
+R	zaimek zmienia się z osobą:
+R	  mi chiamo – nazywam się
+R	  ti chiami
+R	  si chiama
+R	  ci chiamiamo
+R	  vi chiamate
+R	  si chiamano
+R	Bezokolicznik: chiamarsi
+R
+R	Zaimek przed czasownikiem:
+R	  Mi alzo alle sette.
+R	Z bezokol. – na końcu:
+R	  Devo alzarmi presto.
+R	Uwaga, różnice z pl:
+R	  ricordarsi – pamiętać
+R	  uczyć się – studiare
+R	  śmiać się – ridere
+R
+R	Passato: zawsze essere,
+R	imiesłów się zgadza:
+R	  Mi sono alzato/alzata.
+R	  Anna si è svegliata.
+R	  Ci siamo divertiti.
+C	Come ___ chiami?	ti	si;mi	tu: ti
+C	Mia sorella ___ chiama Anna.	si	ci;mi	lei: si
+C	Noi ___ alziamo alle sette.	ci	si;vi	noi: ci
+C	A che ora ___? (tu, svegliarsi)	ti svegli	si sveglia;mi sveglio	tu: ti svegli
+C	Domani devo ___ presto.	alzarmi	alzarsi;mi alzare	bezokolicznik: zaimek na końcu (io → -mi)
+C	Ieri Anna ___ divertita.	si è	si ha;ha	zwrotne w passato: zawsze essere
+C	Io e Marco ci siamo ___ tardi.	alzati	alzato;alzata	Marco i ja: męskie lm -i
+C	Non ___ ricordo il suo nome.	mi	si;ti	ricordarsi; io: mi
+T	Zaimki dzierżawcze	A2
+R	Zwykle z rodzajnikiem:
+R	  il mio libro, la mia casa
+R	  mio, mia, miei, mie
+R	  tuo, tua, tuoi, tue
+R	  suo, sua, suoi, sue
+R	  nostro, vostro: -a -i -e
+R	  loro – nieodmienne:
+R	  la loro casa
+R
+R	Zgoda z rzeczownikiem,
+R	nie z właścicielem!
+R	  suo/sua – jego i jej:
+R	  la sua casa –
+R	  jego dom lub jej dom
+R	Brak „swój” – mówimy
+R	„mój, twój, jego”:
+R	  Prendo il mio libro.
+R	  Marco ama sua madre.
+R
+R	Rodzina w lp – bez il/la:
+R	  mia madre, tuo fratello
+R	Ale z rodzajnikiem:
+R	  lm: i miei fratelli
+R	  loro: la loro madre
+C	Dov'è ___ macchina? (moja)	la mia	il mio;mia	la macchina – żeńska; rzecz: z rodzajnikiem
+C	Questo è ___ libro? (tu)	il tuo	la tua;tuo	il libro – męski: il tuo
+C	___ madre è medico. (moja)	Mia	La mia;Mio	rodzina w lp: bez rodzajnika
+C	Anna è uscita con ___ fratello.	suo	sua;il suo	fratello – męski lp; rodzina: bez il
+C	Marco cerca ___ chiavi. (jego)	le sue	i suoi;le loro	le chiavi – żeńskie lm: le sue
+C	Questi sono ___ amici. (moi)	i miei	miei;le mie	amici – męskie lm: i miei
+C	Conosci ___ padre? (oni)	il loro	loro;suo	loro: zawsze z rodzajnikiem
+C	Anna parla con ___ sorelle. (swoimi)	le sue	sue;le loro	rodzina w lm: z rodzajnikiem
+T	C'è, ci sono, ecco	A1
+R	Polskie „jest/są” w
+R	sensie „znajduje się”:
+R	  c'è + lp
+R	  ci sono + lm
+R	  C'è un bar qui vicino.
+R	  Ci sono due letti.
+R	Pytanie – ta sama forma:
+R	  C'è Marco? – Jest Marco?
+R	Nie ma: non c'è, non ci sono
+R
+R	Polskie „nie ma” + dopeł.,
+R	włoskie bez zmiany:
+R	  Non c'è pane.
+R	Przeszłość:
+R	  c'era / c'erano
+R	Znana rzecz – essere:
+R	  La stazione è lì.
+R	Nowa, nieokreślona – c'è:
+R	  C'è una farmacia?
+R
+R	ecco – oto (pokazuję,
+R	podaję):
+R	  Ecco il treno!
+R	  Ecco il conto.
+R	Zaimek łączy się z ecco:
+R	  eccolo – oto on
+R	  eccola, eccoli, eccole
+C	___ un supermercato qui vicino?	C'è	Ci sono;È	coś nowego, lp: c'è
+C	Nel frigo ___ tre uova.	ci sono	c'è;sono	lm (tre uova): ci sono
+C	Scusi, ___ Marco? – No, è uscito.	c'è	ci sono;è	czy jest (na miejscu)? – c'è
+C	Oggi non ___ molte persone.	ci sono	c'è;sono	lm: ci sono
+C	La farmacia ___ lì, a destra.	è	c'è;ci sono	znana rzecz (la farmacia): essere
+C	Dove sono le chiavi? – ___!	Eccole	Eccoli;Eccola	le chiavi – żeńskie lm: eccole
+C	Ieri alla festa ___ molti amici.	c'erano	c'era;ci sono	przeszłość, lm: c'erano
+C	___ il conto, signora.	Ecco	C'è;Ci sono	podaję: ecco
+T	Stopniowanie	A2
+R	Brak końcówek -szy, -ej:
+R	  più – bardziej
+R	  meno – mniej
+R	niż = di + rzeczownik
+R	lub zaimek:
+R	  Marco è più alto di Luca.
+R	  più alto di me
+R
+R	niż = che, gdy porównujemy
+R	przymiotniki, czasowniki,
+R	wyrażenia z przyimkiem:
+R	  più bello che utile
+R	  più a Roma che a Milano
+R	Najwyższy: il/la più …
+R	  il più alto della classe
+R	  (w, z = di + rodzajnik)
+R
+R	lepszy: buono → migliore
+R	lepiej: bene → meglio
+R	gorszy: peggiore
+R	gorzej: peggio
+R	najlepszy: il migliore
+R	Przymiotnik: migliore,
+R	przysłówek: meglio.
+R	-issimo = bardzo:
+R	  bellissimo
+C	Roma è più grande ___ Firenze.	di	che;come	przed rzeczownikiem: di
+C	Marco è più alto ___ me.	di	che;del	przed zaimkiem: di
+C	Studiare è più utile ___ facile.	che	di;del	dwa przymiotniki: che
+C	Questa pizza è ___ di quella.	migliore	meglio;più meglio	lepsza (przymiotnik): migliore
+C	Oggi sto ___ di ieri.	meglio	migliore;più bene	lepiej (przysłówek): meglio
+C	È il più simpatico ___ classe.	della	di;che	najwyższy: di + la = della
+C	Anna è ___ alta di Paola. (mniej)	meno	più;molto	mniej: meno
+C	È il film ___ bello dell'anno.	più	molto;migliore	najwyższy: il più
+T	Tryb rozkazujący	A2
+R	tu (ty):
+R	  -are: parla! (jak lui)
+R	  -ere/-ire: prendi! dormi!
+R	  (jak tu w presente)
+R	noi, voi = presente:
+R	  parliamo! parlate!
+R	Lei (Pan/Pani) – zamiana
+R	samogłoski:
+R	  parli! prenda! dorma!
+R
+R	Przeczenie dla tu:
+R	non + bezokolicznik:
+R	  Non parlare! – Nie mów!
+R	  Non toccare!
+R	Inne osoby: non + forma:
+R	  Non parli! (Lei)
+R	  Non parlate! (voi)
+R
+R	Nieregularne (tu – Lei):
+R	  andare: va'/vai – vada
+R	  fare: fa'/fai – faccia
+R	  venire: vieni – venga
+R	  dire: di' – dica
+R	Zaimek do tu – na końcu:
+R	  Aspettami! Prendilo!
+R	Do Lei – przed:
+R	  Mi aspetti! Lo prenda!
+C	Marco, ___ più piano! (parlare)	parla	parli;parlare	tu, -are: -a
+C	Signora, ___ pure! (entrare)	entri	entra;entrate	Lei, -are: -i
+C	Luca, ___ la porta! (chiudere)	chiudi	chiuda;chiude	tu, -ere: -i
+C	Ragazzi, ___ attenzione! (fare)	fate	fa';faccia	voi: jak presente (fate)
+C	Anna, non ___ tardi! (tu, tornare)	tornare	torna;torni	przeczenie dla tu: non + bezokolicznik
+C	Scusi, mi ___ il nome. (Lei, dire)	dica	dici;dite	dire, Lei: dica
+C	Signore, ___ con me! (venire)	venga	vieni;viene	venire, Lei: venga
+C	Il libro? ___! (tu, prendere)	Prendilo	Lo prendi;Prendetelo	tu: zaimek na końcu, razem
+T	Zaimki: gli i glielo	B1
+R	Komu? (polski celownik):
+R	  mi – mi, ti – tobie
+R	  gli – jemu
+R	  le – jej
+R	  Le – Panu/Pani
+R	  ci – nam, vi – wam
+R	  gli – im (potocznie)
+R	Przed czasownikiem:
+R	  Gli scrivo. – Piszę mu.
+R
+R	Inaczej niż po polsku:
+R	telefonare a – komu:
+R	  Gli telefono.
+R	  – Dzwonię do niego.
+R	aiutare – kogo (biernik):
+R	  Lo aiuto. – Pomagam mu.
+R
+R	Łączone (komu + co):
+R	mi, ti, ci, vi + lo →
+R	  me lo, te lo, ce lo…
+R	  Me lo dai? – Dasz mi to?
+R	gli, le + lo/la/li/le/ne
+R	= jedno słowo:
+R	  glielo, gliela, gliele…
+R	  Glielo do. – Daję mu to.
+R	  (też: jej, Panu, im)
+C	Vedo Marco e ___ do il libro.	gli	lo;le	komu? jemu: gli
+C	Anna è triste, ___ telefono.	le	la;gli	telefonare a – komu? jej: le
+C	Signora, ___ porto un caffè?	Le	La;Gli	Pani (komu?): Le
+C	Il nonno è stanco, ___ aiuto.	lo	gli;le	aiutare + biernik: lo
+C	Mi presti la penna? Sì, ___ presto.	te la	ti la;me la	ti + la → te la
+C	Il libro a Marco? ___ do domani.	Glielo	Gli lo;Lo gli	gli + lo → glielo (razem)
+C	Le chiavi ad Anna? ___ porto io.	Gliele	Le le;Glieli	le + le (chiavi, ż. lm) → gliele
+C	Mi dai il sale? Sì, ___ do subito.	te lo	me lo;ti lo	tobie + to: te lo
+T	stare + gerundio	A2
+R	stare + gerundio = właśnie
+R	teraz coś robię:
+R	  -are → -ando: parlando
+R	  -ere/-ire → -endo:
+R	  leggendo, dormendo
+R	  Sto mangiando.
+R	  – (Właśnie) jem.
+R	stare: sto, stai, sta,
+R	  stiamo, state, stanno
+R
+R	Nieregularne:
+R	  fare → facendo
+R	  bere → bevendo
+R	  dire → dicendo
+R	Zwykły presente też ok;
+R	stare + -ndo podkreśla
+R	„w tej chwili”.
+R	Przeszłość: stavo + -ndo
+R	  Stavo uscendo.
+R
+R	stare per + bezokolicznik
+R	= zaraz coś zrobię:
+R	  Sto per uscire.
+R	  – Zaraz wychodzę.
+R	  Il treno sta per partire.
+C	Non posso parlare, sto ___.	mangiando	mangiare;mangiato	stare + gerundio
+C	Cosa ___ facendo? (tu)	stai	sei;fai	stare: tu stai
+C	Marco sta ___ un libro. (leggere)	leggendo	leggere;letto	-ere → -endo
+C	I bambini stanno ___. (dormire)	dormendo	dormito;dormire	-ire → -endo
+C	Stiamo ___ un caffè. (bere)	bevendo	bere;bevuto	bere → bevendo
+C	Corri, il treno sta ___ partire!	per	a;di	stare per – zaraz
+C	Quando hai chiamato, ___ uscendo.	stavo	sto;starò	przeszłość: stavo + gerundio
+C	Aspetta, ___ per finire. (io)	sto	sono;ho	stare per: io sto per
+T	a / in z miejscami	A1
+R	Polskie w/do/na → a/in.
+R	Bez różnicy gdzie/dokąd:
+R	  Sono a Roma, vado a Roma
+R	a + miasto:
+R	  a Roma, a Cracovia
+R	in + kraj, region:
+R	  in Italia, in Toscana
+R	in + dzielnica, ulica:
+R	  in centro, in via Roma
+R
+R	Stałe – bez rodzajnika:
+R	  a casa, a scuola, a letto
+R	  in ufficio, in banca,
+R	  in montagna, in vacanza
+R	  in macchina, in treno
+R	Ale z rodzajnikiem:
+R	  al mare, al cinema,
+R	  al bar, al ristorante
+R
+R	Z określeniem – rodzajnik:
+R	  in ufficio →
+R	  nell'ufficio di Marco
+R	  in Italia → nell'Italia
+R	  del Nord
+C	Abito ___ Varsavia.	a	in;al	miasto: a
+C	L'anno prossimo vado ___ Spagna.	in	a;nella	kraj: in
+C	Stasera resto ___ casa.	a	alla;da	a casa (bez rodzajnika)
+C	Il sabato andiamo ___ montagna.	in	a;alla	in montagna (bez rodzajnika)
+C	Mio padre lavora ___ banca.	in	a;alla	in banca (bez rodzajnika)
+C	Domani vado ___ mare.	al	a;nel	al mare (a + il)
+C	Ci vediamo ___ centro alle sei.	in	a;su	in centro
+C	Vado al lavoro ___ macchina.	in	a;nella	środek transportu: in
+T	Zaimki che i cui	B1
+R	che = który, która, które
+R	– nieodmienne!
+R	Podmiot i dopełnienie
+R	bez przyimka:
+R	  il libro che leggo
+R	  la ragazza che parla
+R	  i film che ho visto
+R	Po polsku przecinek,
+R	po włosku zwykle bez.
+R
+R	cui – po przyimku
+R	(o którym, z którą…):
+R	  la ragazza con cui esco
+R	  la città in cui abito
+R	  il film di cui parlo
+R	  l'amico a cui scrivo
+R	Nigdy: con che, di che!
+R
+R	to, co = quello che:
+R	  Fai quello che vuoi.
+R	gdzie = dove lub in cui:
+R	  la casa dove/in cui abito
+C	Il libro ___ leggo è bello.	che	cui;quale	dopełnienie bez przyimka: che
+C	La ragazza con ___ esco è Anna.	cui	che;quale	po przyimku: cui
+C	È la città in ___ sono nato.	cui	che;dove	po przyimku: cui
+C	È l'amico ___ ti ho parlato.	di cui	che;a cui	parlare di → di cui
+C	Ecco l'uomo ___ lavora con me.	che	cui;di cui	podmiot: che
+C	Fai ___ vuoi.	quello che	che;cui	to, co: quello che
+C	Il collega a ___ ho scritto è malato.	cui	che;chi	po przyimku: cui
+C	Il film ___ abbiamo visto era lungo.	che	cui;in cui	dopełnienie bez przyimka: che
+T	Si bezosobowe	B1
+R	Polskie „się” bezosobowe
+R	(je się, mówi się) = si:
+R	  Si mangia bene qui.
+R	  – Dobrze się tu je.
+R	  Come si dice …?
+R	  – Jak się mówi …?
+R	Czasownik w 3 os. lp.
+R
+R	Z rzeczownikiem w lm –
+R	czasownik w lm:
+R	  Si vende una casa.
+R	  Si vendono case.
+R	  Si parlano tre lingue.
+R	Inaczej niż polskie
+R	„sprzedaje się domy”!
+R
+R	Przymiotnik po si è – lm:
+R	  Si è felici.
+R	  – Jest się szczęśliwym.
+C	In Italia ___ mangia bene.	si	ci;se	bezosobowe „się”: si
+C	Come ___ „grazie” in polacco?	si dice	dice;si dicono	jak się mówi: si dice
+C	Qui si ___ appartamenti. (vendere)	vendono	vende;vendiamo	appartamenti – lm: vendono
+C	In questo bar si ___ bene. (bere)	beve	bevono;bevi	bez rzeczownika: 3 os. lp
+C	Da qui si ___ le montagne. (vedere)	vedono	vede;vediamo	le montagne – lm: vedono
+C	A che ora si ___ in Italia? (cenare)	cena	cenano;ceni	bez rzeczownika: 3 os. lp
+C	Si ___ italiano qui? (parlare)	parla	parlano;parli	jeden język – lp: parla
+C	Da giovani si è più ___.	felici	felice;felicità	po si è przymiotnik w lm
+T	Congiuntivo – użycie	B1
+R	Po polsku „że” + zwykły
+R	czas. Po włosku po:
+R	  penso/credo che (opinia)
+R	  voglio che (wola)
+R	  spero che (nadzieja)
+R	  è importante che …
+R	→ congiuntivo:
+R	  Penso che sia vero.
+R	  Voglio che tu venga.
+R
+R	Forma: -are → -i,
+R	  -ere/-ire → -a:
+R	  parli, prenda, dorma
+R	  (io, tu, lui – to samo)
+R	  noi -iamo, voi -iate,
+R	  loro -ino / -ano
+R	Nieregularne: sia, abbia,
+R	  vada, faccia, venga
+R
+R	Ten sam podmiot → di +
+R	bezokolicznik:
+R	  Penso di venire.
+R	  Voglio venire. (bez che)
+R	Fakt, pewność – indicativo:
+R	  So che è vero.
+C	Penso che Marco ___ a casa.	sia	è;sei	opinia (penso che): congiuntivo
+C	Voglio che tu ___ con me. (venire)	venga	vieni;vengo	wola + inny podmiot: congiuntivo
+C	È importante che loro ___. (studiare)	studino	studiano;studiare	è importante che: congiuntivo, loro -ino
+C	Spero che tu ___ ragione. (avere)	abbia	hai;ha	nadzieja: congiuntivo (avere → abbia)
+C	Credo che loro ___ italiani.	siano	sono;sia	opinia: congiuntivo; loro: siano
+C	So che Luca ___ in ufficio.	è	sia;sei	fakt (so che): indicativo
+C	Penso ___ partire domani. (ja)	di	che;a	ten sam podmiot: di + bezokolicznik
+C	Voglio che voi ___ presto. (venire)	veniate	venite;vengano	wola: congiuntivo; voi: -iate
+T	Trapassato prossimo	B1
+R	Czas zaprzeszły: coś
+R	stało się PRZED inną
+R	przeszłą czynnością.
+R	Po polsku zwykle „już”:
+R	  Quando sono arrivato,
+R	  Anna era già uscita.
+R	  – Anna już wyszła.
+R
+R	Budowa: imperfetto od
+R	avere/essere + imiesłów:
+R	  avevo mangiato
+R	  ero andato/andata
+R	avere czy essere, zgoda
+R	– jak w passato prossimo:
+R	  Le ragazze erano partite.
+R
+R	avevo, avevi, aveva,
+R	  avevamo, avevate, avevano
+R	ero, eri, era,
+R	  eravamo, eravate, erano
+C	Quando è arrivata, ___ già mangiato.	avevo	ero;avrò	wcześniej niż przyjście: trapassato
+C	Anna era già ___ quando ho chiamato.	uscita	uscito;usciti	essere: zgoda – Anna: -a
+C	Non avevo mai ___ Roma prima.	visto	vista;vedere	vedere → visto
+C	Alle otto i ragazzi ___ già partiti.	erano	avevano;era	partire: essere; loro: erano
+C	Ho perso il libro che ___ comprato. (io)	avevo	ero;eri	comprare: avere; io: avevo
+C	Ero stanco perché ___ dormito poco.	avevo	ero;avessi	wcześniej niż zmęczenie: avevo + imiesłów
+C	Paola ha detto che era già ___.	tornata	tornato;tornate	essere: zgoda – Paola: -a
+C	Ieri sera Luca ___ già cenato.	aveva	era;avevi	cenare: avere; lui: aveva
+T	Godzina i daty	A1
+R	Che ore sono? Che ora è?
+R	Liczebnik główny (nie
+R	porządkowy jak w pl):
+R	  Sono le tre. – Trzecia.
+R	  È l'una. – Pierwsza.
+R	  È mezzogiorno.
+R	  le tre e dieci – 3:10
+R	  le tre e un quarto – 3:15
+R	  le tre e mezza – 3:30
+R
+R	  le quattro meno un quarto
+R	  – 3:45
+R	O której? a + rodzajnik:
+R	  alle otto, all'una
+R	  a mezzogiorno
+R
+R	Data: il + liczba główna,
+R	miesiąc w mianowniku,
+R	małą literą:
+R	  il 3 maggio – 3 maja
+R	  ale: il primo gennaio
+R	Dni tygodnia bez przyimka:
+R	lunedì – w poniedziałek
+R	il lunedì – w poniedziałki
+R	Rok: nel 2024
+C	Che ore sono? – ___ le tre.	Sono	È;Ha	godziny: sono le …
+C	È ___ una. (13:00)	l'	la;le	pierwsza: è l'una
+C	Sono le sei meno ___. (5:45)	un quarto	tre quarti;mezza	za kwadrans: meno un quarto
+C	La lezione comincia ___ nove.	alle	a;le	o której: alle
+C	Ci vediamo ___ una.	all'	alla;alle	o pierwszej: all'una
+C	Sono nato ___ 1990.	nel	in;il	rok: nel
+C	Oggi è ___ 5 maggio.	il	lo;nel	data: il + liczba
+C	Il mio compleanno è il ___ marzo.	primo	uno;prima	1. dzień miesiąca: il primo
+T	Przeczenie	A2
+R	Jak po polsku – podwójne
+R	przeczenie: non przed
+R	czasownikiem + drugie
+R	słowo po nim:
+R	  non … mai – nigdy
+R	  non … niente – nic
+R	  non … nessuno – nikt
+R	  non … più – już nie
+R
+R	  Non mangio mai carne.
+R	  Non vedo nessuno.
+R	  Non abito più qui.
+R	Na początku zdania bez non:
+R	  Nessuno lo sa.
+R	  – Nikt tego nie wie.
+R	nessuno + rzecz. = żaden:
+R	  nessun problema
+R
+R	Passato: mai, più – przed
+R	imiesłowem:
+R	  Non ho mai visto Roma.
+R	niente, nessuno – po nim:
+R	  Non ho visto nessuno.
+R	  Non ho mangiato niente.
+C	Non vado ___ in palestra. (nigdy)	mai	più;niente	nigdy: non … mai
+C	Non c'è ___ in casa. (nikt)	nessuno	niente;mai	nikt: non … nessuno
+C	Non ho mangiato ___. (nic)	niente	nessuno;mai	nic: non … niente
+C	Marco non abita ___ qui. (już nie)	più	mai;ancora	już nie: non … più
+C	___ mi ha telefonato. (nikt)	Nessuno	Non nessuno;Niente	na początku zdania: bez non
+C	Non ho ___ visto questo film. (nigdy)	mai	niente;nessuno	mai – przed imiesłowem
+C	Io ___ capisco niente.	non	no;né	przed czasownikiem: non (no = nie jako odpowiedź)
+C	Non c'è ___ problema.	nessun	nessuno;niente	żaden + rzeczownik męski: nessun
+T	Zdania warunkowe	B1
+R	Realne: se + presente,
+R	potem presente/futuro:
+R	  Se piove, resto a casa.
+R	  Se hai tempo, ti chiamo.
+R	Polskie „jeśli” = se.
+R
+R	Nierealne („gdybym”):
+R	se + congiuntivo imperf.
+R	+ condizionale:
+R	  Se avessi tempo, verrei.
+R	  – Gdybym miał czas,
+R	  przyszedłbym.
+R	Nigdy: se + condizionale!
+R	  (nie: se avrei)
+R
+R	Congiuntivo imperfetto:
+R	  parlare → parlassi
+R	  avere → avessi
+R	  dormire → dormissi
+R	  essere → fossi
+R	  fare → facessi
+R	io/tu -ssi, lui -sse,
+R	noi -ssimo, loro -ssero
+C	Se ___ bel tempo, andiamo al mare.	fa	farebbe;facesse	warunek realny (andiamo): se + presente
+C	Se ___ tempo, verrei con voi. (io)	avessi	avrei;ho	nierealne (verrei): se + avessi
+C	Se fossi ricco, ___ una casa.	comprerei	comprerò;comprassi	po se + fossi: condizionale
+C	Se ___ in Italia, parlerei italiano.	abitassi	abiterei;abito	nierealne: se + congiuntivo imperfetto
+C	Se mi chiami, ti ___ subito.	rispondo	risponderei;rispondessi	warunek realny: presente
+C	Se Marco ___ qui, sarebbe felice.	fosse	sarebbe;è	nierealne: se + fosse
+C	Se ___ più soldi, viaggeremmo. (noi)	avessimo	avremmo;abbiamo	nierealne: se + avessimo
+C	Se potessi, ___ in Italia. (io)	andrei	andassi;vado	skutek nierealny: condizionale

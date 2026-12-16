@@ -1,0 +1,25 @@
+topic	Präteritum: war, hatte	A2
+rule	sein, haben i modalne w
+rule	przeszłym: zwykle
+rule	Präteritum, nie Perfekt.
+rule	  ich war     wir waren
+rule	  du warst    ihr wart
+rule	  er war      sie waren
+rule	ich = er (bez końcówki)!
+page
+rule	  ich hatte   wir hatten
+rule	  du hattest  er hatte
+rule	Modalne: bez umlautu + -te:
+rule	  können → konnte
+rule	  müssen → musste
+rule	  wollen → wollte
+rule	  dürfen → durfte
+rule	  Ich konnte nicht kommen.
+choice	Ich ___ gestern krank.	war	bin;warst	gestern → przeszły: ich war
+choice	Wo ___ du am Wochenende?	warst	war;wart	du warst
+choice	Gestern ___ wir keine Zeit.	hatten	hatte;hattet	wir hatten
+choice	Er ___ gestern Fieber.	hatte	hattest;hatten	er hatte (= ich hatte)
+choice	Gestern ___ ich früh aufstehen.	musste	muss;müssen	przeszłość: müssen → musste
+choice	Als Kind ___ ich gut schwimmen.	konnte	kann;konntest	przeszłość: können → konnte (bez umlautu)
+choice	Das Wetter ___ gestern schön.	war	waren;warst	das Wetter = es → war
+choice	Er ___ nicht mitkommen.	wollte	wolltest;wollten	er wollte (bez końcówki)

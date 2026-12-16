@@ -1,0 +1,26 @@
+topic	Liczebnik + rzeczownik	A2
+rule	Jak w polskim, trzy grupy:
+rule	1 (21, 31…) – mianownik:
+rule	  один год, один рубль
+rule	2–4 (22…) – dopełniacz lp:
+rule	  два года, три рубля
+rule	5–20, 25… – dopełniacz lm:
+rule	  пять лет, пять рублей
+page
+rule	Uwaga: 21 год (pol. 21 lat)
+rule	  31 рубль (pol. 31 rubli)
+rule	11–14 – zawsze jak 5+:
+rule	  12 лет, 14 рублей
+rule	год → лет (pol. lat)
+rule	Żeńskie: две, nie два:
+rule	  две книги
+rule	Wiek – celownik:
+rule	  мне 20 лет (pol. mam)
+choice	Мне двадцать один ___.	год	года;лет;годом	21 → mianownik lp: год (pol. 21 lat!)
+choice	Это сто'ит три ___.	рубля	рубль;рублей;рублём	2–4 → dopełniacz lp: рубля
+choice	Брату пять ___.	лет	год;года;годом	5+ → dopełniacz lm: лет
+choice	У меня два ___.	брата	брат;братьев;братом	2–4 → dopełniacz lp: брата
+choice	Тут сто ___.	рублей	рубль;рубля;рублю	100 → dopełniacz lm: рублей
+choice	Ей двенадцать ___.	лет	год;года;годом	11–14 → jak 5+: лет
+choice	В неделе семь ___.	дней	день;дня;днём	7 → dopełniacz lm: дней
+choice	У нас ___ машины.	две	два;двух;двое	машина – żeńska: две

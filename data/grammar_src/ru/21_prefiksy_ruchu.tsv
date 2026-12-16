@@ -1,0 +1,28 @@
+topic	Przedrostki ruchu	B1
+rule	Jak w polskim: przedrostek
+rule	+ идти → -йти (dk):
+rule	  при- (przy-): прийти
+rule	  у- (od-): уйти
+rule	  в- (w-): войти
+rule	  вы- (wy-): выйти
+rule	  перейти (prze-)
+rule	Tak samo z ехать:
+rule	  приехать, уехать…
+page
+rule	Różnice:
+rule	  уйти = wyjść, pójść sobie
+rule	  выйти из = wyjść z
+rule	  выйти из автобуса
+rule	    = wysiąść
+rule	  переехать = też
+rule	    przeprowadzić się
+rule	войти в, выйти из,
+rule	прийти к, перейти + B.
+choice	Го'сти ___ к нам в субботу.	пришли'	ушли';вышли;перешли'	przyjść do kogoś: при- + к
+choice	Мама ___ из до'ма в восемь.	вышла	вошла;перешла	wyjść z: вы- + из
+choice	Здесь можно ___ улицу? (przejść)	перейти	выйти;уйти;прийти	przejść przez ulicę: перейти улицу
+choice	Его нет, он уже ___. (poszedł sobie)	ушёл	пришёл;вошёл;перешёл	nie ma go – poszedł sobie: уйти
+choice	Брат ___ к нам из Минска. (przyjechał)	приехал	уехал;выехал;переехал	при- = przy-: приехать
+choice	Они ___ в Минск. (przeprowadzili się)	переехали	приехали;уехали;выехали	переехать = przeprowadzić się
+choice	Я ___ из автобуса. (wysiadłem)	вышел	ушёл;вошёл;перешёл	выйти из автобуса = wysiąść
+choice	Он ___ в комнату. (wszedł)	вошёл	вышел;ушёл;перешёл	в- = w-: войти в

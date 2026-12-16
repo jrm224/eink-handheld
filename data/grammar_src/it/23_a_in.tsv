@@ -1,0 +1,33 @@
+topic	a / in z miejscami	A1
+rule	Polskie w/do/na → a/in.
+rule	Bez różnicy gdzie/dokąd:
+rule	  Sono a Roma, vado a Roma
+rule	a + miasto:
+rule	  a Roma, a Cracovia
+rule	in + kraj, region:
+rule	  in Italia, in Toscana
+rule	in + dzielnica, ulica:
+rule	  in centro, in via Roma
+page
+rule	Stałe – bez rodzajnika:
+rule	  a casa, a scuola, a letto
+rule	  in ufficio, in banca,
+rule	  in montagna, in vacanza
+rule	  in macchina, in treno
+rule	Ale z rodzajnikiem:
+rule	  al mare, al cinema,
+rule	  al bar, al ristorante
+page
+rule	Z określeniem – rodzajnik:
+rule	  in ufficio →
+rule	  nell'ufficio di Marco
+rule	  in Italia → nell'Italia
+rule	  del Nord
+choice	Abito ___ Varsavia.	a	in;al	miasto: a
+choice	L'anno prossimo vado ___ Spagna.	in	a;nella	kraj: in
+choice	Stasera resto ___ casa.	a	alla;da	a casa (bez rodzajnika)
+choice	Il sabato andiamo ___ montagna.	in	a;alla	in montagna (bez rodzajnika)
+choice	Mio padre lavora ___ banca.	in	a;alla	in banca (bez rodzajnika)
+choice	Domani vado ___ mare.	al	a;nel	al mare (a + il)
+choice	Ci vediamo ___ centro alle sei.	in	a;su	in centro
+choice	Vado al lavoro ___ macchina.	in	a;nella	środek transportu: in

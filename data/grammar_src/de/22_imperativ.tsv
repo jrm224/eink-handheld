@@ -1,0 +1,27 @@
+topic	Tryb rozkazujący	A2
+rule	Trzy formy:
+rule	  du: Komm! (bez du)
+rule	  ihr: Kommt!
+rule	  Sie: Kommen Sie!
+rule	du: bez końcówki -st:
+rule	  du machst → Mach!
+rule	  du gehst → Geh!
+rule	e → i zostaje: Nimm! Lies!
+rule	Ale bez umlautu: Fahr!
+page
+rule	Rozdzielne: przedrostek
+rule	na końcu: Ruf mich an!
+rule	sein – nieregularne:
+rule	  Sei leise! Seid leise!
+rule	  Seien Sie leise!
+rule	Zwrotne: Setz dich!
+rule	Grzecznie z bitte:
+rule	  Komm bitte!
+choice	___ bitte! (du, kommen)	Komm	Kommst;Kommt	du: bez -st i bez du
+choice	___ leise, Kinder!	Seid	Sei;Seien	ihr: Seid! (sein – nieregularne)
+choice	___ Sie bitte Platz!	Nehmen	Nimm;Nehmt	Sie: bezokolicznik + Sie
+choice	___ das Buch! (du, lesen)	Lies	Lest;Liest	e → i: du liest → Lies!
+choice	Ruf mich morgen ___!	an	auf;mit	anrufen: an na końcu
+choice	___ langsam, Papa! (fahren)	Fahr	Fährst;Fahrt	du: bez umlautu: Fahr!
+choice	___ Sie mir bitte! (helfen)	Helfen	Hilf;Helft	Sie: bezokolicznik + Sie
+choice	___ dich, bitte! (setzen)	Setz	Setzt;Setzen	du + dich: Setz dich!

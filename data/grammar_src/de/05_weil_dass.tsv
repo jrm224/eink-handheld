@@ -1,0 +1,26 @@
+topic	Czasownik na końcu	A2
+rule	Po weil, dass, wenn, ob
+rule	czasownik odmieniony idzie
+rule	na SAM KONIEC zdania.
+rule	  Ich bleibe zu Hause,
+rule	  weil ich müde bin.
+rule	Przed spójnikiem przecinek
+rule	(jak w polskim).
+rule	  weil = bo, ponieważ
+rule	  dass = że
+page
+rule	  wenn = jeśli, kiedy
+rule	  ob = czy
+rule	„Czy” w środku zdania = ob:
+rule	  Ich frage, ob er kommt.
+rule	Z modalnym na końcu stoi
+rule	czasownik modalny:
+rule	  …, dass er kommen kann.
+choice	Ich bleibe hier, weil ___.	ich müde bin	ich bin müde	weil: czasownik na końcu
+choice	Ich glaube, dass ___.	er Zeit hat	er hat Zeit	dass: czasownik na końcu
+choice	Ich frage, ___ du Hunger hast.	ob	dass	pytam, czy… – „czy” = ob
+choice	___ es regnet, bleibe ich hier.	Wenn	Ob;Dass	jeśli = wenn
+choice	Ich denke, dass er ___.	kommen kann	kann kommen	odmieniony modalny (kann) na końcu
+choice	Ich lerne Deutsch, ___ es wichtig ist.	weil	ob;dass	bo = weil
+choice	Ich bin froh, ___ du da bist.	dass	ob	cieszę się, że… = froh, dass…
+flip	Ich bin müde. (weil)	…, weil ich müde bin.		po weil czasownik na koniec

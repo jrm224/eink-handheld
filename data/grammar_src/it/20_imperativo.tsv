@@ -1,0 +1,36 @@
+topic	Tryb rozkazujący	A2
+rule	tu (ty):
+rule	  -are: parla! (jak lui)
+rule	  -ere/-ire: prendi! dormi!
+rule	  (jak tu w presente)
+rule	noi, voi = presente:
+rule	  parliamo! parlate!
+rule	Lei (Pan/Pani) – zamiana
+rule	samogłoski:
+rule	  parli! prenda! dorma!
+page
+rule	Przeczenie dla tu:
+rule	non + bezokolicznik:
+rule	  Non parlare! – Nie mów!
+rule	  Non toccare!
+rule	Inne osoby: non + forma:
+rule	  Non parli! (Lei)
+rule	  Non parlate! (voi)
+page
+rule	Nieregularne (tu – Lei):
+rule	  andare: va'/vai – vada
+rule	  fare: fa'/fai – faccia
+rule	  venire: vieni – venga
+rule	  dire: di' – dica
+rule	Zaimek do tu – na końcu:
+rule	  Aspettami! Prendilo!
+rule	Do Lei – przed:
+rule	  Mi aspetti! Lo prenda!
+choice	Marco, ___ più piano! (parlare)	parla	parli;parlare	tu, -are: -a
+choice	Signora, ___ pure! (entrare)	entri	entra;entrate	Lei, -are: -i
+choice	Luca, ___ la porta! (chiudere)	chiudi	chiuda;chiude	tu, -ere: -i
+choice	Ragazzi, ___ attenzione! (fare)	fate	fa';faccia	voi: jak presente (fate)
+choice	Anna, non ___ tardi! (tu, tornare)	tornare	torna;torni	przeczenie dla tu: non + bezokolicznik
+choice	Scusi, mi ___ il nome. (Lei, dire)	dica	dici;dite	dire, Lei: dica
+choice	Signore, ___ con me! (venire)	venga	vieni;viene	venire, Lei: venga
+choice	Il libro? ___! (tu, prendere)	Prendilo	Lo prendi;Prendetelo	tu: zaimek na końcu, razem

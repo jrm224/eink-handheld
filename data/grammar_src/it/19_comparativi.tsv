@@ -1,0 +1,35 @@
+topic	Stopniowanie	A2
+rule	Brak końcówek -szy, -ej:
+rule	  più – bardziej
+rule	  meno – mniej
+rule	niż = di + rzeczownik
+rule	lub zaimek:
+rule	  Marco è più alto di Luca.
+rule	  più alto di me
+page
+rule	niż = che, gdy porównujemy
+rule	przymiotniki, czasowniki,
+rule	wyrażenia z przyimkiem:
+rule	  più bello che utile
+rule	  più a Roma che a Milano
+rule	Najwyższy: il/la più …
+rule	  il più alto della classe
+rule	  (w, z = di + rodzajnik)
+page
+rule	lepszy: buono → migliore
+rule	lepiej: bene → meglio
+rule	gorszy: peggiore
+rule	gorzej: peggio
+rule	najlepszy: il migliore
+rule	Przymiotnik: migliore,
+rule	przysłówek: meglio.
+rule	-issimo = bardzo:
+rule	  bellissimo
+choice	Roma è più grande ___ Firenze.	di	che;come	przed rzeczownikiem: di
+choice	Marco è più alto ___ me.	di	che;del	przed zaimkiem: di
+choice	Studiare è più utile ___ facile.	che	di;del	dwa przymiotniki: che
+choice	Questa pizza è ___ di quella.	migliore	meglio;più meglio	lepsza (przymiotnik): migliore
+choice	Oggi sto ___ di ieri.	meglio	migliore;più bene	lepiej (przysłówek): meglio
+choice	È il più simpatico ___ classe.	della	di;che	najwyższy: di + la = della
+choice	Anna è ___ alta di Paola. (mniej)	meno	più;molto	mniej: meno
+choice	È il film ___ bello dell'anno.	più	molto;migliore	najwyższy: il più

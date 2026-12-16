@@ -1,0 +1,32 @@
+topic	Zdania warunkowe	B1
+rule	Realne: se + presente,
+rule	potem presente/futuro:
+rule	  Se piove, resto a casa.
+rule	  Se hai tempo, ti chiamo.
+rule	Polskie „jeśli” = se.
+page
+rule	Nierealne („gdybym”):
+rule	se + congiuntivo imperf.
+rule	+ condizionale:
+rule	  Se avessi tempo, verrei.
+rule	  – Gdybym miał czas,
+rule	  przyszedłbym.
+rule	Nigdy: se + condizionale!
+rule	  (nie: se avrei)
+page
+rule	Congiuntivo imperfetto:
+rule	  parlare → parlassi
+rule	  avere → avessi
+rule	  dormire → dormissi
+rule	  essere → fossi
+rule	  fare → facessi
+rule	io/tu -ssi, lui -sse,
+rule	noi -ssimo, loro -ssero
+choice	Se ___ bel tempo, andiamo al mare.	fa	farebbe;facesse	warunek realny (andiamo): se + presente
+choice	Se ___ tempo, verrei con voi. (io)	avessi	avrei;ho	nierealne (verrei): se + avessi
+choice	Se fossi ricco, ___ una casa.	comprerei	comprerò;comprassi	po se + fossi: condizionale
+choice	Se ___ in Italia, parlerei italiano.	abitassi	abiterei;abito	nierealne: se + congiuntivo imperfetto
+choice	Se mi chiami, ti ___ subito.	rispondo	risponderei;rispondessi	warunek realny: presente
+choice	Se Marco ___ qui, sarebbe felice.	fosse	sarebbe;è	nierealne: se + fosse
+choice	Se ___ più soldi, viaggeremmo. (noi)	avessimo	avremmo;abbiamo	nierealne: se + avessimo
+choice	Se potessi, ___ in Italia. (io)	andrei	andassi;vado	skutek nierealny: condizionale

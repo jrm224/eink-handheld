@@ -1,0 +1,27 @@
+topic	Konjunktiv II	B1
+rule	Tryb przypuszczający
+rule	(polskie -by):
+rule	  würde + bezokolicznik
+rule	  Ich würde gern reisen.
+rule	  = Chętnie bym podróżował.
+rule	Krótkie formy (częstsze):
+rule	  wäre (byłbym)
+rule	  hätte (miałbym)
+rule	  könnte (mógłbym)
+page
+rule	Grzeczne prośby:
+rule	  Könnten Sie mir helfen?
+rule	  Ich hätte gern ein Bier.
+rule	Gdybanie (wenn = gdyby):
+rule	  Wenn ich Zeit hätte,
+rule	  würde ich kommen.
+rule	Odmiana: ich = er:
+rule	  ich/er wäre, du wärst
+choice	___ Sie mir bitte helfen?	Könnten	Konnten;Könnte	grzeczna prośba: Könnten Sie…?
+choice	Ich ___ gern einen Kaffee.	hätte	hätten;hättest	ich hätte gern = poproszę
+choice	Wenn ich reich ___, würde ich reisen.	wäre	bin;wären	gdybym był = wenn ich wäre
+choice	Ich ___ gern nach Italien fahren.	würde	würdest;würden	ich würde + bezokolicznik
+choice	Wenn ich Zeit ___, würde ich kommen.	hätte	habe;hätten	gdybym miał = wenn ich hätte
+choice	___ du mir das Salz geben?	Könntest	Könnte;Konntest	prośba: du könntest
+choice	An deiner Stelle ___ ich gehen.	würde	würdest;wird	na twoim miejscu poszedłbym = würde
+flip	byłbym	ich wäre		sein → wäre

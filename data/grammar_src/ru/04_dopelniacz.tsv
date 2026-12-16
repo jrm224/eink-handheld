@@ -1,0 +1,28 @@
+topic	Dopełniacz: нет, без	A2
+rule	Jak w polskim: „nie ma”
+rule	+ dopełniacz: нет времени
+rule	Końcówki:
+rule	  -а/-я → -ы/-и:
+rule	  мама → мамы
+rule	  неделя → недели
+rule	  męskie/nijakie → -а/-я:
+rule	  брат → брата
+rule	  окно → окна'
+page
+rule	Polskie „mam” = у меня есть
+rule	+ M.: у меня есть дом
+rule	„nie mam” = у меня нет
+rule	+ dopełniacz:
+rule	  у меня нет брата
+rule	без + D.: кофе без са'хара
+rule	Ilość + D.: много, ма'ло,
+rule	сколько: много работы
+rule	Czyje? – D.: машина папы
+choice	У меня нет ___.	брата	брат;брату;братом	nie mam kogo? – dopełniacz: -а
+choice	Извини, у меня нет ___.	времени	время;временем	время → времени (pol. czasu)
+choice	Я пью чай без ___.	са'хара	сахар;сахаре;сахаром	без + dopełniacz
+choice	У нас ма'ло ___.	воды'	вода';во'ду;водо'й	ма'ло + dopełniacz: -а → -ы
+choice	Здесь нет ___.	школы	школа;школу;школе	нет + dopełniacz: -а → -ы
+choice	Это машина ___.	папы	папа;папу;папе	czyja? – dopełniacz (pol. taty)
+choice	У меня есть ___.	сестра'	сестры';сестру';сестро'й	у меня есть + mianownik (pol. mam)
+choice	У него' нет ___.	денег	деньги;деньгам;деньгами	деньги → денег (pol. pieniędzy)

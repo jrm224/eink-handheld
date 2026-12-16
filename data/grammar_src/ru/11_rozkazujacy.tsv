@@ -1,0 +1,28 @@
+topic	Tryb rozkazujący	A2
+rule	Od tematu 3 os. lm:
+rule	po samogłosce → -й:
+rule	  читают → читай
+rule	po spółgłosce → -и:
+rule	  говорят → говори
+rule	  пишут → пиши
+rule	вы (lm i grzecznie) + -те:
+rule	  читайте, говорите
+rule	(pol. -cie: czytajcie)
+page
+rule	Pan/pani = вы + -те
+rule	  (pol. proszę usiąść):
+rule	  Садитесь!
+rule	Częste: скажи, дай, иди
+rule	Zwrotne: + -сь / -тесь:
+rule	  садись, садитесь
+rule	„Chodźmy, róbmy” =
+rule	давай(те) + 1 os. lm:
+rule	  давай пойдём в кино
+choice	Са'ша, ___ мне книгу!	дай	дайте;даёт;дать	ты (Са'ша) – bez -те: дай
+choice	___, пожалуйста, медленно.	Говорите	Говорит;Говорить;Говорю	prośba: говори + -те (вы)
+choice	Пе'тя, ___ письмо!	напиши	напишите;напишет;написать	ты: напишут → напиши
+choice	А'нна Петро'вна, ___!	садитесь	садись;садится;садиться	pani (вы): садитесь = proszę usiąść
+choice	___ пойдём в кино!	Давай	Дай;Давать;Даём	давай + 1 os. lm = chodźmy
+choice	Дети, ___ сюда!	идите	иди;идут;идти	дети (lm): иди + -те
+choice	Не ___ так громко!	говори	говоришь;говорит;говорят	zakaz: не + rozkazujący
+choice	___ мне, где метро.	Скажи	Сказать;Скажет;Скажу	ты: скажут → скажи

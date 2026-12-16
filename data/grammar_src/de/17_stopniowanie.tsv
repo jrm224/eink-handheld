@@ -1,0 +1,27 @@
+topic	Stopniowanie	A2
+rule	Wyższy: + -er (pol. -szy):
+rule	  klein → kleiner
+rule	Najwyższy: am + -sten:
+rule	  am kleinsten
+rule	Krótkie często z umlautem:
+rule	  alt – älter – am ältesten
+rule	  groß – größer
+rule	  jung – jünger
+page
+rule	Nieregularne:
+rule	  gut – besser – am besten
+rule	  viel – mehr – am meisten
+rule	  gern – lieber (chętniej)
+rule	Porównanie:
+rule	  größer als (niż)
+rule	  so groß wie (tak … jak)
+rule	  Er ist älter als ich.
+rule	  Ich bin so alt wie du.
+choice	Mein Bruder ist ___ als ich.	älter	alter;am ältesten	wyższy + umlaut: alt → älter
+choice	Berlin ist größer ___ Hamburg.	als	wie;so	po stopniu wyższym: als (niż)
+choice	Anna ist so alt ___ Tom.	wie	als;dann	so … wie = tak … jak
+choice	Ich trinke ___ Tee als Saft. (chętniej)	lieber	gern;am liebsten	gern → lieber (chętniej)
+choice	Das Essen hier ist ___ als dort.	besser	guter;gut	gut → besser (nieregularne)
+choice	Im Juli ist es ___. (najcieplej)	am wärmsten	wärmer;warm	najwyższy: am + -sten (z umlautem)
+choice	Er kann ___ schwimmen. (najlepiej)	am besten	besser;gut	gut → am besten
+choice	Ich habe ___ Zeit als du.	mehr	viel;meisten	viel → mehr (więcej)

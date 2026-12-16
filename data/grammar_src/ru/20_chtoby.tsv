@@ -1,0 +1,26 @@
+topic	что czy чтобы	B1
+rule	что = że (fakt):
+rule	  Я знаю, что он до'ма.
+rule	чтобы = żeby, aby
+rule	  (cel lub życzenie)
+rule	Ten sam podmiot –
+rule	чтобы + bezokolicznik:
+rule	  Я пришёл, чтобы помо'чь.
+rule	  (pol. żeby pomóc)
+page
+rule	Inny podmiot – чтобы +
+rule	czas przeszły, jak w pol.:
+rule	  Я хочу, чтобы ты пришёл.
+rule	  (pol. chcę, żebyś
+rule	  przyszedł)
+rule	Też po: просить, сказать
+rule	  (= kazać), нужно
+rule	хотеть + bezokolicznik
+rule	  bez чтобы: Я хочу спать.
+choice	Я знаю, ___ он живёт в Москве.	что	чтобы;чем	fakt: что = że
+choice	Мама хочет, ___ я учился.	чтобы	что;чем	życzenie, inny podmiot: чтобы
+choice	Я хочу, чтобы ты ___.	пришёл	придёшь;прийти;придёт	чтобы + inny podmiot → czas przeszły
+choice	Он работает, ___ купить машину.	чтобы	что;чем	cel: чтобы + bezokolicznik
+choice	Он сказал, ___ придёт завтра.	что	чтобы;чем	informacja (fakt): что
+choice	Скажи ему, чтобы он ___ мне.	позвонил	позвонит;позвонить;позвонишь	чтобы + он → czas przeszły
+choice	Я пришёл, чтобы ___ тебе.	помо'чь	помог;помогу;поможет	ten sam podmiot: чтобы + bezokolicznik

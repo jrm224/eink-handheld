@@ -1,0 +1,28 @@
+topic	Tryb warunkowy	A2
+rule	Jak polskie „-bym”:
+rule	  parlare → parlerei
+rule	Końcówki: -ei, -esti,
+rule	  -ebbe, -emmo, -este,
+rule	  -ebbero
+rule	Rdzeń jak w futuro:
+rule	  sarò → sarei
+rule	  avrò → avrei
+rule	  vorrò → vorrei
+page
+rule	Grzeczne prośby:
+rule	  Vorrei un caffè.
+rule	  – Chciałbym kawę.
+rule	  Potrebbe aiutarmi?
+rule	  – Czy mógłby Pan…?
+rule	  Sarebbe bello.
+rule	  – Byłoby fajnie.
+rule	Uwaga: -emmo (warunkowy)
+rule	vs -emo (futuro)!
+choice	___ un cappuccino, per favore.	Vorrei	Vorrò;Vorresti	chciałbym: vorrei
+choice	___ aprire la finestra? (tu)	Potresti	Potrei;Potrebbe	tu: potresti
+choice	Scusi, ___ aiutarmi? (Lei)	potrebbe	potresti;potrei	Lei (Pan/Pani) = 3 os.: potrebbe
+choice	___ bello andare al mare.	Sarebbe	Sarei;Saresti	byłoby: sarebbe (3 os.)
+choice	___ volentieri, ma non possiamo.	Verremmo	Verremo;Verrebbero	przyszlibyśmy (ale nie możemy): -emmo
+choice	Al tuo posto io ___ a casa.	starei	starò;staresti	na twoim miejscu: tryb warunkowy; io: -ei
+choice	Mi ___ un bicchiere d'acqua? (Lei)	darebbe	daresti;darei	grzeczna prośba do Pana/Pani: darebbe
+choice	___ una casa, ma non hanno soldi.	Vorrebbero	Vorranno;Vorrebbe	chcieliby (ale nie mają): loro: vorrebbero

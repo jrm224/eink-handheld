@@ -1,0 +1,97 @@
+bare	pos	headword	pos_pl	pl	ru	pl_ex	note
+bulle	x	der Bulle	rz. m	byk; glina (policjant)	Die Bullen kommen!	Gliny jadą!	Pl. die Bullen; potocznie
+hunger	x	der Hunger	rz. m	głód	Ich habe Hunger.	Jestem głodny.	
+leg	x			SKIP			forma od legen (osobny wiersz)
+gesucht	x			SKIP			imiesłów od suchen (osobny wiersz)
+verliebt	x		przym.	zakochany	Sie ist in ihn verliebt.	Ona jest w nim zakochana.	verliebt in + Akk.
+erinnerung	x	die Erinnerung	rz. ż	wspomnienie; pamięć	Das ist eine schöne Erinnerung.	To piękne wspomnienie.	Pl. die Erinnerungen
+letzter	x			SKIP			forma od letzte (osobny wiersz)
+held	x	der Held	rz. m	bohater	Du bist mein Held.	Jesteś moim bohaterem.	Pl. die Helden
+wein	x	der Wein	rz. m	wino	Ein Glas Wein, bitte.	Poproszę kieliszek wina.	Pl. die Weine
+steh	x			SKIP			forma od stehen (osobny wiersz)
+zurückkommen	x		czas.	wracać; wrócić	Wann kommst du zurück?	Kiedy wrócisz?	rozdzielny; Perfekt: ist zurückgekommen
+geburtstag	x	der Geburtstag	rz. m	urodziny	Alles Gute zum Geburtstag!	Wszystkiego najlepszego!	Pl. die Geburtstage
+hoffnung	x	die Hoffnung	rz. ż	nadzieja	Es gibt noch Hoffnung.	Jest jeszcze nadzieja.	Pl. die Hoffnungen
+wald	x	der Wald	rz. m	las	Wir gehen in den Wald.	Idziemy do lasu.	Pl. die Wälder
+droge	x	die Droge	rz. ż	narkotyk	Er nimmt keine Drogen.	On nie bierze narkotyków.	Pl. die Drogen; ≠ pol. droga (= der Weg)
+gearbeitet	x			SKIP			imiesłów od arbeiten (osobny wiersz)
+schützen	x		czas.	chronić	Ich werde dich schützen.	Będę cię chronić.	schützen vor + Dat.
+kirche	x	die Kirche	rz. ż	kościół	Die Kirche ist sehr alt.	Kościół jest bardzo stary.	Pl. die Kirchen
+frieden	x	der Frieden	rz. m	pokój; spokój	Lass mich in Frieden!	Daj mi spokój!	
+verkauft	x			SKIP			imiesłów od verkaufen (osobny wiersz)
+liste	x	die Liste	rz. ż	lista	Steht er auf der Liste?	Czy on jest na liście?	Pl. die Listen
+neben	x		przyim.	obok; przy	Sie sitzt neben mir.	Ona siedzi obok mnie.	+ Dat. (gdzie?) / + Akk. (dokąd?)
+feiern	x		czas.	świętować; imprezować	Heute feiern wir!	Dziś świętujemy!	
+firma	x	die Firma	rz. ż	firma	Er arbeitet bei einer Firma.	Pracuje w pewnej firmie.	Pl. die Firmen
+süße	x	die Süße	rz. ż	kochanie; słodka (zwrot)	Komm her, Süße!	Chodź tu, kochanie!	zwrot do kobiety; od süß
+nutzen	x		czas.	używać; wykorzystać	Nutze die Chance!	Wykorzystaj szansę!	
+bewegen	x		czas.	ruszać; poruszać	Beweg dich nicht!	Nie ruszaj się!	sich bewegen = ruszać się
+erwischt	x	erwischen	czas.	złapać; przyłapać	Ich hab dich erwischt!	Mam cię!	erwischt = imiesłów
+schritt	x	der Schritt	rz. m	krok	Schritt für Schritt.	Krok po kroku.	Pl. die Schritte
+major	x	der Major	rz. m	major	Ja, Herr Major.	Tak jest, panie majorze.	Pl. die Majore
+feind	x	der Feind	rz. m	wróg	Er ist nicht dein Feind.	On nie jest twoim wrogiem.	Pl. die Feinde
+wunder	x	das Wunder	rz. n	cud	Das ist ein Wunder!	To cud!	Pl. die Wunder; kein Wunder = nic dziwnego
+besorgen	x		czas.	załatwić; kupić; zdobyć	Ich besorge uns Karten.	Załatwię nam bilety.	besorgt = zmartwiony
+besuch	x	der Besuch	rz. m	wizyta; goście	Wir haben Besuch.	Mamy gości.	Pl. die Besuche
+majestät	x	die Majestät	rz. ż	majestat	Ja, Eure Majestät.	Tak, Wasza Królewska Mość.	Eure Majestät = Wasza Królewska Mość
+geboren	x		przym.	urodzony	Ich bin 1990 geboren.	Urodziłem się w 1990 roku.	od gebären; Wann bist du geboren?
+derjenige	x		zaim.	ten (który)	Derjenige, der lügt, verliert.	Ten, kto kłamie, przegrywa.	diejenige, dasjenige, diejenigen
+ergeben	x		czas.	wynikać; dawać (wynik)	Das ergibt keinen Sinn.	To nie ma sensu.	ergab – ergeben; sich ergeben = poddać się
+besuchen	x		czas.	odwiedzać; zwiedzać	Ich besuche meine Oma.	Odwiedzam babcię.	
+vermutlich	x		przysł.	przypuszczalnie	Er kommt vermutlich später.	Pewnie przyjdzie później.	
+kontakt	x	der Kontakt	rz. m	kontakt	Wir bleiben in Kontakt.	Będziemy w kontakcie.	Pl. die Kontakte
+computer	x	der Computer	rz. m	komputer	Mein Computer ist kaputt.	Mój komputer się zepsuł.	Pl. die Computer
+ans	x			SKIP			ściągnięcie an + das (patrz an)
+de	x			SKIP			obce słowo (fr./hiszp.) lub domena
+and	x			SKIP			słowo angielskie
+patient	x	der Patient	rz. m	pacjent	Der Patient schläft jetzt.	Pacjent teraz śpi.	Pl. die Patienten
+passen	x		czas.	pasować	Das passt dir gut.	Dobrze ci w tym.	passen zu + Dat.; Pass auf! = Uważaj!
+links	x		przysł.	w lewo; po lewej	Geh hier nach links.	Idź tu w lewo.	
+professor	x	der Professor	rz. m	profesor	Der Professor ist krank.	Profesor jest chory.	Pl. die Professoren
+kennenlernen	x		czas.	poznać; poznawać	Schön, dich kennenzulernen.	Miło cię poznać.	Perfekt: kennengelernt
+sauber	x		przym.	czysty	Das Zimmer ist sauber.	Pokój jest czysty.	
+rot	x		przym.	czerwony	Sie trägt ein rotes Kleid.	Ma na sobie czerwoną sukienkę.	
+überleben	x		czas.	przeżyć; przetrwać	Wir werden das überleben.	Przeżyjemy to.	nierozdzielny: überlebt
+leise	x		przym.	cichy; cicho	Sei bitte leise!	Bądź cicho, proszę!	
+haut	x	die Haut	rz. ż	skóra	Sie hat sehr helle Haut.	Ma bardzo jasną skórę.	Pl. die Häute
+selber	x		zaim.	sam; sama; samo	Mach es doch selber!	Zrób to sam!	= selbst (potoczne)
+colonel	x			SKIP			słowo angielskie/francuskie (niem. Oberst)
+nase	x	die Nase	rz. ż	nos	Meine Nase läuft.	Leci mi z nosa.	Pl. die Nasen
+entfernt	x		przym.	oddalony; daleki	Wie weit ist es entfernt?	Jak daleko to jest?	od entfernen = usuwać
+regierung	x	die Regierung	rz. ż	rząd	Die Regierung lügt.	Rząd kłamie.	Pl. die Regierungen
+wette	x	die Wette	rz. ż	zakład	Wollen wir wetten?	Założymy się?	Pl. die Wetten
+geredet	x			SKIP			imiesłów od reden (osobny wiersz)
+show	x	die Show	rz. ż	show; przedstawienie	Die Show beginnt gleich.	Show zaraz się zaczyna.	Pl. die Shows
+james	x			SKIP			imię
+madame	x			SKIP			słowo francuskie
+henry	x			SKIP			imię
+verdienen	x		czas.	zarabiać; zasługiwać	Du verdienst es.	Zasługujesz na to.	
+willen	x	der Wille	rz. m	wola	Um Gottes willen!	Na litość boską!	D. des Willens; gegen meinen Willen
+gemeinsam	x		przym.	wspólny; razem	Wir machen das gemeinsam.	Zrobimy to razem.	
+besonder	x	besondere	przym.	szczególny; wyjątkowy	Heute ist ein besonderer Tag.	Dziś jest wyjątkowy dzień.	besonders = szczególnie
+karte	x	die Karte	rz. ż	karta; bilet; mapa	Hast du die Karten?	Masz bilety?	Pl. die Karten
+einig	x		przym.	zgodny	Wir sind uns einig.	Zgadzamy się.	einige = kilka
+verbringen	x		czas.	spędzać (czas)	Wir verbringen Zeit zusammen.	Spędzamy razem czas.	verbrachte – verbracht
+mitnehmen	x		czas.	zabrać ze sobą	Nimm einen Schirm mit!	Weź parasol!	rozdzielny; nahm mit – mitgenommen
+schwierig	x		przym.	trudny	Das ist sehr schwierig.	To bardzo trudne.	
+witzig	x		przym.	zabawny; dowcipny	Du bist echt witzig.	Jesteś naprawdę zabawny.	
+güte	x	die Güte	rz. ż	dobroć	Meine Güte!	O rany!	Meine Güte! = O Boże! / O rany!
+diesmal	x		przysł.	tym razem	Diesmal klappt es.	Tym razem się uda.	
+furchtbar	x		przym.	okropny; strasznie	Das Wetter ist furchtbar.	Pogoda jest okropna.	
+beschäftigt	x		przym.	zajęty	Ich bin gerade beschäftigt.	Jestem teraz zajęty.	
+verändert	x	verändern	czas.	zmieniać	Du hast dich verändert.	Zmieniłeś się.	sich verändern = zmienić się
+offensichtlich	x		przym.	oczywisty; najwyraźniej	Das ist doch offensichtlich.	To przecież oczywiste.	
+glas	x	das Glas	rz. n	szkło; szklanka	Ein Glas Wasser, bitte.	Poproszę szklankę wody.	Pl. die Gläser
+sonne	x	die Sonne	rz. ż	słońce	Die Sonne scheint.	Świeci słońce.	
+kaputt	x		przym.	zepsuty; wykończony	Mein Handy ist kaputt.	Mój telefon się zepsuł.	
+bank	x	die Bank	rz. ż	bank; ławka	Ich gehe zur Bank.	Idę do banku.	Pl. die Banken (bank) / die Bänke (ławka)
+nämlich	x		przysł.	bowiem; mianowicie	Ich bin nämlich krank.	Jestem bowiem chory.	
+echte	x			SKIP			forma od echt (osobny wiersz)
+blick	x	der Blick	rz. m	spojrzenie; widok	Was für ein Blick!	Co za widok!	Pl. die Blicke
+gebäude	x	das Gebäude	rz. n	budynek	Das Gebäude ist leer.	Budynek jest pusty.	Pl. die Gebäude
+klingeln	x		czas.	dzwonić	Es klingelt an der Tür.	Ktoś dzwoni do drzwi.	
+jagen	x		czas.	polować; gonić	Wir jagen ihn.	Ścigamy go.	
+verzeihen	x		czas.	wybaczać	Bitte verzeih mir!	Proszę, wybacz mi!	verzieh – verziehen; + Dat.
+yeah	x			SKIP			słowo angielskie
+weihnachten	x	Weihnachten	rz. n	Boże Narodzenie; święta	Frohe Weihnachten!	Wesołych Świąt!	zwykle bez rodzajnika; zu Weihnachten
+situation	x	die Situation	rz. ż	sytuacja	Die Situation ist ernst.	Sytuacja jest poważna.	Pl. die Situationen

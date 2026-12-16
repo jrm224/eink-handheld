@@ -1,0 +1,12 @@
+[package]
+name = "handheld-ui"
+description = "Hardware-independent App Engine shell: launcher, apps, framebuffer, input logic."
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+embedded-graphics.workspace = true
+libm = "0.2"
+u8g2-fonts = { version = "0.8", features = ["embedded_graphics_textstyle"] }

@@ -1,0 +1,35 @@
+topic	Zaimki: gli i glielo	B1
+rule	Komu? (polski celownik):
+rule	  mi – mi, ti – tobie
+rule	  gli – jemu
+rule	  le – jej
+rule	  Le – Panu/Pani
+rule	  ci – nam, vi – wam
+rule	  gli – im (potocznie)
+rule	Przed czasownikiem:
+rule	  Gli scrivo. – Piszę mu.
+page
+rule	Inaczej niż po polsku:
+rule	telefonare a – komu:
+rule	  Gli telefono.
+rule	  – Dzwonię do niego.
+rule	aiutare – kogo (biernik):
+rule	  Lo aiuto. – Pomagam mu.
+page
+rule	Łączone (komu + co):
+rule	mi, ti, ci, vi + lo →
+rule	  me lo, te lo, ce lo…
+rule	  Me lo dai? – Dasz mi to?
+rule	gli, le + lo/la/li/le/ne
+rule	= jedno słowo:
+rule	  glielo, gliela, gliele…
+rule	  Glielo do. – Daję mu to.
+rule	  (też: jej, Panu, im)
+choice	Vedo Marco e ___ do il libro.	gli	lo;le	komu? jemu: gli
+choice	Anna è triste, ___ telefono.	le	la;gli	telefonare a – komu? jej: le
+choice	Signora, ___ porto un caffè?	Le	La;Gli	Pani (komu?): Le
+choice	Il nonno è stanco, ___ aiuto.	lo	gli;le	aiutare + biernik: lo
+choice	Mi presti la penna? Sì, ___ presto.	te la	ti la;me la	ti + la → te la
+choice	Il libro a Marco? ___ do domani.	Glielo	Gli lo;Lo gli	gli + lo → glielo (razem)
+choice	Le chiavi ad Anna? ___ porto io.	Gliele	Le le;Glieli	le + le (chiavi, ż. lm) → gliele
+choice	Mi dai il sale? Sì, ___ do subito.	te lo	me lo;ti lo	tobie + to: te lo

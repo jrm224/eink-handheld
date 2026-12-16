@@ -1,0 +1,27 @@
+topic	Ci i ne	B1
+rule	ci – tam (miejsce):
+rule	  Vai a Roma? Sì, ci vado.
+rule	  – Tak, jadę tam.
+rule	ci + lo/la → ce l':
+rule	  Hai la chiave? – Ce l'ho.
+rule	  – Mam (ją).
+rule	ci i ne stoją przed
+rule	czasownikiem jak lo, la.
+page
+rule	ne – „tego, z tego, o tym”:
+rule	  ilość: Quanti ne vuoi?
+rule	  Ne voglio due. – Chcę
+rule	  dwa (z nich).
+rule	Po polsku często nic:
+rule	  Hai fratelli? Ne ho uno.
+rule	ne = di + coś:
+rule	  Ne parliamo domani.
+rule	  – Porozmawiamy o tym.
+choice	Vai spesso al mare? Sì, ___ vado.	ci	ne;lo;la	al mare = tam: ci
+choice	Quante mele vuoi? ___ voglio tre.	Ne	Ci;Le;Li	ilość (tre): ne
+choice	Hai il biglietto? Sì, ___ l'ho.	ce	ci;ne	ci + l' → ce l'ho
+choice	Parliamo del film? Sì, ___ parliamo.	ne	ci;lo;la	parlare di qualcosa: ne
+choice	Quanti figli hai? ___ ho due.	Ne	Ci;Li;Gli	ilość (due): ne
+choice	Sei stato a Napoli? Sì, ___ sono stato.	ci	ne;lo	a Napoli = tam: ci
+choice	Vuoi del caffè? Sì, ___ prendo un po'.	ne	ci;lo;la	część (un po'): ne
+choice	Vieni a Roma? Sì, ___ vengo.	ci	ne;la;lo	a Roma = tam: ci

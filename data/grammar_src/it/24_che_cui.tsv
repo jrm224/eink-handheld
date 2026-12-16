@@ -1,0 +1,31 @@
+topic	Zaimki che i cui	B1
+rule	che = który, która, które
+rule	– nieodmienne!
+rule	Podmiot i dopełnienie
+rule	bez przyimka:
+rule	  il libro che leggo
+rule	  la ragazza che parla
+rule	  i film che ho visto
+rule	Po polsku przecinek,
+rule	po włosku zwykle bez.
+page
+rule	cui – po przyimku
+rule	(o którym, z którą…):
+rule	  la ragazza con cui esco
+rule	  la città in cui abito
+rule	  il film di cui parlo
+rule	  l'amico a cui scrivo
+rule	Nigdy: con che, di che!
+page
+rule	to, co = quello che:
+rule	  Fai quello che vuoi.
+rule	gdzie = dove lub in cui:
+rule	  la casa dove/in cui abito
+choice	Il libro ___ leggo è bello.	che	cui;quale	dopełnienie bez przyimka: che
+choice	La ragazza con ___ esco è Anna.	cui	che;quale	po przyimku: cui
+choice	È la città in ___ sono nato.	cui	che;dove	po przyimku: cui
+choice	È l'amico ___ ti ho parlato.	di cui	che;a cui	parlare di → di cui
+choice	Ecco l'uomo ___ lavora con me.	che	cui;di cui	podmiot: che
+choice	Fai ___ vuoi.	quello che	che;cui	to, co: quello che
+choice	Il collega a ___ ho scritto è malato.	cui	che;chi	po przyimku: cui
+choice	Il film ___ abbiamo visto era lungo.	che	cui;in cui	dopełnienie bez przyimka: che

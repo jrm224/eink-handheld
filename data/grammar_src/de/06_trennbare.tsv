@@ -1,0 +1,25 @@
+topic	Czasowniki rozdzielne	A2
+rule	Przedrostek: auf-, an-,
+rule	ein-, mit-, fern- odrywa
+rule	się i idzie na KONIEC:
+rule	  aufstehen → Ich stehe
+rule	  um 7 Uhr auf.
+rule	  anrufen → Ich rufe
+rule	  dich an.
+rule	einkaufen → Er kauft ein.
+page
+rule	Akcent na przedrostku:
+rule	  AUFstehen, ANrufen
+rule	Z modalnym i po weil razem:
+rule	  Ich muss früh aufstehen.
+rule	  …, weil er einkauft.
+rule	Nierozdzielne: be-, ver-,
+rule	er-, ent-, ge-, zer-:
+rule	  Ich verstehe dich.
+choice	Ich ___ jeden Tag um 7 auf.	stehe	aufstehe;stehen	aufstehen: stehe … auf
+choice	Er ruft seine Mutter ___.	an	ein;fern	anrufen = dzwonić: ruft … an
+choice	Wir ___ heute im Supermarkt ein.	kaufen	einkaufen;kauft	einkaufen: kaufen … ein
+choice	Ich möchte morgen früh ___.	aufstehen	stehe auf;auf stehen	po modalnym bezokolicznik razem
+choice	Am Abend ___ ich fern.	sehe	fernsehe;sehen	fernsehen: sehe … fern
+choice	Kommst du heute ___?	mit	ein;fern	mitkommen = iść z kimś
+choice	Er ist nicht da, weil er ___.	einkauft	kauft ein	po weil przedrostek razem: einkauft

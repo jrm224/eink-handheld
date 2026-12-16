@@ -1,0 +1,27 @@
+topic	Der, die, das	A1
+rule	Każdy rzeczownik ma rodzaj
+rule	i rodzajnik – uczymy się
+rule	go razem ze słowem.
+rule	  der Tisch (m)
+rule	  die Lampe (ż)
+rule	  das Buch (n)
+rule	  die Bücher (lm = die)
+rule	Rodzaj często inny niż po
+rule	polsku: das Mädchen (n)!
+page
+rule	Nieokreślony (jakiś):
+rule	  ein Tisch, ein Buch
+rule	  eine Lampe
+rule	W lm brak: Bücher.
+rule	Przeczenie: kein / keine
+rule	  Das ist kein Buch.
+rule	Pomoc: -ung, -heit, -keit,
+rule	-schaft = die; -chen = das
+choice	___ Zeitung liegt hier.	Die	Der;Das	-ung = zawsze die
+choice	___ Mädchen spielt.	Das	Die;Der	-chen = das (nawet dziewczyna)
+choice	Das ist ___ Lampe.	eine	ein;einen	die Lampe → eine
+choice	___ Mann ist mein Vater.	Der	Die;Das	der Mann (m)
+choice	Ich habe ___ Auto.	kein	keine;nicht	das Auto → kein
+choice	___ Kinder sind laut.	Die	Der;Das	liczba mnoga = die
+choice	Das ist ___ Freundin.	meine	mein;meinen	die Freundin → meine (jak eine)
+flip	Buch → rodzajnik	das Buch		das Buch, die Bücher

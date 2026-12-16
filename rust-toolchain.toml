@@ -1,0 +1,4 @@
+[toolchain]
+# Xtensa-enabled Rust fork installed by `espup install`. It also ships the
+# regular x86_64 host std, so host unit tests run with the same toolchain.
+channel = "esp"

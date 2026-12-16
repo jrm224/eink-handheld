@@ -1,0 +1,28 @@
+topic	Perfekt – przeszły	A2
+rule	Mówiony czas przeszły:
+rule	haben/sein (2. miejsce) +
+rule	imiesłów na KOŃCU.
+rule	  Ich habe Pizza gegessen.
+rule	Regularne: ge- + temat + -t
+rule	  machen → gemacht
+rule	Nieregularne: ge- … -en
+rule	  sehen → gesehen
+rule	  trinken → getrunken
+page
+rule	Zwykle haben. SEIN przy:
+rule	  ruchu: Ich bin gefahren.
+rule	  zmianie stanu: aufwachen,
+rule	  einschlafen, werden
+rule	  oraz sein, bleiben
+rule	Rozdzielne: ge w środku:
+rule	  aufstehen → aufgestanden
+rule	Bez ge-: -ieren, be-, ver-:
+rule	  studiert, besucht
+choice	Ich ___ nach Berlin gefahren.	bin	habe;hat	fahren = ruch → sein
+choice	Wir ___ Pizza gegessen.	haben	sind;hat	essen → haben
+choice	Er hat gestern viel ___.	gearbeitet	arbeitet;arbeiten	regularny: ge- … -t
+choice	Hast du den Film ___?	gesehen	sah;sieht	sehen → gesehen (nieregularny)
+choice	Sie ___ um 6 Uhr aufgestanden.	ist	hat;haben	zmiana stanu (wstać) → sein
+choice	Ich habe Deutsch ___.	studiert	studierte;studieren	-ieren: bez ge-
+choice	Was hast du gestern ___?	gemacht	machen;macht	machen → gemacht (regularny)
+choice	Ich bin zu Hause ___.	geblieben	blieb;bleiben	bleiben → geblieben (z sein)

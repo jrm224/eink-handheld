@@ -1,0 +1,32 @@
+topic	Czas przyszły (futuro)	A2
+rule	Jedno słowo zamiast
+rule	„będę robić / zrobię”:
+rule	  parlare → parlerò
+rule	  (-are: a → e!)
+rule	  prendere → prenderò
+rule	  dormire → dormirò
+rule	Końcówki: -ò, -ai, -à,
+rule	  -emo, -ete, -anno
+page
+rule	Nieregularne:
+rule	  essere → sarò
+rule	  avere → avrò
+rule	  andare → andrò
+rule	  fare → farò
+rule	  venire → verrò
+rule	  potere → potrò
+rule	  volere → vorrò
+page
+rule	Też przypuszczenie:
+rule	  Sarà vero. – Pewnie
+rule	  to prawda.
+rule	  Avrà 40 anni. – Ma
+rule	  chyba z 40 lat.
+choice	Domani ___ con Marco. (io, parlare)	parlerò	parlerei;parlerà	pewny plan: futuro; -are: a → e; io: -ò
+choice	L'anno prossimo ___ in Italia. (io)	andrò	andrei;andrà	andare → andrò (nieregularny)
+choice	Stasera ___ a casa. (noi, essere)	saremo	sarete;saranno	essere → sarò; noi: saremo
+choice	Che cosa ___ domani? (tu, fare)	farai	farà;farò	fare → farò; tu: farai
+choice	Fra un mese ___ 30 anni. (io)	avrò	avrei;avrà	avere → avrò (nieregularny)
+choice	Marco non risponde: ___ stanco.	sarà	sarò;saranno	przypuszczenie (pewnie jest): sarà
+choice	I miei amici ___ domani. (venire)	verranno	verrebbero;verrà	venire → verrò; loro: verranno
+choice	Se ___ bel tempo, andremo al mare.	farà	farò;faranno	fare bel tempo; 3 os. lp: farà

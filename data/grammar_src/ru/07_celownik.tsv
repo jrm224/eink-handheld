@@ -1,0 +1,26 @@
+topic	Celownik (кому'?)	A2
+rule	Jak w polskim: komu? czemu?
+rule	Końcówki:
+rule	  -а/-я → -е: мама → маме
+rule	  męskie/nijakie → -у/-ю:
+rule	  брату, другу, учителю
+rule	Zaimki: мне, тебе, ему,
+rule	  ей, нам, вам, им
+page
+rule	Inaczej niż po polsku:
+rule	мне нравится = lubię
+rule	  (rzecz = mianownik:
+rule	  мне нравится музыка)
+rule	мне надо = muszę
+rule	мне 20 лет = mam 20 lat
+rule	звонить маме = dzwonić
+rule	  do mamy
+rule	Jak w pol.: мне холодно
+choice	___ нравится музыка.	Мне	Я;Меня;Мной	lubię = мне нравится (komu?)
+choice	Я дам книгу ___.	брату	брат;брата;братом	дать komu? – celownik: -у
+choice	Я позвоню ___.	маме	мама;маму;мамой	звонить komu? (pol. do mamy)
+choice	___ надо работать.	Ему	Он;Его;Него'	musi = ему надо (komu?)
+choice	Тебе ___ этот фильм?	нравится	нравятся;нравлюсь;нравишься	фильм (lp) → нравится
+choice	Мне ___ эти книги.	нравятся	нравится;нравлюсь;нравишься	книги (lm) → нравятся
+choice	Сколько ___ лет?	тебе	ты;тебя;тобо'й	wiek: komu? – тебе (pol. masz)
+choice	Я помогаю ___.	другу	друг;друга;дру'гом	помогать komu? – celownik

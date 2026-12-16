@@ -1,0 +1,28 @@
+topic	можно, нельзя, надо	A2
+rule	Bezosobowo + celownik:
+rule	  мне надо = muszę
+rule	  мне нужно = muszę,
+rule	    potrzebuję
+rule	  можно = można, wolno
+rule	  нельзя = nie wolno,
+rule	    nie można
+rule	+ bezokolicznik:
+rule	  Мне надо работать.
+page
+rule	Potrzebna rzecz:
+rule	нужен/нужна'/нужно/нужны'
+rule	+ mianownik (potrzebny):
+rule	  Мне нужна' машина.
+rule	  Ему нужен врач.
+rule	Przeszły/przyszły:
+rule	  Мне надо было уйти.
+rule	Prośba o zgodę:
+rule	  Можно войти?
+choice	___ надо идти домой.	Мне	Я;Меня;Мной	надо + celownik: мне
+choice	В больнице ___ курить.	нельзя	можно;нужно	zakaz: нельзя = nie wolno
+choice	___ войти? – Да, конечно.	Можно	Нельзя;Нужна';Нужен	prośba o zgodę: можно?
+choice	Мне ___ новая машина.	нужна'	нужен;нужно;нужны'	машина (ż.) → нужна'
+choice	Ему ___ врач.	нужен	нужна';нужно;нужны'	врач (m.) → нужен
+choice	Нам ___ деньги.	нужны'	нужен;нужна';нужно	деньги (lm) → нужны'
+choice	А'нне надо ___ маме.	позвонить	позвонила;позвонит;звонит	надо + bezokolicznik
+choice	Вчера мне надо ___ работать.	было	будет;был;была	przeszły bezosobowy: было

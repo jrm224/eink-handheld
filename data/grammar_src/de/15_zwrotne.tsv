@@ -1,0 +1,27 @@
+topic	Czasowniki zwrotne	A2
+rule	„Się” zmienia się z osobą:
+rule	  ich wasche mich
+rule	  du wäschst dich
+rule	  er/sie/es wäscht sich
+rule	  wir waschen uns
+rule	  ihr wascht euch
+rule	  sie/Sie waschen sich
+rule	Tylko 3. os. i Sie = sich!
+page
+rule	Z drugim dopełnieniem
+rule	zaimek w celowniku (mir):
+rule	  Ich wasche mir die Hände.
+rule	  (myję sobie ręce)
+rule	mich/mir różni się tylko
+rule	przy ich i du.
+rule	Nie zawsze jak w polskim:
+rule	  lernen = uczyć się
+rule	  sich setzen = siadać
+choice	Ich freue ___ auf das Wochenende.	mich	mir;sich	ich → mich
+choice	Wir treffen ___ um acht.	uns	euch;sich	wir → uns
+choice	Sie fühlt ___ heute nicht gut.	sich	ihr;uns	3. osoba → sich
+choice	Ich putze ___ die Zähne.	mir	mich;sich	jest dopełnienie (die Zähne) → celownik: mir
+choice	Setz ___ bitte!	dich	dir;sich	du → dich (siadaj)
+choice	Kannst du ___ die Hände waschen?	dir	dich;sich	jest dopełnienie (die Hände) → celownik: dir
+choice	Freut ihr ___ auf die Ferien?	euch	uns;sich	ihr → euch
+choice	Ich muss ___ beeilen.	mich	mir;sich	sich beeilen = śpieszyć się; ich → mich

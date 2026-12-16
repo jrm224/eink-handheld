@@ -1,0 +1,28 @@
+topic	Godzina i daty	A2
+rule	Godzina: в + liczba + час
+rule	(jak liczebnik + rzecz.):
+rule	  в час (o pierwszej)
+rule	  в два часа' (o drugiej)
+rule	  в пять часов (o piątej)
+rule	Pol. porządkowy (drugiej),
+rule	ros. główny (два).
+rule	Который час? = Która
+rule	  godzina?
+page
+rule	Dni: в + biernik:
+rule	  в сре'ду (w środę)
+rule	Miesiące: в + miejscownik:
+rule	  в мае (w maju)
+rule	Data – porządkowy n.:
+rule	  Сегодня третье мая.
+rule	Kiedy? – dopełniacz:
+rule	  третьего мая (3 maja)
+rule	Rok: в 2020 году'
+choice	Уро'к начинается в два ___.	часа'	час;часов;ча'су	2–4 → dopełniacz lp: часа'
+choice	Мы встретимся в пять ___.	часов	часа';час;часам	5+ → dopełniacz lm: часов
+choice	Фильм начинается в ___. (o 13:00)	час	часа';часов;первый	o pierwszej = в час
+choice	Мы ходим в бассейн в ___.	сре'ду	среда;среде;средой	dzień tygodnia: в + biernik
+choice	Я родился ___ мая. (3)	третьего	третье;третий;третьем	kiedy? data – dopełniacz
+choice	Сегодня ___ мая. (5)	пятое	пятого;пятый;пятая	jaka data? – mianownik nijaki
+choice	Мы поедем в Москву в ___.	мае	май;мая;маем	miesiąc: в + miejscownik
+choice	Который ___?	час	часа';часов;время	Который час? = Która godzina?

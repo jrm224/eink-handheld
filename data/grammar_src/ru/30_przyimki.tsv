@@ -1,0 +1,28 @@
+topic	Przyimki i przypadki	A2
+rule	+ dopełniacz (jak w pol.):
+rule	  для (dla), без (bez)
+rule	  по'сле (po – o czasie!)
+rule	  до (do; przed – czas)
+rule	  у (u), из (z), от (od)
+rule	Inaczej niż po polsku:
+rule	  по'сле уро'ка
+rule	  (pol. po lekcji – M.)
+rule	  до урока = przed lekcją
+page
+rule	+ celownik:
+rule	  к (do – osoby, ku):
+rule	  к врачу (pol. do lekarza)
+rule	  по (po): по улице,
+rule	  по телефону
+rule	+ biernik:
+rule	  через (przez; za – czas)
+rule	  через час = za godzinę
+rule	  через парк (przez park)
+choice	Это подарок для ___.	мамы	маме;маму;мамой	для + dopełniacz (pol. dla mamy)
+choice	Я пью кофе без ___.	молока'	молоко';молоку';молоко'м	без + dopełniacz
+choice	По'сле ___ мы пойдём в кино.	урока	уроке;уро'к;уроком	по'сле + dopełniacz (pol. po lekcji)
+choice	Завтра я иду к ___.	врачу	врача;врачом;врач	к + celownik (pol. do lekarza)
+choice	Он позвонит через ___.	час	часа';ча'су;часом	через + biernik = za (czas)
+choice	Мы гуляли по ___.	городу	го'рода;городе;город	по + celownik
+choice	Я бу'ду до'ма до ___.	ве'чера	вечер;вечеру;вечером	до + dopełniacz
+choice	Мы говорили по ___.	телефону	телефон;телефона;телефоне	по телефону – celownik

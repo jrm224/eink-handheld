@@ -1,0 +1,34 @@
+topic	Godzina i daty	A1
+rule	Che ore sono? Che ora è?
+rule	Liczebnik główny (nie
+rule	porządkowy jak w pl):
+rule	  Sono le tre. – Trzecia.
+rule	  È l'una. – Pierwsza.
+rule	  È mezzogiorno.
+rule	  le tre e dieci – 3:10
+rule	  le tre e un quarto – 3:15
+rule	  le tre e mezza – 3:30
+page
+rule	  le quattro meno un quarto
+rule	  – 3:45
+rule	O której? a + rodzajnik:
+rule	  alle otto, all'una
+rule	  a mezzogiorno
+page
+rule	Data: il + liczba główna,
+rule	miesiąc w mianowniku,
+rule	małą literą:
+rule	  il 3 maggio – 3 maja
+rule	  ale: il primo gennaio
+rule	Dni tygodnia bez przyimka:
+rule	lunedì – w poniedziałek
+rule	il lunedì – w poniedziałki
+rule	Rok: nel 2024
+choice	Che ore sono? – ___ le tre.	Sono	È;Ha	godziny: sono le …
+choice	È ___ una. (13:00)	l'	la;le	pierwsza: è l'una
+choice	Sono le sei meno ___. (5:45)	un quarto	tre quarti;mezza	za kwadrans: meno un quarto
+choice	La lezione comincia ___ nove.	alle	a;le	o której: alle
+choice	Ci vediamo ___ una.	all'	alla;alle	o pierwszej: all'una
+choice	Sono nato ___ 1990.	nel	in;il	rok: nel
+choice	Oggi è ___ 5 maggio.	il	lo;nel	data: il + liczba
+choice	Il mio compleanno è il ___ marzo.	primo	uno;prima	1. dzień miesiąca: il primo

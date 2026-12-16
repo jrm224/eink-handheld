@@ -1,0 +1,26 @@
+topic	кто-то i кто-нибудь	B1
+rule	-то = konkretny, ale
+rule	nieznany (pol. ktoś, coś):
+rule	  Кто-то звонил.
+rule	  (był ktoś, nie wiem kto)
+rule	кто-нибудь = obojętnie
+rule	kto (pol. ktokolwiek):
+rule	  Купи что-нибудь.
+page
+rule	кто-нибудь: pytania,
+rule	  prośby, przyszłość:
+rule	  Ты был где-нибудь?
+rule	кто-то: przeszłość
+rule	  i teraźniejszość:
+rule	  Он где-то здесь.
+rule	кто-то, что-то, где-то,
+rule	  когда-то, какой-то
+rule	Odmiana: кого'-то, чем-то
+choice	Тебе ___ звонил, но я не знаю кто.	кто-то	кто-нибудь;никто	konkretna osoba, nieznana: кто-то
+choice	Купи ___ на у'жин. (obojętnie co)	что-нибудь	что-то;ничего	obojętnie co, prośba: что-нибудь
+choice	Ключи ___ здесь, я их видел.	где-то	где-нибудь;нигде	konkretne miejsce, nieznane: где-то
+choice	Ты ___ был в Италии? (kiedykolwiek)	когда-нибудь	когда-то;никогда	pytanie, kiedykolwiek
+choice	Она ___ жила' в Польше. (dawno)	когда-то	когда-нибудь;никогда	kiedyś dawno, w przeszłości: когда-то
+choice	Он купил ___ книгу.	каку'ю-то	какой-нибудь;какой-то;кака'я-то	przeszłość, biernik ż.: каку'ю-то
+choice	Она думает о ___.	чём-то	что-то;чем-то;чего'-то	о + miejscownik: о чём-то (o czymś)
+choice	Я видел ___ в па'рке. (kogoś)	кого'-то	кто-то;кому'-то	видеть kogo? – biernik: кого'-то

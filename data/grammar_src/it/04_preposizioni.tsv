@@ -1,0 +1,34 @@
+topic	Przyimki ściągnięte	A1
+rule	Przyimek + rodzajnik
+rule	łączą się w jedno słowo:
+rule	  di + il = del
+rule	  a + il = al
+rule	  da + il = dal
+rule	  in + il = nel
+rule	  su + il = sul
+rule	Tak samo z lo, la, l', i,
+rule	gli, le: dello, alla, nei…
+page
+rule	di – czyj?, z czego:
+rule	  il libro del professore
+rule	a – do, o godzinie:
+rule	  al cinema, alle otto
+rule	da – do/u kogoś, od:
+rule	  vado dal medico
+rule	in – w, do:
+rule	  nel cassetto, nella borsa
+rule	su – na: sul tavolo
+page
+rule	Miasta, kraje: zwykle bez
+rule	rodzajnika – bez ściągania:
+rule	  a Roma, in Italia
+rule	con – zwykle osobno:
+rule	  con il, con la
+choice	Il libro è ___ tavolo.	sul	sulla;sui;sullo	su + il = sul
+choice	Domani vado ___ medico.	dal	dalla;dallo;dai	da + il = dal (do osoby: da)
+choice	Le chiavi sono ___ borsa.	nella	nel;nello;nelle	in + la = nella
+choice	Ci vediamo ___ otto.	alle	al;agli;alla	godzina: a + le (ore) = alle
+choice	È la macchina ___ professore.	del	dello;della;dei	di + il = del
+choice	Torno ___ ufficio alle sei.	dall'	dal;dalla;dallo	da + l' (samogłoska) = dall'
+choice	Vado ___ stazione.	alla	al;allo;all'	a + la = alla
+choice	Il latte è ___ frigo.	nel	nello;nella;negli	in + il = nel

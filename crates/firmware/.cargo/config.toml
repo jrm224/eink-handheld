@@ -1,0 +1,22 @@
+# Only applies when cargo is invoked from crates/firmware/ (cargo config is
+# discovered from the current working directory).
+
+[build]
+target = "xtensa-esp32s3-espidf"
+
+[target.xtensa-esp32s3-espidf]
+linker = "ldproxy"
+# `cargo run` flashes and opens the serial monitor. espflash auto-selects the
+# board's native USB-Serial/JTAG port (VID:PID 303a:1001). Override with
+# ESPFLASH_PORT=/dev/ttyACM1 if it ever asks.
+runner = "espflash flash --monitor --flash-size 8mb --partition-table partitions.csv"
+rustflags = ["--cfg", "espidf_time64"]
+
+[unstable]
+build-std = ["std", "panic_abort"]
+
+[env]
+MCU = "esp32s3"
+# ESP-IDF is downloaded once into ~/.espressif and shared between projects.
+ESP_IDF_TOOLS_INSTALL_DIR = "global"
+ESP_IDF_SDKCONFIG_DEFAULTS = { value = "sdkconfig.defaults", relative = true }

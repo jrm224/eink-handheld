@@ -1,0 +1,26 @@
+topic	Celownik (Dativ)	A2
+rule	Dativ = komu? czemu? (Wem?)
+rule	  der → dem   (m)
+rule	  die → der   (ż)
+rule	  das → dem   (n)
+rule	  die → den + -n (lm)
+rule	ein → einem, eine → einer
+rule	Ich gebe dem Kind ein Buch.
+page
+rule	Zawsze z Dativ:
+rule	  mit, bei, von, zu, nach,
+rule	  aus, seit
+rule	Uwaga: mit = z (kimś),
+rule	a po polsku narzędnik!
+rule	  mit dem Bus (autobusem)
+rule	Skróty: zum = zu dem,
+rule	zur = zu der, vom = von dem
+rule	nach Berlin, zu Anna
+choice	Ich fahre mit ___ Bus.	dem	den;der	mit + Dativ: der Bus → dem
+choice	Ich wohne bei ___ Mutter.	meiner	meine;meinem	bei + Dativ: die Mutter → meiner
+choice	Er kommt aus ___ Schule.	der	die;dem	aus + Dativ: die → der
+choice	Ich gebe ___ Kind Wasser.	dem	das;den	komu? – Dativ: das Kind → dem
+choice	Wir gehen ___ Arzt.	zum	zur;zu	der Arzt: zu dem → zum
+choice	Das ist von ___ Freund.	einem	einen;ein	von + Dativ: ein → einem
+choice	Ich spiele mit ___ Kindern.	den	die;der	lm w Dativ: den + -n (Kindern)
+choice	___ hilfst du?	Wem	Wen;Wer	helfen + Dativ: Wem? (komu?)

@@ -1,0 +1,28 @@
+topic	Imiesłowy przysłówkowe	B1
+rule	Jak pol. -ąc i -wszy:
+rule	ndk: temat + -я (-а)
+rule	  читать → чита'я
+rule	  (pol. czytając)
+rule	  говорить → говоря'
+rule	dk: -в
+rule	  прочитать → прочита'в
+rule	  (pol. przeczytawszy)
+rule	Głównie w tekstach.
+page
+rule	Zwrotne: -сь:
+rule	  улыба'ясь, верну'вшись
+rule	Po ж, ш, ч, щ: -а:
+rule	  слышать → слы'ша
+rule	Nie odmieniają się.
+rule	Podmiot – ten sam co
+rule	  w zdaniu (jak w pol.):
+rule	  Чита'я книгу, он ел.
+choice	___ книгу, он пил чай. (czytając)	Чита'я	Прочита'в;Читает;Читать	jednocześnie, ndk: чита'я
+choice	___ письмо, она легла спать.	Написа'в	Писа'ла;Напишет;Написать	najpierw napisała: dk -в
+choice	Он ехал, ___ музыку. (słuchając)	слу'шая	послу'шав;слушает;слушать	jednocześnie, ndk: -я
+choice	___ домой, я позвонил маме. (wróciwszy)	Верну'вшись	Возвраща'ясь;Вернулся;Вернуться	wróciwszy: dk -вшись
+choice	„Сде'лав” = pol. ___	zrobiwszy	robiąc;zrobić;zrobiony	dk + -в = pol. -wszy
+choice	„Говоря'” = pol. ___	mówiąc	mówić;mówiony;mówił	ndk + -я = pol. -ąc
+choice	___ по улице, я встретил друга. (idąc)	Идя'	Шёл;Идти;Иду	идти → идя' (pol. idąc)
+ok	написав
+ok	послушав

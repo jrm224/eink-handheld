@@ -1,0 +1,26 @@
+topic	Biernik (Akkusativ)	A1
+rule	Akkusativ = polski biernik:
+rule	kogo? co? (Wen? Was?)
+rule	Zmienia się TYLKO rodzaj
+rule	męski – reszta bez zmian:
+rule	  der → den
+rule	  ein → einen
+rule	kein/mein → keinen/meinen
+rule	  die, das, eine, ein (n)
+rule	  = jak w mianowniku
+page
+rule	Ich habe einen Bruder.
+rule	Ich sehe den Mann.
+rule	Ich habe eine Schwester.
+rule	Po „es gibt” też biernik:
+rule	  Es gibt einen Park.
+rule	Po sein – mianownik:
+rule	  Das ist der Mann.
+choice	Ich habe ___ Bruder.	einen	ein;einem	der Bruder, biernik: ein → einen
+choice	Ich sehe ___ Mann.	den	der;dem	der Mann, biernik: der → den
+choice	Ich kaufe ___ Tasche.	eine	einen;einer	die Tasche: żeński bez zmian
+choice	Er hat ___ Hund.	keinen	kein;keine	der Hund, biernik: kein → keinen
+choice	Wir trinken ___ Kaffee.	den	der;dem	der Kaffee, biernik: der → den
+choice	Das ist ___ Vater.	mein	meinen;meinem	po sein mianownik: mein Vater
+choice	Es gibt hier ___ Park.	einen	ein;einem	es gibt + biernik: einen Park
+choice	Ich lese ___ Buch.	das	den;dem	das Buch: nijaki bez zmian

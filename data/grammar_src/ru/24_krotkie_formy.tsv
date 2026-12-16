@@ -1,0 +1,26 @@
+topic	Krótkie przymiotniki	B1
+rule	Jak pol. rad, gotów, wart:
+rule	forma krótka – orzeczenie,
+rule	odmiana wg rodzaju/liczby:
+rule	  он рад, она рада,
+rule	  они рады
+rule	  гото'в, гото'ва, гото'вы
+rule	  за'нят, занята', за'няты
+rule	  (pol. zajęty, zajęta)
+page
+rule	должен = musi, powinien:
+rule	  я должен (m.)
+rule	  я должна' (ż.)
+rule	  мы должны' работать
+rule	Też: прав (ma rację),
+rule	  болен (chory), согласен
+rule	  (zgadza się), свободен
+rule	вы (grzecznie) → lm:
+rule	  Вы свободны?
+choice	А'нна очень ___ вас видеть.	рада	рад;рады;радо	А'нна – rodzaj żeński: рада
+choice	Мама сейчас ___.	занята'	за'нят;за'няты;за'нято	мама – ż.: занята'
+choice	Мы ___ работать завтра.	должны'	должен;должна';должно'	мы – lm: должны'
+choice	Она ___ купить хлеб.	должна'	должен;должны';должно'	она – ż.: должна'
+choice	Па'вел, ты ___!	прав	права';пра'вы;право	ty = Paweł (m.): прав = masz rację
+choice	Вы ___ сегодня вечером?	свободны	свободен;свободна;свободно	вы (też pan/pani) → forma lm
+choice	Дети ___ к школе.	гото'вы	гото'в;гото'ва;гото'во	дети – lm: гото'вы

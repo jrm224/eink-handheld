@@ -1,0 +1,97 @@
+bare	pos	headword	pos_pl	pl	ru	pl_ex	note
+punkt	x	der Punkt	rz. m	punkt; kropka	Das ist ein guter Punkt.	To dobry argument.	Pl. die Punkte; Punkt acht = punkt ósma
+gleiche	x			SKIP			forma gleich (osobny wiersz)
+max	x			SKIP			imię
+paris	x			SKIP			nazwa własna
+wach	x		przym.	obudzony; czujny	Bist du noch wach?	Jeszcze nie śpisz?	wach werden = obudzić się
+weilen	x	die Weile	rz. ż	chwila	Das dauert eine Weile.	To trochę potrwa.	Liczone z „Weile”; weil = bo
+wozu	x		przysł.	po co; do czego	Wozu brauchst du das?	Po co ci to?	
+geschrieben	x			SKIP			imiesłów od schreiben
+schwein	x	das Schwein	rz. n	świnia	Das Schwein ist im Stall.	Świnia jest w chlewie.	Pl. die Schweine; Schwein haben = mieć fart
+blöd	x		przym.	głupi; durny	Das war echt blöd.	To było naprawdę głupie.	
+erledigt	x			SKIP			imiesłów od erledigen (osobny wiersz)
+hoffentlich	x		przysł.	miejmy nadzieję	Hoffentlich regnet es nicht.	Oby nie padało.	
+müsst	x			SKIP			forma müssen
+paul	x			SKIP			imię
+schuh	x	der Schuh	rz. m	but	Meine Schuhe sind nass.	Mam mokre buty.	Pl. die Schuhe
+zuhause	x		przysł.	w domu	Ich bin heute zuhause.	Jestem dziś w domu.	też zu Hause; das Zuhause = dom
+bestehen	x		czas. ndk.	istnieć; zdać; nalegać	Ich habe die Prüfung bestanden.	Zdałem egzamin.	bestand – bestanden; bestehen aus = składać się z
+bar	x	die Bar	rz. ż	bar	Wir treffen uns in der Bar.	Spotykamy się w barze.	Pl. die Bars; bar zahlen = płacić gotówką
+erledigen	x		czas. dk.	załatwić; zrobić	Ich erledige das morgen.	Załatwię to jutro.	
+wütend	x		przym.	wściekły	Warum bist du so wütend?	Czemu jesteś taki wściekły?	
+wunderschön	x		przym.	przepiękny	Der Garten ist wunderschön.	Ogród jest przepiękny.	
+leiden	x		czas. ndk.	cierpieć	Er leidet unter Kopfschmerzen.	Cierpi na bóle głowy.	litt – gelitten; ich kann ihn nicht leiden
+reise	x	die Reise	rz. ż	podróż	Gute Reise!	Szczęśliwej podróży!	Pl. die Reisen; ≠ pol. rejs
+gewonnen	x			SKIP			imiesłów od gewinnen
+lage	x	die Lage	rz. ż	sytuacja; położenie	Die Lage ist ernst.	Sytuacja jest poważna.	Pl. die Lagen; in der Lage sein = móc
+beruhigen	x		czas. ndk.	uspokajać	Beruhige dich bitte!	Uspokój się, proszę!	sich beruhigen = uspokoić się
+beschützen	x		czas. ndk.	chronić; bronić	Ich werde dich beschützen.	Będę cię chronić.	
+herzen	x			SKIP			forma das Herz (osobny wiersz)
+treten	x		czas. ndk.	kopać; wchodzić; deptać	Tritt bitte ein!	Wejdź, proszę!	tritt, trat – getreten
+irgendwann	x		przysł.	kiedyś	Irgendwann verstehst du das.	Kiedyś to zrozumiesz.	
+chffffff	x			SKIP			śmieć (kod koloru napisów)
+alex	x			SKIP			imię
+müde	x		przym.	zmęczony; śpiący	Ich bin total müde.	Jestem strasznie zmęczony.	
+jedenfalls	x		przysł.	w każdym razie	Jedenfalls danke für alles.	W każdym razie dzięki za wszystko.	
+bieten	x		czas. ndk.	oferować; dawać	Was bietest du mir?	Co mi proponujesz?	bot – geboten
+tolle	x			SKIP			forma toll (osobny wiersz)
+rüber	x		przysł.	na drugą stronę; tu	Komm mal rüber!	Chodź tu do mnie!	pot. = herüber/hinüber
+rücken	x	der Rücken	rz. m	plecy	Mir tut der Rücken weh.	Bolą mnie plecy.	Pl. die Rücken; czas. rücken = przesuwać
+tschüss	x		wykrz.	cześć; pa	Tschüss, bis morgen!	Pa, do jutra!	
+mitte	x	die Mitte	rz. ż	środek	Wir treffen uns in der Mitte.	Spotkajmy się w połowie drogi.	mitten in = w samym środku
+gast	x	der Gast	rz. m	gość	Heute kommen Gäste.	Dziś przychodzą goście.	Pl. die Gäste
+harry	x			SKIP			imię
+handeln	x		czas. ndk.	działać; handlować	Wir müssen jetzt handeln.	Musimy teraz działać.	es handelt sich um = chodzi o
+irgendetwas	x		zaim.	cokolwiek; coś	Brauchst du irgendetwas?	Potrzebujesz czegoś?	
+richtung	x	die Richtung	rz. ż	kierunek	In welche Richtung?	W którą stronę?	Pl. die Richtungen
+bisher	x		przysł.	dotychczas; jak dotąd	Bisher läuft alles gut.	Jak dotąd wszystko idzie dobrze.	
+unbedingt	x		przysł.	koniecznie	Das musst du unbedingt sehen!	Musisz to koniecznie zobaczyć!	
+traurig	x		przym.	smutny	Warum bist du traurig?	Czemu jesteś smutny?	
+ohr	x	das Ohr	rz. n	ucho	Mein Ohr tut weh.	Boli mnie ucho.	Pl. die Ohren
+gestohlen	x	stehlen	czas. ndk.	kraść	Jemand hat mein Rad gestohlen.	Ktoś ukradł mi rower.	stiehlt, stahl – gestohlen
+wofür	x		przysł.	za co; po co	Wofür ist das?	Do czego to jest?	
+preis	x	der Preis	rz. m	cena; nagroda	Der Preis ist zu hoch.	Cena jest za wysoka.	Pl. die Preise
+erzähl	x			SKIP			tryb rozkazujący od erzählen
+schlechte	x			SKIP			forma schlecht (osobny wiersz)
+kontrolle	x	die Kontrolle	rz. ż	kontrola	Alles unter Kontrolle.	Wszystko pod kontrolą.	Pl. die Kontrollen
+kamera	x	die Kamera	rz. ż	kamera; aparat	Die Kamera läuft.	Kamera nagrywa.	Pl. die Kameras
+nen	x			SKIP			fragment (pot. einen)
+schlaf	x	der Schlaf	rz. m	sen	Ich brauche mehr Schlaf.	Potrzebuję więcej snu.	Traum = sen (marzenie senne)
+beispiel	x	das Beispiel	rz. n	przykład	Gib mir ein Beispiel.	Podaj mi przykład.	Pl. die Beispiele; zum Beispiel = na przykład
+stöhnen	x		czas. ndk.	jęczeć; stękać	Hör auf zu stöhnen!	Przestań jęczeć!	
+erreichen	x		czas. dk.	osiągnąć; dodzwonić się	Ich kann ihn nicht erreichen.	Nie mogę się do niego dodzwonić.	
+boot	x	das Boot	rz. n	łódź; łódka	Wir fahren mit dem Boot.	Płyniemy łódką.	Pl. die Boote; ≠ pol. but
+überraschung	x	die Überraschung	rz. ż	niespodzianka	Was für eine Überraschung!	Co za niespodzianka!	Pl. die Überraschungen
+gelernt	x			SKIP			imiesłów od lernen
+haar	x	das Haar	rz. n	włos; włosy	Sie hat lange Haare.	Ona ma długie włosy.	Pl. die Haare
+volk	x	das Volk	rz. n	naród; lud	Das Volk hat gewählt.	Naród dokonał wyboru.	Pl. die Völker
+sucht	x			SKIP			forma suchen (osobny wiersz)
+flugzeug	x	das Flugzeug	rz. n	samolot	Das Flugzeug landet gleich.	Samolot zaraz wyląduje.	Pl. die Flugzeuge
+dahin	x		przysł.	tam (dokąd); do tego	Wie komme ich dahin?	Jak się tam dostanę?	
+verstecken	x		czas. ndk.	chować; ukrywać	Wo hast du es versteckt?	Gdzie to schowałeś?	sich verstecken = chować się
+weise	x	die Weise	rz. ż	sposób	Auf diese Weise geht es.	W ten sposób się da.	Pl. die Weisen; przym. weise = mądry
+darin	x		przysł.	w tym; w środku	Was ist darin?	Co jest w środku?	
+ewig	x		przym.	wieczny; wiecznie	Das dauert ja ewig!	To trwa wieki!	
+gefangen	x			SKIP			imiesłów od fangen (osobny wiersz)
+sauer	x		przym.	kwaśny; zły (pot.)	Bist du sauer auf mich?	Jesteś na mnie zły?	
+vorsicht	x	die Vorsicht	rz. ż	ostrożność; uwaga!	Vorsicht, Stufe!	Uwaga, stopień!	
+enden	x		czas. ndk.	kończyć się	Der Film endet gut.	Film dobrze się kończy.	
+ben	x			SKIP			imię
+heiße	x			SKIP			forma heißen/heiß (osobne wiersze)
+tote	x	der Tote	rz. m	zmarły; trup	Es gab zwei Tote.	Były dwie ofiary śmiertelne.	die Tote = zmarła; Pl. die Toten
+gehabt	x			SKIP			imiesłów od haben
+zumindest	x		przysł.	przynajmniej	Zumindest regnet es nicht.	Przynajmniej nie pada.	
+träumen	x		czas. ndk.	śnić; marzyć	Ich träume von Urlaub.	Marzę o urlopie.	träumen von = marzyć o
+vermisst	x	vermissen	czas. ndk.	tęsknić; brakować	Ich vermisse dich.	Tęsknię za tobą.	+ biernik: ich vermisse dich
+übel	x		przym.	zły; niedobrze	Mir ist übel.	Niedobrze mi.	nimm es mir nicht übel = nie gniewaj się
+planet	x	der Planet	rz. m	planeta	Die Erde ist ein Planet.	Ziemia jest planetą.	Pl. die Planeten; rodz. męski!
+sowieso	x		przysł.	i tak; tak czy owak	Ich wollte sowieso gehen.	I tak chciałem iść.	
+verschwunden	x			SKIP			imiesłów od verschwinden
+ehre	x	die Ehre	rz. ż	honor; zaszczyt	Es ist mir eine Ehre.	To dla mnie zaszczyt.	
+stell	x			SKIP			tryb rozkazujący od stellen
+gericht	x	das Gericht	rz. n	sąd; danie	Wir sehen uns vor Gericht.	Spotkamy się w sądzie.	Pl. die Gerichte
+versteckt	x			SKIP			imiesłów od verstecken (osobny wiersz)
+gelesen	x			SKIP			imiesłów od lesen
+gekauft	x			SKIP			imiesłów od kaufen
+tante	x	die Tante	rz. ż	ciocia; ciotka	Meine Tante wohnt in Wien.	Moja ciocia mieszka w Wiedniu.	Pl. die Tanten
+wussten	x			SKIP			forma wissen

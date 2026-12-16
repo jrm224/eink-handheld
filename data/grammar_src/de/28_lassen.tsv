@@ -1,0 +1,27 @@
+topic	Czasownik lassen	B1
+rule	lassen + bezokolicznik =
+rule	zlecić komuś, kazać, dać:
+rule	  Ich lasse mein Auto
+rule	  reparieren.
+rule	  (oddaję auto do naprawy)
+rule	Bezokolicznik na KOŃCU,
+rule	bez zu.
+rule	Odmiana: ich lasse,
+rule	du lässt, er lässt (umlaut)
+page
+rule	Też: pozwolić:
+rule	  Lass mich schlafen!
+rule	I: zostawić:
+rule	  Ich lasse das Handy
+rule	  zu Hause.
+rule	Perfekt z bezokolicznikiem:
+rule	  Ich habe es reparieren
+rule	  lassen. (nie: gelassen)
+choice	Ich ___ mein Auto reparieren.	lasse	lässt;lassen	ich lasse
+choice	Er ___ sich die Haare schneiden.	lässt	lasst;lasse	er lässt (z umlautem)
+choice	Wir lassen das Haus ___.	putzen	zu putzen;geputzt	po lassen bezokolicznik bez zu
+choice	___ mich bitte schlafen! (du)	Lass	Lässt;Lasst	rozkaz do du: Lass!
+choice	Ich habe mein Handy zu Hause ___.	gelassen	lassen;lasse	bez bezokolicznika: gelassen (zostawiłem)
+choice	Ich habe das Auto reparieren ___.	lassen	gelassen;lässt	z bezokolicznikiem: … reparieren lassen
+choice	___ du dir die Haare schneiden?	Lässt	Lasst;Lass	pytanie: du lässt
+choice	Die Mutter lässt die Kinder lange ___.	spielen	zu spielen;spielt	pozwala: lassen + bezokolicznik

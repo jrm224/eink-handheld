@@ -1,0 +1,27 @@
+topic	Narzędnik (кем? чем?)	A2
+rule	Jak w polskim: z kim? czym?
+rule	Końcówki:
+rule	  -а/-я → -ой/-ей:
+rule	  мама → мамой
+rule	 męskie/nijakie → -ом/-ем:
+rule	  дру'гом, врачом, окном
+rule	с + N. = z kim: с дру'гом
+rule	Narzędzie bez с:
+rule	  писа'ть ручкой
+page
+rule	Zawód, zmiana – jak w pol.:
+rule	  работать врачом
+rule	  стать учителем
+rule	  он был врачом
+rule	Inaczej: w czasie teraź.
+rule	brak быть → mianownik:
+rule	  Он врач. (pol. jest
+rule	  lekarzem)
+choice	Я иду в кино с ___.	дру'гом	друг;друга;друге	z kim? с + narzędnik: -ом
+choice	Мама работает ___.	врачом	врач;врача;враче	работать кем? – narzędnik
+choice	Он хочет стать ___.	учителем	учитель;учи'теля;учителю	стать кем? – narzędnik: -ем
+choice	Я пишу ___.	ручкой	ручка;ручку;ручке	czym? narzędzie – bez с
+choice	Чай с ___?	молоком	молоко;молока;молоке	с + narzędnik: -о → -ом
+choice	Мы говорили с ___.	сестро'й	сестра';сестру';сестры'	с + narzędnik: -а → -ой
+choice	Раньше он был ___.	студентом	студент;студента;студенту	был кем? – narzędnik
+choice	Мой папа – ___.	врач	врачом;врача;врачу	teraźniejszy bez быть → mianownik

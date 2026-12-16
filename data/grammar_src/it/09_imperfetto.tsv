@@ -1,0 +1,28 @@
+topic	Imperfetto vs passato	B1
+rule	Imperfetto – tło, opis,
+rule	zwyczaj (jak polski
+rule	niedokonany: robiłem):
+rule	  parlare → parlavo
+rule	  avere → avevo
+rule	  dormire → dormivo
+rule	  fare → facevo
+rule	  essere → ero (nieregul.)
+rule	Końcówki: -vo, -vi, -va…
+page
+rule	Passato prossimo – jedno
+rule	zakończone zdarzenie
+rule	(zwykle: zrobiłem).
+rule	Razem: tło + zdarzenie:
+rule	  Leggevo, quando è
+rule	  arrivato Marco.
+rule	Sygnały imperfetto:
+rule	  ogni giorno, sempre,
+rule	  da bambino, mentre
+choice	Da bambino ___ a calcio ogni giorno.	giocavo	ho giocato;gioco	zwyczaj w przeszłości: imperfetto
+choice	Mentre ___, è arrivato Marco.	dormivo	ho dormito;dormo	tło (mentre): imperfetto
+choice	All'improvviso ___ il telefono.	ha suonato	suonava;suona	nagłe, jednorazowe zdarzenie: passato prossimo
+choice	Quando ero piccolo, ___ a Milano.	abitavo	ho abitato;abito	stan/tło w przeszłości: imperfetto
+choice	Da piccola Anna ___ i capelli lunghi.	aveva	ha avuto;ha	opis w przeszłości: imperfetto
+choice	Sabato scorso ___ a Roma per un giorno.	siamo andati	andavamo;andiamo	jedno zakończone zdarzenie: passato prossimo
+choice	Da bambini ogni estate ___ al mare.	andavamo	siamo andati;andremo	zwyczaj (ogni estate): imperfetto
+choice	Mentre io cucinavo, Luca ___ la TV.	guardava	ha guardato;guarda	dwie czynności w tle (mentre): imperfetto

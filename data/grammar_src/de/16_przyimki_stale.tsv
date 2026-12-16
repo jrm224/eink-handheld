@@ -1,0 +1,28 @@
+topic	Przyimki: Akk. i Dat.	A2
+rule	Zawsze z Akk.:
+rule	  für – dla
+rule	  ohne – bez
+rule	  durch – przez (park)
+rule	  gegen – przeciwko
+rule	  um – wokół; o (godz.)
+rule	Uwaga: ohne + Akk., a po
+rule	polsku bez + dopełniacz!
+rule	  ohne meinen Bruder
+page
+rule	Zawsze z Dativ:
+rule	  aus, bei, mit, nach,
+rule	  seit, von, zu
+rule	Mylące pary:
+rule	  nach Hause – do domu
+rule	  zu Hause – w domu
+rule	  bei Anna – u Anny
+rule	  für dich – dla ciebie
+rule	Rodzaj męski: den / dem!
+choice	Das Geschenk ist für ___ Vater.	meinen	meinem;mein	für + Akk.: der Vater → meinen
+choice	Ich gehe nicht ohne ___ Hund.	meinen	meinem;mein	ohne + Akk. (po polsku dopełniacz!)
+choice	Wir gehen durch ___ Park.	den	dem;der	durch + Akk.: der Park → den
+choice	Ich fahre mit ___ Freund nach Berlin.	meinem	meinen;mein	mit + Dat.: der Freund → meinem
+choice	Ich bin gegen ___ Idee.	diese	dieser;diesem	gegen + Akk.: die Idee → diese
+choice	Er wohnt bei ___ Eltern.	seinen	seine;seiner	bei + Dat., lm: seinen Eltern
+choice	Nach der Arbeit gehe ich ___ Hause.	nach	zu;bei	dokąd? do domu = nach Hause
+choice	Am Abend bin ich ___ Hause.	zu	nach;bei	gdzie? w domu = zu Hause

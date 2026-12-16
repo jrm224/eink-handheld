@@ -1,0 +1,24 @@
+topic	Przyimki czasu	A2
+rule	vor + Dat.: przed / temu
+rule	  vor dem Essen
+rule	  vor 3 Tagen = 3 dni temu
+rule	nach + Dat.: po
+rule	  nach der Arbeit
+rule	seit + Dat.: od (i trwa!)
+rule	– z czasem teraźniejszym:
+rule	  Ich wohne seit 2 Jahren
+rule	  hier. (mieszkam od 2 lat)
+page
+rule	ab: od (start, przyszłość)
+rule	  ab Montag, ab 8 Uhr
+rule	bis: do
+rule	  bis Freitag, bis 17 Uhr
+rule	  von 9 bis 17 Uhr
+rule	  Bis morgen! (Do jutra!)
+choice	Ich lerne ___ einem Jahr Deutsch.	seit	vor;ab	trwa do dziś → seit + Präsens
+choice	Ich war ___ zwei Wochen in Rom. (temu)	vor	seit;ab	temu = vor + Dat.
+choice	___ dem Essen putze ich die Zähne.	Nach	Bis;Um	po jedzeniu = nach + Dat.
+choice	Ich arbeite von 9 ___ 17 Uhr.	bis	seit;nach	od … do = von … bis
+choice	___ nächsten Montag habe ich Urlaub.	Ab	Seit;Vor	od (w przyszłości) → ab
+choice	Ich bleibe ___ Sonntag in Berlin.	bis	seit;vor	do niedzieli → bis
+flip	2 lata temu	vor zwei Jahren		vor + Dat. lm

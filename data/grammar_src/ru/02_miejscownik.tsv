@@ -1,0 +1,27 @@
+topic	Miejscownik (где?)	A1
+rule	Jak w polskim: где? о ком?
+rule	Przyimki: в, на, о (об).
+rule	Prawie zawsze końcówka -е
+rule	(po polsku różnie: -ie/-u):
+rule	  Москва → в Москве
+rule	  стол → на столе
+rule	дом → в доме (pol. w domu)
+rule	сын → о сыне (pol. o synu)
+page
+rule	Końcówka -и:
+rule	  Россия → в России
+rule	  тетрадь → в тетради
+rule	Kilka męskich na -у:
+rule	  в лесу', в саду' (pol. -ie)
+rule	Inaczej niż po polsku:
+rule	  на работе = w pracy
+rule	о → об przed samogłoską:
+rule	  об А'нне, об этом
+choice	Я живу в ___.	Москве	Москва;Москву;Москвой	gdzie? в + miejscownik: -а → -е
+choice	Папа сейчас на ___.	работе	работа;работу;работой	на работе = w pracy (miejscownik)
+choice	Мы говорим о ___.	маме	мама;маму;мамы	o kim? о + miejscownik: -а → -е
+choice	Книга лежит на ___.	столе	стол;стола;столом	gdzie? на + miejscownik: -е
+choice	Она учится в ___.	школе	школа;школу;школой	gdzie? в + miejscownik: -а → -е
+choice	Мой брат живёт в ___.	России	Россия;Россию;Россией	Россия → в России
+choice	Дети гуляют в ___.	лесу'	лес;ле'се;ле'са	в лесу' – końcówka -у (pol. w lesie)
+choice	Мы говорим об ___.	А'нне	А'нна;А'нну;А'нной	об + miejscownik: -а → -е
