@@ -394,8 +394,7 @@ impl TodayApp {
                 self.mount_flashcard(deck, ctx)
             }
             Source::German => {
-                let gdue = grammar::due_count(GERMAN.grammar, GERMAN.key_prefix, ctx);
-                if gdue > 0 && (seed % 3 == 0) {
+                if !GERMAN.grammar.is_empty() && (seed % 3 == 0) {
                     GrammarApp::single_item(GERMAN.grammar, GERMAN.tts, GERMAN.key_prefix, GERMAN.title, ctx, seed as u32)
                         .map(|g| Active::Grammar(Box::new(g)))
                 } else {
@@ -403,8 +402,7 @@ impl TodayApp {
                 }
             }
             Source::Italian => {
-                let gdue = grammar::due_count(ITALIAN.grammar, ITALIAN.key_prefix, ctx);
-                if gdue > 0 && (seed % 3 == 0) {
+                if !ITALIAN.grammar.is_empty() && (seed % 3 == 0) {
                     GrammarApp::single_item(ITALIAN.grammar, ITALIAN.tts, ITALIAN.key_prefix, ITALIAN.title, ctx, seed as u32)
                         .map(|g| Active::Grammar(Box::new(g)))
                 } else {

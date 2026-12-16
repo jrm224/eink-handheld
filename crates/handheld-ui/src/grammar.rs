@@ -65,8 +65,15 @@ include!(concat!(env!("OUT_DIR"), "/grammar.rs"));
 const MARGIN: i32 = 6;
 const OPT_H: i32 = 40;
 const NOT_DONE: u8 = 0xFF;
+/// Number of uncompleted topics interleaved together in `Dzisiaj`.
+const FRONTIER_SIZE: usize = 3;
 
-/// A missed item under review: (topic, item, FSRS state).
+/// Minimum distinct mastered items in `topic` to auto-graduate it from `Dzisiaj`.
+fn graduate_threshold(topic: &Topic) -> usize {
+    (topic.items.len() * 3).div_ceil(5).max(1)
+}
+
+/// A tracked grammar item under FSRS review: (topic, item, FSRS state).
 #[derive(Debug, Clone, Copy, PartialEq)]
 struct Rev {
     t: u8,
@@ -74,24 +81,36 @@ struct Rev {
     card: CardState,
 }
 
-/// Saved state: best score per topic and the items under review.
+/// Saved state: best score per topic, which topic rules have been read, and
+/// FSRS state for drilled items.
 struct Progress {
     best: Vec<u8>,
+    seen_rule: u64,
     review: Vec<Rev>,
 }
 
 impl Progress {
     fn key(prefix: &str) -> String {
+        format!("{prefix}gram3")
+    }
+
+    fn key_v2(prefix: &str) -> String {
         format!("{prefix}gram2")
     }
 
     fn load(ctx: &mut dyn Platform, prefix: &str, topics: &[Topic]) -> Self {
         let n_topics = topics.len();
-        let max = 2 + n_topics + 255 * (2 + CARD_STATE_BYTES);
-        let (b, old) = match ctx.load_vec(&Self::key(prefix), max) {
+        let max_v3 = 12 + n_topics + 512 * (2 + CARD_STATE_BYTES);
+        if let Some(b) = ctx.load_vec(&Self::key(prefix), max_v3) {
+            if let Some(p) = Self::decode_v3(&b, topics) {
+                return p;
+            }
+        }
+        // Migrate from v2 (`<prefix>gram2`) or v1 (`<prefix>gram`).
+        let max_old = 2 + n_topics + 255 * (2 + CARD_STATE_BYTES);
+        let (b, old_v1) = match ctx.load_vec(&Self::key_v2(prefix), max_old) {
             Some(b) => (b, false),
-            // Before review schedules: "<prefix>gram" with plain (topic, item) pairs.
-            None => (ctx.load_vec(&format!("{prefix}gram"), max).unwrap_or_default(), true),
+            None => (ctx.load_vec(&format!("{prefix}gram"), max_old).unwrap_or_default(), true),
         };
         let mut r = Reader::new(&b);
         let n = r.u8().unwrap_or(0) as usize;
@@ -100,30 +119,78 @@ impl Progress {
             None => (Vec::new(), &[][..]),
         };
         best.resize(n_topics, NOT_DONE);
+        let mut seen_rule: u64 = 0;
+        for (idx, (b, t)) in best.iter_mut().zip(topics).enumerate() {
+            if *b != NOT_DONE {
+                *b = (*b).min(t.items.len() as u8);
+                if idx < 64 {
+                    seen_rule |= 1u64 << idx;
+                }
+                // Earlier `Dzisiaj` single-item runs could accidentally write `best = 1`
+                // after a single question; treat sub-threshold scores as in-progress so
+                // the topic stays in the active frontier until genuinely mastered.
+                if (*b as usize) < graduate_threshold(t) {
+                    *b = NOT_DONE;
+                }
+            }
+        }
+        let review = if old_v1 {
+            rest.chunks_exact(2).map(|c| Rev { t: c[0], i: c[1], card: CardState::default() }).collect()
+        } else {
+            rest.chunks_exact(2 + CARD_STATE_BYTES)
+                .map(|c| Rev { t: c[0], i: c[1], card: CardState::from_bytes(c[2..].try_into().unwrap()) })
+                .collect()
+        };
+        let mut p = Self { best, seen_rule, review };
+        p.review.retain(|r| topics.get(r.t as usize).is_some_and(|t| (r.i as usize) < t.items.len()));
+        p
+    }
+
+    fn decode_v3(b: &[u8], topics: &[Topic]) -> Option<Self> {
+        let mut r = Reader::new(b);
+        let n = r.u8()? as usize;
+        let mut best = r.take(n)?.to_vec();
+        best.resize(topics.len(), NOT_DONE);
         for (b, t) in best.iter_mut().zip(topics) {
             if *b != NOT_DONE {
                 *b = (*b).min(t.items.len() as u8);
             }
         }
-        let review = if old {
-            rest.chunks_exact(2).map(|c| Rev { t: c[0], i: c[1], card: CardState::default() }).collect()
-        } else {
-            rest.chunks_exact(2 + CARD_STATE_BYTES).map(|c| Rev { t: c[0], i: c[1], card: CardState::from_bytes(c[2..].try_into().unwrap()) }).collect()
-        };
-        let mut p = Self { best, review };
-        // Corrupt saves, or a firmware update that shortened a topic: drop
-        // what no longer exists instead of indexing past the end.
-        p.review.retain(|r| topics.get(r.t as usize).is_some_and(|t| (r.i as usize) < t.items.len()));
-        p
+        let seen_lo = r.u32()? as u64;
+        let seen_hi = r.u32()? as u64;
+        let seen_rule = seen_lo | (seen_hi << 32);
+        let count = r.u16()? as usize;
+        let mut review = Vec::with_capacity(count.min(512));
+        for _ in 0..count {
+            let chunk = r.take(2 + CARD_STATE_BYTES)?;
+            review.push(Rev { t: chunk[0], i: chunk[1], card: CardState::from_bytes(chunk[2..].try_into().unwrap()) });
+        }
+        review.retain(|rev| topics.get(rev.t as usize).is_some_and(|t| (rev.i as usize) < t.items.len()));
+        Some(Self { best, seen_rule, review })
     }
 
     fn save(&self, ctx: &mut dyn Platform, prefix: &str) {
         let mut w = Writer::new();
-        w.u8(self.best.len() as u8).bytes(&self.best);
-        for r in self.review.iter().take(255) {
+        w.u8(self.best.len() as u8)
+            .bytes(&self.best)
+            .u32(self.seen_rule as u32)
+            .u32((self.seen_rule >> 32) as u32);
+        let n = self.review.len().min(512);
+        w.u16(n as u16);
+        for r in self.review.iter().take(n) {
             w.bytes(&[r.t, r.i]).bytes(&r.card.to_bytes());
         }
         ctx.save(&Self::key(prefix), &w.finish());
+    }
+
+    fn rule_seen(&self, topic: usize) -> bool {
+        self.best.get(topic).is_some_and(|&b| b != NOT_DONE) || (topic < 64 && (self.seen_rule & (1u64 << topic)) != 0)
+    }
+
+    fn mark_rule_seen(&mut self, topic: usize) {
+        if topic < 64 {
+            self.seen_rule |= 1u64 << topic;
+        }
     }
 
     /// Items due on `today`, most overdue first.
@@ -133,16 +200,24 @@ impl Progress {
         v.into_iter().map(|r| (r.t, r.i)).collect()
     }
 
-    /// Grades a reviewed item (adds it when first missed).
-    fn grade(&mut self, key: (u8, u8), right: bool, today: u16) {
+    fn has_item(&self, key: (u8, u8)) -> bool {
+        self.review.iter().any(|r| (r.t, r.i) == key)
+    }
+
+    /// Grades an item in FSRS. `track_new_right`: if true (used in `Dzisiaj`),
+    /// even first-time correct answers are entered into FSRS so they graduate
+    /// topics and return at spaced intervals instead of repeating randomly.
+    fn grade(&mut self, key: (u8, u8), right: bool, today: u16, track_new_right: bool) {
         let fsrs = crate::srs::Fsrs::default();
         let pos = self.review.iter().position(|r| (r.t, r.i) == key);
         match (pos, right) {
-            (None, true) => {}
-            (None, false) => {
+            (None, true) if !track_new_right => {}
+            (None, _) => {
                 let mut card = CardState::default();
-                crate::srs::answer(&fsrs, &mut card, 0, Grade::Again, today);
-                card.due = today;
+                crate::srs::answer(&fsrs, &mut card, 0, if right { Grade::Good } else { Grade::Again }, today);
+                if !right {
+                    card.due = today;
+                }
                 self.review.push(Rev { t: key.0, i: key.1, card });
             }
             (Some(p), _) => {
@@ -151,6 +226,24 @@ impl Progress {
                 if !right {
                     card.due = today;
                 }
+            }
+        }
+    }
+
+    /// Auto-graduates `topic` once enough distinct items have been answered
+    /// correctly and scheduled past `today`, so the next topic enters the frontier.
+    fn maybe_graduate(&mut self, topic: usize, topics: &[Topic], today: u16) {
+        let Some(t) = topics.get(topic) else { return };
+        let mastered = self
+            .review
+            .iter()
+            .filter(|r| r.t as usize == topic && r.card.due > today)
+            .count();
+        if mastered >= graduate_threshold(t) {
+            let b = &mut self.best[topic];
+            let score = (mastered as u8).min(t.items.len() as u8);
+            if *b == NOT_DONE || score > *b {
+                *b = score;
             }
         }
     }
@@ -226,6 +319,13 @@ pub struct GrammarApp {
     order: Vec<usize>,
     /// The library's rows ([`Self::refresh_menu`]).
     rows: Vec<Row>,
+    /// True when launched for a single exercise inside `Dzisiaj`: tracks every
+    /// item in FSRS, auto-graduates topics, and runs a 1-item drill after any
+    /// first-time rule intro.
+    single_mode: bool,
+    /// When `single_mode` starts on `View::Rule`, this is the 1 drill item to
+    /// launch as soon as the user finishes reading the rule card.
+    pending_single: Option<(u8, u8)>,
 }
 
 /// A row of the lesson library.
@@ -248,8 +348,14 @@ pub enum Level {
 }
 
 impl GrammarApp {
-    /// Opens straight onto a single drill item for `Dzisiaj`: the most overdue
-    /// review item if any, else a random item from a finished or next topic.
+    /// Opens straight onto a single grammar exercise for `Dzisiaj`, using an
+    /// interleaved 3-topic frontier (A1 -> B2):
+    /// - Interleaves due FSRS reviews with fresh items from up to 3 uncompleted
+    ///   frontier topics so you practice real discrimination (not blocked drills).
+    /// - The very first time a topic enters `Dzisiaj`, shows its short Polish
+    ///   rule card first, then drops straight into that topic's drill item.
+    /// - Every answered item enters FSRS, and once >=60% of a topic's items are
+    ///   mastered the topic auto-graduates and pulls the next topic into the mix.
     pub fn single_item(
         topics: &'static [Topic],
         lang: &'static str,
@@ -263,31 +369,68 @@ impl GrammarApp {
         }
         let mut app = Self::new(topics, lang, prefix, title, ctx);
         app.seed = seed.max(1);
+        app.single_mode = true;
+
         let due = app.progress.due(app.today);
-        let (pair, review) = if let Some(&first) = due.first() {
-            (first, true)
+        let frontier: Vec<usize> = app
+            .order
+            .iter()
+            .copied()
+            .filter(|&t| app.progress.best[t] == NOT_DONE)
+            .take(FRONTIER_SIZE)
+            .collect();
+
+        // Collect unseen items across the active 3-topic frontier.
+        let mut unseen: Vec<(u8, u8)> = Vec::new();
+        for &t in &frontier {
+            for i in 0..topics[t].items.len() {
+                let pair = (t as u8, i as u8);
+                if !app.progress.has_item(pair) {
+                    unseen.push(pair);
+                }
+            }
+        }
+
+        // Balance due FSRS reviews (~65%) with fresh frontier items (~35%) so
+        // reviews stay caught up while new concepts steadily roll in.
+        let pick_due = !due.is_empty() && (unseen.is_empty() || (seed % 3 != 0));
+        let pair = if pick_due {
+            due[0]
+        } else if !unseen.is_empty() {
+            // Pick a frontier topic evenly (by topic, not weighted by item count),
+            // then pick an unseen item within that topic.
+            let active_topics: Vec<usize> = frontier
+                .iter()
+                .copied()
+                .filter(|&t| unseen.iter().any(|&(ut, _)| ut as usize == t))
+                .collect();
+            let chosen_t = active_topics[(seed as usize) % active_topics.len()];
+            let t_items: Vec<(u8, u8)> = unseen.into_iter().filter(|&(ut, _)| ut as usize == chosen_t).collect();
+            t_items[((seed >> 4) as usize) % t_items.len()]
         } else {
-            let mut candidates: Vec<(u8, u8)> = Vec::new();
+            // Every frontier item is already tracked & not due yet: fall back to
+            // a random item from completed/frontier topics for extra practice.
+            let mut pool: Vec<(u8, u8)> = Vec::new();
             for &t in &app.order {
-                if app.progress.best[t] != NOT_DONE {
+                if app.progress.best[t] != NOT_DONE || frontier.contains(&t) {
                     for i in 0..topics[t].items.len() {
-                        candidates.push((t as u8, i as u8));
+                        pool.push((t as u8, i as u8));
                     }
                 }
             }
-            if candidates.is_empty() {
-                if let Some(&t) = app.order.first() {
-                    for i in 0..topics[t].items.len() {
-                        candidates.push((t as u8, i as u8));
-                    }
-                }
-            }
-            if candidates.is_empty() {
+            if pool.is_empty() {
                 return None;
             }
-            (candidates[(seed as usize) % candidates.len()], false)
+            pool[(seed as usize) % pool.len()]
         };
-        app.start_drill(alloc::vec![pair], review);
+
+        let topic = pair.0 as usize;
+        if !app.progress.rule_seen(topic) && !topics[topic].rule.is_empty() {
+            app.pending_single = Some(pair);
+            app.view = View::Rule { topic, page: 0 };
+        } else {
+            app.start_drill(alloc::vec![pair], true);
+        }
         Some(app)
     }
 
@@ -313,6 +456,8 @@ impl GrammarApp {
             today: ctx.today(),
             order: Vec::new(),
             rows: Vec::new(),
+            single_mode: false,
+            pending_single: None,
         };
         app.order = (0..topics.len()).collect();
         app.order.sort_by_key(|&t| topics[t].level);
@@ -382,9 +527,17 @@ impl GrammarApp {
         let d = &mut self.drill;
         d.state = Answer::Done { picked, right };
         d.correct += right as usize;
-        // Lessons add missed items; Powtórka (and misses anywhere) grade them.
-        if d.review || !right {
-            self.progress.grade(d.set[d.pos], right, self.today);
+        let pair = d.set[d.pos];
+        // In `Dzisiaj` (`single_mode`) every item enters FSRS and can auto-graduate its topic.
+        // In standalone lessons, missed items and Powtórka reviews update FSRS.
+        if self.single_mode || d.review || !right {
+            self.progress.grade(pair, right, self.today, self.single_mode);
+        }
+        if self.single_mode {
+            self.progress.mark_rule_seen(pair.0 as usize);
+            if right {
+                self.progress.maybe_graduate(pair.0 as usize, self.topics, self.today);
+            }
         }
         self.progress.save(ctx, self.prefix);
         AppAction::REDRAW
@@ -415,8 +568,10 @@ impl GrammarApp {
             return AppAction::REDRAW;
         }
         let (total, correct, review) = (d.set.len(), d.correct, d.review);
-        if !review {
-            let b = &mut self.progress.best[d.set[0].0 as usize];
+        if !review && !self.single_mode {
+            let topic = d.set[0].0 as usize;
+            self.progress.mark_rule_seen(topic);
+            let b = &mut self.progress.best[topic];
             if *b == NOT_DONE || (correct as u8) > *b {
                 *b = correct as u8;
             }
@@ -554,8 +709,14 @@ impl App for GrammarApp {
                 SystemEvent::TouchTap { y, .. } if (y as i32) < Bar::NORMAL.hit_top() => AppAction::None,
                 _ if page + 1 < self.topics[topic].rule.len() => self.go(View::Rule { topic, page: page + 1 }),
                 _ => {
-                    let set = (0..self.topics[topic].items.len()).map(|i| (topic as u8, i as u8)).collect();
-                    self.start_drill(set, false)
+                    self.progress.mark_rule_seen(topic);
+                    self.progress.save(ctx, self.prefix);
+                    if let Some(pair) = self.pending_single.take() {
+                        self.start_drill(alloc::vec![pair], true)
+                    } else {
+                        let set = (0..self.topics[topic].items.len()).map(|i| (topic as u8, i as u8)).collect();
+                        self.start_drill(set, false)
+                    }
                 }
             },
             View::Explain(_, ref mut text) => {
@@ -722,7 +883,7 @@ mod tests {
         assert_eq!(due_count(GRAMMAR_RU, "", &mut p), n - correct);
         // A right answer in Powtórka schedules the item days ahead.
         if let Some(&key) = g.progress.due(g.today).first() {
-            g.progress.grade(key, true, g.today);
+            g.progress.grade(key, true, g.today, false);
             assert!(!g.progress.due(g.today).contains(&key));
             assert!(g.progress.due(g.today + 30).contains(&key));
         }
@@ -796,5 +957,68 @@ mod tests {
         // Saved again in the current format, it reads back the same.
         prog.save(&mut p, "");
         assert_eq!(Progress::load(&mut p, "", GRAMMAR_RU).review, prog.review);
+    }
+
+    #[test]
+    fn frontier_interleaves_introduces_rules_and_graduates() {
+        let mut p = MemoryPlatform::on_day(100);
+        let mut seen_topics = alloc::collections::BTreeSet::new();
+        let mut rule_intros = 0usize;
+
+        // Run 24 single-item exercises through `Dzisiaj` answering every item correctly.
+        for step in 0..24u32 {
+            let mut g = GrammarApp::single_item(GRAMMAR_RU, "ru-RU", "", "Русский", &mut p, step * 7 + 1).unwrap();
+            if let View::Rule { topic, .. } = g.view {
+                rule_intros += 1;
+                seen_topics.insert(topic);
+                // Advance through all rule pages -> launches the 1-item drill.
+                while matches!(g.view, View::Rule { .. }) {
+                    g.render(&mut DisplayBuffer::new());
+                    g.handle_event(&press(Button::Power), &mut p);
+                }
+            }
+            assert_eq!(g.view, View::Drill);
+            assert_eq!(g.drill.set.len(), 1);
+            let topic = g.drill.set[0].0 as usize;
+            seen_topics.insert(topic);
+
+            // Answer correctly!
+            let it = g.current();
+            if it.kind == GKind::Choice {
+                let right_idx = g.options().iter().position(|&o| o == it.answer).unwrap();
+                g.answer(right_idx, &mut p);
+            } else {
+                g.handle_event(&press(Button::Power), &mut p); // Pokaż
+                g.answer(1, &mut p); // Znam
+            }
+            g.handle_event(&press(Button::Power), &mut p); // -> Summary
+            assert!(g.is_summary());
+        }
+
+        // Must interleave across multiple topics AND auto-graduate at least one topic into #4!
+        assert!(seen_topics.len() >= 4, "expected >=4 topics seen (auto-graduated into topic #4), got {seen_topics:?}");
+        // Each newly introduced topic shows its rule card exactly once.
+        assert_eq!(rule_intros, seen_topics.len(), "each new topic should show its rule exactly once");
+
+        let prog = Progress::load(&mut p, "", GRAMMAR_RU);
+        let graduated = prog.best.iter().filter(|&&b| b != NOT_DONE).count();
+        assert!(graduated >= 1, "expected at least one auto-graduated topic");
+        // All answered items were tracked in FSRS and scheduled into the future (not due today).
+        assert!(prog.review.len() >= 18);
+        assert!(prog.due(100).is_empty());
+    }
+
+    #[test]
+    fn v2_migration_clears_phantom_one_item_completion() {
+        let mut p = MemoryPlatform::on_day(100);
+        // Simulate old gram2 where topic 0 had best=1 (from old Dzisiaj bug) and topic 1 had best=7 (real lesson).
+        let mut w = Writer::new();
+        w.u8(2).u8(1).u8(7);
+        p.save("rugram2", &w.finish());
+        let prog = Progress::load(&mut p, "ru", GRAMMAR_RU);
+        assert_eq!(prog.best[0], NOT_DONE, "phantom 1/8 score cleared so topic 0 re-enters frontier");
+        assert!(prog.rule_seen(0), "rule already marked seen");
+        assert_eq!(prog.best[1], 7, "genuinely completed topic preserved");
+        assert!(prog.rule_seen(1));
     }
 }
