@@ -58,6 +58,18 @@ if command -v gh >/dev/null 2>&1; then
   exit 0
 fi
 
+if [[ -z "${GITHUB_TOKEN:-}" && -f "$HOME/.git-credentials-eink" ]]; then
+  GITHUB_TOKEN=$(python3 -c '
+import os, urllib.parse
+p = os.path.expanduser("~/.git-credentials-eink")
+for line in open(p):
+    u = urllib.parse.urlparse(line.strip())
+    if u.hostname == "github.com" and u.password:
+        print(urllib.parse.unquote(u.password))
+        break
+')
+fi
+
 if [[ -z "${GITHUB_TOKEN:-}" ]]; then
   echo "ERROR: Set GITHUB_TOKEN (with Contents: Write on $REPO) to publish via curl." >&2
   echo "       Or upload $BIN manually to https://github.com/$REPO/releases/new?tag=$TAG" >&2
