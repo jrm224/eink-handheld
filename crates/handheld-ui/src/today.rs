@@ -18,7 +18,10 @@ use embedded_graphics::primitives::{PrimitiveStyle, Rectangle, RoundedRectangle}
 use crate::app::{App, AppAction, AppId, Platform, RedrawScope, SystemEvent};
 use crate::blob::{Reader, Writer};
 use crate::config::{DeviceConfig, DeviceMode};
-use crate::deck::{Language, GERMAN, ITALIAN, RUSSIAN, RUSSIAN_SENTENCES, SCRABBLE_2, SCRABBLE_3, SCRABBLE_COURSES};
+use crate::deck::{
+    Language, GERMAN, GERMAN_SENTENCES, ITALIAN, ITALIAN_SENTENCES, RUSSIAN, RUSSIAN_SENTENCES,
+    SCRABBLE_2, SCRABBLE_3, SCRABBLE_COURSES,
+};
 use crate::display::{DisplayBuffer, WIDTH};
 use crate::flashcards::FlashcardApp;
 use crate::grammar::{self, GrammarApp};
@@ -393,10 +396,14 @@ impl TodayApp {
             Source::HeadsUp => PostflopApp::mistake_count_for(PfPack::HeadsUp, ctx),
             Source::Scrabble => SCRABBLE_COURSES.iter().map(|l| crate::flashcards::stats(l, ctx).due).sum(),
             Source::German => {
-                crate::flashcards::stats(&GERMAN, ctx).due + grammar::due_count(GERMAN.grammar, GERMAN.key_prefix, ctx)
+                crate::flashcards::stats(&GERMAN, ctx).due
+                    + crate::flashcards::stats(&GERMAN_SENTENCES, ctx).due
+                    + grammar::due_count(GERMAN.grammar, GERMAN.key_prefix, ctx)
             }
             Source::Italian => {
-                crate::flashcards::stats(&ITALIAN, ctx).due + grammar::due_count(ITALIAN.grammar, ITALIAN.key_prefix, ctx)
+                crate::flashcards::stats(&ITALIAN, ctx).due
+                    + crate::flashcards::stats(&ITALIAN_SENTENCES, ctx).due
+                    + grammar::due_count(ITALIAN.grammar, ITALIAN.key_prefix, ctx)
             }
         }
     }
@@ -456,22 +463,28 @@ impl TodayApp {
                 let deck = self.pick_scrabble(ctx);
                 self.mount_flashcard(deck, ctx)
             }
-            Source::German => {
-                if !GERMAN.grammar.is_empty() && (seed % 3 == 0) {
+            Source::German => match seed % 3 {
+                0 if !GERMAN.grammar.is_empty() => {
                     GrammarApp::single_item(GERMAN.grammar, GERMAN.tts, GERMAN.key_prefix, GERMAN.title, ctx, seed as u32)
                         .map(|g| Active::Grammar(Box::new(g)))
-                } else {
-                    self.mount_flashcard(&GERMAN, ctx)
+                        .or_else(|| self.mount_flashcard(&GERMAN, ctx))
                 }
-            }
-            Source::Italian => {
-                if !ITALIAN.grammar.is_empty() && (seed % 3 == 0) {
+                1 => self
+                    .mount_flashcard(&GERMAN_SENTENCES, ctx)
+                    .or_else(|| self.mount_flashcard(&GERMAN, ctx)),
+                _ => self.mount_flashcard(&GERMAN, ctx),
+            },
+            Source::Italian => match seed % 3 {
+                0 if !ITALIAN.grammar.is_empty() => {
                     GrammarApp::single_item(ITALIAN.grammar, ITALIAN.tts, ITALIAN.key_prefix, ITALIAN.title, ctx, seed as u32)
                         .map(|g| Active::Grammar(Box::new(g)))
-                } else {
-                    self.mount_flashcard(&ITALIAN, ctx)
+                        .or_else(|| self.mount_flashcard(&ITALIAN, ctx))
                 }
-            }
+                1 => self
+                    .mount_flashcard(&ITALIAN_SENTENCES, ctx)
+                    .or_else(|| self.mount_flashcard(&ITALIAN, ctx)),
+                _ => self.mount_flashcard(&ITALIAN, ctx),
+            },
         }
     }
 
@@ -918,6 +931,44 @@ mod tests {
             }
         }
         assert!(poker_hits > pf_hits * 2, "expected Poker (5x) >> Postflop (1x), got {poker_hits} vs {pf_hits}");
+    }
+
+    #[test]
+    fn german_and_italian_sentences_unlock_and_mix_into_dzisiaj() {
+        let mut p = MemoryPlatform::on_day(100);
+        // Before learning any German word, Zdania DE has 0 unlocked cards.
+        assert_eq!(crate::flashcards::stats(&GERMAN_SENTENCES, &mut p).total, 0);
+        assert_eq!(crate::flashcards::stats(&ITALIAN_SENTENCES, &mut p).total, 0);
+
+        // Learn 1 German word and 1 Italian word -> unlocks 1 sentence card in each.
+        let mut de = FlashcardApp::new(&GERMAN);
+        de.on_mount(&mut p);
+        de.handle_event(&SystemEvent::ButtonPress { button: Button::Power, long_press: false }, &mut p);
+        assert_eq!(crate::flashcards::stats(&GERMAN_SENTENCES, &mut p).total, 1);
+
+        let mut it = FlashcardApp::new(&ITALIAN);
+        it.on_mount(&mut p);
+        it.handle_event(&SystemEvent::ButtonPress { button: Button::Power, long_press: false }, &mut p);
+        assert_eq!(crate::flashcards::stats(&ITALIAN_SENTENCES, &mut p).total, 1);
+
+        // Enable only German in Dzisiaj and confirm words, Zdania DE, and grammar all appear.
+        apply_weights(&mut p, 25, [0, 0, 0, 0, 0, 0, 0, 3, 0]);
+        let mut app = TodayApp::new();
+        app.on_mount(&mut p);
+        let (mut saw_word, mut saw_sent, mut saw_gram) = (false, false, false);
+        for _ in 0..40 {
+            app.next_exercise(&mut p);
+            match &app.view {
+                View::Exercise(Active::Grammar(_)) => saw_gram = true,
+                View::Exercise(Active::Flashcard { app: fc, .. }) => {
+                    let mut fb = DisplayBuffer::new();
+                    fc.render(&mut fb);
+                    if fc.is_sentence() { saw_sent = true; } else { saw_word = true; }
+                }
+                _ => {}
+            }
+        }
+        assert!(saw_word && saw_sent && saw_gram, "expected all 3 German modes: word={saw_word} sent={saw_sent} gram={saw_gram}");
     }
 
     #[test]

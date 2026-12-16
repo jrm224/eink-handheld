@@ -62,9 +62,9 @@ pub enum Front {
 pub static RUSSIAN: Language =
     Language { title: "Russian", native: "Русский", deck: DECK_RU, tts: "ru-RU", adverb: "po rosyjsku", key_prefix: "", front: Front::Word, grammar: crate::grammar::GRAMMAR_RU, sentences: Some(&RUSSIAN_SENTENCES) };
 pub static GERMAN: Language =
-    Language { title: "German", native: "Deutsch", deck: DECK_DE, tts: "de-DE", adverb: "po niemiecku", key_prefix: "de_", front: Front::Word, grammar: crate::grammar::GRAMMAR_DE, sentences: None };
+    Language { title: "German", native: "Deutsch", deck: DECK_DE, tts: "de-DE", adverb: "po niemiecku", key_prefix: "de_", front: Front::Word, grammar: crate::grammar::GRAMMAR_DE, sentences: Some(&GERMAN_SENTENCES) };
 pub static ITALIAN: Language =
-    Language { title: "Italian", native: "Italiano", deck: DECK_IT, tts: "it-IT", adverb: "po włosku", key_prefix: "it_", front: Front::Word, grammar: crate::grammar::GRAMMAR_IT, sentences: None };
+    Language { title: "Italian", native: "Italiano", deck: DECK_IT, tts: "it-IT", adverb: "po włosku", key_prefix: "it_", front: Front::Word, grammar: crate::grammar::GRAMMAR_IT, sentences: Some(&ITALIAN_SENTENCES) };
 
 /// Russian example sentences, Polish on the front (in the Russian course menu).
 pub static RUSSIAN_SENTENCES: Language = Language {
@@ -75,6 +75,32 @@ pub static RUSSIAN_SENTENCES: Language = Language {
     adverb: "po rosyjsku",
     key_prefix: "zd_",
     front: Front::Sentence { words: &RUSSIAN },
+    grammar: &[],
+    sentences: None,
+};
+
+/// German example sentences, Polish on the front (in the German course menu).
+pub static GERMAN_SENTENCES: Language = Language {
+    title: "Zdania DE",
+    native: "Zdania PL → DE",
+    deck: DECK_DE,
+    tts: "de-DE",
+    adverb: "po niemiecku",
+    key_prefix: "de_zd_",
+    front: Front::Sentence { words: &GERMAN },
+    grammar: &[],
+    sentences: None,
+};
+
+/// Italian example sentences, Polish on the front (in the Italian course menu).
+pub static ITALIAN_SENTENCES: Language = Language {
+    title: "Zdania IT",
+    native: "Zdania PL → IT",
+    deck: DECK_IT,
+    tts: "it-IT",
+    adverb: "po włosku",
+    key_prefix: "it_zd_",
+    front: Front::Sentence { words: &ITALIAN },
     grammar: &[],
     sentences: None,
 };
@@ -103,6 +129,11 @@ mod tests {
         assert_eq!(DECK_PL_3.len(), 1519);
         assert_eq!(DECK_PL_7.len(), 1000);
         assert_eq!(DECK_PL_Z.len(), 1000);
+        for lang in LANGUAGES {
+            for c in lang.deck {
+                assert!(!c.pl_ex.is_empty(), "{} rank {} missing pl_ex", lang.title, c.rank);
+            }
+        }
         for lang in LANGUAGES.into_iter().chain(SCRABBLE_COURSES) {
             assert!(lang.deck.windows(2).all(|w| w[0].rank < w[1].rank), "{}", lang.title);
             for c in lang.deck {

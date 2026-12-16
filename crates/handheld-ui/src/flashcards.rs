@@ -228,6 +228,11 @@ impl FlashcardApp {
         self.view == View::Done
     }
 
+    /// True when this flashcard session is a `Zdania` (PL -> target sentence) deck.
+    pub fn is_sentence(&self) -> bool {
+        matches!(self.lang.front, Front::Sentence { .. })
+    }
+
     fn meta_key(&self) -> alloc::string::String {
         format!("{}meta", self.lang.key_prefix)
     }
