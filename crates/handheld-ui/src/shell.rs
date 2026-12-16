@@ -7,6 +7,7 @@ use alloc::string::ToString;
 use crate::app::{App, AppAction, AppId, Platform, RedrawScope, SystemEvent, BACK_ZONE_X};
 use crate::chat::{self, ChatEvent};
 use crate::chat_app::ChatApp;
+use crate::config::{DeviceConfig, DeviceMode};
 use crate::display::DisplayBuffer;
 use crate::gemini_app::{self, GeminiApp};
 use crate::languages::LanguagesApp;
@@ -35,7 +36,14 @@ impl Shell {
     pub fn new(mut platform: Box<dyn Platform>) -> Self {
         chat::Log::restore(platform.as_mut());
         today::restore_badge(platform.as_mut());
-        Self { launcher: Launcher::new(), active: None, platform, media: [None, None], locked: false }
+        let cfg = DeviceConfig::load(platform.as_mut());
+        let mut launcher = Launcher::new();
+        launcher.set_config(cfg);
+        let mut s = Self { launcher, active: None, platform, media: [None, None], locked: false };
+        if cfg.mode == DeviceMode::TodayOnly {
+            s.switch_to(AppId::Today);
+        }
+        s
     }
 
     /// A line from the phone. The app it belongs to handles it if open;
@@ -43,6 +51,19 @@ impl Shell {
     pub fn phone(&mut self, msg: &FromPhone) -> Option<RedrawScope> {
         match msg {
             FromPhone::Chat(ChatEvent::Clock { utc_offset_s, .. }) => crate::time::set_utc_offset(*utc_offset_s),
+            FromPhone::Config(cfg) => {
+                cfg.save(self.platform.as_mut());
+                self.launcher.set_config(*cfg);
+                if cfg.mode == DeviceMode::TodayOnly && self.current() != AppId::Today {
+                    self.switch_to(AppId::Today);
+                } else if let Some(app) = self.active.as_mut() {
+                    app.phone(msg, self.platform.as_mut());
+                }
+                return Some(RedrawScope::Partial);
+            }
+            FromPhone::DailyWeights { goal, weights } => {
+                today::apply_weights(self.platform.as_mut(), *goal, *weights);
+            }
             // Replayed when Media Remote opens.
             FromPhone::Media(MediaLine::NowPlaying(_)) => self.media[0] = Some(msg.clone()),
             FromPhone::Media(MediaLine::Sampling(_)) => self.media[1] = Some(msg.clone()),
@@ -121,8 +142,14 @@ impl Shell {
         *event
     }
 
-    /// PWR double-click: leave the open app for the launcher (from any depth).
+    /// PWR double-click: leave the open app for home (Launcher in Launcher mode,
+    /// or `Dzisiaj` Home in `TodayOnly` focus mode).
     pub fn go_home(&mut self) -> Option<RedrawScope> {
+        let cfg = DeviceConfig::load(self.platform.as_mut());
+        if cfg.mode == DeviceMode::TodayOnly {
+            self.switch_to(AppId::Today);
+            return Some(RedrawScope::Partial);
+        }
         self.active.as_ref()?;
         self.switch_to(AppId::Launcher);
         Some(RedrawScope::Partial)
@@ -160,7 +187,11 @@ impl Shell {
             old.on_unmount(self.platform.as_mut());
         }
         let mut app: Box<dyn App> = match target {
-            AppId::Launcher => return,
+            AppId::Launcher => {
+                let cfg = DeviceConfig::load(self.platform.as_mut());
+                self.launcher.set_config(cfg);
+                return;
+            }
             AppId::Today => Box::new(TodayApp::new()),
             AppId::Languages => Box::new(LanguagesApp::new()),
             AppId::Scrabble => Box::new(LanguagesApp::scrabble()),
@@ -405,5 +436,26 @@ mod tests {
         s.handle_event(&SystemEvent::ButtonPress { button: Button::Power, long_press: false });
         s.render(&mut b);
         assert_ne!(a.as_bytes()[..], b.as_bytes()[..]);
+    }
+
+    #[test]
+    fn today_only_mode_boots_directly_into_dzisiaj_and_ble_config_switches_modes() {
+        // Persist TodayOnly mode before booting Shell -> opens directly into TodayApp!
+        let mut p = MemoryPlatform::on_day(100);
+        let cfg = DeviceConfig { mode: DeviceMode::TodayOnly, ..DeviceConfig::default() };
+        cfg.save(&mut p);
+        let mut s = Shell::new(Box::new(p));
+        assert_eq!(s.current(), AppId::Today);
+        // Back on Today Home stays in TodayOnly mode; PWR double-click also stays in Today.
+        assert_eq!(s.handle_event(&SystemEvent::Back), None);
+        assert_eq!(s.current(), AppId::Today);
+        assert_eq!(s.go_home(), Some(RedrawScope::Partial));
+        assert_eq!(s.current(), AppId::Today);
+
+        // Phone pushes CF switching back to Launcher mode with a 3-app custom layout!
+        assert_eq!(s.phone_line("CF\t0\tradar,-,-,-,poker,-,-,-,today"), Some(RedrawScope::Partial));
+        assert_eq!(s.handle_event(&SystemEvent::Back), Some(RedrawScope::Partial));
+        assert_eq!(s.current(), AppId::Launcher);
+        assert_eq!(s.launcher.config().installed_count(), 3);
     }
 }

@@ -291,6 +291,8 @@ class LinkService : Service() {
                 if (WaListener.instance?.contactUnread() == false) enqueue("U")
                 Notes.onHello(this) { enqueue(it) }
                 MediaApps.hello { enqueue(it) }
+                if (Store.takePendingConfigSync(this)) enqueue(Store.configLine(this))
+                if (Store.takePendingWeightsSync(this)) enqueue(Store.dailyWeightsLine(this))
                 // A hello means the handheld (re)started: nothing it was
                 // playing or talking about is on its screen any more.
                 stopSpeech()

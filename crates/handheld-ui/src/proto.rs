@@ -11,6 +11,7 @@ use core::fmt;
 
 use crate::app::AppId;
 use crate::chat::ChatEvent;
+use crate::config::DeviceConfig;
 
 /// Newline inside a protocol field.
 pub const NL: char = '\u{1F}';
@@ -47,6 +48,10 @@ pub enum FromPhone {
     Explanation { id: u32, text: String },
     /// `FM` `FL` `FT` `FE`: Flight Radar map tiles, live aircraft, routes and errors.
     Flight(FlightLine),
+    /// `CF\t<mode 0|1>\t<slot0,...,slot8>`: device mode & 3x3 launcher layout from phone.
+    Config(DeviceConfig),
+    /// `DW\t<goal>\t<w0,...,w8>`: `Dzisiaj` daily goal + relative topic weights (0..5).
+    DailyWeights { goal: u16, weights: [u8; 9] },
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -269,6 +274,25 @@ impl FromPhone {
             }
             "FT" => FromPhone::Flight(FlightLine::Route { callsign: f.req()?, route: f.req()? }),
             "FE" => FromPhone::Flight(FlightLine::Error(f.req()?)),
+            "CF" => {
+                let mode_v: u8 = f.0.next()?.parse().ok()?;
+                let csv = f.req()?;
+                FromPhone::Config(DeviceConfig::from_wire(mode_v, &csv)?)
+            }
+            "DW" => {
+                let goal: u16 = f.0.next()?.parse().ok()?;
+                let csv = f.req()?;
+                let mut weights = [0u8; 9];
+                let mut count = 0usize;
+                for (i, tok) in csv.split(',').take(9).enumerate() {
+                    weights[i] = tok.trim().parse::<u8>().ok()?.min(5);
+                    count += 1;
+                }
+                if count != 9 || weights.iter().all(|&w| w == 0) {
+                    return None;
+                }
+                FromPhone::DailyWeights { goal: goal.clamp(5, 200), weights }
+            }
             _ => return None,
         })
     }
@@ -291,6 +315,8 @@ impl FromPhone {
                 _ => AppId::Languages,
             },
             FromPhone::Flight(_) => AppId::FlightRadar,
+            FromPhone::Config(_) => return None,
+            FromPhone::DailyWeights { .. } => AppId::Today,
         })
     }
 }
@@ -546,11 +572,26 @@ mod tests {
         let fl = p("FL\t10\t12\tWarszawa\tLOT281\u{1F}SP-LWA\u{1F}B738\u{1F}BOEING 737\u{1F}WAW-LHR\u{1F}110\u{1F}60\u{1F}280\u{1F}31000\u{1F}440\u{1F}500\u{1F}85\u{1F}310").unwrap();
         let FromPhone::Flight(FlightLine::List { zoom, radius_km, place, aircraft }) = fl else { panic!("{fl:?}") };
         assert_eq!((zoom, radius_km, place.as_str(), aircraft.len(), aircraft[0].callsign.as_str(), aircraft[0].alt_ft), (10, 12, "Warszawa", 1, "LOT281", 31000));
+        let cf = p("CF\t1\tradar,-,poker,-,-,-,-,-,today").unwrap();
+        assert_eq!(cf.owner(AppId::Launcher), None);
+        let FromPhone::Config(cfg) = cf else { panic!("{cf:?}") };
+        assert_eq!(cfg.mode, crate::config::DeviceMode::TodayOnly);
+        assert_eq!(cfg.slots[0], Some(AppId::FlightRadar));
+        assert_eq!(cfg.slots[1], None);
+        assert_eq!(cfg.slots[8], Some(AppId::Today));
+        let dw = p("DW\t40\t5,2,3,1,0,0,4,0,2").unwrap();
+        assert_eq!(dw.owner(AppId::Launcher), Some(AppId::Today));
+        assert_eq!(dw, FromPhone::DailyWeights { goal: 40, weights: [5, 2, 3, 1, 0, 0, 4, 0, 2] });
     }
 
     #[test]
     fn short_and_malformed_lines_are_rejected() {
-        for l in ["NT\t5", "NT\t5\tT", "PA\t1", "PA\t1\tz\ta\tb\tc", "TT\t1", "PQ\tx\ta\tb", "NK\t-1", "ML\tp", "MN\tapp", "RC\t1"] {
+        for l in [
+            "NT\t5", "NT\t5\tT", "PA\t1", "PA\t1\tz\ta\tb\tc", "TT\t1", "PQ\tx\ta\tb",
+            "NK\t-1", "ML\tp", "MN\tapp", "RC\t1",
+            "CF\t2\tradar,-,-,-,-,-,-,-,-", "CF\t0\t-,-,-,-,-,-,-,-,-", "CF\t0\tradar,poker",
+            "DW\t25\t0,0,0,0,0,0,0,0,0", "DW\t25\t1,2,3", "DW\tx\t1,1,1,1,1,1,1,1,1",
+        ] {
             assert_eq!(FromPhone::parse(l), None, "{l:?}");
         }
         assert!(FromPhone::parse("RX\tx").is_some(), "old summary format");

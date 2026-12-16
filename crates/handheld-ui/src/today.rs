@@ -17,6 +17,7 @@ use embedded_graphics::primitives::{PrimitiveStyle, Rectangle, RoundedRectangle}
 
 use crate::app::{App, AppAction, AppId, Platform, RedrawScope, SystemEvent};
 use crate::blob::{Reader, Writer};
+use crate::config::{DeviceConfig, DeviceMode};
 use crate::deck::{Language, GERMAN, ITALIAN, RUSSIAN, RUSSIAN_SENTENCES, SCRABBLE_2, SCRABBLE_3, SCRABBLE_COURSES};
 use crate::display::{DisplayBuffer, WIDTH};
 use crate::flashcards::FlashcardApp;
@@ -30,9 +31,12 @@ use crate::text::{self, Face};
 use crate::widgets::{self, Bar, INK};
 
 const STORAGE_KEY: &str = "dz1";
-const VERSION: u8 = 3;
+const VERSION: u8 = 4;
 const DEFAULT_GOAL: u16 = 25;
 const GOAL_STEPS: [u16; 8] = [10, 15, 20, 25, 30, 50, 75, 100];
+/// Relative frequency weights cycled on the handheld (`0` = off, `1..=5` = relative share).
+const WEIGHT_STEPS: [u8; 5] = [0, 1, 2, 3, 5];
+const DEFAULT_WEIGHT: u8 = 2;
 
 /// Packed `(today << 16) | goal` for the Launcher's Dzisiaj tile badge.
 static BADGE: AtomicU32 = AtomicU32::new(DEFAULT_GOAL as u32);
@@ -51,6 +55,16 @@ fn publish_badge(today: u16, goal: u16) {
 pub fn restore_badge(ctx: &mut dyn Platform) {
     let st = DailyState::load(ctx);
     publish_badge(st.today, st.goal);
+}
+
+/// Applies daily goal + per-source weights pushed from the phone (`DW`).
+pub fn apply_weights(ctx: &mut dyn Platform, goal: u16, weights: [u8; 9]) {
+    let mut st = DailyState::load(ctx);
+    st.goal = goal.clamp(5, 200);
+    if weights.iter().any(|&w| w > 0) {
+        st.weights = weights.map(|w| w.min(5));
+    }
+    st.save(ctx);
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -80,6 +94,10 @@ impl Source {
         Source::Italian,
     ];
 
+    pub fn index(self) -> usize {
+        Source::ALL.iter().position(|&s| s == self).unwrap_or(0)
+    }
+
     pub fn bit(self) -> u16 {
         1 << (self as u8)
     }
@@ -108,10 +126,24 @@ pub struct DailyState {
     pub high_score_day: u16,
     pub goal_streak: u16,
     pub last_goal_day: u16,
-    pub sources: u16,
+    /// Relative frequency weights (`0..=5`) indexed by [`Source::ALL`] order.
+    pub weights: [u8; 9],
 }
 
 impl DailyState {
+    fn weights_from_mask(sources: u16) -> [u8; 9] {
+        let mut weights = [0u8; 9];
+        for (i, &src) in Source::ALL.iter().enumerate() {
+            if (sources & src.bit()) != 0 {
+                weights[i] = DEFAULT_WEIGHT;
+            }
+        }
+        if weights.iter().all(|&w| w == 0) {
+            weights[0] = DEFAULT_WEIGHT;
+        }
+        weights
+    }
+
     fn default_for(ctx: &mut dyn Platform) -> Self {
         let mut sources = Source::Russian.bit()
             | Source::Sentences.bit()
@@ -136,14 +168,14 @@ impl DailyState {
             high_score_day: 0,
             goal_streak: 0,
             last_goal_day: 0,
-            sources,
+            weights: Self::weights_from_mask(sources),
         }
     }
 
     pub fn load(ctx: &mut dyn Platform) -> Self {
         let now = ctx.today();
         let mut st = ctx
-            .load_vec(STORAGE_KEY, 32)
+            .load_vec(STORAGE_KEY, 40)
             .and_then(|b| Self::decode(&b))
             .unwrap_or_else(|| Self::default_for(ctx));
         st.roll_day(now);
@@ -165,14 +197,14 @@ impl DailyState {
             .u16(self.high_score_day)
             .u16(self.goal_streak)
             .u16(self.last_goal_day)
-            .u16(self.sources);
+            .bytes(&self.weights);
         w.finish()
     }
 
     fn decode(bytes: &[u8]) -> Option<Self> {
         let mut r = Reader::new(bytes);
         let ver = r.u8()?;
-        if ver != 1 && ver != 2 && ver != VERSION {
+        if !(1..=VERSION).contains(&ver) {
             return None;
         }
         let day = r.u16()?;
@@ -182,15 +214,27 @@ impl DailyState {
         let high_score_day = r.u16()?;
         let goal_streak = r.u16()?;
         let last_goal_day = r.u16()?;
-        let mut sources = r.u16()?;
-        // Upgrading from v1/v2: enable Postflop & HeadsUp automatically if Poker was enabled.
-        if ver == 1 && (sources & Source::Poker.bit()) != 0 {
-            sources |= Source::Postflop.bit();
-        }
-        if ver < 3 && (sources & Source::Poker.bit()) != 0 {
-            sources |= Source::HeadsUp.bit();
-        }
-        Some(Self { day, today, goal, high_score, high_score_day, goal_streak, last_goal_day, sources })
+        let weights = if ver >= 4 {
+            let slice = r.take(9)?;
+            let mut w = [0u8; 9];
+            for (dst, &src) in w.iter_mut().zip(slice) {
+                *dst = src.min(5);
+            }
+            if w.iter().all(|&v| v == 0) {
+                w[0] = DEFAULT_WEIGHT;
+            }
+            w
+        } else {
+            let mut sources = r.u16()?;
+            if ver == 1 && (sources & Source::Poker.bit()) != 0 {
+                sources |= Source::Postflop.bit();
+            }
+            if ver < 3 && (sources & Source::Poker.bit()) != 0 {
+                sources |= Source::HeadsUp.bit();
+            }
+            Self::weights_from_mask(sources)
+        };
+        Some(Self { day, today, goal, high_score, high_score_day, goal_streak, last_goal_day, weights })
     }
 
     fn roll_day(&mut self, now: u16) {
@@ -224,15 +268,29 @@ impl DailyState {
         hit_goal
     }
 
-    fn enabled(&self, s: Source) -> bool {
-        self.sources & s.bit() != 0
+    pub fn weight(&self, s: Source) -> u8 {
+        self.weights[s.index()]
     }
 
-    fn toggle(&mut self, s: Source) {
-        let next = self.sources ^ s.bit();
-        if next != 0 {
-            self.sources = next;
+    fn enabled(&self, s: Source) -> bool {
+        self.weight(s) > 0
+    }
+
+    fn total_weight(&self) -> u32 {
+        self.weights.iter().map(|&w| w as u32).sum()
+    }
+
+    /// Cycles a topic's relative frequency `0 (Wył.) -> 1x -> 2x -> 3x -> 5x -> 0`.
+    /// Never turns off the last active source.
+    fn cycle_weight(&mut self, s: Source) {
+        let idx = s.index();
+        let cur = self.weights[idx];
+        let pos = WEIGHT_STEPS.iter().position(|&v| v == cur).unwrap_or(1);
+        let mut next = WEIGHT_STEPS[(pos + 1) % WEIGHT_STEPS.len()];
+        if next == 0 && self.weights.iter().filter(|&&w| w > 0).count() <= 1 {
+            next = WEIGHT_STEPS[1];
         }
+        self.weights[idx] = next;
     }
 
     fn next_goal(&mut self) {
@@ -278,6 +336,7 @@ enum View {
 pub struct TodayApp {
     view: View,
     state: DailyState,
+    device_mode: DeviceMode,
     settings_menu: ListMenu,
     due_total: usize,
     last_source: Option<Source>,
@@ -292,6 +351,9 @@ impl Default for TodayApp {
 
 impl TodayApp {
     pub fn new() -> Self {
+        let mut weights = [0u8; 9];
+        weights[Source::Russian.index()] = DEFAULT_WEIGHT;
+        weights[Source::Poker.index()] = DEFAULT_WEIGHT;
         Self {
             view: View::Home,
             state: DailyState {
@@ -302,9 +364,10 @@ impl TodayApp {
                 high_score_day: 0,
                 goal_streak: 0,
                 last_goal_day: 0,
-                sources: Source::Russian.bit() | Source::Poker.bit(),
+                weights,
             },
-            settings_menu: ListMenu::new(1 + Source::ALL.len(), 34, true),
+            device_mode: DeviceMode::Launcher,
+            settings_menu: ListMenu::new(2 + Source::ALL.len(), 34, true),
             due_total: 0,
             last_source: None,
             rng: 0xD215_1A11_7733_1234,
@@ -431,15 +494,17 @@ impl TodayApp {
             self.view = View::Home;
             return;
         }
-        // Build weighted candidate list: sources with due reviews get higher weight,
-        // while still interleaving Poker and fresh practice so sessions stay varied.
+        // Build weighted candidate list: user-configured relative weight (1..=5)
+        // boosted when reviews are due, with gentle repeat-avoidance so sessions
+        // feel varied while still honoring high-weight topics.
         let mut cands: Vec<(Source, u32)> = enabled
             .iter()
             .map(|&s| {
                 let due = Self::due_for(s, ctx);
-                let mut w: u32 = if due > 0 { 6 } else { 2 };
+                let base = (self.state.weight(s) as u32) * 10;
+                let mut w: u32 = base * if due > 0 { 2 } else { 1 };
                 if self.last_source == Some(s) && enabled.len() > 1 {
-                    w = (w / 3).max(1);
+                    w = (w * 3 / 4).max(1);
                 }
                 (s, w)
             })
@@ -482,7 +547,8 @@ impl TodayApp {
     // --- Rendering ---------------------------------------------------------
 
     fn render_home(&self, fb: &mut DisplayBuffer) {
-        widgets::header(fb, "< Dzisiaj");
+        let title = if self.device_mode == DeviceMode::TodayOnly { "Dzisiaj" } else { "< Dzisiaj" };
+        widgets::header(fb, title);
         let progress = format!("{} / {}", self.state.today, self.state.goal);
         text::draw_centered(fb, Face::Huge, &progress, 32, WIDTH as i32);
 
@@ -538,17 +604,34 @@ impl TodayApp {
     }
 
     fn render_settings(&self, fb: &mut DisplayBuffer) {
-        let mut items = Vec::with_capacity(1 + Source::ALL.len());
+        let mut items = Vec::with_capacity(2 + Source::ALL.len());
         items.push(MenuItem {
             title: format!("Cel dzienny: {}", self.state.goal),
             detail: String::from("dotknij, aby zmienić"),
         });
+        items.push(MenuItem {
+            title: format!("Tryb: {}", self.device_mode.label()),
+            detail: String::from(if self.device_mode == DeviceMode::TodayOnly {
+                "start prosto w Dzisiaj"
+            } else {
+                "pełna siatka aplikacji"
+            }),
+        });
+        let total_w = self.state.total_weight().max(1);
         for src in Source::ALL {
-            let on = self.state.enabled(src);
-            items.push(MenuItem {
-                title: format!("{}{}", if on { "✓ " } else { "  " }, src.label()),
-                detail: String::from(if on { "włączone" } else { "wyłączone" }),
-            });
+            let w = self.state.weight(src);
+            if w > 0 {
+                let pct = ((w as u32) * 100 + total_w / 2) / total_w;
+                items.push(MenuItem {
+                    title: String::from(src.label()),
+                    detail: format!("waga {w}x (~{pct}%)"),
+                });
+            } else {
+                items.push(MenuItem {
+                    title: String::from(src.label()),
+                    detail: String::from("wyłączone"),
+                });
+            }
         }
         self.settings_menu.render(fb, "< Ustawienia", "", &items);
     }
@@ -561,6 +644,7 @@ impl App for TodayApp {
 
     fn on_mount(&mut self, ctx: &mut dyn Platform) {
         self.state = DailyState::load(ctx);
+        self.device_mode = DeviceConfig::load(ctx).mode;
         publish_badge(self.state.today, self.state.goal);
         self.rng = (ctx.now_unix() as u64) ^ ((self.state.today as u64) << 16) ^ 0xD215_1A11;
         if self.rng == 0 {
@@ -606,6 +690,18 @@ impl App for TodayApp {
     }
 
     fn phone(&mut self, msg: &FromPhone, ctx: &mut dyn Platform) -> Option<RedrawScope> {
+        match msg {
+            FromPhone::DailyWeights { .. } => {
+                self.state = DailyState::load(ctx);
+                self.refresh_due(ctx);
+                return Some(RedrawScope::Partial);
+            }
+            FromPhone::Config(cfg) => {
+                self.device_mode = cfg.mode;
+                return Some(RedrawScope::Partial);
+            }
+            _ => {}
+        }
         match &mut self.view {
             View::Exercise(a) => a.as_app_mut().phone(msg, ctx),
             _ => None,
@@ -615,7 +711,13 @@ impl App for TodayApp {
     fn handle_event(&mut self, event: &SystemEvent, ctx: &mut dyn Platform) -> AppAction {
         match &mut self.view {
             View::Home => match *event {
-                SystemEvent::Back => AppAction::SwitchApp(AppId::Launcher),
+                SystemEvent::Back => {
+                    if self.device_mode == DeviceMode::TodayOnly {
+                        AppAction::None
+                    } else {
+                        AppAction::SwitchApp(AppId::Launcher)
+                    }
+                }
                 SystemEvent::ButtonPress { button: Button::Boot, long_press: false } => {
                     self.view = View::Settings;
                     AppAction::REDRAW
@@ -658,9 +760,19 @@ impl App for TodayApp {
                     self.state.save(ctx);
                     AppAction::REDRAW
                 }
+                MenuAction::Select(1) => {
+                    let mut cfg = DeviceConfig::load(ctx);
+                    cfg.mode = match cfg.mode {
+                        DeviceMode::Launcher => DeviceMode::TodayOnly,
+                        DeviceMode::TodayOnly => DeviceMode::Launcher,
+                    };
+                    cfg.save(ctx);
+                    self.device_mode = cfg.mode;
+                    AppAction::REDRAW
+                }
                 MenuAction::Select(i) => {
-                    if let Some(&src) = Source::ALL.get(i - 1) {
-                        self.state.toggle(src);
+                    if let Some(&src) = Source::ALL.get(i - 2) {
+                        self.state.cycle_weight(src);
                         self.state.save(ctx);
                     }
                     AppAction::REDRAW
@@ -744,7 +856,9 @@ mod tests {
         app.on_mount(&mut p);
         // Set goal = 2 and enable Russian + Poker so we can complete 2 exercises quickly.
         app.state.goal = 2;
-        app.state.sources = Source::Russian.bit() | Source::Poker.bit();
+        app.state.weights = [0; 9];
+        app.state.weights[Source::Russian.index()] = 2;
+        app.state.weights[Source::Poker.index()] = 2;
         app.state.save(&mut p);
 
         let pwr = SystemEvent::ButtonPress { button: Button::Power, long_press: false };
@@ -769,6 +883,44 @@ mod tests {
     }
 
     #[test]
+    fn weights_persist_migrate_from_v3_and_bias_sampling() {
+        let mut p = MemoryPlatform::on_day(60);
+        // Simulate legacy v3 blob with Russian + Poker enabled.
+        let mut w = Writer::new();
+        w.u8(3).u16(60).u16(5).u16(25).u16(12).u16(59).u16(2).u16(59).u16(Source::Russian.bit() | Source::Poker.bit());
+        p.save(STORAGE_KEY, &w.finish());
+        let st = DailyState::load(&mut p);
+        assert_eq!(st.weight(Source::Russian), DEFAULT_WEIGHT);
+        assert_eq!(st.weight(Source::Poker), DEFAULT_WEIGHT);
+        assert_eq!(st.weight(Source::Scrabble), 0);
+
+        // Apply custom weights (Poker 5x, Postflop 1x, rest 0) via phone DW helper.
+        let mut weights = [0u8; 9];
+        weights[Source::Poker.index()] = 5;
+        weights[Source::Postflop.index()] = 1;
+        apply_weights(&mut p, 30, weights);
+        let st2 = DailyState::load(&mut p);
+        assert_eq!(st2.goal, 30);
+        assert_eq!(st2.weight(Source::Poker), 5);
+        assert_eq!(st2.weight(Source::Postflop), 1);
+
+        // Sample 100 exercises: Poker (5x) should appear much more often than Postflop (1x).
+        let mut app = TodayApp::new();
+        app.on_mount(&mut p);
+        let mut poker_hits = 0usize;
+        let mut pf_hits = 0usize;
+        for _ in 0..100 {
+            app.next_exercise(&mut p);
+            match app.last_source {
+                Some(Source::Poker) => poker_hits += 1,
+                Some(Source::Postflop) => pf_hits += 1,
+                other => panic!("unexpected source {other:?}"),
+            }
+        }
+        assert!(poker_hits > pf_hits * 2, "expected Poker (5x) >> Postflop (1x), got {poker_hits} vs {pf_hits}");
+    }
+
+    #[test]
     #[ignore]
     fn dump_preview_frames() {
         let mut out = Vec::new();
@@ -778,7 +930,6 @@ mod tests {
             out.extend_from_slice(fb.as_bytes());
         };
         let mut p = MemoryPlatform::on_day(50);
-        // Set up realistic mid-day progress: 14 / 25, high score 42, streak 5.
         let mut app = TodayApp::new();
         app.on_mount(&mut p);
         app.state.today = 14;
@@ -786,36 +937,41 @@ mod tests {
         app.state.high_score = 42;
         app.state.goal_streak = 5;
         app.state.last_goal_day = 49;
+        app.state.weights = [2, 3, 5, 1, 1, 2, 0, 0, 0];
         app.state.save(&mut p);
         publish_badge(14, 25);
 
-        // 1. 3x3 Launcher (Dzisiaj selected, 14/25)
+        // 1. Custom 3x3 Launcher with only 5 installed apps
         let mut launcher = crate::launcher::Launcher::new();
+        let custom = DeviceConfig::from_wire(0, "radar,-,poker,-,chat,-,media,-,today").unwrap();
+        launcher.set_config(custom);
         push(&launcher);
 
-        // 2. 3x3 Launcher (Odśwież selected)
+        // 2. On-device Launcher < Aplikacje settings menu
+        launcher.handle_event(&SystemEvent::Back, &mut p);
+        push(&launcher);
+
+        // 3. On-device 3x3 Rearrange mode (picking up Radar)
         let boot = SystemEvent::ButtonPress { button: Button::Boot, long_press: false };
-        launcher.handle_event(&boot, &mut p);
+        let pwr = SystemEvent::ButtonPress { button: Button::Power, long_press: false };
+        launcher.handle_event(&boot, &mut p); // Układ siatki (3x3)
+        launcher.handle_event(&pwr, &mut p);
+        let (x0, y0) = crate::launcher::Launcher::tile_center(0);
+        launcher.handle_event(&SystemEvent::TouchTap { x: x0, y: y0 }, &mut p);
         push(&launcher);
 
-        // 3. Dzisiaj Home
+        // 4. Focus mode ("Tylko Dzisiaj") Home screen (no `<` arrow)
+        app.device_mode = DeviceMode::TodayOnly;
         app.refresh_due(&mut p);
         push(&app);
 
-        // 4. Dzisiaj Settings
+        // 5. Dzisiaj < Ustawienia showing Tryb + relative topic weights + %
         app.view = View::Settings;
+        app.settings_menu.select(2);
         push(&app);
 
-        // 5. Dzisiaj GoalReached (hit 25/25)
-        app.state.today = 25;
-        app.state.high_score = 25;
-        app.state.goal_streak = 6;
-        app.view = View::GoalReached;
-        push(&app);
-
-        // 6. Dzisiaj active exercise
-        let pwr = SystemEvent::ButtonPress { button: Button::Power, long_press: false };
-        app.handle_event(&pwr, &mut p);
+        // 6. Dzisiaj < Ustawienia scrolled down to topic weights
+        app.settings_menu.select(5);
         push(&app);
 
         std::fs::write("/tmp/today_launcher_preview.bin", &out).unwrap();

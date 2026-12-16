@@ -9,9 +9,13 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Bundle
 import android.provider.Settings
+import android.text.InputType
+import android.view.Gravity
+import android.view.View
 import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.widget.Button
+import android.widget.CheckBox
 import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.TextView
@@ -24,7 +28,15 @@ class MainActivity : Activity() {
     private lateinit var status: TextView
     private lateinit var debug: TextView
     private lateinit var modelButton: Button
+    private lateinit var modeButton: Button
     private lateinit var otaButton: Button
+    private lateinit var launcherSummary: TextView
+    private lateinit var weightsSummary: TextView
+    private val appChecks = mutableMapOf<String, CheckBox>()
+    private val slotLabels = arrayOfNulls<TextView>(9)
+    private lateinit var goalLabel: TextView
+    private val weightLabels = arrayOfNulls<TextView>(9)
+    private var suppressCheckCallback = false
     private val ticker = android.os.Handler(android.os.Looper.getMainLooper())
     private val tick = object : Runnable {
         override fun run() {
@@ -60,6 +72,77 @@ class MainActivity : Activity() {
             Store.setOffline(this, !Store.offline(this))
             if (Store.offline(this)) Thread { LocalLlm.warmUp(applicationContext) }.start()
             refresh()
+        }
+
+        // --- E-Ink device mode, launcher layout & Dzisiaj topic weights ---
+        root.addView(TextView(this).apply { text = "\nKonfiguracja E-Ink:"; textSize = 15f })
+        modeButton = button("") {
+            val next = if (Store.deviceMode(this) == 1) 0 else 1
+            Store.setDeviceMode(this, next)
+            pushDeviceConfig()
+            refreshConfigViews()
+            refresh()
+        }
+
+        val launcherPanel = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            visibility = View.GONE
+            setPadding((8 * resources.displayMetrics.density).toInt(), 0, 0, (8 * resources.displayMetrics.density).toInt())
+        }
+        val launcherToggle = button("▸ Aplikacje i układ Launchera (3×3)") {
+            val open = launcherPanel.visibility != View.VISIBLE
+            launcherPanel.visibility = if (open) View.VISIBLE else View.GONE
+            refreshConfigViews()
+        }
+        launcherSummary = TextView(this).apply { textSize = 12f }
+        root.addView(launcherSummary, MATCH_PARENT, WRAP_CONTENT)
+        buildLauncherPanel(launcherPanel)
+        root.addView(launcherPanel, MATCH_PARENT, WRAP_CONTENT)
+
+        val weightsPanel = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            visibility = View.GONE
+            setPadding((8 * resources.displayMetrics.density).toInt(), 0, 0, (8 * resources.displayMetrics.density).toInt())
+        }
+        val weightsToggle = button("▸ Częstotliwość tematów w Dzisiaj") {
+            val open = weightsPanel.visibility != View.VISIBLE
+            weightsPanel.visibility = if (open) View.VISIBLE else View.GONE
+            refreshConfigViews()
+        }
+        weightsSummary = TextView(this).apply { textSize = 12f }
+        root.addView(weightsSummary, MATCH_PARENT, WRAP_CONTENT)
+        buildWeightsPanel(weightsPanel)
+        root.addView(weightsPanel, MATCH_PARENT, WRAP_CONTENT)
+
+        // Keep arrow glyphs in sync when toggling collapsible panels.
+        launcherToggle.setOnClickListener {
+            val open = launcherPanel.visibility != View.VISIBLE
+            launcherPanel.visibility = if (open) View.VISIBLE else View.GONE
+            launcherToggle.text = "${if (open) "▾" else "▸"} Aplikacje i układ Launchera (3×3)"
+            refreshConfigViews()
+        }
+        weightsToggle.setOnClickListener {
+            val open = weightsPanel.visibility != View.VISIBLE
+            weightsPanel.visibility = if (open) View.VISIBLE else View.GONE
+            weightsToggle.text = "${if (open) "▾" else "▸"} Częstotliwość tematów w Dzisiaj"
+            refreshConfigViews()
+        }
+
+        root.addView(TextView(this).apply { text = "\nKlucz Gemini API (opcjonalny – funkcje AI/głosowe):" })
+        val apiKey = EditText(this).apply {
+            hint = "AIza..."
+            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD
+            setSingleLine()
+        }
+        root.addView(apiKey, MATCH_PARENT, WRAP_CONTENT)
+        button("Zapisz klucz Gemini") {
+            val k = apiKey.text.toString().trim()
+            if (k.isNotEmpty()) {
+                Store.setGeminiKey(this, k)
+                apiKey.setText("")
+                Toast.makeText(this, "Klucz Gemini zapisany", Toast.LENGTH_SHORT).show()
+                refresh()
+            }
         }
 
         root.addView(TextView(this).apply { text = "\nAktualizacje OTA (GitHub owner/repo lub URL .bin):" })
@@ -99,6 +182,7 @@ class MainActivity : Activity() {
 
         // Keys/config handed over by adb (`am start … --es gemini_key …`), never in code.
         applyExtras(intent)
+        refreshConfigViews()
 
         val wanted = arrayOf(
             Manifest.permission.BLUETOOTH_CONNECT,
@@ -173,7 +257,7 @@ class MainActivity : Activity() {
             append("Firmware E-Ink: ${Ota.deviceInfo()}\n")
             append("OTA: ${Ota.status}\n")
             append("Zapisane wiadomości: ${Store.messages(this@MainActivity).size}\n")
-            append("Akcja odpowiedzi WhatsApp: ${if (Store.replyAction != null) "jest" else "brak (Basia musi najpierw napisać)"}")
+            append("Akcja odpowiedzi WhatsApp: ${if (Store.replyAction != null) "jest" else "brak (${Store.contact(this@MainActivity)} musi najpierw napisać)"}")
         }
         debug.text = LinkService.debugLog().joinToString("\n")
         modelButton.text = when {
@@ -181,11 +265,248 @@ class MainActivity : Activity() {
             LocalLlm.available(this) -> "Model: Gemma na telefonie (offline) – dotknij, by przełączyć"
             else -> "Model: offline, ale brak pliku modelu – używam Gemini"
         }
+        modeButton.text = if (Store.deviceMode(this) == 1) {
+            "Tryb E-Ink: Tylko Dzisiaj – dotknij, by przełączyć"
+        } else {
+            "Tryb E-Ink: Launcher (3×3) – dotknij, by przełączyć"
+        }
         otaButton.text = if (Ota.isRunning()) "Anuluj aktualizację OTA" else "Sprawdź i wgraj aktualizację z GitHub"
+    }
+
+    private fun buildLauncherPanel(panel: LinearLayout) {
+        panel.addView(TextView(this).apply { text = "Zainstalowane aplikacje:"; textSize = 13f })
+        for ((tok, label) in APPS) {
+            val cb = CheckBox(this).apply {
+                text = label
+                setOnCheckedChangeListener { _, checked ->
+                    if (suppressCheckCallback) return@setOnCheckedChangeListener
+                    val slots = Store.launcherSlots(this@MainActivity).toMutableList()
+                    if (checked) {
+                        if (tok !in slots) {
+                            val empty = slots.indexOf("-")
+                            if (empty >= 0) slots[empty] = tok
+                        }
+                    } else {
+                        val idx = slots.indexOf(tok)
+                        if (idx >= 0) {
+                            if (slots.count { it != "-" } <= 1) {
+                                Toast.makeText(this@MainActivity, "Musi zostać przynajmniej 1 aplikacja", Toast.LENGTH_SHORT).show()
+                                suppressCheckCallback = true
+                                isChecked = true
+                                suppressCheckCallback = false
+                                return@setOnCheckedChangeListener
+                            }
+                            slots[idx] = "-"
+                        }
+                    }
+                    Store.setLauncherSlots(this@MainActivity, slots)
+                    refreshConfigViews()
+                }
+            }
+            appChecks[tok] = cb
+            panel.addView(cb, MATCH_PARENT, WRAP_CONTENT)
+        }
+
+        panel.addView(TextView(this).apply { text = "\nKolejność kafelków w siatce 3×3:"; textSize = 13f })
+        val btnW = (44 * resources.displayMetrics.density).toInt()
+        for (i in 0 until 9) {
+            val row = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                gravity = Gravity.CENTER_VERTICAL
+            }
+            val tv = TextView(this).apply { textSize = 13f }
+            slotLabels[i] = tv
+            row.addView(tv, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+            row.addView(Button(this).apply {
+                text = "↑"
+                setOnClickListener {
+                    if (i > 0) {
+                        val slots = Store.launcherSlots(this@MainActivity).toMutableList()
+                        val tmp = slots[i - 1]; slots[i - 1] = slots[i]; slots[i] = tmp
+                        Store.setLauncherSlots(this@MainActivity, slots)
+                        refreshConfigViews()
+                    }
+                }
+            }, LinearLayout.LayoutParams(btnW, WRAP_CONTENT))
+            row.addView(Button(this).apply {
+                text = "↓"
+                setOnClickListener {
+                    if (i < 8) {
+                        val slots = Store.launcherSlots(this@MainActivity).toMutableList()
+                        val tmp = slots[i + 1]; slots[i + 1] = slots[i]; slots[i] = tmp
+                        Store.setLauncherSlots(this@MainActivity, slots)
+                        refreshConfigViews()
+                    }
+                }
+            }, LinearLayout.LayoutParams(btnW, WRAP_CONTENT))
+            panel.addView(row, MATCH_PARENT, WRAP_CONTENT)
+        }
+
+        panel.addView(Button(this).apply {
+            text = "Wyślij tryb i układ na E-Ink"
+            setOnClickListener { pushDeviceConfig() }
+        }, MATCH_PARENT, WRAP_CONTENT)
+        panel.addView(Button(this).apply {
+            text = "Przywróć domyślny układ (wszystkie 9)"
+            setOnClickListener {
+                Store.setLauncherSlots(this@MainActivity, Store.DEFAULT_SLOTS)
+                refreshConfigViews()
+                pushDeviceConfig()
+            }
+        }, MATCH_PARENT, WRAP_CONTENT)
+    }
+
+    private fun buildWeightsPanel(panel: LinearLayout) {
+        val btnW = (48 * resources.displayMetrics.density).toInt()
+        val goalRow = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+        }
+        goalLabel = TextView(this).apply { textSize = 14f }
+        goalRow.addView(goalLabel, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+        goalRow.addView(Button(this).apply {
+            text = "-5"
+            setOnClickListener {
+                Store.setDailyGoal(this@MainActivity, (Store.dailyGoal(this@MainActivity) - 5).coerceAtLeast(5))
+                refreshConfigViews()
+            }
+        }, LinearLayout.LayoutParams(btnW, WRAP_CONTENT))
+        goalRow.addView(Button(this).apply {
+            text = "+5"
+            setOnClickListener {
+                Store.setDailyGoal(this@MainActivity, (Store.dailyGoal(this@MainActivity) + 5).coerceAtMost(200))
+                refreshConfigViews()
+            }
+        }, LinearLayout.LayoutParams(btnW, WRAP_CONTENT))
+        panel.addView(goalRow, MATCH_PARENT, WRAP_CONTENT)
+
+        panel.addView(TextView(this).apply { text = "Wagi tematów (0 = wył., 1..5 = częściej):"; textSize = 12f })
+        for (i in TOPICS.indices) {
+            val row = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                gravity = Gravity.CENTER_VERTICAL
+            }
+            val tv = TextView(this).apply { textSize = 13f }
+            weightLabels[i] = tv
+            row.addView(tv, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+            row.addView(Button(this).apply {
+                text = "−"
+                setOnClickListener {
+                    val w = Store.dailyWeights(this@MainActivity)
+                    if (w[i] > 0) {
+                        val next = w[i] - 1
+                        if (next == 0 && w.count { it > 0 } <= 1) {
+                            Toast.makeText(this@MainActivity, "Musi być aktywny przynajmniej 1 temat", Toast.LENGTH_SHORT).show()
+                            return@setOnClickListener
+                        }
+                        w[i] = next
+                        Store.setDailyWeights(this@MainActivity, w)
+                        refreshConfigViews()
+                    }
+                }
+            }, LinearLayout.LayoutParams(btnW, WRAP_CONTENT))
+            row.addView(Button(this).apply {
+                text = "+"
+                setOnClickListener {
+                    val w = Store.dailyWeights(this@MainActivity)
+                    if (w[i] < 5) {
+                        w[i] = w[i] + 1
+                        Store.setDailyWeights(this@MainActivity, w)
+                        refreshConfigViews()
+                    }
+                }
+            }, LinearLayout.LayoutParams(btnW, WRAP_CONTENT))
+            panel.addView(row, MATCH_PARENT, WRAP_CONTENT)
+        }
+
+        panel.addView(Button(this).apply {
+            text = "Wyślij wagi Dzisiaj na E-Ink"
+            setOnClickListener { pushDailyWeights() }
+        }, MATCH_PARENT, WRAP_CONTENT)
+    }
+
+    private fun refreshConfigViews() {
+        val slots = Store.launcherSlots(this)
+        val installed = slots.count { it != "-" }
+        launcherSummary.text = "Zainstalowano: $installed / 9 aplikacji"
+
+        suppressCheckCallback = true
+        for ((tok, cb) in appChecks) {
+            cb.isChecked = tok in slots
+        }
+        suppressCheckCallback = false
+
+        val labelsByTok = APPS.toMap()
+        for (i in 0 until 9) {
+            val r = i / 3 + 1
+            val c = i % 3 + 1
+            val name = labelsByTok[slots[i]] ?: "(puste)"
+            slotLabels[i]?.text = "${i + 1} [$r,$c]  $name"
+        }
+
+        val goal = Store.dailyGoal(this)
+        val w = Store.dailyWeights(this)
+        val total = w.sum().coerceAtLeast(1)
+        val activeTopics = w.count { it > 0 }
+        weightsSummary.text = "Cel: $goal / dzień · Aktywne tematy: $activeTopics / ${TOPICS.size}"
+        goalLabel.text = "Cel dzienny: $goal"
+        for (i in TOPICS.indices) {
+            val desc = if (w[i] == 0) {
+                "wył."
+            } else {
+                val pct = (w[i] * 100 + total / 2) / total
+                "${w[i]}x (~$pct%)"
+            }
+            weightLabels[i]?.text = "${TOPICS[i]}: $desc"
+        }
+    }
+
+    private fun pushDeviceConfig() {
+        val line = Store.configLine(this)
+        if (LinkService.sendIfConnected(line)) {
+            Store.setPendingConfigSync(this, false)
+            Toast.makeText(this, "Wysłano konfigurację na E-Ink", Toast.LENGTH_SHORT).show()
+        } else {
+            Store.setPendingConfigSync(this, true)
+            Toast.makeText(this, "Zapisano – wyśle się po połączeniu z E-Ink", Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    private fun pushDailyWeights() {
+        val line = Store.dailyWeightsLine(this)
+        if (LinkService.sendIfConnected(line)) {
+            Store.setPendingWeightsSync(this, false)
+            Toast.makeText(this, "Wysłano wagi Dzisiaj na E-Ink", Toast.LENGTH_SHORT).show()
+        } else {
+            Store.setPendingWeightsSync(this, true)
+            Toast.makeText(this, "Zapisano – wyśle się po połączeniu z E-Ink", Toast.LENGTH_SHORT).show()
+        }
     }
 
     companion object {
         private const val REQ_OTA_FILE = 42
+        private val APPS = listOf(
+            "radar" to "Radar (loty)",
+            "lang" to "Języki",
+            "poker" to "Poker",
+            "scrabble" to "Scrabble",
+            "chat" to "Bebidon (WhatsApp)",
+            "notes" to "Notatki",
+            "gemini" to "Gemini",
+            "media" to "Media",
+            "today" to "Dzisiaj",
+        )
+        private val TOPICS = listOf(
+            "Русский",
+            "Zdania RU",
+            "Gramatyka RU",
+            "Poker preflop",
+            "Poker postflop",
+            "Poker Heads-Up",
+            "Scrabble",
+            "Deutsch",
+            "Italiano",
+        )
     }
 
     private fun pickDevice() {

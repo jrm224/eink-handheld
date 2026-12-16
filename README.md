@@ -16,6 +16,29 @@ eink-handheld/
         └── sdkconfig.defaults
 ```
 
+## Quick Start & Customization
+
+The handheld ships with 9 built-in apps (**Dzisiaj**, **Języki** [RU/DE/IT flashcards, grammar, spoken drills, AI tutor], **Poker** [GTO preflop/postflop/Heads-Up], **Scrabble**, **Radar** [live ADS-B flights], **Notatki**, **Gemini**, **Media**, **WhatsApp**) and an Android companion app (`companion/`).
+
+### 1. Device Modes (`Launcher` vs `Tylko Dzisiaj`)
+- **Launcher mode (default):** boots into a customizable 3×3 tile grid.
+- **Dzisiaj mode (`Tylko Dzisiaj`):** boots straight into the unified daily practice stream (`Dzisiaj`), skips the Launcher, and makes `PWR` double-click return to `Dzisiaj` Home.
+- Switch anytime **on the handheld** (`Launcher` header / long-press `BOOT` → `Tryb`, or `Dzisiaj → Ustaw. → Tryb`) or from the **Android companion app**.
+
+### 2. Install/Uninstall Apps & Rearrange the 3×3 Launcher
+- **On the handheld:** tap the `Launcher` header (or long-press `BOOT`) to open `< Aplikacje`:
+  - Toggle any of the 9 apps on/off (`✓ zainstalowana` / `ukryta`).
+  - Open **Układ siatki (3×3)** to pick up any tile and tap any slot (occupied or empty `+`) to swap positions.
+- **From the Android companion app:** open **▸ Aplikacje i układ Launchera (3×3)** to check/uncheck apps, reorder slots with `↑`/`↓`, and push over BLE (`CF`).
+
+### 3. Relative Topic Frequencies in `Dzisiaj`
+- Each of the 9 `Dzisiaj` exercise streams (`Русский`, `Zdania RU`, `Gramatyka RU`, `Poker preflop`, `Poker postflop`, `Poker Heads-Up`, `Scrabble`, `Deutsch`, `Italiano`) has a relative weight **`0` (off) to `5` (5×)** with live percentage shares.
+- Adjust on-device in **`Dzisiaj → Ustaw.`** or in the Android companion app (**▸ Częstotliwość tematów w Dzisiaj**, sent over BLE `DW`).
+
+### 4. Over-the-Air (OTA) Firmware Updates
+- Flash once over USB with `partitions.csv` (dual 3 MB `ota_0`/`ota_1` slots; preserves NVS learning progress).
+- Subsequent updates pull `handheld.bin` directly from GitHub Releases (`jrm224/eink-handheld` by default, configurable in the companion app) over BLE.
+
 ## POC status
 
 Boots straight into the **App Launcher** (FR-3.1) listing the six modules. Each

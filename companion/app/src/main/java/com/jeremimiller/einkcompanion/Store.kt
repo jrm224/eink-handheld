@@ -43,6 +43,75 @@ object Store {
     fun deviceAddress(ctx: Context): String? = prefs(ctx).getString("device", null)
     fun setDeviceAddress(ctx: Context, a: String?) = prefs(ctx).edit().putString("device", a).apply()
 
+    // --- Device mode, 3x3 launcher layout (`CF`), and Dzisiaj topic weights (`DW`) ---
+
+    val DEFAULT_SLOTS = listOf("radar", "lang", "poker", "scrabble", "chat", "notes", "gemini", "media", "today")
+    val DEFAULT_WEIGHTS = intArrayOf(2, 2, 2, 2, 2, 2, 0, 0, 0)
+
+    /** 0 = Launcher (3x3 grid), 1 = TodayOnly (boots straight into Dzisiaj). */
+    fun deviceMode(ctx: Context): Int = prefs(ctx).getInt("device_mode", 0).coerceIn(0, 1)
+    fun setDeviceMode(ctx: Context, mode: Int) = prefs(ctx).edit().putInt("device_mode", mode.coerceIn(0, 1)).apply()
+
+    /** Exactly 9 tokens (`radar`, `lang`, ..., `today`, or `-` for empty slot). */
+    fun launcherSlots(ctx: Context): List<String> {
+        val raw = prefs(ctx).getString("launcher_slots", null) ?: return DEFAULT_SLOTS
+        val parts = raw.split(',').map { it.trim() }
+        if (parts.size != 9 || parts.all { it == "-" || it !in DEFAULT_SLOTS }) return DEFAULT_SLOTS
+        val seen = mutableSetOf<String>()
+        val clean = parts.map { tok ->
+            if (tok in DEFAULT_SLOTS && seen.add(tok)) tok else "-"
+        }
+        return if (seen.isEmpty()) DEFAULT_SLOTS else clean
+    }
+
+    fun setLauncherSlots(ctx: Context, slots: List<String>) {
+        if (slots.size != 9 || slots.none { it in DEFAULT_SLOTS }) return
+        prefs(ctx).edit().putString("launcher_slots", slots.joinToString(",")).apply()
+    }
+
+    fun configLine(ctx: Context): String = "CF\t${deviceMode(ctx)}\t${launcherSlots(ctx).joinToString(",")}"
+
+    fun setPendingConfigSync(ctx: Context, pending: Boolean) =
+        prefs(ctx).edit().putBoolean("pending_cfg_sync", pending).apply()
+
+    fun takePendingConfigSync(ctx: Context): Boolean {
+        val p = prefs(ctx)
+        if (!p.getBoolean("pending_cfg_sync", false)) return false
+        p.edit().putBoolean("pending_cfg_sync", false).apply()
+        return true
+    }
+
+    fun dailyGoal(ctx: Context): Int = prefs(ctx).getInt("daily_goal", 25).coerceIn(5, 200)
+    fun setDailyGoal(ctx: Context, goal: Int) = prefs(ctx).edit().putInt("daily_goal", goal.coerceIn(5, 200)).apply()
+
+    /** 9 weights (0..5) in `Source::ALL` order. */
+    fun dailyWeights(ctx: Context): IntArray {
+        val raw = prefs(ctx).getString("daily_weights", null) ?: return DEFAULT_WEIGHTS.copyOf()
+        val parts = raw.split(',')
+        if (parts.size != 9) return DEFAULT_WEIGHTS.copyOf()
+        val out = IntArray(9) { i -> (parts[i].trim().toIntOrNull() ?: 0).coerceIn(0, 5) }
+        return if (out.all { it == 0 }) DEFAULT_WEIGHTS.copyOf() else out
+    }
+
+    fun setDailyWeights(ctx: Context, weights: IntArray) {
+        if (weights.size != 9 || weights.all { it <= 0 }) return
+        val csv = weights.joinToString(",") { it.coerceIn(0, 5).toString() }
+        prefs(ctx).edit().putString("daily_weights", csv).apply()
+    }
+
+    fun dailyWeightsLine(ctx: Context): String =
+        "DW\t${dailyGoal(ctx)}\t${dailyWeights(ctx).joinToString(",")}"
+
+    fun setPendingWeightsSync(ctx: Context, pending: Boolean) =
+        prefs(ctx).edit().putBoolean("pending_dw_sync", pending).apply()
+
+    fun takePendingWeightsSync(ctx: Context): Boolean {
+        val p = prefs(ctx)
+        if (!p.getBoolean("pending_dw_sync", false)) return false
+        p.edit().putBoolean("pending_dw_sync", false).apply()
+        return true
+    }
+
     fun lastLocation(ctx: Context): Pair<Double, Double>? {
         val p = prefs(ctx)
         if (!p.contains("loc_lat") || !p.contains("loc_lon")) return null

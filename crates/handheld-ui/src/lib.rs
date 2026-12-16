@@ -17,6 +17,7 @@ pub mod battery;
 pub mod blob;
 pub mod chat;
 pub mod chat_app;
+pub mod config;
 pub mod convs;
 pub mod deck;
 pub mod display;

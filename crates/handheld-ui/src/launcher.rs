@@ -1,14 +1,18 @@
 //! The 3x3 tile-based App Launcher (PRD FR-3.1).
 
 use alloc::format;
+use alloc::string::String;
+use alloc::vec::Vec;
 
 use embedded_graphics::pixelcolor::BinaryColor;
 use embedded_graphics::prelude::*;
 use embedded_graphics::primitives::{Circle, Line, PrimitiveStyle, Rectangle, RoundedRectangle, Triangle};
 
 use crate::app::{App, AppAction, AppId, Platform, SystemEvent};
+use crate::config::{DeviceConfig, DeviceMode};
 use crate::display::DisplayBuffer;
 use crate::input::Button;
+use crate::menu::{ListMenu, MenuAction, MenuItem};
 use crate::text::{self, Face};
 use crate::today;
 use crate::widgets::{self, INK, PAPER};
@@ -22,15 +26,22 @@ pub const TILE_W: i32 = 62;
 pub const TILE_H: i32 = 54;
 pub const GAP: i32 = 3;
 
-/// All 9 tiles hold launchable apps (`Today` stays at bottom-right slot 8 for
-/// thumb access).
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Tile {
     App(AppId),
+    Empty,
+}
+
+enum View {
+    Grid,
+    Settings(ListMenu),
+    Rearrange { cursor: usize, picked: Option<usize> },
 }
 
 pub struct Launcher {
+    config: DeviceConfig,
     selected: usize,
+    view: View,
 }
 
 impl Default for Launcher {
@@ -40,17 +51,33 @@ impl Default for Launcher {
 }
 
 impl Launcher {
-    pub const fn new() -> Self {
-        // Default selection: Dzisiaj (slot 8, bottom-right).
-        Self { selected: SLOTS - 1 }
+    pub fn new() -> Self {
+        let config = DeviceConfig::default();
+        let selected = config.default_selected();
+        Self { config, selected, view: View::Grid }
     }
 
-    pub const fn tile(slot: usize) -> Tile {
-        Tile::App(AppId::LAUNCHABLE[slot])
+    pub fn config(&self) -> DeviceConfig {
+        self.config
+    }
+
+    pub fn set_config(&mut self, config: DeviceConfig) {
+        self.config = config;
+        if self.config.slots.get(self.selected).copied().flatten().is_none() {
+            self.selected = self.config.default_selected();
+        }
+        self.view = View::Grid;
+    }
+
+    pub fn tile(&self, slot: usize) -> Tile {
+        match self.config.slots.get(slot).copied().flatten() {
+            Some(app) => Tile::App(app),
+            None => Tile::Empty,
+        }
     }
 
     pub fn selected(&self) -> Tile {
-        Self::tile(self.selected)
+        self.tile(self.selected)
     }
 
     /// Top-left corner `(x, y)` of 3x3 grid `slot` (0..9) in display pixels.
@@ -79,10 +106,50 @@ impl Launcher {
         Some(row * COLS + col)
     }
 
-    fn activate(slot: usize) -> AppAction {
-        match Self::tile(slot) {
-            Tile::App(app) => AppAction::SwitchApp(app),
+    fn next_populated(&self, from: usize) -> usize {
+        for step in 1..=SLOTS {
+            let s = (from + step) % SLOTS;
+            if self.config.slots[s].is_some() {
+                return s;
+            }
         }
+        from
+    }
+
+    fn activate(&self, slot: usize) -> AppAction {
+        match self.tile(slot) {
+            Tile::App(app) => AppAction::SwitchApp(app),
+            Tile::Empty => AppAction::None,
+        }
+    }
+
+    fn open_settings(&mut self) -> AppAction {
+        self.view = View::Settings(ListMenu::new(2 + AppId::LAUNCHABLE.len(), 34, true));
+        AppAction::REDRAW
+    }
+
+    fn settings_items(&self) -> Vec<MenuItem> {
+        let mut items = Vec::with_capacity(2 + AppId::LAUNCHABLE.len());
+        items.push(MenuItem {
+            title: format!("Tryb: {}", self.config.mode.label()),
+            detail: String::from(if self.config.mode == DeviceMode::TodayOnly {
+                "start prosto w Dzisiaj"
+            } else {
+                "pełna siatka aplikacji"
+            }),
+        });
+        items.push(MenuItem {
+            title: String::from("Układ siatki (3x3)"),
+            detail: String::from("przesuń ikony na ekranie"),
+        });
+        for &app in &AppId::LAUNCHABLE {
+            let on = self.config.slot_of(app).is_some();
+            items.push(MenuItem {
+                title: format!("{}{}", if on { "✓ " } else { "  " }, app.name()),
+                detail: String::from(if on { "zainstalowana" } else { "ukryta" }),
+            });
+        }
+        items
     }
 }
 
@@ -91,61 +158,168 @@ impl App for Launcher {
         AppId::Launcher
     }
 
-    fn handle_event(&mut self, event: &SystemEvent, _ctx: &mut dyn Platform) -> AppAction {
-        match *event {
-            SystemEvent::ButtonPress { long_press: true, .. } | SystemEvent::Back => AppAction::None,
-            SystemEvent::ButtonPress { button: Button::Boot, .. } => {
-                self.selected = (self.selected + 1) % SLOTS;
-                AppAction::REDRAW
-            }
-            SystemEvent::ButtonPress { button: Button::Power, .. } => Self::activate(self.selected),
-            SystemEvent::TouchTap { x, y } => match Self::hit_slot(x, y) {
-                Some(slot) => {
-                    self.selected = slot;
-                    Self::activate(slot)
+    fn handle_event(&mut self, event: &SystemEvent, ctx: &mut dyn Platform) -> AppAction {
+        match &mut self.view {
+            View::Grid => match *event {
+                // Header tap (normalised to Back) or BOOT long-press opens Launcher/App settings.
+                SystemEvent::Back | SystemEvent::ButtonPress { button: Button::Boot, long_press: true } => {
+                    self.open_settings()
                 }
-                None => AppAction::None,
+                SystemEvent::ButtonPress { long_press: true, .. } => AppAction::None,
+                SystemEvent::ButtonPress { button: Button::Boot, .. } => {
+                    self.selected = self.next_populated(self.selected);
+                    AppAction::REDRAW
+                }
+                SystemEvent::ButtonPress { button: Button::Power, .. } => self.activate(self.selected),
+                SystemEvent::TouchTap { x, y } => match Self::hit_slot(x, y) {
+                    Some(slot) if self.config.slots[slot].is_some() => {
+                        self.selected = slot;
+                        self.activate(slot)
+                    }
+                    _ => AppAction::None,
+                },
+            },
+            View::Settings(menu) => match menu.handle(event) {
+                MenuAction::Nav(a) => a,
+                MenuAction::Back => {
+                    self.view = View::Grid;
+                    AppAction::REDRAW
+                }
+                MenuAction::Select(0) => {
+                    self.config.mode = match self.config.mode {
+                        DeviceMode::Launcher => DeviceMode::TodayOnly,
+                        DeviceMode::TodayOnly => DeviceMode::Launcher,
+                    };
+                    self.config.save(ctx);
+                    if self.config.mode == DeviceMode::TodayOnly {
+                        self.view = View::Grid;
+                        AppAction::SwitchApp(AppId::Today)
+                    } else {
+                        AppAction::REDRAW
+                    }
+                }
+                MenuAction::Select(1) => {
+                    self.view = View::Rearrange { cursor: self.selected, picked: None };
+                    AppAction::REDRAW
+                }
+                MenuAction::Select(i) => {
+                    if let Some(&app) = AppId::LAUNCHABLE.get(i - 2) {
+                        if self.config.toggle_app(app) {
+                            if self.config.slots[self.selected].is_none() {
+                                self.selected = self.config.default_selected();
+                            }
+                            self.config.save(ctx);
+                        }
+                    }
+                    AppAction::REDRAW
+                }
+            },
+            View::Rearrange { cursor, picked } => match *event {
+                SystemEvent::Back => {
+                    self.open_settings()
+                }
+                SystemEvent::ButtonPress { button: Button::Boot, long_press: false } => {
+                    *cursor = (*cursor + 1) % SLOTS;
+                    AppAction::REDRAW
+                }
+                SystemEvent::ButtonPress { button: Button::Power, long_press: false } => {
+                    if let Some(src) = picked.take() {
+                        if src != *cursor {
+                            self.config.slots.swap(src, *cursor);
+                            self.selected = *cursor;
+                            self.config.save(ctx);
+                        }
+                    } else {
+                        *picked = Some(*cursor);
+                    }
+                    AppAction::REDRAW
+                }
+                SystemEvent::TouchTap { x, y } => match Self::hit_slot(x, y) {
+                    Some(slot) => {
+                        *cursor = slot;
+                        if let Some(src) = picked.take() {
+                            if src != slot {
+                                self.config.slots.swap(src, slot);
+                                self.selected = slot;
+                                self.config.save(ctx);
+                            }
+                        } else {
+                            *picked = Some(slot);
+                        }
+                        AppAction::REDRAW
+                    }
+                    None => AppAction::None,
+                },
+                _ => AppAction::None,
             },
         }
     }
 
     fn coalesce_navigation(&self) -> bool {
-        true
+        !matches!(self.view, View::Rearrange { .. })
     }
 
     fn back_zone(&self) -> bool {
-        false
+        matches!(self.view, View::Settings(_))
     }
 
     fn render(&self, fb: &mut DisplayBuffer) {
-        widgets::header(fb, "Launcher");
-        for slot in 0..SLOTS {
-            draw_tile(fb, slot, Self::tile(slot), slot == self.selected);
+        match &self.view {
+            View::Grid => {
+                widgets::header(fb, "Launcher");
+                for slot in 0..SLOTS {
+                    if let Tile::App(app) = self.tile(slot) {
+                        draw_tile(fb, slot, app, slot == self.selected, false);
+                    }
+                }
+            }
+            View::Settings(menu) => {
+                let items = self.settings_items();
+                menu.render(fb, "< Aplikacje", "", &items);
+            }
+            View::Rearrange { cursor, picked } => {
+                let title = if picked.is_some() { "< Dotknij cel" } else { "< Przesuń ikony" };
+                widgets::header(fb, title);
+                for slot in 0..SLOTS {
+                    let is_picked = *picked == Some(slot);
+                    let is_cursor = *cursor == slot;
+                    match self.tile(slot) {
+                        Tile::App(app) => draw_tile(fb, slot, app, is_picked, is_cursor && !is_picked),
+                        Tile::Empty => draw_empty_slot(fb, slot, is_picked || is_cursor),
+                    }
+                }
+            }
         }
     }
 }
 
-fn draw_tile(fb: &mut DisplayBuffer, slot: usize, tile: Tile, selected: bool) {
+fn draw_empty_slot(fb: &mut DisplayBuffer, slot: usize, highlight: bool) {
     let (tx, ty) = Launcher::tile_origin(slot);
     let rect = Rectangle::new(Point::new(tx, ty), Size::new(TILE_W as u32, TILE_H as u32));
     let rounded = RoundedRectangle::with_equal_corners(rect, Size::new(6, 6));
-    let (fg, bg) = if selected {
+    let stroke = if highlight { 2 } else { 1 };
+    let _ = rounded.into_styled(PrimitiveStyle::with_stroke(INK, stroke)).draw(fb);
+    let lw = text::width(Face::Small, "+");
+    text::draw_line(fb, Face::Small, "+", Point::new(tx + (TILE_W - lw) / 2, ty + 21));
+}
+
+fn draw_tile(fb: &mut DisplayBuffer, slot: usize, app: AppId, inverted: bool, bold_border: bool) {
+    let (tx, ty) = Launcher::tile_origin(slot);
+    let rect = Rectangle::new(Point::new(tx, ty), Size::new(TILE_W as u32, TILE_H as u32));
+    let rounded = RoundedRectangle::with_equal_corners(rect, Size::new(6, 6));
+    let (fg, bg) = if inverted {
         let _ = rounded.into_styled(PrimitiveStyle::with_fill(INK)).draw(fb);
         (PAPER, INK)
     } else {
-        let _ = rounded.into_styled(PrimitiveStyle::with_stroke(INK, 1)).draw(fb);
+        let stroke = if bold_border { 3 } else { 1 };
+        let _ = rounded.into_styled(PrimitiveStyle::with_stroke(INK, stroke)).draw(fb);
         (INK, PAPER)
     };
 
     let cx = tx + TILE_W / 2;
     let cy = ty + 19;
-    let label = match tile {
-        Tile::App(app) => {
-            draw_icon(fb, app, tx, ty, cx, cy, fg, bg);
-            app.name()
-        }
-    };
-
+    draw_icon(fb, app, tx, ty, cx, cy, fg, bg);
+    let label = app.name();
     let lw = text::width(Face::Small, label);
     text::draw_line_color(fb, Face::Small, label, Point::new(tx + (TILE_W - lw) / 2, ty + 37), fg);
 }
@@ -319,7 +493,9 @@ mod tests {
     fn today_first_and_boot_cycles_all_tiles() {
         let mut l = Launcher::new();
         assert_eq!(l.selected(), Tile::App(AppId::Today));
-        assert_eq!(ev(&mut l, press(Button::Boot, true)), AppAction::None);
+        // Long-press BOOT opens Launcher/App settings; Back returns to grid.
+        assert_eq!(ev(&mut l, press(Button::Boot, true)), AppAction::REDRAW);
+        assert_eq!(ev(&mut l, SystemEvent::Back), AppAction::REDRAW);
         for _ in 0..SLOTS {
             ev(&mut l, press(Button::Boot, false));
         }
@@ -335,7 +511,9 @@ mod tests {
     fn power_and_tile_touch_open() {
         let mut l = Launcher::new();
         assert_eq!(ev(&mut l, press(Button::Power, false)), AppAction::SwitchApp(AppId::Today));
-        assert_eq!(ev(&mut l, SystemEvent::Back), AppAction::None);
+        // Header tap (Back) opens App settings; Back returns cleanly to grid.
+        assert_eq!(ev(&mut l, SystemEvent::Back), AppAction::REDRAW);
+        assert_eq!(ev(&mut l, SystemEvent::Back), AppAction::REDRAW);
         assert_eq!(l.selected(), Tile::App(AppId::Today));
         // Tap each app tile by its grid slot (0..9); Radar is slot 0, Dzisiaj is slot 8 (bottom-right).
         for (idx, &expected) in AppId::LAUNCHABLE.iter().enumerate() {
@@ -345,6 +523,25 @@ mod tests {
         }
         let (x8, y8) = Launcher::tile_center(8);
         assert_eq!(ev(&mut l, SystemEvent::TouchTap { x: x8, y: y8 }), AppAction::SwitchApp(AppId::Today));
+    }
+
+    #[test]
+    fn custom_layout_skips_empty_slots_and_rearranges() {
+        let mut p = MemoryPlatform::default();
+        let cfg = DeviceConfig::from_wire(0, "radar,-,-,-,poker,-,-,-,today").unwrap();
+        let mut l = Launcher::new();
+        l.set_config(cfg);
+        assert_eq!(l.selected(), Tile::App(AppId::Today));
+        // Empty slot tap does nothing.
+        let (x1, y1) = Launcher::tile_center(1);
+        assert_eq!(l.handle_event(&SystemEvent::TouchTap { x: x1, y: y1 }, &mut p), AppAction::None);
+        // BOOT cycles only populated slots: 8 (Today) -> 0 (Radar) -> 4 (Poker) -> 8 (Today).
+        l.handle_event(&press(Button::Boot, false), &mut p);
+        assert_eq!(l.selected(), Tile::App(AppId::FlightRadar));
+        l.handle_event(&press(Button::Boot, false), &mut p);
+        assert_eq!(l.selected(), Tile::App(AppId::Poker));
+        l.handle_event(&press(Button::Boot, false), &mut p);
+        assert_eq!(l.selected(), Tile::App(AppId::Today));
     }
 
     #[test]
