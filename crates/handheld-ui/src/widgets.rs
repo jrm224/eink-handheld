@@ -48,20 +48,39 @@ impl Bar {
         self.top - 4
     }
 
+    /// Slot `[x0, x1)` for button `i` of `n` across `0..WIDTH` (no rightward drift).
+    pub const fn slot_bounds(i: usize, n: usize) -> (i32, i32) {
+        ((i * WIDTH as usize / n) as i32, ((i + 1) * WIDTH as usize / n) as i32)
+    }
+
     /// Draws the labelled buttons (empty label = gap).
     pub fn draw(self, fb: &mut DisplayBuffer, labels: &[&str]) {
-        let w = WIDTH as i32 / labels.len() as i32;
+        let n = labels.len();
         for (i, label) in labels.iter().enumerate().filter(|(_, l)| !l.is_empty()) {
-            let x = i as i32 * w;
-            button(fb, Rectangle::new(Point::new(x + self.inset, self.top), Size::new((w - 2 * self.inset) as u32, self.h)));
+            let (x0, x1) = Self::slot_bounds(i, n);
+            let w = x1 - x0;
+            button(fb, Rectangle::new(Point::new(x0 + self.inset, self.top), Size::new((w - 2 * self.inset) as u32, self.h)));
             let lw = text::width(self.face, label);
-            text::draw_line(fb, self.face, label, Point::new(x + (w - lw) / 2, self.top + 8));
+            text::draw_line(fb, self.face, label, Point::new(x0 + (w - lw) / 2, self.top + 8));
         }
     }
 
-    /// Which of `n` buttons a tap at (x, y) hits.
+    /// Which of `n` buttons a tap at (x, y) hits. On 3+ button rows, ignores a
+    /// 2 px dead zone on each side of internal seams so borderline taps never
+    /// grade the neighboring button.
     pub fn hit(self, x: u16, y: u16, n: usize) -> Option<usize> {
-        ((y as i32) >= self.hit_top()).then(|| (x as usize * n / WIDTH as usize).min(n - 1))
+        if (y as i32) < self.hit_top() || n == 0 {
+            return None;
+        }
+        let idx = (x as usize * n / WIDTH as usize).min(n - 1);
+        if n >= 3 {
+            let (x0, x1) = Self::slot_bounds(idx, n);
+            let xi = x as i32;
+            if (idx > 0 && xi < x0 + 2) || (idx + 1 < n && xi >= x1 - 2) {
+                return None;
+            }
+        }
+        Some(idx)
     }
 
     /// [`Self::hit`] for a tap event.
@@ -297,4 +316,28 @@ fn battery_indicator(fb: &mut DisplayBuffer) -> i32 {
     )
     .draw(fb);
     x - 3 - label_w - 2
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn three_button_bar_has_symmetric_seams_and_dead_zone() {
+        let y = Bar::NORMAL.top as u16 + 10;
+        assert_eq!(Bar::NORMAL.hit(30, y, 3), Some(0));
+        assert_eq!(Bar::NORMAL.hit(63, y, 3), Some(0));
+        // Seam around x=66 (64..67) is ignored so borderline taps never misgrade.
+        assert_eq!(Bar::NORMAL.hit(65, y, 3), None);
+        assert_eq!(Bar::NORMAL.hit(66, y, 3), None);
+        assert_eq!(Bar::NORMAL.hit(67, y, 3), None);
+        assert_eq!(Bar::NORMAL.hit(68, y, 3), Some(1));
+        assert_eq!(Bar::NORMAL.hit(100, y, 3), Some(1));
+        assert_eq!(Bar::NORMAL.hit(132, y, 3), None);
+        assert_eq!(Bar::NORMAL.hit(133, y, 3), None);
+        assert_eq!(Bar::NORMAL.hit(135, y, 3), Some(2));
+        // 2-button bars stay full width with no dead zone.
+        assert_eq!(Bar::BIG.hit(99, y, 2), Some(0));
+        assert_eq!(Bar::BIG.hit(100, y, 2), Some(1));
+    }
 }

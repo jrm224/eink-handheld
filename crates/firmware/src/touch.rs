@@ -10,6 +10,13 @@ use crate::board;
 pub struct Touch<'d> {
     i2c: I2cDriver<'d>,
     was_down: bool,
+    multi: bool,
+    samples: u16,
+    first_x: u16,
+    first_y: u16,
+    sum_x: u32,
+    sum_y: u32,
+    settled_n: u16,
 }
 
 impl<'d> Touch<'d> {
@@ -22,7 +29,17 @@ impl<'d> Touch<'d> {
         rst.set_high()?;
         FreeRtos::delay_ms(150);
 
-        let mut t = Self { i2c, was_down: false };
+        let mut t = Self {
+            i2c,
+            was_down: false,
+            multi: false,
+            samples: 0,
+            first_x: 0,
+            first_y: 0,
+            sum_x: 0,
+            sum_y: 0,
+            settled_n: 0,
+        };
         let mut id = [0u8; 1];
         // 0xA8 = FocalTech vendor ID register (0x11 on FT6x36).
         t.i2c.write_read(board::FT6336_ADDR, &[0xA8], &mut id, BLOCK)?;
@@ -43,23 +60,68 @@ impl<'d> Touch<'d> {
         self.was_down
     }
 
-    /// Returns `Some((x, y))` in display coordinates on a new touch-down.
+    /// Returns `Some((x, y))` in display coordinates on a clean single-finger tap
+    /// release. Discards multi-touch (e.g. bezel/palm graze) and averages settled
+    /// contact samples (dropping the raw leading-edge touch-down frame when >=2
+    /// samples are observed) so narrow 3-button bars register accurately.
     pub fn poll_tap(&mut self) -> Option<(u16, u16)> {
         let mut buf = [0u8; 5];
         if self.i2c.write_read(board::FT6336_ADDR, &[0x02], &mut buf, BLOCK).is_err() {
             return None;
         }
         let points = buf[0] & 0x0F;
-        let down = (1..=2).contains(&points);
-        let tap = down && !self.was_down;
-        self.was_down = down;
-        if !tap {
+        let event = buf[1] >> 6; // 0=Press Down, 1=Lift Up, 2=Contact, 3=No Event
+        let active = (1..=2).contains(&points) && event != 1 && event != 3;
+
+        if active {
+            if points > 1 {
+                self.multi = true;
+            } else if !self.multi {
+                let raw_x = (((buf[1] & 0x0F) as u16) << 8) | buf[2] as u16;
+                let raw_y = (((buf[3] & 0x0F) as u16) << 8) | buf[4] as u16;
+                let (x, y) = transform(raw_x, raw_y);
+                if !self.was_down {
+                    self.first_x = x;
+                    self.first_y = y;
+                    self.samples = 1;
+                    self.sum_x = 0;
+                    self.sum_y = 0;
+                    self.settled_n = 0;
+                } else {
+                    self.samples = self.samples.saturating_add(1);
+                    // Cap sample accumulation so holding a finger can't overflow.
+                    if self.settled_n < 16 {
+                        self.sum_x += x as u32;
+                        self.sum_y += y as u32;
+                        self.settled_n += 1;
+                    }
+                }
+            }
+            self.was_down = true;
             return None;
         }
-        let raw_x = (((buf[1] & 0x0F) as u16) << 8) | buf[2] as u16;
-        let raw_y = (((buf[3] & 0x0F) as u16) << 8) | buf[4] as u16;
-        let (x, y) = transform(raw_x, raw_y);
-        log::info!("touch raw=({raw_x},{raw_y}) -> display=({x},{y})");
+
+        if !self.was_down {
+            return None;
+        }
+        self.was_down = false;
+        let was_multi = core::mem::take(&mut self.multi);
+        let samples = core::mem::take(&mut self.samples);
+        let settled_n = core::mem::take(&mut self.settled_n);
+        let sum_x = core::mem::take(&mut self.sum_x);
+        let sum_y = core::mem::take(&mut self.sum_y);
+        if was_multi || samples == 0 {
+            if was_multi {
+                log::info!("touch ignored (multi-touch / bezel graze)");
+            }
+            return None;
+        }
+        let (x, y) = if settled_n > 0 {
+            ((sum_x / settled_n as u32) as u16, (sum_y / settled_n as u32) as u16)
+        } else {
+            (self.first_x, self.first_y)
+        };
+        log::info!("touch tap=({x},{y}) samples={samples} settled={settled_n}");
         Some((x, y))
     }
 }

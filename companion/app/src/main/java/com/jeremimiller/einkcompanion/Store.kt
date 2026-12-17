@@ -22,7 +22,7 @@ object Store {
 
     private fun prefs(ctx: Context) = ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
-    fun contact(ctx: Context): String = prefs(ctx).getString("contact", "Basia")!!
+    fun contact(ctx: Context): String = prefs(ctx).getString("contact", "")!!
     fun setContact(ctx: Context, name: String) = prefs(ctx).edit().putString("contact", name.trim()).apply()
 
     fun geminiKey(ctx: Context): String? = prefs(ctx).getString("gemini_key", null)

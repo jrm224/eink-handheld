@@ -35,9 +35,11 @@ class ChatReader : AccessibilityService() {
     private fun scanWindow() {
         val root = rootInActiveWindow ?: return
         if (root.packageName != WaListener.WHATSAPP) return
+        val contact = Store.contact(this)
+        if (contact.isBlank()) return
         val title = root.findAccessibilityNodeInfosByViewId("$ID_PREFIX:id/conversation_contact_name")
             .firstOrNull()?.text?.toString() ?: return
-        if (!title.contains(Store.contact(this), ignoreCase = true)) return
+        if (!title.contains(contact, ignoreCase = true)) return
 
         val screen = Rect().also { root.getBoundsInScreen(it) }
         val texts = root.findAccessibilityNodeInfosByViewId("$ID_PREFIX:id/message_text")

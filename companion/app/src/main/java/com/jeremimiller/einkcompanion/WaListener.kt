@@ -39,8 +39,10 @@ class WaListener : NotificationListenerService() {
         if (n.flags and Notification.FLAG_GROUP_SUMMARY != 0) return false
         val style = NotificationCompat.MessagingStyle.extractMessagingStyleFromNotification(n)
         if (style?.isGroupConversation == true) return false
+        val contact = Store.contact(this)
+        if (contact.isBlank()) return false
         val title = (style?.conversationTitle ?: n.extras.getCharSequence(Notification.EXTRA_TITLE))?.toString() ?: return false
-        return title.contains(Store.contact(this), ignoreCase = true)
+        return title.contains(contact, ignoreCase = true)
     }
 
     /** WhatsApp removes the chat's notification once it's read on the phone: clear the handheld's B. */
@@ -60,6 +62,7 @@ class WaListener : NotificationListenerService() {
         val style = NotificationCompat.MessagingStyle.extractMessagingStyleFromNotification(n) ?: return
         if (style.isGroupConversation) return
         val contact = Store.contact(this)
+        if (contact.isBlank()) return
         val title = (style.conversationTitle ?: n.extras.getCharSequence(Notification.EXTRA_TITLE))?.toString() ?: return
         if (!title.contains(contact, ignoreCase = true)) return
 

@@ -358,8 +358,9 @@ pub enum ToPhone<'a> {
     NoteDelete { id: u32 },
     /// `GX`: explain a wrong grammar answer (request `id`, echoed in `GY`).
     Explain { id: u32, lang: &'a str, topic: &'a str, sentence: &'a str, correct: &'a str, given: &'a str, reason: &'a str },
-    /// `PX`: explain a wrong preflop poker decision (request `id`, echoed in `GY`).
-    PokerExplain { id: u32, spot: &'a str, hand: &'a str, correct: &'a str, given: &'a str },
+    /// `PX`: explain a wrong poker decision (request `id`, echoed in `GY`);
+    /// optional `why` passes ground-truth hand category / solver freqs so Gemini never hallucinates draws.
+    PokerExplain { id: u32, spot: &'a str, hand: &'a str, correct: &'a str, given: &'a str, why: &'a str },
     /// `RS`: start a Rozmowa session (`known` / `learning`: comma-separated;
     /// `live`: on Gemini Live; `conv`: the saved conversation to start or
     /// pick up, see [`crate::convs`]; trailing fields older phones ignore).
@@ -435,8 +436,8 @@ impl fmt::Display for ToPhone<'_> {
             ToPhone::Explain { id, lang, topic, sentence, correct, given, reason } => {
                 write!(f, "GX\t{id}\t{}\t{}\t{}\t{}\t{}\t{}", c(lang), c(topic), c(sentence), c(correct), c(given), c(reason))
             }
-            ToPhone::PokerExplain { id, spot, hand, correct, given } => {
-                write!(f, "PX\t{id}\t{}\t{}\t{}\t{}", c(spot), c(hand), c(correct), c(given))
+            ToPhone::PokerExplain { id, spot, hand, correct, given, why } => {
+                write!(f, "PX\t{id}\t{}\t{}\t{}\t{}\t{}", c(spot), c(hand), c(correct), c(given), c(why))
             }
             ToPhone::TutorStart { lang, mode, known, learning, grammar, live, conv } => {
                 write!(f, "RS\t{}\t{}\t{}\t{}\t{}\t{}\t{conv}", c(lang), c(mode), c(known), c(learning), c(grammar), live as u8)

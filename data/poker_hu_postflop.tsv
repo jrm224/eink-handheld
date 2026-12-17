@@ -9,12 +9,12 @@ hand_id	title	pot_eff	board	hero	pre	line	opts	grades	why
 2	BB v SB HU	Pot 38 - Eff 71	3d 8c 8h 5c 9c	Ac 6c	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-B50-C R:SB B125	Fold;Call;All-in	LOB	Nut flush | GTO: Fold 0% (-29.45bb), Call 2% (-0.39bb), All-in 97%.
 3	SB v BB 50	Pot 4 - Eff 48	6c 6d Ad	Kd Kc	Pre: HU 50bb SB 2.1, BB call	F: BB X	Check;B33;B75	BOL	Mid pocket pair | GTO: Check 100%, B33 0% (-0.05bb), B75 0% (-0.31bb).
 3	SB v BB 50	Pot 10 - Eff 42	6c 6d Ad 3s	Kd Kc	Pre: HU 50bb SB 2.1, BB call	F:X-X T:BB B125	Fold;Call;Raise	LBL	Mid pocket pair | GTO: Fold 0% (-2.59bb), Call 100%, Raise 0% (-2.26bb).
-4	BB v SB 50	Pot 6 - Eff 46	4c 7s Kc	Tc 7c	Pre: HU 50bb SB 2.1, BB call	F: SB B33	Fold;Call;Raise	LBO	Second pair | GTO: Fold 0% (-6.41bb), Call 99%, Raise 1%.
-4	BB v SB 50	Pot 17 - Eff 37	4c 7s Kc 2d	Tc 7c	Pre: HU 50bb SB 2.1, BB call	F:X-B33-C T:SB B125	Fold;Call;Raise	LBO	Second pair | GTO: Fold 0% (-6.16bb), Call 97%, Raise 3%.
+4	BB v SB 50	Pot 6 - Eff 46	4c 7s Kc	Tc 7c	Pre: HU 50bb SB 2.1, BB call	F: SB B33	Fold;Call;Raise	LBO	Second pair + FD | GTO: Fold 0% (-6.41bb), Call 99%, Raise 1%.
+4	BB v SB 50	Pot 17 - Eff 37	4c 7s Kc 2d	Tc 7c	Pre: HU 50bb SB 2.1, BB call	F:X-B33-C T:SB B125	Fold;Call;Raise	LBO	Second pair + FD | GTO: Fold 0% (-6.16bb), Call 97%, Raise 3%.
 5	BB v SB HU	Pot 7 - Eff 96	6h 7s Jh	Kh 8h	Pre: HU SB 2.5bb, BB call	F: SB B33	Fold;Call;Raise	LBO	Flush draw | GTO: Fold 0% (-5.51bb), Call 100%, Raise 0% (-0.03bb).
-5	BB v SB HU	Pot 13 - Eff 92	6h 7s Jh Kd	Kh 8h	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:SB B50	Fold;Call;Raise	LOB	Top pair | GTO: Fold 0% (-13.32bb), Call 0% (-0.04bb), Raise 100%.
-6	BB v SB HU	Pot 7 - Eff 96	5c 8d 9d	Qd 5d	Pre: HU SB 2.5bb, BB call	F: SB B33	Fold;Call;Raise	LBO	Bottom pair | GTO: Fold 0% (-6.67bb), Call 92%, Raise 8%.
-6	BB v SB HU	Pot 19 - Eff 85	5c 8d 9d As	Qd 5d	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:SB B125	Fold;Call;Raise	LBL	Bottom pair | GTO: Fold 0% (-6.44bb), Call 100%, Raise 0% (-0.63bb).
+5	BB v SB HU	Pot 13 - Eff 92	6h 7s Jh Kd	Kh 8h	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:SB B50	Fold;Call;Raise	LOB	Top pair + FD | GTO: Fold 0% (-13.32bb), Call 0% (-0.04bb), Raise 100%.
+6	BB v SB HU	Pot 7 - Eff 96	5c 8d 9d	Qd 5d	Pre: HU SB 2.5bb, BB call	F: SB B33	Fold;Call;Raise	LBO	Bottom pair + FD | GTO: Fold 0% (-6.67bb), Call 92%, Raise 8%.
+6	BB v SB HU	Pot 19 - Eff 85	5c 8d 9d As	Qd 5d	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:SB B125	Fold;Call;Raise	LBL	Bottom pair + FD | GTO: Fold 0% (-6.44bb), Call 100%, Raise 0% (-0.63bb).
 7	BB Limp HU	Pot 3 - Eff 48	4d 9s Kd	Ad 3d	Pre: HU 50bb SB limp, BB X	F: SB B33	Fold;Call;Raise	LBO	Nut flush draw | GTO: Fold 0% (-3.05bb), Call 76%, Raise 24%.
 7	BB Limp HU	Pot 8 - Eff 44	4d 9s Kd 2c	Ad 3d	Pre: HU 50bb SB limp, BB X	F:X-B33-C T:SB B125	Fold;Call;Raise	LBL	Nut flush draw | GTO: Fold 0% (-3.67bb), Call 100%, Raise 0% (-0.45bb).
 8	BB v SB HU	Pot 7 - Eff 96	4s 5s 7s	6s 2s	Pre: HU SB 2.5bb, BB call	F: SB B33	Fold;Call;Raise	LBO	Flush | GTO: Fold 0% (-9.33bb), Call 93%, Raise 7% (-0.01bb).
@@ -23,29 +23,29 @@ hand_id	title	pot_eff	board	hero	pre	line	opts	grades	why
 9	BB v SB HU	Pot 19 - Eff 85	5d 9c Qd 2h	Qc 2c	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:SB B125	Fold;Call;Raise	LBL	Two pair | GTO: Fold 0% (-18.85bb), Call 100%, Raise 0% (-0.64bb).
 10	SB v BB HU	Pot 19 - Eff 85	3s 8d Ks Qh As	2s 2c	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-X R:BB B125	Fold;Call;Raise	BLO	Underpair | GTO: Fold 93%, Call 0% (-5.74bb), Raise 7% (-0.35bb).
 11	BB v SB 50	Pot 7 - Eff 46	6h Ts Qh 3d Kd	4h 2h	Pre: HU 50bb SB 2.1, BB call	F:X-B33-C T:X-X R:Hero?	Check;B50;B125	LBO	No pair | GTO: Check 0% (-0.80bb), B50 96%, B125 4%.
-12	SB v BB HU	Pot 17 - Eff 92	4s 5s 7s Kd Qs	8d 8c	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-B50-C R:BB X	Check;B50;B125	BLL	Underpair | GTO: Check 100%, B50 0% (-4.28bb), B125 0% (-4.58bb).
+12	SB v BB HU	Pot 17 - Eff 92	4s 5s 7s Kd Qs	8d 8c	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-B50-C R:BB X	Check;B50;B125	BLL	Mid pocket pair | GTO: Check 100%, B50 0% (-4.28bb), B125 0% (-4.58bb).
 13	SB v BB HU	Pot 8 - Eff 95	6h 7s Jh Kd	Ad Ac	Pre: HU SB 2.5bb, BB call	F:X-X T:BB B50	Fold;Call;Raise	LOB	Overpair | GTO: Fold 0% (-8.35bb), Call 4%, Raise 96%.
 14	BB Limp HU	Pot 16 - Eff 37	5h 8d Jh 3s 9c	Qd Tc	Pre: HU 50bb SB limp, BB X	F:X-B33-C T:X-B50-C R:SB B125	Fold;Call;All-in	LLB	Straight | GTO: Fold 0% (-24.01bb), Call 0% (-8.16bb), All-in 100%.
 15	SB v BB 50	Pot 11 - Eff 43	6c 6d Ad Jh 2d	2h 2c	Pre: HU 50bb SB 2.1, BB call	F:X-B33-C T:X-X R:BB B50	Fold;Call;Raise	LLB	Full house | GTO: Fold 0% (-15.38bb), Call 0% (-4.34bb), Raise 100%.
-16	SB v BB HU	Pot 8 - Eff 96	5d 9c Qd 2h	4d 3d	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:BB X	Check;B50;B125	LLB	Flush draw | GTO: Check 0% (-0.63bb), B50 0% (-0.30bb), B125 100%.
-17	SB v BB HU	Pot 19 - Eff 85	5c 8d 9d 2h Td	6d 6c	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-X R:BB B125	Fold;Call;Raise	BLL	Underpair | GTO: Fold 100%, Call 0% (-1.52bb), Raise 0% (-2.28bb).
+16	SB v BB HU	Pot 8 - Eff 96	5d 9c Qd 2h	4d 3d	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:BB X	Check;B50;B125	LLB	Combo draw (FD + 2x gutshot) | GTO: Check 0% (-0.63bb), B50 0% (-0.30bb), B125 100%.
+17	SB v BB HU	Pot 19 - Eff 85	5c 8d 9d 2h Td	6d 6c	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-X R:BB B125	Fold;Call;Raise	BLL	Mid pocket pair | GTO: Fold 100%, Call 0% (-1.52bb), Raise 0% (-2.28bb).
 18	BB v SB 50	Pot 13 - Eff 43	6h Ts Qh As	Jh 2h	Pre: HU 50bb SB 2.1, BB call	F:X-B33-R-C T:Hero?	Check;B50;B125	OBL	Flush draw | GTO: Check 1%, B50 99%, B125 0% (-0.86bb).
 19	SB Limp HU	Pot 3 - Eff 48	4d 9s Kd	Kc 9c	Pre: HU 50bb SB limp, BB X	F: BB B33	Fold;Call;Raise	LOB	Two pair | GTO: Fold 0% (-6.16bb), Call 17%, Raise 83%.
 20	SB v BB HU	Pot 17 - Eff 92	3d 8c 8h Qs 2h	8s 8d	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-B50-C R:BB X	Check;B50;B125	LLB	Quads | GTO: Check 0% (-9.33bb), B50 0% (-2.15bb), B125 100%.
 21	BB v SB 50	Pot 7 - Eff 46	4c 7s Kc Jh Ac	6d 3d	Pre: HU 50bb SB 2.1, BB call	F:X-B33-C T:X-X R:Hero?	Check;B50;B125	LBO	No pair | GTO: Check 0% (-0.86bb), B50 91%, B125 9%.
 22	SB v BB 50	Pot 7 - Eff 46	6c 6d Ad Jh	Kc Jc	Pre: HU 50bb SB 2.1, BB call	F:X-B33-C T:BB X	Check;B50;B125	BOL	Second pair | GTO: Check 98%, B50 2%, B125 0% (-1.70bb).
 23	SB v BB HU	Pot 13 - Eff 92	2d 7h Ac Ts 3d	3h 3c	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-X R:BB B50	Fold;Call;Raise	LLB	Set | GTO: Fold 0% (-16.28bb), Call 0% (-4.28bb), Raise 100%.
-24	BB Limp HU	Pot 16 - Eff 37	5h 8d Jh 3s Ah	7c 5c	Pre: HU 50bb SB limp, BB X	F:X-B33-C T:X-B50-C R:SB B125	Fold;Call;Raise	BOL	Bottom pair | GTO: Fold 82%, Call 18% (-0.38bb), Raise 0% (-2.66bb).
+24	BB Limp HU	Pot 16 - Eff 37	5h 8d Jh 3s Ah	7c 5c	Pre: HU 50bb SB limp, BB X	F:X-B33-C T:X-B50-C R:SB B125	Fold;Call;Raise	BOL	Fourth pair | GTO: Fold 82%, Call 18% (-0.38bb), Raise 0% (-2.66bb).
 25	SB v BB 50	Pot 17 - Eff 37	6h Ts Qh 3d 2h	Ah 8h	Pre: HU 50bb SB 2.1, BB call	F:X-B33-C T:X-X R:BB B125	Fold;Call;All-in	LLB	Nut flush | GTO: Fold 0% (-25.68bb), Call 0% (-8.98bb), All-in 100%.
 26	SB v BB HU	Pot 17 - Eff 92	5d 9c Qd Js 7s	Ad Jd	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-B50-C R:BB X	Check;B50;B125	BLL	Second pair | GTO: Check 100%, B50 0% (-2.96bb), B125 0% (-4.28bb).
-27	BB v SB HU	Pot 15 - Eff 92	2d 7h Ac 4c	8d 5d	Pre: HU SB 2.5bb, BB call	F:X-B33-R-C T:Hero?	Check;B50;B125	LOB	Open-ender | GTO: Check 0% (-0.81bb), B50 0% (-0.27bb), B125 100%.
+27	BB v SB HU	Pot 15 - Eff 92	2d 7h Ac 4c	8d 5d	Pre: HU SB 2.5bb, BB call	F:X-B33-R-C T:Hero?	Check;B50;B125	LOB	Double gutshot | GTO: Check 0% (-0.81bb), B50 0% (-0.27bb), B125 100%.
 28	SB v BB 50	Pot 4 - Eff 48	4c 7s Kc	7d 7c	Pre: HU 50bb SB 2.1, BB call	F: BB X	Check;B33;B75	LBO	Set | GTO: Check 0% (-0.47bb), B33 90%, B75 10% (-0.04bb).
 29	BB v SB HU	Pot 9 - Eff 94	6h 7s Jh	Th 8h	Pre: HU SB 2.5bb, BB call	F: SB B75	Fold;Call;Raise	LOB	Flush draw | GTO: Fold 0% (-5.63bb), Call 15%, Raise 85%.
-30	SB v BB HU	Pot 8 - Eff 96	3s 8d Ks Qh	As 8s	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:BB X	Check;B50;B125	OBL	Bottom pair | GTO: Check 0% (-0.02bb), B50 100%, B125 0% (-0.77bb).
+30	SB v BB HU	Pot 8 - Eff 96	3s 8d Ks Qh	As 8s	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:BB X	Check;B50;B125	OBL	Third pair + NFD | GTO: Check 0% (-0.02bb), B50 100%, B125 0% (-0.77bb).
 31	SB v BB HU	Pot 5 - Eff 98	5c 8d 9d	7c 6c	Pre: HU SB 2.5bb, BB call	F: BB X	Check;B33;B75	LOB	Straight | GTO: Check 0% (-0.42bb), B33 0% (-0.04bb), B75 100%.
 32	BB v SB 50	Pot 4 - Eff 48	6c 6d Ad Jh	Kd Qc	Pre: HU 50bb SB 2.1, BB call	F:X-X T:Hero?	Check;B50;B125	BOL	Gutshot | GTO: Check 100%, B50 0% (-0.09bb), B125 0% (-0.49bb).
 33	BB Limp HU	Pot 4 - Eff 48	5h 8d Jh Kc Qd	4h 3h	Pre: HU 50bb SB limp, BB X	F:X-B33-C T:X-X R:Hero?	Check;B50;B125	LBO	No pair | GTO: Check 0% (-1.12bb), B50 81%, B125 19%.
-34	SB v BB HU	Pot 19 - Eff 85	4s 5s 7s 2c 3h	Qs Tc	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-X R:BB B125	Fold;Call;Raise	BLL	Two overcards | GTO: Fold 100%, Call 0% (-4.47bb), Raise 0% (-8.19bb).
+34	SB v BB HU	Pot 19 - Eff 85	4s 5s 7s 2c 3h	Qs Tc	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-X R:BB B125	Fold;Call;Raise	BLL	Queen-high | GTO: Fold 100%, Call 0% (-4.47bb), Raise 0% (-8.19bb).
 35	SB Limp HU	Pot 5 - Eff 46	4d 9s Kd Th Ad	Ah Qc	Pre: HU 50bb SB limp, BB X	F:X-B33-C T:X-X R:BB B50	Fold;Call;Raise	LOB	Top pair strong | GTO: Fold 0% (-4.38bb), Call 1% (-0.04bb), Raise 99%.
 36	SB v BB HU	Pot 17 - Eff 92	3d 8c 8h Qs Kd	8d 2d	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-B50-C R:BB X	Check;B50;B125	LLB	Trips | GTO: Check 0% (-6.34bb), B50 0% (-0.97bb), B125 100%.
 37	BB v SB 50	Pot 33 - Eff 24	4c 7s Kc 2d 9c	Ad 3c	Pre: HU 50bb SB 2.1, BB call	F:X-B33-C T:X-B50-C R:SB B125	Fold;Call;All-in	BLL	Ace-high | GTO: Fold 100%, Call 0% (-4.55bb), All-in 0% (-6.23bb).
@@ -57,14 +57,14 @@ hand_id	title	pot_eff	board	hero	pre	line	opts	grades	why
 43	BB v SB HU	Pot 9 - Eff 94	5d 9c Qd	Jd 8d	Pre: HU SB 2.5bb, BB call	F: SB B75	Fold;Call;Raise	LOB	Flush draw | GTO: Fold 0% (-5.69bb), Call 21%, Raise 79%.
 44	SB v BB HU	Pot 8 - Eff 96	6h 7s Jh Kd	Ks Qs	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:BB X	Check;B50;B125	LOB	Top pair strong | GTO: Check 0% (-0.64bb), B50 0%, B125 100%.
 45	BB v SB HU	Pot 19 - Eff 85	5c 8d 9d As	Th 6h	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:SB B125	Fold;Call;Raise	BLL	Gutshot | GTO: Fold 100%, Call 0% (-6.58bb), Raise 0% (-4.84bb).
-46	BB v SB HU	Pot 15 - Eff 92	3d 8c 8h Qs	4s 4c	Pre: HU SB 2.5bb, BB call	F:X-B33-R-C T:Hero?	Check;B50;B125	OBL	Underpair | GTO: Check 20%, B50 80%, B125 0% (-2.28bb).
-47	SB v BB 50	Pot 7 - Eff 46	4c 7s Kc Jh	Qc Jc	Pre: HU 50bb SB 2.1, BB call	F:X-X T:BB B50	Fold;Call;Raise	LOB	Second pair | GTO: Fold 0% (-5.67bb), Call 3%, Raise 97%.
+46	BB v SB HU	Pot 15 - Eff 92	3d 8c 8h Qs	4s 4c	Pre: HU SB 2.5bb, BB call	F:X-B33-R-C T:Hero?	Check;B50;B125	OBL	Mid pocket pair | GTO: Check 20%, B50 80%, B125 0% (-2.28bb).
+47	SB v BB 50	Pot 7 - Eff 46	4c 7s Kc Jh	Qc Jc	Pre: HU 50bb SB 2.1, BB call	F:X-X T:BB B50	Fold;Call;Raise	LOB	Second pair + FD | GTO: Fold 0% (-5.67bb), Call 3%, Raise 97%.
 48	SB Limp HU	Pot 5 - Eff 46	5h 8d Jh 3s	Td 2c	Pre: HU 50bb SB limp, BB X	F:X-X T:BB B125	Fold;Call;Raise	BLL	No pair | GTO: Fold 100%, Call 0% (-0.97bb), Raise 0% (-0.86bb).
 49	BB v SB HU	Pot 8 - Eff 96	4s 5s 7s 2c 3h	Kc 7c	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-X R:Hero?	Check;B50;B125	BOL	Top pair strong | GTO: Check 100%, B50 0% (-0.10bb), B125 0% (-1.41bb).
 50	SB v BB 50	Pot 4 - Eff 48	6h Ts Qh	Td Tc	Pre: HU 50bb SB 2.1, BB call	F: BB X	Check;B33;B75	LBO	Set | GTO: Check 0% (-0.42bb), B33 81%, B75 19% (-0.02bb).
 51	SB v BB HU	Pot 5 - Eff 98	5d 9c Qd	Qh 9h	Pre: HU SB 2.5bb, BB call	F: BB X	Check;B33;B75	LOB	Two pair | GTO: Check 0% (-0.34bb), B33 22%, B75 78%.
 52	SB v BB 50	Pot 15 - Eff 43	6c 6d Ad 3s 8h	Jh 6h	Pre: HU 50bb SB 2.1, BB call	F:X-B33-C T:X-B50-C R:BB X	Check;B50;B125	LLB	Trips | GTO: Check 0% (-6.06bb), B50 1% (-0.39bb), B125 99%.
-53	BB v SB HU	Pot 5 - Eff 98	3s 8d Ks Qh	Ad 8c	Pre: HU SB 2.5bb, BB call	F:X-X T:Hero?	Check;B50;B125	BOL	Bottom pair | GTO: Check 99%, B50 1%, B125 0% (-0.92bb).
-54	BB Limp HU	Pot 4 - Eff 47	5h 8d Jh	Th 9h	Pre: HU 50bb SB limp, BB X	F: SB B75	Fold;Call;Raise	LOB	Flush draw | GTO: Fold 0% (-4.49bb), Call 1% (-0.04bb), Raise 99%.
+53	BB v SB HU	Pot 5 - Eff 98	3s 8d Ks Qh	Ad 8c	Pre: HU SB 2.5bb, BB call	F:X-X T:Hero?	Check;B50;B125	BOL	Third pair | GTO: Check 99%, B50 1%, B125 0% (-0.92bb).
+54	BB Limp HU	Pot 4 - Eff 47	5h 8d Jh	Th 9h	Pre: HU 50bb SB limp, BB X	F: SB B75	Fold;Call;Raise	LOB	Combo draw (FD + OESD) | GTO: Fold 0% (-4.49bb), Call 1% (-0.04bb), Raise 99%.
 55	SB v BB HU	Pot 8 - Eff 96	6h 7s Jh 3c	Ah 4h	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:BB X	Check;B50;B125	LOB	Nut flush draw | GTO: Check 0% (-0.59bb), B50 0% (-0.08bb), B125 100%.
 56	BB v SB HU	Pot 38 - Eff 71	3d 8c 8h Qs Kd	Ks 8s	Pre: HU SB 2.5bb, BB call	F:X-B33-C T:X-B50-C R:SB B125	Fold;Call;All-in	LLB	Full house | GTO: Fold 0% (-51.31bb), Call 0% (-14.10bb), All-in 100%.

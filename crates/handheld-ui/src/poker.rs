@@ -700,6 +700,7 @@ impl PokerApp {
             hand: &hand,
             correct: &correct,
             given: given_str,
+            why: ch.context(),
         });
         let text = if sent { None } else { Some(PagedText::line("Brak połączenia z telefonem.")) };
         self.view = View::Explain { scope, spot, given, req_id: id, text };
@@ -843,13 +844,17 @@ impl PokerApp {
                 ch.action_label(Action::Call),
                 ch.action_label(Action::Raise),
             ];
-            Bar::NORMAL.draw(fb, &labels);
-            // Subtle bottom underline inside the button currently focused for BOOT/PWR play.
-            let w = WIDTH as i32 / 3;
-            let fx = focus as i32 * w + 8;
-            let _ = Rectangle::new(Point::new(fx, Bar::NORMAL.top + Bar::NORMAL.h as i32 - 5), Size::new((w - 16) as u32, 3))
-                .into_styled(PrimitiveStyle::with_fill(INK))
-                .draw(fb);
+            for (i, label) in labels.iter().enumerate() {
+                let (x0, x1) = Bar::slot_bounds(i, 3);
+                let w = x1 - x0;
+                let r = Rectangle::new(Point::new(x0 + 2, Bar::NORMAL.top), Size::new((w - 4) as u32, Bar::NORMAL.h));
+                let stroke = if i == focus { 3 } else { 1 };
+                let _ = RoundedRectangle::with_equal_corners(r, Size::new(6, 6))
+                    .into_styled(PrimitiveStyle::with_stroke(INK, stroke))
+                    .draw(fb);
+                let lw = text::width(Face::Body, label);
+                text::draw_line(fb, Face::Body, label, Point::new(x0 + (w - lw) / 2, Bar::NORMAL.top + 8));
+            }
         }
     }
 
@@ -1015,7 +1020,12 @@ impl App for PokerApp {
     }
 
     fn coalesce_navigation(&self) -> bool {
-        matches!(self.view, View::Main | View::HuMenu | View::Spots { .. } | View::BrowseCat)
+        match &self.view {
+            View::Main | View::HuMenu | View::Spots { .. } | View::BrowseCat => true,
+            View::Drill { spot, .. } => !CHARTS[spot.chart].is_two_action(),
+            View::Postflop => self.postflop.as_ref().is_some_and(|p| p.coalesce_navigation()),
+            _ => false,
+        }
     }
 
     fn back_zone(&self) -> bool {

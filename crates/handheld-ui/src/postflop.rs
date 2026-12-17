@@ -378,7 +378,7 @@ impl PostflopApp {
         let hand = format_cards(&s.hero);
         let correct = s.opts[s.best_index()];
         let given = s.opts[chosen];
-        let sent = ctx.send(ToPhone::PokerExplain { id, spot: &spot, hand: &hand, correct, given });
+        let sent = ctx.send(ToPhone::PokerExplain { id, spot: &spot, hand: &hand, correct, given, why: s.why });
         let text = if sent { None } else { Some(PagedText::line("Brak połączenia z telefonem.")) };
         self.view = View::Explain { hand_start, step, chosen, req_id: id, text };
     }
@@ -427,17 +427,17 @@ impl PostflopApp {
         draw_mini_card(fb, hx, hy, hw, hh, s.hero[0], true);
         draw_mini_card(fb, hx + hw + hgap, hy, hw, hh, s.hero[1], true);
 
-        // 4. Three action buttons along the bottom (with focused border for BOOT/PWR).
-        let w = WIDTH as i32 / 3;
+        // 4. Three action buttons along the bottom (exact slot_bounds matching Bar::hit).
         for (i, label) in s.opts.iter().enumerate() {
-            let bx = i as i32 * w;
-            let r = Rectangle::new(Point::new(bx + 2, Bar::NORMAL.top), Size::new((w - 4) as u32, Bar::NORMAL.h));
+            let (x0, x1) = Bar::slot_bounds(i, 3);
+            let w = x1 - x0;
+            let r = Rectangle::new(Point::new(x0 + 2, Bar::NORMAL.top), Size::new((w - 4) as u32, Bar::NORMAL.h));
             let stroke = if i == focus { 3 } else { 1 };
             let _ = RoundedRectangle::with_equal_corners(r, Size::new(6, 6))
                 .into_styled(PrimitiveStyle::with_stroke(INK, stroke))
                 .draw(fb);
             let lw = text::width(Face::Body, label);
-            text::draw_line(fb, Face::Body, label, Point::new(bx + (w - lw) / 2, Bar::NORMAL.top + 8));
+            text::draw_line(fb, Face::Body, label, Point::new(x0 + (w - lw) / 2, Bar::NORMAL.top + 8));
         }
     }
 
@@ -510,6 +510,10 @@ impl App for PostflopApp {
         let seed = (ctx.now_unix() as u64) ^ ((self.progress.total() as u64) << 16) ^ 0xA5A5_5A5A;
         self.rng = if seed == 0 { 0x9E37_79B9_7F4A_7C15 } else { seed };
         self.start_next_hand();
+    }
+
+    fn coalesce_navigation(&self) -> bool {
+        matches!(self.view, View::Play { .. })
     }
 
     fn button_row_top(&self) -> Option<i32> {

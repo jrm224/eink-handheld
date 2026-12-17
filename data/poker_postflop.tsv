@@ -1,8 +1,8 @@
 # 100% Solver-Computed GTO Postflop Pack (b-inary/postflop-solver DCFR, <=0.5% pot exploitability).
 # Columns: hand_id, title, pot_eff, board, hero, pre, line, opts (3;sep), grades (B/O/L), why
 hand_id	title	pot_eff	board	hero	pre	line	opts	grades	why
-1	BB v CO	Pot 8 - Eff 95	4c 9h Th	Ah 4h	Pre: CO open, BB call	F: CO B33	Fold;Call;Raise	LBO	Bottom pair | GTO: Fold 0% (-7.66bb), Call 99%, Raise 1% (-0.12bb).
-1	BB v CO	Pot 15 - Eff 90	4c 9h Th Kd	Ah 4h	Pre: CO open, BB call	F:X-B33-C T:CO B50	Fold;Call;Raise	LBL	Bottom pair | GTO: Fold 0% (-4.74bb), Call 100%, Raise 0% (-0.46bb).
+1	BB v CO	Pot 8 - Eff 95	4c 9h Th	Ah 4h	Pre: CO open, BB call	F: CO B33	Fold;Call;Raise	LBO	Bottom pair + NFD | GTO: Fold 0% (-7.66bb), Call 99%, Raise 1% (-0.12bb).
+1	BB v CO	Pot 15 - Eff 90	4c 9h Th Kd	Ah 4h	Pre: CO open, BB call	F:X-B33-C T:CO B50	Fold;Call;Raise	LBL	Bottom pair + NFD | GTO: Fold 0% (-4.74bb), Call 100%, Raise 0% (-0.46bb).
 1	BB v CO	Pot 45 - Eff 65	4c 9h Th Kd 7h	Ah 4h	Pre: CO open, BB call	F:X-B33-C T:X-B50-C R:CO B125	Fold;Call;All-in	LLB	Nut flush | GTO: Fold 0% (-54.07bb), Call 0% (-13.27bb), All-in 99%.
 2	BB v BTN	Pot 8 - Eff 95	3s 6s 9s	7s 2s	Pre: BTN open, BB call	F: BTN B33	Fold;Call;Raise	LBO	Flush | GTO: Fold 0% (-9.51bb), Call 100%, Raise 0% (-0.06bb).
 2	BB v BTN	Pot 15 - Eff 90	3s 6s 9s Kc	7s 2s	Pre: BTN open, BB call	F:X-B33-C T:BTN B50	Fold;Call;Raise	LBO	Flush | GTO: Fold 0% (-14.92bb), Call 100%, Raise 0% (-0.27bb).
@@ -14,7 +14,7 @@ hand_id	title	pot_eff	board	hero	pre	line	opts	grades	why
 5	HJ v CO 3B	Pot 29 - Eff 82	4d Js Ks	Kc Jc	Pre: HJ open, CO 3B, HJ call	F: CO B33	Fold;Call;Raise	LOB	Two pair | GTO: Fold 0% (-39.67bb), Call 7%, Raise 93%.
 5	HJ v CO 3B	Pot 66 - Eff 67	4d Js Ks Ts	Kc Jc	Pre: HJ open, CO 3B, HJ call	F:X-B33-R-C T:Hero?	Check;B50;All-in	BLL	Two pair | GTO: Check 100%, B50 0% (-0.56bb), All-in 0% (-4.28bb).
 6	BTN v SB 3B	Pot 22 - Eff 89	4c 9d Ks	Jc 9c	Pre: BTN open, SB 3B, BTN call	F: SB X	Check;B33;B75	BOL	Second pair | GTO: Check 80%, B33 20% (-0.05bb), B75 0% (-0.62bb).
-6	BTN v SB 3B	Pot 50 - Eff 62	4c 9d Ks Qc	Jc 9c	Pre: BTN open, SB 3B, BTN call	F:X-X T:SB B125	Fold;Call;All-in	LBL	Bottom pair | GTO: Fold 0% (-18.19bb), Call 100%, All-in 0% (-3.57bb).
+6	BTN v SB 3B	Pot 50 - Eff 62	4c 9d Ks Qc	Jc 9c	Pre: BTN open, SB 3B, BTN call	F:X-X T:SB B125	Fold;Call;All-in	LBL	Third pair + FD + gutshot | GTO: Fold 0% (-18.19bb), Call 100%, All-in 0% (-3.57bb).
 7	BB v BTN	Pot 8 - Eff 95	2d 7h Qc	2h 2c	Pre: BTN open, BB call	F: BTN B33	Fold;Call;Raise	LLB	Set | GTO: Fold 0% (-20.88bb), Call 0% (-1.33bb), Raise 100%.
 7	BB v BTN	Pot 18 - Eff 91	2d 7h Qc Td	2h 2c	Pre: BTN open, BB call	F:X-B33-R-C T:Hero?	Check;B50;B125	LOB	Set | GTO: Check 0% (-1.51bb), B50 2% (-0.27bb), B125 98%.
 8	BB v BTN	Pot 8 - Eff 95	4d 9c As	Ac 2c	Pre: BTN open, BB call	F: BTN B33	Fold;Call;Raise	LBO	Top pair | GTO: Fold 0% (-6.27bb), Call 100%, Raise 0% (-0.09bb).
@@ -26,7 +26,7 @@ hand_id	title	pot_eff	board	hero	pre	line	opts	grades	why
 11	BB v CO	Pot 8 - Eff 95	4h Jc Jd	Jh 7h	Pre: CO open, BB call	F: CO B33	Fold;Call;Raise	LOB	Trips | GTO: Fold 0% (-11.12bb), Call 6% (-0.02bb), Raise 94%.
 11	BB v CO	Pot 18 - Eff 91	4h Jc Jd 8s	Jh 7h	Pre: CO open, BB call	F:X-B33-R-C T:Hero?	Check;B50;B125	BOL	Trips | GTO: Check 98%, B50 2% (-0.05bb), B125 0% (-1.06bb).
 12	BTN v CO 3B	Pot 22 - Eff 89	3d 8c Jh	8d 6d	Pre: CO open, BTN 3B, CO call	F: CO X	Check;B33;B75	BOL	Second pair | GTO: Check 90%, B33 10% (-0.05bb), B75 0% (-0.85bb).
-12	BTN v CO 3B	Pot 33 - Eff 78	3d 8c Jh 9s	8d 6d	Pre: CO open, BTN 3B, CO call	F:X-X T:CO B50	Fold;Call;Raise	LBL	Bottom pair | GTO: Fold 0% (-5.03bb), Call 100%, Raise 0% (-0.85bb).
+12	BTN v CO 3B	Pot 33 - Eff 78	3d 8c Jh 9s	8d 6d	Pre: CO open, BTN 3B, CO call	F:X-X T:CO B50	Fold;Call;Raise	LBL	Third pair | GTO: Fold 0% (-5.03bb), Call 100%, Raise 0% (-0.85bb).
 13	BB v BTN	Pot 8 - Eff 95	3s 8h Js	As 7s	Pre: BTN open, BB call	F: BTN B33	Fold;Call;Raise	LBO	Nut flush draw | GTO: Fold 0% (-6.31bb), Call 100%, Raise 0% (-0.04bb).
 13	BB v BTN	Pot 23 - Eff 83	3s 8h Js 2c	As 7s	Pre: BTN open, BB call	F:X-B33-C T:BTN B125	Fold;Call;Raise	LBL	Nut flush draw | GTO: Fold 0% (-5.93bb), Call 100%, Raise 0% (-0.47bb).
 14	BB v CO	Pot 8 - Eff 95	6d 7s 8s	8c 6c	Pre: CO open, BB call	F: CO B33	Fold;Call;Raise	LBO	Two pair | GTO: Fold 0% (-5.68bb), Call 96%, Raise 4%.
@@ -39,7 +39,7 @@ hand_id	title	pot_eff	board	hero	pre	line	opts	grades	why
 20	SB v BTN 3B	Pot 22 - Eff 89	2h 6d 9c	8c 7c	Pre: BTN open, SB 3B, BTN call	F: Hero?	Check;B33;B75	OBL	Open-ender | GTO: Check 23%, B33 77%, B75 0% (-0.54bb).
 21	BTN v BB	Pot 20 - Eff 90	2s 7d Ks Jh 2c	Kd Kc	Pre: BTN open, BB call	F:X-B33-C T:X-B50-C R:BB X	Check;B50;B125	LOB	Full house | GTO: Check 0% (-9.06bb), B50 16%, B125 84%.
 22	SB v BTN 3B	Pot 37 - Eff 82	8d Ts Js 2c 4h	As 5s	Pre: BTN open, SB 3B, BTN call	F:X-B33-C T:X-X R:Hero?	Check;B50;B125	LBO	Ace-high | GTO: Check 0% (-4.87bb), B50 90%, B125 10% (-0.24bb).
-23	SB v BTN 3B	Pot 39 - Eff 73	4c 9d Ks	6h 6c	Pre: BTN open, SB 3B, BTN call	F: BTN B75	Fold;Call;All-in	BOL	Underpair | GTO: Fold 76%, Call 24%, All-in 0% (-3.94bb).
+23	SB v BTN 3B	Pot 39 - Eff 73	4c 9d Ks	6h 6c	Pre: BTN open, SB 3B, BTN call	F: BTN B75	Fold;Call;All-in	BOL	Mid pocket pair | GTO: Fold 76%, Call 24%, All-in 0% (-3.94bb).
 24	BTN v BB	Pot 15 - Eff 90	2d 7h Qc 3s Ah	Ac Kc	Pre: BTN open, BB call	F:X-B33-C T:X-X R:BB B50	Fold;Call;Raise	LLB	Top pair strong | GTO: Fold 0% (-16.60bb), Call 0% (-2.83bb), Raise 100%.
 25	BTN v CO 3B	Pot 37 - Eff 82	3d 8c Jh 9s	Ah Kh	Pre: CO open, BTN 3B, CO call	F:X-B33-C T:CO X	Check;B50;B125	OBL	Ace-high | GTO: Check 14%, B50 86%, B125 0% (-1.82bb).
 26	UTG v BB	Pot 23 - Eff 83	4c 5d 6h Ks 2c	7s 7c	Pre: UTG open, BB call	F:X-B33-C T:X-X R:BB B125	Fold;Call;Raise	BOL	Mid pocket pair | GTO: Fold 99%, Call 1% (-0.43bb), Raise 0% (-5.35bb).
@@ -69,7 +69,7 @@ hand_id	title	pot_eff	board	hero	pre	line	opts	grades	why
 50	HJ v BB	Pot 6 - Eff 97	7c Qd Ah	Ac Qc	Pre: HJ open, BB call	F: BB X	Check;B33;B75	LOB	Two pair | GTO: Check 0% (-1.22bb), B33 0% (-0.02bb), B75 100%.
 51	CO v HJ 3B	Pot 82 - Eff 36	4d Js Ks Ts 3d	Kc 9c	Pre: HJ open, CO 3B, HJ call	F:X-B33-C T:X-X R:HJ B125	Fold;Call;All-in	BLL	Top pair | GTO: Fold 100%, Call 0% (-3.42bb), All-in 0% (-16.45bb).
 52	BTN v SB 3B	Pot 73 - Eff 63	4c 9d Ks 2h 7s	Kc Qc	Pre: BTN open, SB 3B, BTN call	F:X-B33-C T:X-B50-C R:SB X	Check;B50;All-in	LLB	Top pair strong | GTO: Check 0% (-6.28bb), B50 0% (-1.04bb), All-in 100%.
-53	BB v CO	Pot 11 - Eff 93	4c 9h Th	Jh 8h	Pre: CO open, BB call	F: CO B75	Fold;Call;Raise	LOB	Flush draw | GTO: Fold 0% (-9.32bb), Call 2% (-0.02bb), Raise 98%.
+53	BB v CO	Pot 11 - Eff 93	4c 9h Th	Jh 8h	Pre: CO open, BB call	F: CO B75	Fold;Call;Raise	LOB	Combo draw (FD + OESD) | GTO: Fold 0% (-9.32bb), Call 2% (-0.02bb), Raise 98%.
 54	BB v BTN	Pot 18 - Eff 91	2d 7h Qc 3s	Ac 4c	Pre: BTN open, BB call	F:X-B33-R-C T:Hero?	Check;B50;B125	LOB	Gutshot | GTO: Check 0% (-0.96bb), B50 1% (-0.31bb), B125 99%.
 55	BB v CO	Pot 6 - Eff 97	6d 7s 8s 2h	Qd Jc	Pre: CO open, BB call	F:X-X T:Hero?	Check;B50;B125	BOL	Two overcards | GTO: Check 100%, B50 0% (-0.09bb), B125 0% (-0.55bb).
 56	BTN v CO 3B	Pot 37 - Eff 82	3d 8c Jh Ac	7s 5s	Pre: CO open, BTN 3B, CO call	F:X-B33-C T:CO X	Check;B50;B125	LBL	No pair | GTO: Check 0% (-0.55bb), B50 100%, B125 0% (-0.83bb).

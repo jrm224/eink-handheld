@@ -62,6 +62,16 @@ impl ButtonTracker {
         self.stable
     }
 
+    /// Emits a click waiting on the double-click window immediately (e.g. when
+    /// another button is pressed so rapid `BOOT -> PWR` never inverts order).
+    pub fn flush_pending(&mut self) -> Option<Gesture> {
+        if !self.stable && self.pending_click_at.take().is_some() {
+            Some(Gesture::Click)
+        } else {
+            None
+        }
+    }
+
     /// Feed one sample. Call at a fixed rate (e.g. every 10 ms).
     pub fn update(&mut self, pressed: bool, now_ms: u32) -> Option<Gesture> {
         if pressed == self.candidate {
@@ -266,5 +276,12 @@ mod tests {
         assert!(run(&mut t, true, 650, 730).is_empty());
         let ev = run(&mut t, false, 730, 1100);
         assert_eq!(ev, vec![(750, Gesture::DoubleClick)]);
+
+        // Flushing a click waiting on its double-click window emits immediately.
+        assert_eq!(t.flush_pending(), None);
+        assert!(run(&mut t, true, 1200, 1260).is_empty());
+        assert!(run(&mut t, false, 1260, 1320).is_empty());
+        assert_eq!(t.flush_pending(), Some(Gesture::Click));
+        assert_eq!(t.flush_pending(), None);
     }
 }

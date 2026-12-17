@@ -212,6 +212,7 @@ class MainActivity : Activity() {
     private fun applyExtras(intent: Intent?) {
         intent ?: return
         intent.getStringExtra("gemini_key")?.let { Store.setGeminiKey(this, it); intent.removeExtra("gemini_key") }
+        intent.getStringExtra("contact")?.let { Store.setContact(this, it); intent.removeExtra("contact") }
         intent.getStringExtra("github_repo")?.let { Store.setGithubRepo(this, it); intent.removeExtra("github_repo") }
         intent.getStringExtra("github_token")?.let { Store.setGithubToken(this, it); intent.removeExtra("github_token") }
         intent.extras?.takeIf { it.containsKey("bench") }?.let { Bench.start(this, it); intent.removeExtra("bench") }
@@ -257,12 +258,14 @@ class MainActivity : Activity() {
                 checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED
             append("Lokalizacja (Radar): ${if (hasLoc) "przyznana" else "BRAK"}\n")
             append("Gemini: ${if (Store.geminiKey(this@MainActivity).isNullOrBlank()) "brak klucza" else "klucz ustawiony"}\n")
-            append("Kontakt: ${Store.contact(this@MainActivity)}\n")
+            val contactName = Store.contact(this@MainActivity)
+            append("Kontakt: ${contactName.ifBlank { "nie ustawiono" }}\n")
             append("Link: ${LinkService.lastStatus}\n")
             append("Firmware E-Ink: ${Ota.deviceInfo()}\n")
             append("OTA: ${Ota.status}\n")
             append("Zapisane wiadomości: ${Store.messages(this@MainActivity).size}\n")
-            append("Akcja odpowiedzi WhatsApp: ${if (Store.replyAction != null) "jest" else "brak (${Store.contact(this@MainActivity)} musi najpierw napisać)"}")
+            val missingHint = if (contactName.isBlank()) "ustaw kontakt WhatsApp" else "$contactName musi najpierw napisać"
+            append("Akcja odpowiedzi WhatsApp: ${if (Store.replyAction != null) "jest" else "brak ($missingHint)"}")
         }
         debug.text = LinkService.debugLog().joinToString("\n")
         modelButton.text = when {

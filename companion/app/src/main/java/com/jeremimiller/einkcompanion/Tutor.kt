@@ -364,8 +364,8 @@ Pisz po polsku, prosto, bez markdown i emoji, najwyżej 90 słów, krótkie akap
     }
 
     /**
-     * Wyjaśnij (Poker): explains a preflop chart decision
-     * (`PX\t<id>\t<spot>\t<hand>\t<correct>\t<given>` → `GY\t<id>\t<text>`).
+     * Wyjaśnij (Poker): explains a preflop or postflop decision
+     * (`PX\t<id>\t<spot>\t<hand>\t<correct>\t<given>[\t<why>]` → `GY\t<id>\t<text>`).
      */
     fun explainPoker(ctx: Context, line: String, reply: (String) -> Unit) = io.execute {
         val p = line.split('\t')
@@ -374,11 +374,16 @@ Pisz po polsku, prosto, bez markdown i emoji, najwyżej 90 słów, krótkie akap
         val hand = p.getOrElse(3) { "" }
         val correct = p.getOrElse(4) { "" }
         val given = p.getOrElse(5) { "" }
+        val solverInfo = p.getOrElse(6) { "" }
         val system = """You are a concise poker coach explaining a GTO cash-game (9-max or Heads-Up, 100bb or 50bb) preflop or postflop decision on a tiny e-ink screen.
 Reply in Polish, keeping standard English poker terms (Fold, Call, Check, Raise, 3-Bet, 4-Bet, c-bet, blocker, equity, range advantage, IP/OOP, UTG..BB). Plain text, no markdown or emoji, max 70 words, 2 short paragraphs:
 1) Why $correct is preferred with $hand in $spot instead of $given (range/nut advantage, blockers, equity, position).
-2) One-sentence rule of thumb for similar spots."""
-        val user = "Spot: $spot\nHand: $hand\nChart action: $correct\nUser chose: $given"
+2) One-sentence rule of thumb for similar spots.
+IMPORTANT: Trust the exact hand/draw classification and solver frequencies in "Solver facts" if provided — NEVER invent draws (like a gutshot or flush draw) that are not actually present on the board."""
+        val user = buildString {
+            append("Spot: $spot\nHand: $hand\nChart/Solver action: $correct\nUser chose: $given")
+            if (solverInfo.isNotBlank()) append("\nSolver facts: $solverInfo")
+        }
         GeminiClient.json(ctx, system, GeminiClient.user(user), GeminiClient.schema("text"), 0.0, "poker explain")
             .onSuccess { o ->
                 val text = o.optString("text").replace(Regex("[*#`\t]+"), "").trim().replace("\r", "").replace('\n', NL).take(900)

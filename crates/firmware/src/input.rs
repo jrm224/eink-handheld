@@ -19,7 +19,7 @@ use crate::rtc;
 use crate::touch::Touch;
 
 const POLL_MS: u32 = 10;
-const TOUCH_POLL_EVERY: u32 = 3; // 30 ms
+const TOUCH_POLL_EVERY: u32 = 2; // 20 ms for settled single-finger touch sampling
 
 pub use handheld_ui::input::InputMsg;
 
@@ -63,6 +63,15 @@ pub fn spawn(
                 }
 
                 let pwr_down = pwr.is_low();
+                if pwr_down {
+                    if let Some(Gesture::Click) = boot_btn.flush_pending() {
+                        let _ = tx.send(crate::MainMsg::Input(InputMsg::Event(SystemEvent::ButtonPress {
+                            button: Button::Boot,
+                            long_press: false,
+                        })));
+                        active = true;
+                    }
+                }
                 if !pwr_armed {
                     pwr_armed = !pwr_down;
                 } else if let Some(g) = pwr_btn.update(pwr_down, now) {
