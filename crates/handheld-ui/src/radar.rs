@@ -609,6 +609,11 @@ impl App for RadarApp {
                         AppAction::REDRAW
                     }
                     SystemEvent::TouchTap { x, y } => {
+                        // Generous hit target under `< Radar` (the 24 px header bar is only 3.3 mm
+                        // tall next to the bezel, so thumb taps often land at y=24..50).
+                        if x < 80 && y < 52 {
+                            return AppAction::SwitchApp(AppId::Launcher);
+                        }
                         if let Some(btn) = Bar::NORMAL.hit(x, y, 3) {
                             match btn {
                                 0 => {
@@ -646,10 +651,13 @@ impl App for RadarApp {
                             }
                             return AppAction::REDRAW;
                         }
-                        // Tap on empty map deselects the bottom strip.
+                        // Tap on empty map deselects the bottom strip; empty left-third leaves like other apps.
                         if self.selected_key.is_some() {
                             self.selected_key = None;
                             return AppAction::REDRAW;
+                        }
+                        if x < (WIDTH / 3) as u16 {
+                            return AppAction::SwitchApp(AppId::Launcher);
                         }
                         AppAction::None
                     }
