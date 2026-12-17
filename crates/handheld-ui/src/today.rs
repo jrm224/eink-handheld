@@ -29,7 +29,7 @@ use crate::input::Button;
 use crate::menu::{ListMenu, MenuAction, MenuItem};
 use crate::poker::PokerApp;
 use crate::postflop::{self, PfPack, PostflopApp};
-use crate::proto::FromPhone;
+use crate::proto::{FromPhone, ToPhone};
 use crate::text::{self, Face};
 use crate::widgets::{self, Bar, INK};
 
@@ -341,6 +341,7 @@ pub struct TodayApp {
     state: DailyState,
     device_mode: DeviceMode,
     settings_menu: ListMenu,
+    ota_note: &'static str,
     due_total: usize,
     last_source: Option<Source>,
     rng: u64,
@@ -370,7 +371,8 @@ impl TodayApp {
                 weights,
             },
             device_mode: DeviceMode::Launcher,
-            settings_menu: ListMenu::new(2 + Source::ALL.len(), 34, true),
+            settings_menu: ListMenu::new(3 + Source::ALL.len(), 34, true),
+            ota_note: "sprawdź przez Bluetooth",
             due_total: 0,
             last_source: None,
             rng: 0xD215_1A11_7733_1234,
@@ -542,6 +544,7 @@ impl TodayApp {
             }
         }
         self.refresh_due(ctx);
+        self.ota_note = "sprawdź przez Bluetooth";
         self.view = View::Home;
     }
 
@@ -617,7 +620,7 @@ impl TodayApp {
     }
 
     fn render_settings(&self, fb: &mut DisplayBuffer) {
-        let mut items = Vec::with_capacity(2 + Source::ALL.len());
+        let mut items = Vec::with_capacity(3 + Source::ALL.len());
         items.push(MenuItem {
             title: format!("Cel dzienny: {}", self.state.goal),
             detail: String::from("dotknij, aby zmienić"),
@@ -646,6 +649,10 @@ impl TodayApp {
                 });
             }
         }
+        items.push(MenuItem {
+            title: String::from("Aktualizuj FW"),
+            detail: String::from(self.ota_note),
+        });
         self.settings_menu.render(fb, "< Ustawienia", "", &items);
     }
 }
@@ -664,6 +671,7 @@ impl App for TodayApp {
             self.rng = 0xD215_1A11;
         }
         self.refresh_due(ctx);
+        self.ota_note = "sprawdź przez Bluetooth";
         self.view = View::Home;
     }
 
@@ -787,6 +795,12 @@ impl App for TodayApp {
                     if let Some(&src) = Source::ALL.get(i - 2) {
                         self.state.cycle_weight(src);
                         self.state.save(ctx);
+                    } else if i == 2 + Source::ALL.len() {
+                        self.ota_note = if ctx.send(ToPhone::OtaCheck) {
+                            "sprawdzam z telefonem…"
+                        } else {
+                            "brak połączenia z tel."
+                        };
                     }
                     AppAction::REDRAW
                 }

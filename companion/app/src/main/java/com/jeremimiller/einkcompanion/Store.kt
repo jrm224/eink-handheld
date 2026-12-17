@@ -36,6 +36,17 @@ object Store {
     fun githubToken(ctx: Context): String? = prefs(ctx).getString("github_token", null)
     fun setGithubToken(ctx: Context, t: String) = prefs(ctx).edit().putString("github_token", t.trim()).apply()
 
+    /** Automatically check GitHub and flash newer firmware when the handheld plugs in to charge. */
+    fun autoOtaOnCharge(ctx: Context): Boolean = prefs(ctx).getBoolean("auto_ota_charge", true)
+    fun setAutoOtaOnCharge(ctx: Context, on: Boolean) = prefs(ctx).edit().putBoolean("auto_ota_charge", on).apply()
+
+    fun lastOtaTag(ctx: Context): String = prefs(ctx).getString("last_ota_tag", "") ?: ""
+    fun lastOtaBuildUnix(ctx: Context): Long = prefs(ctx).getLong("last_ota_build", 0L)
+    fun setLastOta(ctx: Context, tag: String, buildUnix: Long) = prefs(ctx).edit()
+        .putString("last_ota_tag", tag)
+        .putLong("last_ota_build", buildUnix)
+        .apply()
+
     /** Answer with Gemma on the phone ([LocalLlm]) first, Gemini only as a fallback. */
     fun offline(ctx: Context): Boolean = prefs(ctx).getBoolean("offline", false)
     fun setOffline(ctx: Context, on: Boolean) = prefs(ctx).edit().putBoolean("offline", on).apply()

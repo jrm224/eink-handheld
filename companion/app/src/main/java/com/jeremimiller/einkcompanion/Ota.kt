@@ -28,6 +28,7 @@ import java.util.concurrent.atomic.AtomicInteger
 object Ota {
     private const val TAG = "EInkOta"
     private const val WINDOW_BYTES = 16 * 1024
+    private const val AUTO_CHECK_COOLDOWN_MS = 15 * 60 * 1000L
     private const val UA = "EInkCompanionOta/1.0"
 
     private val exec = Executors.newSingleThreadExecutor()
@@ -39,6 +40,20 @@ object Ota {
         private set
     @Volatile var deviceSlot: String = ""
         private set
+    @Volatile var deviceCharging: Boolean = false
+        private set
+    @Volatile var deviceGitSha: String = ""
+        private set
+    @Volatile private var lastAutoCheckMs: Long = 0L
+
+    private data class ReleaseMeta(
+        val tag: String,
+        val publishedUnix: Long,
+        val commitSha: String,
+        val assetName: String,
+        val assetApiUrl: String,
+        val browserUrl: String,
+    )
 
     // Handshake / windowed-ACK synchronization with the BLE callback thread.
     private val ackLock = Any()
@@ -53,17 +68,32 @@ object Ota {
     fun deviceInfo(): String {
         if (deviceBuildUnix == 0L && deviceSlot.isEmpty()) return "nieznana (połącz E-Ink)"
         val dt = SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.ROOT).format(Date(deviceBuildUnix * 1000L))
-        return if (deviceSlot.isNotEmpty()) "$deviceSlot · $dt" else dt
+        val parts = mutableListOf<String>()
+        if (deviceSlot.isNotEmpty()) parts += deviceSlot
+        if (deviceGitSha.isNotEmpty()) parts += deviceGitSha
+        parts += dt
+        if (deviceCharging) parts += "ładowanie"
+        return parts.joinToString(" · ")
     }
 
-    /** Called by LinkService on `OV`, `OA`, `OD`, `OF` lines from the handheld. */
-    fun onLine(line: String): Boolean {
+    /** Called by LinkService on `OV`, `OQ`, `OA`, `OD`, `OF` lines from the handheld. */
+    fun onLine(ctx: Context, line: String): Boolean {
         val p = line.split('\t')
         when (p[0]) {
             "OV" -> {
                 deviceBuildUnix = p.getOrNull(1)?.toLongOrNull() ?: 0L
                 deviceSlot = p.getOrNull(2).orEmpty()
-                LinkService.log("ota: handheld $deviceSlot build=$deviceBuildUnix")
+                deviceCharging = p.getOrNull(3) == "1"
+                deviceGitSha = p.getOrNull(4).orEmpty().trim()
+                LinkService.log("ota: handheld $deviceSlot sha=$deviceGitSha build=$deviceBuildUnix charging=$deviceCharging")
+                if (deviceCharging && Store.autoOtaOnCharge(ctx)) {
+                    maybeAutoCheck(ctx)
+                }
+                return true
+            }
+            "OQ" -> {
+                LinkService.log("ota: manual check requested from handheld")
+                updateFromGithub(ctx, auto = false, notifyHandheld = true)
                 return true
             }
             "OA" -> {
@@ -108,34 +138,72 @@ object Ota {
         synchronized(ackLock) { (ackLock as Object).notifyAll() }
     }
 
-    /** Downloads latest release `.bin` from GitHub and flashes the connected handheld over BLE. */
-    fun updateFromGithub(ctx: Context) {
-        if (!running.compareAndSet(false, true)) return
+    /** Quiet background update check triggered when the handheld plugs in to charge. */
+    fun maybeAutoCheck(ctx: Context) {
+        val now = System.currentTimeMillis()
+        if (running.get() || now - lastAutoCheckMs < AUTO_CHECK_COOLDOWN_MS) return
+        lastAutoCheckMs = now
+        updateFromGithub(ctx, auto = true, notifyHandheld = false)
+    }
+
+    /**
+     * Checks latest GitHub Release and flashes the connected handheld over BLE.
+     * - When `auto == true`: silent if already up to date (never disrupts the e-ink screen).
+     * - When `notifyHandheld == true`: sends `OS\t<msg>` back if up-to-date or on error.
+     */
+    fun updateFromGithub(ctx: Context, auto: Boolean = false, notifyHandheld: Boolean = false) {
+        if (!running.compareAndSet(false, true)) {
+            if (notifyHandheld) LinkService.sendIfConnected("OS\tAktualizacja już trwa")
+            return
+        }
         val appCtx = ctx.applicationContext
         exec.execute {
             try {
                 val repo = Store.githubRepo(appCtx).trim()
                 if (repo.isEmpty()) {
-                    status = "Ustaw repozytorium GitHub (owner/repo)"
+                    val msg = "Ustaw repozytorium GitHub (owner/repo)"
+                    if (!auto) setStatus(msg)
+                    if (notifyHandheld) LinkService.sendIfConnected("OS\t$msg")
                     return@execute
                 }
                 if (!LinkService.hasOtaChannel()) {
-                    status = "Brak połączenia z E-Ink (lub stara wersja bez OTA)"
+                    val msg = "Brak połączenia z E-Ink (lub stara wersja bez OTA)"
+                    if (!auto) setStatus(msg)
+                    if (notifyHandheld) LinkService.sendIfConnected("OS\t$msg")
                     return@execute
                 }
                 val token = Store.githubToken(appCtx).orEmpty().trim()
                 val (label, bytes) = if (repo.startsWith("http://") || repo.startsWith("https://")) {
+                    if (auto) return@execute
                     setStatus("Pobieram obraz z URL…")
                     val data = downloadBytes(repo, token, octetStream = false)
                         ?: throw IllegalStateException("Nie udało się pobrać pliku z URL")
                     "URL" to data
                 } else {
-                    fetchLatestGithubRelease(repo, token)
+                    val meta = fetchLatestReleaseMeta(repo, token, auto)
+                    if (isAlreadyInstalled(appCtx, meta, auto)) {
+                        val msg = "Aktualne (${meta.tag})"
+                        setStatus(if (auto) "Auto-OTA: aktualne (${meta.tag})" else msg)
+                        if (notifyHandheld) LinkService.sendIfConnected("OS\t$msg")
+                        return@execute
+                    }
+                    setStatus("Pobieram ${meta.tag} (${meta.assetName})…")
+                    val data = downloadReleaseAsset(meta, token)
+                    meta.tag to data
                 }
                 streamImage(label, bytes)
+                Store.setLastOta(appCtx, label, deviceBuildUnix)
             } catch (e: Exception) {
                 Log.w(TAG, "GitHub OTA failed", e)
-                setStatus("Błąd: ${e.message}")
+                val msg = "Błąd: ${e.message}"
+                if (!auto) {
+                    setStatus(msg)
+                } else {
+                    LinkService.log("ota: auto-check skipped ($msg)")
+                }
+                if (notifyHandheld) {
+                    LinkService.sendIfConnected("OS\t${msg.replace('\t', ' ').replace('\n', ' ').take(80)}")
+                }
             } finally {
                 running.set(false)
             }
@@ -165,14 +233,33 @@ object Ota {
         }
     }
 
-    private fun fetchLatestGithubRelease(repo: String, token: String): Pair<String, ByteArray> {
+    private fun isAlreadyInstalled(ctx: Context, meta: ReleaseMeta, auto: Boolean): Boolean {
+        val devSha = deviceGitSha.lowercase(Locale.ROOT)
+        val relSha = meta.commitSha.lowercase(Locale.ROOT)
+        if (devSha.length >= 6 && relSha.length >= 6 && (relSha.startsWith(devSha) || devSha.startsWith(relSha))) {
+            return true
+        }
+        if (Store.lastOtaTag(ctx) == meta.tag && deviceBuildUnix > 0L && Store.lastOtaBuildUnix(ctx) == deviceBuildUnix) {
+            return true
+        }
+        // In auto mode, also guard against re-flashing an equal/older build when Commit metadata is absent.
+        if (auto && deviceBuildUnix > 0L && meta.publishedUnix > 0L && meta.publishedUnix <= deviceBuildUnix + 180L) {
+            return true
+        }
+        return false
+    }
+
+    private fun fetchLatestReleaseMeta(repo: String, token: String, auto: Boolean): ReleaseMeta {
         val cleanRepo = repo.removePrefix("https://github.com/").removePrefix("github.com/").trim('/')
-        setStatus("Sprawdzam GitHub ($cleanRepo)…")
+        if (!auto) setStatus("Sprawdzam GitHub ($cleanRepo)…")
         val apiUrl = "https://api.github.com/repos/$cleanRepo/releases/latest"
         val jsonText = httpGetString(apiUrl, token)
             ?: throw IllegalStateException("Brak wydania lub błąd GitHub API ($cleanRepo)")
         val root = JSONObject(jsonText)
         val tag = root.optString("tag_name", "latest").ifBlank { "latest" }
+        val publishedUnix = parseIsoUtc(root.optString("published_at", ""))
+        val body = root.optString("body", "")
+        val commitSha = Regex("""Commit:\s*([0-9a-fA-F]{7,40})""").find(body)?.groupValues?.getOrNull(1).orEmpty()
         val assets = root.optJSONArray("assets")
             ?: throw IllegalStateException("Wydanie $tag nie zawiera plików")
 
@@ -193,16 +280,25 @@ object Ota {
         if (chosenName.isEmpty()) {
             throw IllegalStateException("Wydanie $tag nie ma pliku .bin")
         }
+        return ReleaseMeta(tag, publishedUnix, commitSha, chosenName, assetApiUrl, browserUrl)
+    }
 
-        setStatus("Pobieram $tag ($chosenName)…")
+    private fun downloadReleaseAsset(meta: ReleaseMeta, token: String): ByteArray {
         // Private repos require fetching the API `url` with `Accept: application/octet-stream` + Bearer token.
-        val bytes = if (token.isNotEmpty() && assetApiUrl.isNotEmpty()) {
-            downloadBytes(assetApiUrl, token, octetStream = true)
+        return if (token.isNotEmpty() && meta.assetApiUrl.isNotEmpty()) {
+            downloadBytes(meta.assetApiUrl, token, octetStream = true)
         } else {
-            downloadBytes(browserUrl, token, octetStream = false)
-        } ?: throw IllegalStateException("Nie udało się pobrać $chosenName")
+            downloadBytes(meta.browserUrl, token, octetStream = false)
+        } ?: throw IllegalStateException("Nie udało się pobrać ${meta.assetName}")
+    }
 
-        return tag to bytes
+    private fun parseIsoUtc(iso: String): Long {
+        if (iso.isBlank()) return 0L
+        return try {
+            java.time.Instant.parse(iso.trim()).epochSecond
+        } catch (_: Exception) {
+            0L
+        }
     }
 
     private fun streamImage(label: String, bytes: ByteArray) {

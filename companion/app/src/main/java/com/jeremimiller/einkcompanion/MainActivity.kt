@@ -29,6 +29,7 @@ class MainActivity : Activity() {
     private lateinit var debug: TextView
     private lateinit var modelButton: Button
     private lateinit var modeButton: Button
+    private lateinit var autoOtaButton: Button
     private lateinit var otaButton: Button
     private lateinit var launcherSummary: TextView
     private lateinit var weightsSummary: TextView
@@ -153,6 +154,10 @@ class MainActivity : Activity() {
         }
         root.addView(ghRepo, MATCH_PARENT, WRAP_CONTENT)
         button("Zapisz repozytorium GitHub") { Store.setGithubRepo(this, ghRepo.text.toString()); refresh() }
+        autoOtaButton = button("") {
+            Store.setAutoOtaOnCharge(this, !Store.autoOtaOnCharge(this))
+            refresh()
+        }
         otaButton = button("Sprawdź i wgraj aktualizację z GitHub") {
             if (Ota.isRunning()) {
                 Ota.cancel()
@@ -269,6 +274,11 @@ class MainActivity : Activity() {
             "Tryb E-Ink: Tylko Dzisiaj – dotknij, by przełączyć"
         } else {
             "Tryb E-Ink: Launcher (3×3) – dotknij, by przełączyć"
+        }
+        autoOtaButton.text = if (Store.autoOtaOnCharge(this)) {
+            "Auto-OTA przy ładowaniu: WŁ. – dotknij, by wyłączyć"
+        } else {
+            "Auto-OTA przy ładowaniu: WYŁ. – dotknij, by włączyć"
         }
         otaButton.text = if (Ota.isRunning()) "Anuluj aktualizację OTA" else "Sprawdź i wgraj aktualizację z GitHub"
     }

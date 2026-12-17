@@ -35,6 +35,8 @@ const WRITE_BUF_CAP: usize = 4096;
 pub enum OtaScreen {
     Progress { label: String, percent: u8, kb_done: u32, kb_total: u32 },
     Rebooting { label: String },
+    /// Short manual-check status from the phone (`OS\t<msg>`), dismissed on next press/tap.
+    Status { msg: String },
     Done,
 }
 
@@ -47,6 +49,7 @@ enum Cmd {
 
 static BUSY: AtomicBool = AtomicBool::new(false);
 static TX: OnceLock<SyncSender<Cmd>> = OnceLock::new();
+static UI_TX: OnceLock<Sender<crate::MainMsg>> = OnceLock::new();
 
 pub fn busy() -> bool {
     BUSY.load(Ordering::Relaxed)
@@ -73,9 +76,16 @@ pub fn running_slot() -> String {
     cstr.to_string_lossy().into_owned()
 }
 
-/// Protocol line sent to the phone on connect: `OV\t<build_unix>\t<slot>`.
-pub fn version_line() -> String {
-    format!("OV\t{}\t{}", env!("BUILD_UNIX_TIME"), running_slot())
+/// Protocol line sent to the phone on connect and whenever charging starts:
+/// `OV\t<build_unix>\t<slot>\t<charging 0|1>\t<git_sha>`.
+pub fn version_line(charging: bool) -> String {
+    format!(
+        "OV\t{}\t{}\t{}\t{}",
+        env!("BUILD_UNIX_TIME"),
+        running_slot(),
+        charging as u8,
+        env!("BUILD_GIT_SHA")
+    )
 }
 
 /// Starts the dedicated OTA worker thread (keeps flash erases/writes off the
@@ -83,6 +93,7 @@ pub fn version_line() -> String {
 pub fn spawn(ui_tx: Sender<crate::MainMsg>) -> anyhow::Result<()> {
     let (tx, rx) = mpsc::sync_channel::<Cmd>(48);
     let _ = TX.set(tx);
+    let _ = UI_TX.set(ui_tx.clone());
     std::thread::Builder::new()
         .name("ota".into())
         .stack_size(8192)
@@ -119,6 +130,15 @@ pub fn on_line(line: &str) -> bool {
         }
         "OC" => {
             send_cmd(Cmd::Cancel(String::from("anulowano")));
+            true
+        }
+        "OS" => {
+            let msg = parts.next().unwrap_or("").trim().to_string();
+            if !msg.is_empty() && !busy() {
+                if let Some(ui) = UI_TX.get() {
+                    let _ = ui.send(crate::MainMsg::OtaUi(OtaScreen::Status { msg }));
+                }
+            }
             true
         }
         _ => false,

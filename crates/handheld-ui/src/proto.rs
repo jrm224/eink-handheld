@@ -386,6 +386,8 @@ pub enum ToPhone<'a> {
     FlightWatch { zoom: u8, on: bool },
     /// `FR\t<callsign>`: ask the phone for a flight's origin-destination route.
     FlightRoute { callsign: &'a str },
+    /// `OQ`: ask the phone to check GitHub Releases and start OTA if newer.
+    OtaCheck,
     /// `D`: the handheld's health for the phone's log: free heap now, the
     /// lowest it has been since boot, the largest free block (bytes), live
     /// voice blocks dropped because the link was busy, pauses in streamed
@@ -455,6 +457,7 @@ impl fmt::Display for ToPhone<'_> {
             ToPhone::StopPlayback => write!(f, "P\tstop"),
             ToPhone::FlightWatch { zoom, on } => write!(f, "FW\t{zoom}\t{}", on as u8),
             ToPhone::FlightRoute { callsign } => write!(f, "FR\t{}", c(callsign)),
+            ToPhone::OtaCheck => write!(f, "OQ"),
             ToPhone::Health { free, min_free, largest, dropped, underruns, interval_us } => {
                 write!(f, "D\t{free}\t{min_free}\t{largest}\t{dropped}\t{underruns}\t{interval_us}")
             }
@@ -619,6 +622,7 @@ mod tests {
         assert_eq!(s(ToPhone::FlightWatch { zoom: 10, on: true }), "FW\t10\t1");
         assert_eq!(s(ToPhone::FlightWatch { zoom: 0, on: false }), "FW\t0\t0");
         assert_eq!(s(ToPhone::FlightRoute { callsign: "LOT281" }), "FR\tLOT281");
+        assert_eq!(s(ToPhone::OtaCheck), "OQ");
         assert_eq!(s(ToPhone::Health { free: 9, min_free: 8, largest: 7, dropped: 1, underruns: 2, interval_us: 7500 }), "D\t9\t8\t7\t1\t2\t7500");
     }
 }

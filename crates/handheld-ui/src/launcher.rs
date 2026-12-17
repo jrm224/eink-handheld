@@ -13,6 +13,7 @@ use crate::config::{DeviceConfig, DeviceMode};
 use crate::display::DisplayBuffer;
 use crate::input::Button;
 use crate::menu::{ListMenu, MenuAction, MenuItem};
+use crate::proto::ToPhone;
 use crate::text::{self, Face};
 use crate::today;
 use crate::widgets::{self, INK, PAPER};
@@ -42,6 +43,7 @@ pub struct Launcher {
     config: DeviceConfig,
     selected: usize,
     view: View,
+    ota_note: &'static str,
 }
 
 impl Default for Launcher {
@@ -54,7 +56,7 @@ impl Launcher {
     pub fn new() -> Self {
         let config = DeviceConfig::default();
         let selected = config.default_selected();
-        Self { config, selected, view: View::Grid }
+        Self { config, selected, view: View::Grid, ota_note: "sprawdź przez Bluetooth" }
     }
 
     pub fn config(&self) -> DeviceConfig {
@@ -124,12 +126,13 @@ impl Launcher {
     }
 
     fn open_settings(&mut self) -> AppAction {
-        self.view = View::Settings(ListMenu::new(2 + AppId::LAUNCHABLE.len(), 34, true));
+        self.ota_note = "sprawdź przez Bluetooth";
+        self.view = View::Settings(ListMenu::new(3 + AppId::LAUNCHABLE.len(), 34, true));
         AppAction::REDRAW
     }
 
     fn settings_items(&self) -> Vec<MenuItem> {
-        let mut items = Vec::with_capacity(2 + AppId::LAUNCHABLE.len());
+        let mut items = Vec::with_capacity(3 + AppId::LAUNCHABLE.len());
         items.push(MenuItem {
             title: format!("Tryb: {}", self.config.mode.label()),
             detail: String::from(if self.config.mode == DeviceMode::TodayOnly {
@@ -149,6 +152,10 @@ impl Launcher {
                 detail: String::from(if on { "zainstalowana" } else { "ukryta" }),
             });
         }
+        items.push(MenuItem {
+            title: String::from("Aktualizuj FW"),
+            detail: String::from(self.ota_note),
+        });
         items
     }
 }
@@ -210,6 +217,12 @@ impl App for Launcher {
                             }
                             self.config.save(ctx);
                         }
+                    } else if i == 2 + AppId::LAUNCHABLE.len() {
+                        self.ota_note = if ctx.send(ToPhone::OtaCheck) {
+                            "sprawdzam z telefonem…"
+                        } else {
+                            "brak połączenia z tel."
+                        };
                     }
                     AppAction::REDRAW
                 }

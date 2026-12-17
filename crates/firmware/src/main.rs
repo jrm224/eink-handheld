@@ -135,6 +135,8 @@ struct Ui<'d> {
     /// "Off" on USB power (the latch can't cut power): the screen says so
     /// until the next press.
     soft_off: bool,
+    /// Manual OTA status card is on screen; any tap or button dismisses it.
+    ota_status: bool,
 }
 
 impl Ui<'_> {
@@ -219,15 +221,26 @@ impl Ui<'_> {
                 handheld_ui::text::draw_centered(&mut self.fb, handheld_ui::text::Face::Small, "Nie wyłączaj urządzenia", 156, 200);
             }
             ota::OtaScreen::Rebooting { label } => {
+                self.ota_status = false;
                 handheld_ui::text::draw_centered(&mut self.fb, handheld_ui::text::Face::Large, "Gotowe!", 62, 200);
                 let tag = handheld_ui::text::fit(handheld_ui::text::Face::Body, label, 184);
                 handheld_ui::text::draw_centered(&mut self.fb, handheld_ui::text::Face::Body, &tag, 94, 200);
                 handheld_ui::text::draw_centered(&mut self.fb, handheld_ui::text::Face::Small, "Restart…", 126, 200);
             }
+            ota::OtaScreen::Status { msg } => {
+                self.ota_status = true;
+                handheld_ui::text::draw_centered(&mut self.fb, handheld_ui::text::Face::Large, "Aktualizacja", 38, 200);
+                handheld_ui::text::draw_wrapped(&mut self.fb, handheld_ui::text::Face::Body, msg, Point::new(12, 82), 176, 4);
+                handheld_ui::text::draw_centered(&mut self.fb, handheld_ui::text::Face::Small, "Dotknij, aby zamknąć", 172, 200);
+            }
             ota::OtaScreen::Done => {
+                self.ota_status = false;
                 self.draw(RedrawScope::Full);
                 return;
             }
+        }
+        if matches!(screen, ota::OtaScreen::Progress { .. }) {
+            self.ota_status = false;
         }
         let _ = self.panel.show(&self.fb, RedrawScope::Partial);
     }
@@ -262,13 +275,13 @@ pub enum MainMsg {
 }
 
 /// Handles the lines from the phone; returns the redraw they need.
-fn drain_link(shell: &mut Shell, link_queue: &mut VecDeque<ble::LinkMsg>, rtc: &mpsc::Sender<console::RtcCmd>) -> Option<RedrawScope> {
+fn drain_link(shell: &mut Shell, link_queue: &mut VecDeque<ble::LinkMsg>, rtc: &mpsc::Sender<console::RtcCmd>, charging: bool) -> Option<RedrawScope> {
     let mut redraw = None;
     while let Some(m) = link_queue.pop_front() {
         let line = match m {
             ble::LinkMsg::Ready => {
                 ble::send_line(&shell.chat_hello());
-                ble::send_line(&ota::version_line());
+                ble::send_line(&ota::version_line(charging));
                 shell.notes_flush();
                 notes_audio::upload_pending();
                 health("connected");
@@ -456,6 +469,7 @@ fn main() -> Result<()> {
         refresh: RefreshScheduler::manual_only(),
         header: HeaderState::now(),
         soft_off: false,
+        ota_status: false,
     };
     ui.shell.render(&mut ui.fb);
     ui.panel.show(&ui.fb, RedrawScope::Full)?;
@@ -481,6 +495,9 @@ fn main() -> Result<()> {
     let boot_resample_at = Instant::now() + Duration::from_secs(5);
     let mut boot_resampled = false;
     let mut low_battery_reads = 0u8;
+    let mut prev_bat_mv: Option<u16> = None;
+    let mut high_v_reads = 0u8;
+    let mut charger_detected = false;
     // ESP-IDF's SOF-based USB detection can glitch to "disconnected" for a few
     // ms (e.g. back-to-back catch-up ticks after a flash write), so only treat
     // USB as gone after it has been absent continuously for a while.
@@ -500,10 +517,20 @@ fn main() -> Result<()> {
         // so the battery-only voltage isn't averaged with the charger's.
         let usb_now = usb_seen.elapsed() < usb_grace;
         if usb_now != on_usb {
+            let was_charging = on_usb || charger_detected;
             on_usb = usb_now;
+            if on_usb {
+                charger_detected = false;
+            }
             log::info!("USB power {}", if on_usb { "connected" } else { "disconnected" });
             battery_filter.reset();
+            prev_bat_mv = None;
+            high_v_reads = 0;
             battery::set_charging(on_usb);
+            // Notify phone right away on plug-in so it can check for OTA updates.
+            if on_usb && !was_charging && ble::is_connected() {
+                ble::send_line(&ota::version_line(true));
+            }
             // Re-measure soon: give the voltage ~10 s to settle first.
             let now = Instant::now();
             last_battery = now.checked_sub(Duration::from_secs(board::BATTERY_PERIOD_S - 10)).unwrap_or(now);
@@ -540,6 +567,12 @@ fn main() -> Result<()> {
 
         let mut first = true;
         while let Some(m) = queue.pop_front() {
+            if ui.ota_status {
+                ui.ota_status = false;
+                queue.clear();
+                redraw = redraw.max(Some(RedrawScope::Partial));
+                break;
+            }
             let state = RouteState {
                 soft_off: ui.soft_off,
                 locked: ui.shell.is_locked(),
@@ -586,10 +619,12 @@ fn main() -> Result<()> {
             }
         }
 
-        // Chat bridge (phone companion app). Keep BLE live whenever unlocked;
-        // drop it cleanly once locked (after any active audio / upload finishes).
-        ble::set_paused(ui.shell.is_locked() && !keep_awake());
-        redraw = redraw.max(drain_link(&mut ui.shell, &mut link_queue, &rtc_for_clock));
+        // Chat bridge (phone companion app). Keep BLE live whenever unlocked or
+        // charging (so plugging in while locked still runs auto-OTA); drop it
+        // cleanly once locked on battery (after any active audio / upload finishes).
+        let charging = on_usb || charger_detected;
+        ble::set_paused(ui.shell.is_locked() && !charging && !keep_awake());
+        redraw = redraw.max(drain_link(&mut ui.shell, &mut link_queue, &rtc_for_clock, charging));
         ble::poll();
 
         if last_health.elapsed() >= HEALTH_PERIOD {
@@ -606,8 +641,29 @@ fn main() -> Result<()> {
                 battery_filter.reset();
             }
             last_battery = Instant::now();
-            if let Some(mv) = sample_battery(&mut battery_filter, on_usb, true) {
-                low_battery_reads = if !on_usb && mv < battery::CRITICAL_MV { low_battery_reads + 1 } else { 0 };
+            if let Some(mv) = sample_battery(&mut battery_filter, on_usb || charger_detected, true) {
+                if !on_usb {
+                    // Dumb wall-charger heuristic (no USB SOF): detect a sharp VBAT
+                    // rise (+65 mV in 30 s) or sustained charger regulation (>= 4210 mV).
+                    high_v_reads = if mv >= 4210 { high_v_reads.saturating_add(1) } else { 0 };
+                    let jumped = prev_bat_mv.is_some_and(|p| mv >= p.saturating_add(65));
+                    let dropped = prev_bat_mv.is_some_and(|p| p >= mv.saturating_add(45));
+                    if !charger_detected && (jumped || high_v_reads >= 2) {
+                        charger_detected = true;
+                        battery::set_charging(true);
+                        log::info!("wall charger detected ({mv} mV)");
+                        if ble::is_connected() {
+                            ble::send_line(&ota::version_line(true));
+                        }
+                    } else if charger_detected && dropped && mv < 4170 {
+                        charger_detected = false;
+                        battery::set_charging(false);
+                        log::info!("wall charger removed ({mv} mV)");
+                    }
+                    prev_bat_mv = Some(mv);
+                }
+                let is_charging = on_usb || charger_detected;
+                low_battery_reads = if !is_charging && mv < battery::CRITICAL_MV { low_battery_reads + 1 } else { 0 };
                 if low_battery_reads >= 3 {
                     log::warn!("battery critically low ({mv} mV): powering off");
                     ui.power_off(&mut vbat_latch, "Battery empty");
@@ -626,7 +682,7 @@ fn main() -> Result<()> {
         }
         if let Some(screen) = ota_ui.take() {
             ui.draw_ota(&screen);
-        } else if let Some(scope) = redraw.filter(|_| !ui.soft_off && !ota::busy()) {
+        } else if let Some(scope) = redraw.filter(|_| !ui.soft_off && !ota::busy() && !ui.ota_status) {
             ui.draw(scope);
             // Presses that arrived during the refresh: keep list navigation
             // (and power-off) plus all BLE lines, drop the rest.

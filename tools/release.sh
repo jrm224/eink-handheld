@@ -30,11 +30,13 @@ espflash save-image --chip esp32s3 --flash-size 8mb \
 
 SIZE=$(stat -c%s "$BIN")
 SHA=$(sha256sum "$BIN" | awk '{print $1}')
+COMMIT=$(git -C "$ROOT" rev-parse --short=7 HEAD 2>/dev/null || true)
 PCT=$(awk "BEGIN { printf \"%.1f\", ($SIZE * 100.0) / $MAX_BYTES }")
 
 echo "    Image:  $BIN"
 echo "    Size:   $SIZE / $MAX_BYTES bytes ($PCT% of 2.94 MB OTA slot)"
 echo "    SHA256: $SHA"
+echo "    Commit: ${COMMIT:-unknown}"
 
 if (( SIZE > MAX_BYTES )); then
   echo "ERROR: image exceeds OTA partition size ($MAX_BYTES bytes)!" >&2
@@ -53,7 +55,7 @@ if command -v gh >/dev/null 2>&1; then
   gh release create "$TAG" "$BIN" \
     --repo "$REPO" \
     --title "E-Ink Handheld $TAG" \
-    --notes "SHA-256: \`$SHA\` ($SIZE bytes)"
+    --notes "Commit: $COMMIT | SHA-256: \`$SHA\` ($SIZE bytes)"
   echo "==> Published! Tap 'Sprawdź i wgraj aktualizację z GitHub' in the companion app."
   exit 0
 fi
@@ -81,7 +83,7 @@ CREATE_RESP=$(curl -sS -X POST "https://api.github.com/repos/$REPO/releases" \
   -H "Authorization: Bearer $GITHUB_TOKEN" \
   -H "Accept: application/vnd.github+json" \
   -H "X-GitHub-Api-Version: 2022-11-28" \
-  -d "{\"tag_name\":\"$TAG\",\"name\":\"E-Ink Handheld $TAG\",\"body\":\"SHA-256: $SHA ($SIZE bytes)\"}")
+  -d "{\"tag_name\":\"$TAG\",\"name\":\"E-Ink Handheld $TAG\",\"body\":\"Commit: $COMMIT | SHA-256: $SHA ($SIZE bytes)\"}")
 
 UPLOAD_URL=$(python3 -c 'import sys, json; d = json.load(sys.stdin); print(d.get("upload_url", "").split("{")[0])' <<< "$CREATE_RESP")
 if [[ -z "$UPLOAD_URL" ]]; then

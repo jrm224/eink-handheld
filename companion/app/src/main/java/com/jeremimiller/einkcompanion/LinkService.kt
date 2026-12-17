@@ -279,7 +279,7 @@ class LinkService : Service() {
 
     /** A line from the handheld. */
     private fun handle(line: String) {
-        if (Ota.onLine(line)) return
+        if (Ota.onLine(this, line)) return
         log("<- ${line.take(50)}")
         val f = line.split('\t', limit = 3)
         when (f[0]) {
