@@ -61,8 +61,8 @@ impl Shell {
                 }
                 return Some(RedrawScope::Partial);
             }
-            FromPhone::DailyWeights { goal, weights } => {
-                today::apply_weights(self.platform.as_mut(), *goal, *weights);
+            FromPhone::DailyWeights { goal, weights, lang_mask } => {
+                today::apply_weights(self.platform.as_mut(), *goal, *weights, *lang_mask);
             }
             // Replayed when Media Remote opens.
             FromPhone::Media(MediaLine::NowPlaying(_)) => self.media[0] = Some(msg.clone()),

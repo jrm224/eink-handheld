@@ -50,8 +50,9 @@ pub enum FromPhone {
     Flight(FlightLine),
     /// `CF\t<mode 0|1>\t<slot0,...,slot8>`: device mode & 3x3 launcher layout from phone.
     Config(DeviceConfig),
-    /// `DW\t<goal>\t<w0,...,w8>`: `Dzisiaj` daily goal + relative topic weights (0..5).
-    DailyWeights { goal: u16, weights: [u8; 9] },
+    /// `DW\t<goal>\t<w0,...,w12>[\t<lang_mask>]` (also accepts legacy 9-weight CSV):
+    /// `Dzisiaj` daily goal + relative topic weights (`0..5`) + language master mask.
+    DailyWeights { goal: u16, weights: [u8; crate::today::NUM_SOURCES], lang_mask: u8 },
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -282,16 +283,43 @@ impl FromPhone {
             "DW" => {
                 let goal: u16 = f.0.next()?.parse().ok()?;
                 let csv = f.req()?;
-                let mut weights = [0u8; 9];
-                let mut count = 0usize;
-                for (i, tok) in csv.split(',').take(9).enumerate() {
-                    weights[i] = tok.trim().parse::<u8>().ok()?.min(5);
-                    count += 1;
-                }
-                if count != 9 || weights.iter().all(|&w| w == 0) {
+                let parsed: Vec<u8> = csv
+                    .split(',')
+                    .map(|tok| tok.trim().parse::<u8>().ok().map(|v| v.min(5)))
+                    .collect::<Option<Vec<u8>>>()?;
+                let (lang_mask, weights) = match parsed.len() {
+                    crate::today::NUM_SOURCES => {
+                        let mut w = [0u8; crate::today::NUM_SOURCES];
+                        w.copy_from_slice(&parsed);
+                        let mask = match f.0.next() {
+                            Some(m) => m.trim().parse::<u8>().ok()? & 0b111,
+                            None => {
+                                let mut m = 0u8;
+                                if w[0] > 0 || w[1] > 0 || w[2] > 0 { m |= 1; }
+                                if w[3] > 0 || w[4] > 0 || w[5] > 0 { m |= 2; }
+                                if w[6] > 0 || w[7] > 0 || w[8] > 0 { m |= 4; }
+                                m
+                            }
+                        };
+                        (mask, w)
+                    }
+                    9 => {
+                        let mut v4 = [0u8; 9];
+                        v4.copy_from_slice(&parsed);
+                        if v4.iter().all(|&v| v == 0) {
+                            return None;
+                        }
+                        crate::today::from_v4_weights(v4)
+                    }
+                    _ => return None,
+                };
+                // Verify at least one effective source is active.
+                let active_lang = |lg: usize| (lang_mask & (1 << lg)) != 0 && weights[lg * 3..lg * 3 + 3].iter().any(|&v| v > 0);
+                let any_active = active_lang(0) || active_lang(1) || active_lang(2) || weights[9..].iter().any(|&v| v > 0);
+                if !any_active {
                     return None;
                 }
-                FromPhone::DailyWeights { goal: goal.clamp(5, 200), weights }
+                FromPhone::DailyWeights { goal: goal.clamp(5, 200), weights, lang_mask }
             }
             _ => return None,
         })
@@ -583,9 +611,19 @@ mod tests {
         assert_eq!(cfg.slots[0], Some(AppId::FlightRadar));
         assert_eq!(cfg.slots[1], None);
         assert_eq!(cfg.slots[8], Some(AppId::Today));
-        let dw = p("DW\t40\t5,2,3,1,0,0,4,0,2").unwrap();
-        assert_eq!(dw.owner(AppId::Launcher), Some(AppId::Today));
-        assert_eq!(dw, FromPhone::DailyWeights { goal: 40, weights: [5, 2, 3, 1, 0, 0, 4, 0, 2] });
+        let dw_legacy = p("DW\t40\t5,2,3,1,0,0,4,0,2").unwrap();
+        assert_eq!(dw_legacy.owner(AppId::Launcher), Some(AppId::Today));
+        assert_eq!(dw_legacy, FromPhone::DailyWeights {
+            goal: 40,
+            weights: [5, 2, 3, 2, 2, 2, 2, 2, 2, 1, 0, 0, 4],
+            lang_mask: 0b101,
+        });
+        let dw_v5 = p("DW\t35\t2,3,1,2,4,1,2,2,2,1,1,2,0\t3").unwrap();
+        assert_eq!(dw_v5, FromPhone::DailyWeights {
+            goal: 35,
+            weights: [2, 3, 1, 2, 4, 1, 2, 2, 2, 1, 1, 2, 0],
+            lang_mask: 0b011,
+        });
     }
 
     #[test]

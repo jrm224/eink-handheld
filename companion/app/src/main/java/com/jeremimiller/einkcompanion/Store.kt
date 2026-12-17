@@ -57,7 +57,8 @@ object Store {
     // --- Device mode, 3x3 launcher layout (`CF`), and Dzisiaj topic weights (`DW`) ---
 
     val DEFAULT_SLOTS = listOf("radar", "lang", "poker", "scrabble", "chat", "notes", "gemini", "media", "today")
-    val DEFAULT_WEIGHTS = intArrayOf(2, 2, 2, 2, 2, 2, 0, 0, 0)
+    val DEFAULT_WEIGHTS = intArrayOf(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0)
+    const val DEFAULT_LANG_MASK = 1 // bit 0 = RU, bit 1 = DE, bit 2 = IT
 
     /** 0 = Launcher (3x3 grid), 1 = TodayOnly (boots straight into Dzisiaj). */
     fun deviceMode(ctx: Context): Int = prefs(ctx).getInt("device_mode", 0).coerceIn(0, 1)
@@ -95,23 +96,63 @@ object Store {
     fun dailyGoal(ctx: Context): Int = prefs(ctx).getInt("daily_goal", 25).coerceIn(5, 200)
     fun setDailyGoal(ctx: Context, goal: Int) = prefs(ctx).edit().putInt("daily_goal", goal.coerceIn(5, 200)).apply()
 
-    /** 9 weights (0..5) in `Source::ALL` order. */
+    fun dailyLangMask(ctx: Context): Int = prefs(ctx).getInt("daily_lang_mask", DEFAULT_LANG_MASK) and 0b111
+    fun setDailyLangMask(ctx: Context, mask: Int) = prefs(ctx).edit().putInt("daily_lang_mask", mask and 0b111).apply()
+
+    /** 13 weights (0..5) in `Source::ALL` order (RU×3, DE×3, IT×3, Poker×3, Scrabble). */
     fun dailyWeights(ctx: Context): IntArray {
-        val raw = prefs(ctx).getString("daily_weights", null) ?: return DEFAULT_WEIGHTS.copyOf()
-        val parts = raw.split(',')
-        if (parts.size != 9) return DEFAULT_WEIGHTS.copyOf()
-        val out = IntArray(9) { i -> (parts[i].trim().toIntOrNull() ?: 0).coerceIn(0, 5) }
-        return if (out.all { it == 0 }) DEFAULT_WEIGHTS.copyOf() else out
+        val raw = prefs(ctx).getString("daily_weights_v5", null)
+        if (raw != null) {
+            val parts = raw.split(',')
+            if (parts.size == 13) {
+                return IntArray(13) { i -> (parts[i].trim().toIntOrNull() ?: 0).coerceIn(0, 5) }
+            }
+        }
+        // Migrate legacy 9-weight pref if present.
+        val old = prefs(ctx).getString("daily_weights", null)?.split(',')
+        if (old != null && old.size == 9) {
+            val v4 = IntArray(9) { i -> (old[i].trim().toIntOrNull() ?: 0).coerceIn(0, 5) }
+            val out = DEFAULT_WEIGHTS.copyOf()
+            var mask = 0
+            if (v4[0] > 0 || v4[1] > 0 || v4[2] > 0) {
+                mask = mask or 1
+                out[0] = v4[0]; out[1] = v4[1]; out[2] = v4[2]
+            }
+            if (v4[7] > 0) {
+                mask = mask or 2
+                out[3] = v4[7]; out[4] = v4[7]; out[5] = v4[7]
+            }
+            if (v4[8] > 0) {
+                mask = mask or 4
+                out[6] = v4[8]; out[7] = v4[8]; out[8] = v4[8]
+            }
+            out[9] = v4[3]; out[10] = v4[4]; out[11] = v4[5]; out[12] = v4[6]
+            setDailyLangMask(ctx, mask)
+            setDailyWeights(ctx, out)
+            return out
+        }
+        return DEFAULT_WEIGHTS.copyOf()
     }
 
     fun setDailyWeights(ctx: Context, weights: IntArray) {
-        if (weights.size != 9 || weights.all { it <= 0 }) return
+        if (weights.size != 13) return
         val csv = weights.joinToString(",") { it.coerceIn(0, 5).toString() }
-        prefs(ctx).edit().putString("daily_weights", csv).apply()
+        prefs(ctx).edit().putString("daily_weights_v5", csv).apply()
     }
 
+    fun effectiveWeight(weights: IntArray, langMask: Int, idx: Int): Int {
+        if (idx in 0..8) {
+            val lg = idx / 3
+            if ((langMask and (1 shl lg)) == 0) return 0
+        }
+        return weights[idx].coerceIn(0, 5)
+    }
+
+    fun totalEffectiveWeight(weights: IntArray, langMask: Int): Int =
+        (0 until 13).sumOf { effectiveWeight(weights, langMask, it) }
+
     fun dailyWeightsLine(ctx: Context): String =
-        "DW\t${dailyGoal(ctx)}\t${dailyWeights(ctx).joinToString(",")}"
+        "DW\t${dailyGoal(ctx)}\t${dailyWeights(ctx).joinToString(",")}\t${dailyLangMask(ctx)}"
 
     fun setPendingWeightsSync(ctx: Context, pending: Boolean) =
         prefs(ctx).edit().putBoolean("pending_dw_sync", pending).apply()

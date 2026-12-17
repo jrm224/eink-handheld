@@ -176,4 +176,10 @@ impl Platform for DevicePlatform {
             }
         }
     }
+
+    fn firmware_label(&self) -> Option<String> {
+        let sha = env!("BUILD_GIT_SHA");
+        let slot = crate::ota::running_slot();
+        Some(if sha.is_empty() { slot } else { format!("{sha} ({slot})") })
+    }
 }

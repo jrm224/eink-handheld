@@ -131,6 +131,10 @@ pub trait Platform {
     fn save(&mut self, key: &str, data: &[u8]);
     /// Deletes a persisted blob (no-op if absent).
     fn remove(&mut self, key: &str);
+    /// Short running firmware label (e.g. `"8c22a19 (ota_1)"`), if known.
+    fn firmware_label(&self) -> Option<alloc::string::String> {
+        None
+    }
     /// False if the wall clock may be wrong (RTC lost power and no time sync).
     fn clock_trusted(&self) -> bool {
         true

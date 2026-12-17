@@ -43,7 +43,7 @@ pub struct Launcher {
     config: DeviceConfig,
     selected: usize,
     view: View,
-    ota_note: &'static str,
+    ota_note: String,
 }
 
 impl Default for Launcher {
@@ -56,7 +56,7 @@ impl Launcher {
     pub fn new() -> Self {
         let config = DeviceConfig::default();
         let selected = config.default_selected();
-        Self { config, selected, view: View::Grid, ota_note: "sprawdź przez Bluetooth" }
+        Self { config, selected, view: View::Grid, ota_note: String::from("sprawdź przez Bluetooth") }
     }
 
     pub fn config(&self) -> DeviceConfig {
@@ -125,8 +125,8 @@ impl Launcher {
         }
     }
 
-    fn open_settings(&mut self) -> AppAction {
-        self.ota_note = "sprawdź przez Bluetooth";
+    fn open_settings(&mut self, ctx: &dyn Platform) -> AppAction {
+        self.ota_note = ctx.firmware_label().unwrap_or_else(|| String::from("sprawdź przez Bluetooth"));
         self.view = View::Settings(ListMenu::new(3 + AppId::LAUNCHABLE.len(), 34, true));
         AppAction::REDRAW
     }
@@ -154,7 +154,7 @@ impl Launcher {
         }
         items.push(MenuItem {
             title: String::from("Aktualizuj FW"),
-            detail: String::from(self.ota_note),
+            detail: self.ota_note.clone(),
         });
         items
     }
@@ -170,7 +170,7 @@ impl App for Launcher {
             View::Grid => match *event {
                 // Header tap (normalised to Back) or BOOT long-press opens Launcher/App settings.
                 SystemEvent::Back | SystemEvent::ButtonPress { button: Button::Boot, long_press: true } => {
-                    self.open_settings()
+                    self.open_settings(ctx)
                 }
                 SystemEvent::ButtonPress { long_press: true, .. } => AppAction::None,
                 SystemEvent::ButtonPress { button: Button::Boot, .. } => {
@@ -218,18 +218,18 @@ impl App for Launcher {
                             self.config.save(ctx);
                         }
                     } else if i == 2 + AppId::LAUNCHABLE.len() {
-                        self.ota_note = if ctx.send(ToPhone::OtaCheck) {
+                        self.ota_note = String::from(if ctx.send(ToPhone::OtaCheck) {
                             "sprawdzam z telefonem…"
                         } else {
                             "brak połączenia z tel."
-                        };
+                        });
                     }
                     AppAction::REDRAW
                 }
             },
             View::Rearrange { cursor, picked } => match *event {
                 SystemEvent::Back => {
-                    self.open_settings()
+                    self.open_settings(ctx)
                 }
                 SystemEvent::ButtonPress { button: Button::Boot, long_press: false } => {
                     *cursor = (*cursor + 1) % SLOTS;

@@ -34,7 +34,8 @@ use crate::text::{self, Face};
 use crate::widgets::{self, Bar, INK};
 
 const STORAGE_KEY: &str = "dz1";
-const VERSION: u8 = 4;
+const VERSION: u8 = 5;
+pub const NUM_SOURCES: usize = 13;
 const DEFAULT_GOAL: u16 = 25;
 const GOAL_STEPS: [u16; 8] = [10, 15, 20, 25, 30, 50, 75, 100];
 /// Relative frequency weights cycled on the handheld (`0` = off, `1..=5` = relative share).
@@ -60,62 +61,169 @@ pub fn restore_badge(ctx: &mut dyn Platform) {
     publish_badge(st.today, st.goal);
 }
 
-/// Applies daily goal + per-source weights pushed from the phone (`DW`).
-pub fn apply_weights(ctx: &mut dyn Platform, goal: u16, weights: [u8; 9]) {
+/// Converts legacy v4 (9-weight) payload to v5 (`lang_enabled` mask + 13 weights).
+pub fn from_v4_weights(v4: [u8; 9]) -> (u8, [u8; NUM_SOURCES]) {
+    let mut mask = 0u8;
+    let mut w = [0u8; NUM_SOURCES];
+    // v4 order: [0:Ru, 1:SentRu, 2:GramRu, 3:Poker, 4:Postflop, 5:HeadsUp, 6:Scrabble, 7:De, 8:It]
+    let ru_any = v4[0] > 0 || v4[1] > 0 || v4[2] > 0;
+    if ru_any {
+        mask |= LangGroup::Russian.bit();
+        w[0] = v4[0].min(5);
+        w[1] = v4[1].min(5);
+        w[2] = v4[2].min(5);
+    } else {
+        w[0] = DEFAULT_WEIGHT;
+        w[1] = DEFAULT_WEIGHT;
+        w[2] = DEFAULT_WEIGHT;
+    }
+    if v4[7] > 0 {
+        mask |= LangGroup::German.bit();
+        let d = v4[7].min(5);
+        w[3] = d;
+        w[4] = d;
+        w[5] = d;
+    } else {
+        w[3] = DEFAULT_WEIGHT;
+        w[4] = DEFAULT_WEIGHT;
+        w[5] = DEFAULT_WEIGHT;
+    }
+    if v4[8] > 0 {
+        mask |= LangGroup::Italian.bit();
+        let it = v4[8].min(5);
+        w[6] = it;
+        w[7] = it;
+        w[8] = it;
+    } else {
+        w[6] = DEFAULT_WEIGHT;
+        w[7] = DEFAULT_WEIGHT;
+        w[8] = DEFAULT_WEIGHT;
+    }
+    w[9] = v4[3].min(5);
+    w[10] = v4[4].min(5);
+    w[11] = v4[5].min(5);
+    w[12] = v4[6].min(5);
+    (mask, w)
+}
+
+/// Applies daily goal + per-source weights + language master mask pushed from the phone (`DW`).
+pub fn apply_weights(ctx: &mut dyn Platform, goal: u16, weights: [u8; NUM_SOURCES], lang_mask: u8) {
     let mut st = DailyState::load(ctx);
     st.goal = goal.clamp(5, 200);
-    if weights.iter().any(|&w| w > 0) {
-        st.weights = weights.map(|w| w.min(5));
+    let clean_w = weights.map(|w| w.min(5));
+    let clean_mask = lang_mask & 0b111;
+    let mut candidate = st.clone();
+    candidate.weights = clean_w;
+    candidate.lang_enabled = clean_mask;
+    if candidate.total_weight() > 0 {
+        st.weights = clean_w;
+        st.lang_enabled = clean_mask;
     }
     st.save(ctx);
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 #[repr(u8)]
+pub enum LangGroup {
+    Russian = 0,
+    German = 1,
+    Italian = 2,
+}
+
+impl LangGroup {
+    pub const ALL: [LangGroup; 3] = [LangGroup::Russian, LangGroup::German, LangGroup::Italian];
+
+    pub const fn bit(self) -> u8 {
+        1 << (self as u8)
+    }
+
+    pub const fn label(self) -> &'static str {
+        match self {
+            LangGroup::Russian => "Русский",
+            LangGroup::German => "Deutsch",
+            LangGroup::Italian => "Italiano",
+        }
+    }
+
+    pub const fn sources(self) -> [Source; 3] {
+        match self {
+            LangGroup::Russian => [Source::Russian, Source::SentencesRu, Source::GrammarRu],
+            LangGroup::German => [Source::German, Source::SentencesDe, Source::GrammarDe],
+            LangGroup::Italian => [Source::Italian, Source::SentencesIt, Source::GrammarIt],
+        }
+    }
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+#[repr(u8)]
 pub enum Source {
     Russian = 0,
-    Sentences = 1,
+    SentencesRu = 1,
     GrammarRu = 2,
+    German = 5,
+    SentencesDe = 9,
+    GrammarDe = 10,
+    Italian = 6,
+    SentencesIt = 11,
+    GrammarIt = 12,
     Poker = 3,
     Postflop = 7,
     HeadsUp = 8,
     Scrabble = 4,
-    German = 5,
-    Italian = 6,
 }
 
 impl Source {
-    pub const ALL: [Source; 9] = [
+    pub const ALL: [Source; NUM_SOURCES] = [
         Source::Russian,
-        Source::Sentences,
+        Source::SentencesRu,
         Source::GrammarRu,
+        Source::German,
+        Source::SentencesDe,
+        Source::GrammarDe,
+        Source::Italian,
+        Source::SentencesIt,
+        Source::GrammarIt,
         Source::Poker,
         Source::Postflop,
         Source::HeadsUp,
         Source::Scrabble,
-        Source::German,
-        Source::Italian,
+    ];
+
+    /// Non-language standalone topics shown directly under `< Częstotliwość`.
+    pub const STANDALONE: [Source; 4] = [
+        Source::Poker,
+        Source::Postflop,
+        Source::HeadsUp,
+        Source::Scrabble,
     ];
 
     pub fn index(self) -> usize {
         Source::ALL.iter().position(|&s| s == self).unwrap_or(0)
     }
 
-    pub fn bit(self) -> u16 {
+    pub const fn lang_group(self) -> Option<LangGroup> {
+        match self {
+            Source::Russian | Source::SentencesRu | Source::GrammarRu => Some(LangGroup::Russian),
+            Source::German | Source::SentencesDe | Source::GrammarDe => Some(LangGroup::German),
+            Source::Italian | Source::SentencesIt | Source::GrammarIt => Some(LangGroup::Italian),
+            _ => None,
+        }
+    }
+
+    pub const fn bit(self) -> u16 {
         1 << (self as u8)
     }
 
-    pub fn label(self) -> &'static str {
+    /// Label inside its parent menu (`Słówka`/`Zdania`/`Gramatyka` inside a language submenu).
+    pub const fn label(self) -> &'static str {
         match self {
-            Source::Russian => "Русский",
-            Source::Sentences => "Zdania RU",
-            Source::GrammarRu => "Gramatyka RU",
+            Source::Russian | Source::German | Source::Italian => "Słówka",
+            Source::SentencesRu | Source::SentencesDe | Source::SentencesIt => "Zdania",
+            Source::GrammarRu | Source::GrammarDe | Source::GrammarIt => "Gramatyka",
             Source::Poker => "Poker preflop",
             Source::Postflop => "Poker postflop",
             Source::HeadsUp => "Poker Heads-Up",
             Source::Scrabble => "Scrabble",
-            Source::German => "Deutsch",
-            Source::Italian => "Italiano",
         }
     }
 }
@@ -129,39 +237,56 @@ pub struct DailyState {
     pub high_score_day: u16,
     pub goal_streak: u16,
     pub last_goal_day: u16,
+    /// Master enable bitmask per [`LangGroup`] (bit 0 = RU, bit 1 = DE, bit 2 = IT).
+    /// Toggling a language off preserves its per-mode sub-weights.
+    pub lang_enabled: u8,
     /// Relative frequency weights (`0..=5`) indexed by [`Source::ALL`] order.
-    pub weights: [u8; 9],
+    pub weights: [u8; NUM_SOURCES],
 }
 
 impl DailyState {
-    fn weights_from_mask(sources: u16) -> [u8; 9] {
-        let mut weights = [0u8; 9];
-        for (i, &src) in Source::ALL.iter().enumerate() {
+    fn from_legacy_mask(sources: u16) -> (u8, [u8; NUM_SOURCES]) {
+        let mut v4 = [0u8; 9];
+        let legacy: [(usize, Source); 9] = [
+            (0, Source::Russian),
+            (1, Source::SentencesRu),
+            (2, Source::GrammarRu),
+            (3, Source::Poker),
+            (4, Source::Postflop),
+            (5, Source::HeadsUp),
+            (6, Source::Scrabble),
+            (7, Source::German),
+            (8, Source::Italian),
+        ];
+        for (idx, src) in legacy {
             if (sources & src.bit()) != 0 {
-                weights[i] = DEFAULT_WEIGHT;
+                v4[idx] = DEFAULT_WEIGHT;
             }
         }
-        if weights.iter().all(|&w| w == 0) {
-            weights[0] = DEFAULT_WEIGHT;
+        if v4.iter().all(|&w| w == 0) {
+            v4[0] = DEFAULT_WEIGHT;
         }
-        weights
+        from_v4_weights(v4)
     }
 
     fn default_for(ctx: &mut dyn Platform) -> Self {
-        let mut sources = Source::Russian.bit()
-            | Source::Sentences.bit()
-            | Source::GrammarRu.bit()
-            | Source::Poker.bit()
-            | Source::Postflop.bit()
-            | Source::HeadsUp.bit();
-        if SCRABBLE_COURSES.iter().any(|l| crate::flashcards::stats(l, ctx).learned > 0) {
-            sources |= Source::Scrabble.bit();
-        }
+        let mut lang_enabled = LangGroup::Russian.bit();
         if crate::flashcards::stats(&GERMAN, ctx).learned > 0 {
-            sources |= Source::German.bit();
+            lang_enabled |= LangGroup::German.bit();
         }
         if crate::flashcards::stats(&ITALIAN, ctx).learned > 0 {
-            sources |= Source::Italian.bit();
+            lang_enabled |= LangGroup::Italian.bit();
+        }
+        let mut weights = [0u8; NUM_SOURCES];
+        // Pre-populate all 3 languages' sub-weights so enabling DE/IT gives a balanced mix immediately.
+        for i in 0..9 {
+            weights[i] = DEFAULT_WEIGHT;
+        }
+        weights[Source::Poker.index()] = DEFAULT_WEIGHT;
+        weights[Source::Postflop.index()] = DEFAULT_WEIGHT;
+        weights[Source::HeadsUp.index()] = DEFAULT_WEIGHT;
+        if SCRABBLE_COURSES.iter().any(|l| crate::flashcards::stats(l, ctx).learned > 0) {
+            weights[Source::Scrabble.index()] = DEFAULT_WEIGHT;
         }
         Self {
             day: ctx.today(),
@@ -171,14 +296,15 @@ impl DailyState {
             high_score_day: 0,
             goal_streak: 0,
             last_goal_day: 0,
-            weights: Self::weights_from_mask(sources),
+            lang_enabled,
+            weights,
         }
     }
 
     pub fn load(ctx: &mut dyn Platform) -> Self {
         let now = ctx.today();
         let mut st = ctx
-            .load_vec(STORAGE_KEY, 40)
+            .load_vec(STORAGE_KEY, 48)
             .and_then(|b| Self::decode(&b))
             .unwrap_or_else(|| Self::default_for(ctx));
         st.roll_day(now);
@@ -200,6 +326,7 @@ impl DailyState {
             .u16(self.high_score_day)
             .u16(self.goal_streak)
             .u16(self.last_goal_day)
+            .u8(self.lang_enabled)
             .bytes(&self.weights);
         w.finish()
     }
@@ -217,16 +344,21 @@ impl DailyState {
         let high_score_day = r.u16()?;
         let goal_streak = r.u16()?;
         let last_goal_day = r.u16()?;
-        let weights = if ver >= 4 {
-            let slice = r.take(9)?;
-            let mut w = [0u8; 9];
+        let (mut lang_enabled, mut weights) = if ver >= 5 {
+            let mask = r.u8()? & 0b111;
+            let slice = r.take(NUM_SOURCES)?;
+            let mut w = [0u8; NUM_SOURCES];
             for (dst, &src) in w.iter_mut().zip(slice) {
                 *dst = src.min(5);
             }
-            if w.iter().all(|&v| v == 0) {
-                w[0] = DEFAULT_WEIGHT;
+            (mask, w)
+        } else if ver == 4 {
+            let slice = r.take(9)?;
+            let mut v4 = [0u8; 9];
+            for (dst, &src) in v4.iter_mut().zip(slice) {
+                *dst = src.min(5);
             }
-            w
+            from_v4_weights(v4)
         } else {
             let mut sources = r.u16()?;
             if ver == 1 && (sources & Source::Poker.bit()) != 0 {
@@ -235,9 +367,16 @@ impl DailyState {
             if ver < 3 && (sources & Source::Poker.bit()) != 0 {
                 sources |= Source::HeadsUp.bit();
             }
-            Self::weights_from_mask(sources)
+            Self::from_legacy_mask(sources)
         };
-        Some(Self { day, today, goal, high_score, high_score_day, goal_streak, last_goal_day, weights })
+        let mut st = Self { day, today, goal, high_score, high_score_day, goal_streak, last_goal_day, lang_enabled, weights };
+        if st.total_weight() == 0 {
+            lang_enabled |= LangGroup::Russian.bit();
+            weights[Source::Russian.index()] = DEFAULT_WEIGHT;
+            st.lang_enabled = lang_enabled;
+            st.weights = weights;
+        }
+        Some(st)
     }
 
     fn roll_day(&mut self, now: u16) {
@@ -271,7 +410,22 @@ impl DailyState {
         hit_goal
     }
 
+    /// Stored weight (`0..=5`) even when the parent language toggle is OFF.
+    pub fn raw_weight(&self, s: Source) -> u8 {
+        self.weights[s.index()]
+    }
+
+    pub fn lang_is_enabled(&self, lg: LangGroup) -> bool {
+        (self.lang_enabled & lg.bit()) != 0
+    }
+
+    /// Effective weight (`0` if the source's parent language is toggled OFF).
     pub fn weight(&self, s: Source) -> u8 {
+        if let Some(lg) = s.lang_group() {
+            if !self.lang_is_enabled(lg) {
+                return 0;
+            }
+        }
         self.weights[s.index()]
     }
 
@@ -280,7 +434,39 @@ impl DailyState {
     }
 
     fn total_weight(&self) -> u32 {
-        self.weights.iter().map(|&w| w as u32).sum()
+        Source::ALL.iter().map(|&s| self.weight(s) as u32).sum()
+    }
+
+    fn lang_weight(&self, lg: LangGroup) -> u32 {
+        if !self.lang_is_enabled(lg) {
+            return 0;
+        }
+        lg.sources().iter().map(|&s| self.weights[s.index()] as u32).sum()
+    }
+
+    fn active_source_count(&self) -> usize {
+        Source::ALL.iter().filter(|&&s| self.enabled(s)).count()
+    }
+
+    /// Master toggle for an entire language (preserves its sub-weights).
+    /// Refuses to disable the last active exercises in `Dzisiaj`.
+    fn toggle_lang(&mut self, lg: LangGroup) -> bool {
+        if self.lang_is_enabled(lg) {
+            let lang_w = self.lang_weight(lg);
+            if self.total_weight() <= lang_w {
+                return false;
+            }
+            self.lang_enabled &= !lg.bit();
+            true
+        } else {
+            self.lang_enabled |= lg.bit();
+            if lg.sources().iter().all(|&s| self.weights[s.index()] == 0) {
+                for s in lg.sources() {
+                    self.weights[s.index()] = DEFAULT_WEIGHT;
+                }
+            }
+            true
+        }
     }
 
     /// Cycles a topic's relative frequency `0 (Wył.) -> 1x -> 2x -> 3x -> 5x -> 0`.
@@ -290,7 +476,23 @@ impl DailyState {
         let cur = self.weights[idx];
         let pos = WEIGHT_STEPS.iter().position(|&v| v == cur).unwrap_or(1);
         let mut next = WEIGHT_STEPS[(pos + 1) % WEIGHT_STEPS.len()];
-        if next == 0 && self.weights.iter().filter(|&&w| w > 0).count() <= 1 {
+        if let Some(lg) = s.lang_group() {
+            if !self.lang_is_enabled(lg) {
+                // Tapping a sub-topic while the language is off re-enables the language.
+                self.lang_enabled |= lg.bit();
+                if next == 0 {
+                    next = WEIGHT_STEPS[1];
+                }
+            } else if next == 0 && self.active_source_count() <= 1 {
+                next = WEIGHT_STEPS[1];
+            }
+            self.weights[idx] = next;
+            if lg.sources().iter().all(|&sub| self.weights[sub.index()] == 0) {
+                self.lang_enabled &= !lg.bit();
+            }
+            return;
+        }
+        if next == 0 && self.active_source_count() <= 1 {
             next = WEIGHT_STEPS[1];
         }
         self.weights[idx] = next;
@@ -333,7 +535,12 @@ enum View {
     Home,
     Exercise(Active),
     GoalReached,
+    /// Top-level Dzisiaj settings: Cel dzienny, Tryb, Częstotliwość ›, Aktualizuj FW.
     Settings,
+    /// Frequency menu: Русский ›, Deutsch ›, Italiano ›, Poker preflop/postflop/HU, Scrabble.
+    FreqMenu,
+    /// Per-language frequency submenu: Język WŁ./WYŁ., Słówka, Zdania, Gramatyka.
+    LangMenu(LangGroup),
 }
 
 pub struct TodayApp {
@@ -341,7 +548,9 @@ pub struct TodayApp {
     state: DailyState,
     device_mode: DeviceMode,
     settings_menu: ListMenu,
-    ota_note: &'static str,
+    freq_menu: ListMenu,
+    lang_menu: ListMenu,
+    ota_note: String,
     due_total: usize,
     last_source: Option<Source>,
     rng: u64,
@@ -355,7 +564,7 @@ impl Default for TodayApp {
 
 impl TodayApp {
     pub fn new() -> Self {
-        let mut weights = [0u8; 9];
+        let mut weights = [0u8; NUM_SOURCES];
         weights[Source::Russian.index()] = DEFAULT_WEIGHT;
         weights[Source::Poker.index()] = DEFAULT_WEIGHT;
         Self {
@@ -368,11 +577,14 @@ impl TodayApp {
                 high_score_day: 0,
                 goal_streak: 0,
                 last_goal_day: 0,
+                lang_enabled: LangGroup::Russian.bit(),
                 weights,
             },
             device_mode: DeviceMode::Launcher,
-            settings_menu: ListMenu::new(3 + Source::ALL.len(), 34, true),
-            ota_note: "sprawdź przez Bluetooth",
+            settings_menu: ListMenu::new(4, 34, true),
+            freq_menu: ListMenu::new(LangGroup::ALL.len() + Source::STANDALONE.len(), 34, true),
+            lang_menu: ListMenu::new(4, 34, true),
+            ota_note: String::from("sprawdź przez Bluetooth"),
             due_total: 0,
             last_source: None,
             rng: 0xD215_1A11_7733_1234,
@@ -391,22 +603,18 @@ impl TodayApp {
     fn due_for(src: Source, ctx: &mut dyn Platform) -> usize {
         match src {
             Source::Russian => crate::flashcards::stats(&RUSSIAN, ctx).due,
-            Source::Sentences => crate::flashcards::stats(&RUSSIAN_SENTENCES, ctx).due,
+            Source::SentencesRu => crate::flashcards::stats(&RUSSIAN_SENTENCES, ctx).due,
             Source::GrammarRu => grammar::due_count(RUSSIAN.grammar, RUSSIAN.key_prefix, ctx),
+            Source::German => crate::flashcards::stats(&GERMAN, ctx).due,
+            Source::SentencesDe => crate::flashcards::stats(&GERMAN_SENTENCES, ctx).due,
+            Source::GrammarDe => grammar::due_count(GERMAN.grammar, GERMAN.key_prefix, ctx),
+            Source::Italian => crate::flashcards::stats(&ITALIAN, ctx).due,
+            Source::SentencesIt => crate::flashcards::stats(&ITALIAN_SENTENCES, ctx).due,
+            Source::GrammarIt => grammar::due_count(ITALIAN.grammar, ITALIAN.key_prefix, ctx),
             Source::Poker => PokerApp::mistake_count(ctx),
             Source::Postflop => PostflopApp::mistake_count(ctx),
             Source::HeadsUp => PostflopApp::mistake_count_for(PfPack::HeadsUp, ctx),
             Source::Scrabble => SCRABBLE_COURSES.iter().map(|l| crate::flashcards::stats(l, ctx).due).sum(),
-            Source::German => {
-                crate::flashcards::stats(&GERMAN, ctx).due
-                    + crate::flashcards::stats(&GERMAN_SENTENCES, ctx).due
-                    + grammar::due_count(GERMAN.grammar, GERMAN.key_prefix, ctx)
-            }
-            Source::Italian => {
-                crate::flashcards::stats(&ITALIAN, ctx).due
-                    + crate::flashcards::stats(&ITALIAN_SENTENCES, ctx).due
-                    + grammar::due_count(ITALIAN.grammar, ITALIAN.key_prefix, ctx)
-            }
         }
     }
 
@@ -449,8 +657,16 @@ impl TodayApp {
         let seed = self.rand();
         match src {
             Source::Russian => self.mount_flashcard(&RUSSIAN, ctx),
-            Source::Sentences => self.mount_flashcard(&RUSSIAN_SENTENCES, ctx),
+            Source::SentencesRu => self.mount_flashcard(&RUSSIAN_SENTENCES, ctx),
             Source::GrammarRu => GrammarApp::single_item(RUSSIAN.grammar, RUSSIAN.tts, RUSSIAN.key_prefix, RUSSIAN.title, ctx, seed as u32)
+                .map(|g| Active::Grammar(Box::new(g))),
+            Source::German => self.mount_flashcard(&GERMAN, ctx),
+            Source::SentencesDe => self.mount_flashcard(&GERMAN_SENTENCES, ctx),
+            Source::GrammarDe => GrammarApp::single_item(GERMAN.grammar, GERMAN.tts, GERMAN.key_prefix, GERMAN.title, ctx, seed as u32)
+                .map(|g| Active::Grammar(Box::new(g))),
+            Source::Italian => self.mount_flashcard(&ITALIAN, ctx),
+            Source::SentencesIt => self.mount_flashcard(&ITALIAN_SENTENCES, ctx),
+            Source::GrammarIt => GrammarApp::single_item(ITALIAN.grammar, ITALIAN.tts, ITALIAN.key_prefix, ITALIAN.title, ctx, seed as u32)
                 .map(|g| Active::Grammar(Box::new(g))),
             Source::Poker => Some(Active::Poker(Box::new(PokerApp::single_drill(ctx, seed)))),
             Source::Postflop => Some(Active::Postflop(Box::new(PostflopApp::single_hand(ctx, seed)))),
@@ -465,28 +681,6 @@ impl TodayApp {
                 let deck = self.pick_scrabble(ctx);
                 self.mount_flashcard(deck, ctx)
             }
-            Source::German => match seed % 3 {
-                0 if !GERMAN.grammar.is_empty() => {
-                    GrammarApp::single_item(GERMAN.grammar, GERMAN.tts, GERMAN.key_prefix, GERMAN.title, ctx, seed as u32)
-                        .map(|g| Active::Grammar(Box::new(g)))
-                        .or_else(|| self.mount_flashcard(&GERMAN, ctx))
-                }
-                1 => self
-                    .mount_flashcard(&GERMAN_SENTENCES, ctx)
-                    .or_else(|| self.mount_flashcard(&GERMAN, ctx)),
-                _ => self.mount_flashcard(&GERMAN, ctx),
-            },
-            Source::Italian => match seed % 3 {
-                0 if !ITALIAN.grammar.is_empty() => {
-                    GrammarApp::single_item(ITALIAN.grammar, ITALIAN.tts, ITALIAN.key_prefix, ITALIAN.title, ctx, seed as u32)
-                        .map(|g| Active::Grammar(Box::new(g)))
-                        .or_else(|| self.mount_flashcard(&ITALIAN, ctx))
-                }
-                1 => self
-                    .mount_flashcard(&ITALIAN_SENTENCES, ctx)
-                    .or_else(|| self.mount_flashcard(&ITALIAN, ctx)),
-                _ => self.mount_flashcard(&ITALIAN, ctx),
-            },
         }
     }
 
@@ -544,7 +738,6 @@ impl TodayApp {
             }
         }
         self.refresh_due(ctx);
-        self.ota_note = "sprawdź przez Bluetooth";
         self.view = View::Home;
     }
 
@@ -620,40 +813,88 @@ impl TodayApp {
     }
 
     fn render_settings(&self, fb: &mut DisplayBuffer) {
-        let mut items = Vec::with_capacity(3 + Source::ALL.len());
-        items.push(MenuItem {
-            title: format!("Cel dzienny: {}", self.state.goal),
-            detail: String::from("dotknij, aby zmienić"),
-        });
-        items.push(MenuItem {
-            title: format!("Tryb: {}", self.device_mode.label()),
-            detail: String::from(if self.device_mode == DeviceMode::TodayOnly {
-                "start prosto w Dzisiaj"
-            } else {
-                "pełna siatka aplikacji"
-            }),
-        });
-        let total_w = self.state.total_weight().max(1);
-        for src in Source::ALL {
-            let w = self.state.weight(src);
-            if w > 0 {
-                let pct = ((w as u32) * 100 + total_w / 2) / total_w;
-                items.push(MenuItem {
-                    title: String::from(src.label()),
-                    detail: format!("waga {w}x (~{pct}%)"),
-                });
-            } else {
-                items.push(MenuItem {
-                    title: String::from(src.label()),
-                    detail: String::from("wyłączone"),
-                });
-            }
-        }
-        items.push(MenuItem {
-            title: String::from("Aktualizuj FW"),
-            detail: String::from(self.ota_note),
-        });
+        let active_n = self.state.active_source_count();
+        let items = [
+            MenuItem {
+                title: format!("Cel dzienny: {}", self.state.goal),
+                detail: String::from("dotknij, aby zmienić"),
+            },
+            MenuItem {
+                title: format!("Tryb: {}", self.device_mode.label()),
+                detail: String::from(if self.device_mode == DeviceMode::TodayOnly {
+                    "start prosto w Dzisiaj"
+                } else {
+                    "pełna siatka aplikacji"
+                }),
+            },
+            MenuItem {
+                title: String::from("Częstotliwość >"),
+                detail: format!("tematy i wagi ({active_n} aktyw.)"),
+            },
+            MenuItem {
+                title: String::from("Aktualizuj FW"),
+                detail: self.ota_note.clone(),
+            },
+        ];
         self.settings_menu.render(fb, "< Ustawienia", "", &items);
+    }
+
+    fn render_freq_menu(&self, fb: &mut DisplayBuffer) {
+        let total_w = self.state.total_weight().max(1);
+        let mut items = Vec::with_capacity(LangGroup::ALL.len() + Source::STANDALONE.len());
+        for lg in LangGroup::ALL {
+            let lw = self.state.lang_weight(lg);
+            let detail = if self.state.lang_is_enabled(lg) && lw > 0 {
+                let pct = (lw * 100 + total_w / 2) / total_w;
+                format!("wł. · ~{pct}%")
+            } else {
+                String::from("wyłączony")
+            };
+            items.push(MenuItem {
+                title: format!("{} >", lg.label()),
+                detail,
+            });
+        }
+        for src in Source::STANDALONE {
+            let w = self.state.weight(src);
+            let detail = if w > 0 {
+                let pct = ((w as u32) * 100 + total_w / 2) / total_w;
+                format!("waga {w}x (~{pct}%)")
+            } else {
+                String::from("wyłączone")
+            };
+            items.push(MenuItem {
+                title: String::from(src.label()),
+                detail,
+            });
+        }
+        self.freq_menu.render(fb, "< Tematy", "", &items);
+    }
+
+    fn render_lang_menu(&self, fb: &mut DisplayBuffer, lg: LangGroup) {
+        let on = self.state.lang_is_enabled(lg);
+        let total_w = self.state.total_weight().max(1);
+        let mut items = Vec::with_capacity(4);
+        items.push(MenuItem {
+            title: String::from(if on { "Język: WŁ." } else { "Język: WYŁ." }),
+            detail: String::from(if on { "dotknij, aby wyłączyć" } else { "dotknij, aby włączyć" }),
+        });
+        for src in lg.sources() {
+            let raw = self.state.raw_weight(src);
+            let detail = if !on {
+                if raw > 0 { format!("wył. (waga {raw}x)") } else { String::from("wyłączone") }
+            } else if raw > 0 {
+                let pct = ((raw as u32) * 100 + total_w / 2) / total_w;
+                format!("waga {raw}x (~{pct}%)")
+            } else {
+                String::from("wyłączone")
+            };
+            items.push(MenuItem {
+                title: String::from(src.label()),
+                detail,
+            });
+        }
+        self.lang_menu.render(fb, &format!("< {}", lg.label()), "", &items);
     }
 }
 
@@ -671,7 +912,7 @@ impl App for TodayApp {
             self.rng = 0xD215_1A11;
         }
         self.refresh_due(ctx);
-        self.ota_note = "sprawdź przez Bluetooth";
+        self.ota_note = ctx.firmware_label().unwrap_or_else(|| String::from("sprawdź przez Bluetooth"));
         self.view = View::Home;
     }
 
@@ -681,7 +922,7 @@ impl App for TodayApp {
 
     fn coalesce_navigation(&self) -> bool {
         match &self.view {
-            View::Settings => true,
+            View::Settings | View::FreqMenu | View::LangMenu(_) => true,
             View::Exercise(a) => a.as_app().coalesce_navigation(),
             _ => false,
         }
@@ -698,7 +939,7 @@ impl App for TodayApp {
         match &self.view {
             View::Home => Some(Bar::NORMAL.hit_top()),
             View::GoalReached => Some(Bar::BIG.hit_top()),
-            View::Settings => None,
+            View::Settings | View::FreqMenu | View::LangMenu(_) => None,
             View::Exercise(a) => a.as_app().button_row_top(),
         }
     }
@@ -791,20 +1032,60 @@ impl App for TodayApp {
                     self.device_mode = cfg.mode;
                     AppAction::REDRAW
                 }
+                MenuAction::Select(2) => {
+                    self.view = View::FreqMenu;
+                    AppAction::REDRAW
+                }
+                MenuAction::Select(3) => {
+                    self.ota_note = String::from(if ctx.send(ToPhone::OtaCheck) {
+                        "sprawdzam z telefonem…"
+                    } else {
+                        "brak połączenia z tel."
+                    });
+                    AppAction::REDRAW
+                }
+                MenuAction::Select(_) => AppAction::None,
+            },
+            View::FreqMenu => match self.freq_menu.handle(event) {
+                MenuAction::Nav(a) => a,
+                MenuAction::Back => {
+                    self.view = View::Settings;
+                    AppAction::REDRAW
+                }
                 MenuAction::Select(i) => {
-                    if let Some(&src) = Source::ALL.get(i - 2) {
+                    if let Some(&lg) = LangGroup::ALL.get(i) {
+                        self.lang_menu = ListMenu::new(4, 34, true);
+                        self.view = View::LangMenu(lg);
+                    } else if let Some(&src) = Source::STANDALONE.get(i - LangGroup::ALL.len()) {
                         self.state.cycle_weight(src);
                         self.state.save(ctx);
-                    } else if i == 2 + Source::ALL.len() {
-                        self.ota_note = if ctx.send(ToPhone::OtaCheck) {
-                            "sprawdzam z telefonem…"
-                        } else {
-                            "brak połączenia z tel."
-                        };
                     }
                     AppAction::REDRAW
                 }
             },
+            View::LangMenu(lg) => {
+                let lg = *lg;
+                match self.lang_menu.handle(event) {
+                    MenuAction::Nav(a) => a,
+                    MenuAction::Back => {
+                        self.view = View::FreqMenu;
+                        AppAction::REDRAW
+                    }
+                    MenuAction::Select(0) => {
+                        if self.state.toggle_lang(lg) {
+                            self.state.save(ctx);
+                        }
+                        AppAction::REDRAW
+                    }
+                    MenuAction::Select(i) => {
+                        if let Some(&src) = lg.sources().get(i - 1) {
+                            self.state.cycle_weight(src);
+                            self.state.save(ctx);
+                        }
+                        AppAction::REDRAW
+                    }
+                }
+            }
             View::Exercise(active) => {
                 let res = active.as_app_mut().handle_event(event, ctx);
                 let (completed, exited) = match active {
@@ -836,6 +1117,8 @@ impl App for TodayApp {
             View::Home => self.render_home(fb),
             View::GoalReached => self.render_goal_reached(fb),
             View::Settings => self.render_settings(fb),
+            View::FreqMenu => self.render_freq_menu(fb),
+            View::LangMenu(lg) => self.render_lang_menu(fb, *lg),
             View::Exercise(a) => a.as_app().render(fb),
         }
     }
@@ -883,7 +1166,8 @@ mod tests {
         app.on_mount(&mut p);
         // Set goal = 2 and enable Russian + Poker so we can complete 2 exercises quickly.
         app.state.goal = 2;
-        app.state.weights = [0; 9];
+        app.state.lang_enabled = LangGroup::Russian.bit();
+        app.state.weights = [0; NUM_SOURCES];
         app.state.weights[Source::Russian.index()] = 2;
         app.state.weights[Source::Poker.index()] = 2;
         app.state.save(&mut p);
@@ -922,14 +1206,28 @@ mod tests {
         assert_eq!(st.weight(Source::Scrabble), 0);
 
         // Apply custom weights (Poker 5x, Postflop 1x, rest 0) via phone DW helper.
-        let mut weights = [0u8; 9];
+        let mut weights = [0u8; NUM_SOURCES];
         weights[Source::Poker.index()] = 5;
         weights[Source::Postflop.index()] = 1;
-        apply_weights(&mut p, 30, weights);
+        apply_weights(&mut p, 30, weights, 0);
         let st2 = DailyState::load(&mut p);
         assert_eq!(st2.goal, 30);
         assert_eq!(st2.weight(Source::Poker), 5);
         assert_eq!(st2.weight(Source::Postflop), 1);
+        assert_eq!(st2.weight(Source::Russian), 0);
+
+        // Master language toggle preserves sub-weights when disabled and re-enabled.
+        let mut st_lang = st2.clone();
+        st_lang.weights[Source::German.index()] = 3;
+        st_lang.weights[Source::SentencesDe.index()] = 5;
+        st_lang.weights[Source::GrammarDe.index()] = 1;
+        assert!(st_lang.toggle_lang(LangGroup::German));
+        assert_eq!(st_lang.weight(Source::SentencesDe), 5);
+        assert!(st_lang.toggle_lang(LangGroup::German));
+        assert_eq!(st_lang.weight(Source::SentencesDe), 0);
+        assert_eq!(st_lang.raw_weight(Source::SentencesDe), 5);
+        assert!(st_lang.toggle_lang(LangGroup::German));
+        assert_eq!(st_lang.weight(Source::SentencesDe), 5);
 
         // Sample 100 exercises: Poker (5x) should appear much more often than Postflop (1x).
         let mut app = TodayApp::new();
@@ -966,7 +1264,11 @@ mod tests {
         assert_eq!(crate::flashcards::stats(&ITALIAN_SENTENCES, &mut p).total, 1);
 
         // Enable only German in Dzisiaj and confirm words, Zdania DE, and grammar all appear.
-        apply_weights(&mut p, 25, [0, 0, 0, 0, 0, 0, 0, 3, 0]);
+        let mut w = [0u8; NUM_SOURCES];
+        w[Source::German.index()] = 2;
+        w[Source::SentencesDe.index()] = 2;
+        w[Source::GrammarDe.index()] = 2;
+        apply_weights(&mut p, 25, w, LangGroup::German.bit());
         let mut app = TodayApp::new();
         app.on_mount(&mut p);
         let (mut saw_word, mut saw_sent, mut saw_gram) = (false, false, false);
@@ -1002,41 +1304,39 @@ mod tests {
         app.state.high_score = 42;
         app.state.goal_streak = 5;
         app.state.last_goal_day = 49;
-        app.state.weights = [2, 3, 5, 1, 1, 2, 0, 0, 0];
+        app.state.lang_enabled = LangGroup::Russian.bit() | LangGroup::German.bit();
+        app.state.weights = [2, 3, 5, 2, 2, 1, 2, 2, 2, 1, 1, 2, 0];
         app.state.save(&mut p);
         publish_badge(14, 25);
 
-        // 1. Custom 3x3 Launcher with only 5 installed apps
-        let mut launcher = crate::launcher::Launcher::new();
-        let custom = DeviceConfig::from_wire(0, "radar,-,poker,-,chat,-,media,-,today").unwrap();
-        launcher.set_config(custom);
-        push(&launcher);
-
-        // 2. On-device Launcher < Aplikacje settings menu
-        launcher.handle_event(&SystemEvent::Back, &mut p);
-        push(&launcher);
-
-        // 3. On-device 3x3 Rearrange mode (picking up Radar)
-        let boot = SystemEvent::ButtonPress { button: Button::Boot, long_press: false };
-        let pwr = SystemEvent::ButtonPress { button: Button::Power, long_press: false };
-        launcher.handle_event(&boot, &mut p); // Układ siatki (3x3)
-        launcher.handle_event(&pwr, &mut p);
-        let (x0, y0) = crate::launcher::Launcher::tile_center(0);
-        launcher.handle_event(&SystemEvent::TouchTap { x: x0, y: y0 }, &mut p);
-        push(&launcher);
-
-        // 4. Focus mode ("Tylko Dzisiaj") Home screen (no `<` arrow)
+        // 1. Focus mode ("Tylko Dzisiaj") Home screen
         app.device_mode = DeviceMode::TodayOnly;
         app.refresh_due(&mut p);
         push(&app);
 
-        // 5. Dzisiaj < Ustawienia showing Tryb + relative topic weights + %
+        // 2. Level 1: < Ustawienia (4 clean rows, nested Częstotliwość >)
         app.view = View::Settings;
+        app.ota_note = String::from("8c22a19 (ota_1)");
         app.settings_menu.select(2);
         push(&app);
 
-        // 6. Dzisiaj < Ustawienia scrolled down to topic weights
-        app.settings_menu.select(5);
+        // 3. Level 2: < Częstotliwość (top — 3 nested languages + Poker preflop/postflop)
+        app.view = View::FreqMenu;
+        app.freq_menu.select(1);
+        push(&app);
+
+        // 4. Level 2: < Częstotliwość (scrolled down to Poker / Scrabble)
+        app.freq_menu.select(5);
+        push(&app);
+
+        // 5. Level 3: < Deutsch (master toggle ON + Słówka / Zdania / Gramatyka)
+        app.view = View::LangMenu(LangGroup::German);
+        app.lang_menu.select(0);
+        push(&app);
+
+        // 6. Level 3: < Italiano (master toggle OFF preserving saved sub-weights)
+        app.view = View::LangMenu(LangGroup::Italian);
+        app.lang_menu.select(1);
         push(&app);
 
         std::fs::write("/tmp/today_launcher_preview.bin", &out).unwrap();

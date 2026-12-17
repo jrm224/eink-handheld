@@ -36,7 +36,8 @@ class MainActivity : Activity() {
     private val appChecks = mutableMapOf<String, CheckBox>()
     private val slotLabels = arrayOfNulls<TextView>(9)
     private lateinit var goalLabel: TextView
-    private val weightLabels = arrayOfNulls<TextView>(9)
+    private val langChecks = arrayOfNulls<CheckBox>(3)
+    private val weightLabels = arrayOfNulls<TextView>(13)
     private var suppressCheckCallback = false
     private val ticker = android.os.Handler(android.os.Looper.getMainLooper())
     private val tick = object : Runnable {
@@ -393,8 +394,9 @@ class MainActivity : Activity() {
         }, LinearLayout.LayoutParams(btnW, WRAP_CONTENT))
         panel.addView(goalRow, MATCH_PARENT, WRAP_CONTENT)
 
-        panel.addView(TextView(this).apply { text = "Wagi tematów (0 = wył., 1..5 = częściej):"; textSize = 12f })
-        for (i in TOPICS.indices) {
+        panel.addView(TextView(this).apply { text = "Języki (włącz cały język i ustaw wagi Słówka / Zdania / Gramatyka):"; textSize = 12f })
+        val indent = (16 * resources.displayMetrics.density).toInt()
+        fun addWeightRow(parent: LinearLayout, i: Int) {
             val row = LinearLayout(this).apply {
                 orientation = LinearLayout.HORIZONTAL
                 gravity = Gravity.CENTER_VERTICAL
@@ -406,14 +408,14 @@ class MainActivity : Activity() {
                 text = "−"
                 setOnClickListener {
                     val w = Store.dailyWeights(this@MainActivity)
+                    val mask = Store.dailyLangMask(this@MainActivity)
                     if (w[i] > 0) {
-                        val next = w[i] - 1
-                        if (next == 0 && w.count { it > 0 } <= 1) {
+                        val candidate = w.copyOf().also { it[i] = w[i] - 1 }
+                        if (Store.totalEffectiveWeight(candidate, mask) <= 0) {
                             Toast.makeText(this@MainActivity, "Musi być aktywny przynajmniej 1 temat", Toast.LENGTH_SHORT).show()
                             return@setOnClickListener
                         }
-                        w[i] = next
-                        Store.setDailyWeights(this@MainActivity, w)
+                        Store.setDailyWeights(this@MainActivity, candidate)
                         refreshConfigViews()
                     }
                 }
@@ -422,15 +424,60 @@ class MainActivity : Activity() {
                 text = "+"
                 setOnClickListener {
                     val w = Store.dailyWeights(this@MainActivity)
+                    var mask = Store.dailyLangMask(this@MainActivity)
                     if (w[i] < 5) {
                         w[i] = w[i] + 1
+                        if (i in 0..8) mask = mask or (1 shl (i / 3))
+                        Store.setDailyLangMask(this@MainActivity, mask)
                         Store.setDailyWeights(this@MainActivity, w)
                         refreshConfigViews()
                     }
                 }
             }, LinearLayout.LayoutParams(btnW, WRAP_CONTENT))
-            panel.addView(row, MATCH_PARENT, WRAP_CONTENT)
+            parent.addView(row, MATCH_PARENT, WRAP_CONTENT)
         }
+
+        for (lg in LANG_GROUPS.indices) {
+            val subPanel = LinearLayout(this).apply {
+                orientation = LinearLayout.VERTICAL
+                setPadding(indent, 0, 0, (4 * resources.displayMetrics.density).toInt())
+            }
+            val cb = CheckBox(this).apply {
+                text = LANG_GROUPS[lg]
+                setOnCheckedChangeListener { _, checked ->
+                    if (suppressCheckCallback) return@setOnCheckedChangeListener
+                    val w = Store.dailyWeights(this@MainActivity)
+                    var mask = Store.dailyLangMask(this@MainActivity)
+                    val bit = 1 shl lg
+                    if (checked) {
+                        mask = mask or bit
+                        if ((0..2).all { w[lg * 3 + it] == 0 }) {
+                            for (k in 0..2) w[lg * 3 + k] = 2
+                            Store.setDailyWeights(this@MainActivity, w)
+                        }
+                        Store.setDailyLangMask(this@MainActivity, mask)
+                    } else {
+                        val nextMask = mask and bit.inv()
+                        if (Store.totalEffectiveWeight(w, nextMask) <= 0) {
+                            Toast.makeText(this@MainActivity, "Musi być aktywny przynajmniej 1 temat", Toast.LENGTH_SHORT).show()
+                            suppressCheckCallback = true
+                            isChecked = true
+                            suppressCheckCallback = false
+                            return@setOnCheckedChangeListener
+                        }
+                        Store.setDailyLangMask(this@MainActivity, nextMask)
+                    }
+                    refreshConfigViews()
+                }
+            }
+            langChecks[lg] = cb
+            panel.addView(cb, MATCH_PARENT, WRAP_CONTENT)
+            for (k in 0..2) addWeightRow(subPanel, lg * 3 + k)
+            panel.addView(subPanel, MATCH_PARENT, WRAP_CONTENT)
+        }
+
+        panel.addView(TextView(this).apply { text = "\nPoker i Scrabble:"; textSize = 12f })
+        for (i in 9..12) addWeightRow(panel, i)
 
         panel.addView(Button(this).apply {
             text = "Wyślij wagi Dzisiaj na E-Ink"
@@ -459,16 +506,30 @@ class MainActivity : Activity() {
 
         val goal = Store.dailyGoal(this)
         val w = Store.dailyWeights(this)
-        val total = w.sum().coerceAtLeast(1)
-        val activeTopics = w.count { it > 0 }
+        val mask = Store.dailyLangMask(this)
+        val total = Store.totalEffectiveWeight(w, mask).coerceAtLeast(1)
+        val activeTopics = (0 until 13).count { Store.effectiveWeight(w, mask, it) > 0 }
         weightsSummary.text = "Cel: $goal / dzień · Aktywne tematy: $activeTopics / ${TOPICS.size}"
         goalLabel.text = "Cel dzienny: $goal"
+        suppressCheckCallback = true
+        for (lg in LANG_GROUPS.indices) {
+            val on = (mask and (1 shl lg)) != 0
+            val lw = if (on) (0..2).sumOf { w[lg * 3 + it] } else 0
+            val pct = (lw * 100 + total / 2) / total
+            langChecks[lg]?.isChecked = on
+            langChecks[lg]?.text = if (on && lw > 0) "${LANG_GROUPS[lg]} (~$pct%)" else "${LANG_GROUPS[lg]} (wyłączony)"
+        }
+        suppressCheckCallback = false
         for (i in TOPICS.indices) {
-            val desc = if (w[i] == 0) {
-                "wył."
-            } else {
-                val pct = (w[i] * 100 + total / 2) / total
-                "${w[i]}x (~$pct%)"
+            val eff = Store.effectiveWeight(w, mask, i)
+            val desc = when {
+                i in 0..8 && (mask and (1 shl (i / 3))) == 0 ->
+                    if (w[i] > 0) "wył. (${w[i]}x)" else "wył."
+                eff == 0 -> "wył."
+                else -> {
+                    val pct = (eff * 100 + total / 2) / total
+                    "${eff}x (~$pct%)"
+                }
             }
             weightLabels[i]?.text = "${TOPICS[i]}: $desc"
         }
@@ -509,16 +570,21 @@ class MainActivity : Activity() {
             "media" to "Media",
             "today" to "Dzisiaj",
         )
+        private val LANG_GROUPS = listOf("Русский", "Deutsch", "Italiano")
         private val TOPICS = listOf(
-            "Русский",
-            "Zdania RU",
-            "Gramatyka RU",
+            "Słówka",
+            "Zdania",
+            "Gramatyka",
+            "Słówka",
+            "Zdania",
+            "Gramatyka",
+            "Słówka",
+            "Zdania",
+            "Gramatyka",
             "Poker preflop",
             "Poker postflop",
             "Poker Heads-Up",
             "Scrabble",
-            "Deutsch",
-            "Italiano",
         )
     }
 
