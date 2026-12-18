@@ -31,6 +31,7 @@ class MainActivity : Activity() {
     private lateinit var modeButton: Button
     private lateinit var autoOtaButton: Button
     private lateinit var otaButton: Button
+    private lateinit var appUpdateButton: Button
     private lateinit var launcherSummary: TextView
     private lateinit var weightsSummary: TextView
     private val appChecks = mutableMapOf<String, CheckBox>()
@@ -175,6 +176,11 @@ class MainActivity : Activity() {
             }
             startActivityForResult(pick, REQ_OTA_FILE)
         }
+        appUpdateButton = button("Sprawdź aktualizację aplikacji (APK)") {
+            Store.setGithubRepo(this, ghRepo.text.toString())
+            AppUpdater.updateNow(this)
+            refresh()
+        }
 
         button("Test: wyślij wiadomość na E-Ink") {
             val now = System.currentTimeMillis() / 1000
@@ -189,6 +195,7 @@ class MainActivity : Activity() {
         // Keys/config handed over by adb (`am start … --es gemini_key …`), never in code.
         applyExtras(intent)
         refreshConfigViews()
+        AppUpdater.checkQuietly(this)
 
         val wanted = arrayOf(
             Manifest.permission.BLUETOOTH_CONNECT,
@@ -262,6 +269,9 @@ class MainActivity : Activity() {
             val contactName = Store.contact(this@MainActivity)
             append("Kontakt: ${contactName.ifBlank { "nie ustawiono" }}\n")
             append("Link: ${LinkService.lastStatus}\n")
+            append("Aplikacja: ${AppUpdater.installedVersion(this@MainActivity)}")
+            if (AppUpdater.status.isNotEmpty()) append(" · ${AppUpdater.status}")
+            append("\n")
             append("Firmware E-Ink: ${Ota.deviceInfo()}\n")
             append("OTA: ${Ota.status}\n")
             append("Zapisane wiadomości: ${Store.messages(this@MainActivity).size}\n")
@@ -285,6 +295,11 @@ class MainActivity : Activity() {
             "Auto-OTA przy ładowaniu: WYŁ. – dotknij, by włączyć"
         }
         otaButton.text = if (Ota.isRunning()) "Anuluj aktualizację OTA" else "Sprawdź i wgraj aktualizację z GitHub"
+        appUpdateButton.text = when {
+            AppUpdater.isBusy() -> AppUpdater.status.ifBlank { "Sprawdzam aktualizację aplikacji…" }
+            AppUpdater.availableTag != null -> "Zainstaluj aktualizację aplikacji (${AppUpdater.availableTag})"
+            else -> "Sprawdź aktualizację aplikacji (APK)"
+        }
     }
 
     private fun buildLauncherPanel(panel: LinearLayout) {
