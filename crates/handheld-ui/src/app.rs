@@ -48,7 +48,7 @@ impl AppId {
         match self {
             AppId::Launcher => "Launcher",
             AppId::Today => "Dzisiaj",
-            AppId::WhatsApp => "Bebidon",
+            AppId::WhatsApp => "Czat",
             AppId::MediaRemote => "Media",
             AppId::GeminiAssistant => "Gemini",
             AppId::Languages => "Języki",

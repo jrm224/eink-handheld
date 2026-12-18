@@ -1,8 +1,7 @@
 # E-Ink Handheld (ESP32-S3) — Rust workspace
 
-Firmware for the **Waveshare ESP32-S3-Touch-ePaper-1.54** handheld described in
-the [PRD v5.1](https://docs.google.com/document/d/1dXwiqLCc9xx1tncKuoBcxCEsVFSWx83a0k5jlrdzzQw/edit?tab=t.0).
-Stack: Rust `std` on ESP-IDF (`esp-idf-svc`), per Architecture §3.1.
+Firmware for the **Waveshare ESP32-S3-Touch-ePaper-1.54** handheld.
+Stack: Rust `std` on ESP-IDF (`esp-idf-svc`).
 
 ```
 eink-handheld/
@@ -56,7 +55,7 @@ navigation and screen switches. No automatic full refresh: only at boot and when
 ## One-time setup
 
 ```bash
-# Xtensa Rust toolchain + LLVM + GCC (already done on this machine)
+# Xtensa Rust toolchain + LLVM + GCC
 espup install --targets esp32s3 --export-file ~/export-esp.sh
 cargo install ldproxy espflash        # or grab the release binaries
 ```
@@ -67,21 +66,20 @@ The first firmware build downloads ESP-IDF v5.5.5 (~1 GB) into `~/.espressif`
 and takes a while; later builds are incremental. Builds need network access
 (embuild checks the IDF git remote).
 
-> **gLinux gotcha – git reftable:** our git (2.56) creates repos in the new
+> **Git 2.50+ gotcha – git reftable:** newer git versions can create repos in the
 > *reftable* format, which ESP-IDF's CMake (`GetGitRevisionDescription`) can't
 > read (`CMake Error ... git-data/head-ref`). If you hit that after a fresh IDF
 > download, run once:
 > `git -C ~/.espressif/esp-idf/v5.5.5 refs migrate --ref-format=files`
-> (Already done on this machine.) When you `git init` this project, use
-> `git init --ref-format=files` to be safe.
+> When running `git init`, use `git init --ref-format=files` to be safe.
 
 ## Build, flash, monitor
 
 The board shows up as the ESP32-S3's native USB-Serial/JTAG:
 
 ```
-/dev/ttyACM1  ->  /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_70:04:1D:D7:A1:70-if00
-               (VID:PID 303a:1001, 8 MB flash, MAC 70:04:1d:d7:a1:70)
+/dev/ttyACM0  ->  /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_<MAC>-if00
+               (VID:PID 303a:1001, 8 MB flash)
 ```
 
 ```bash
@@ -95,10 +93,10 @@ cargo run --release            # build + flash + serial monitor (Ctrl-R reset, C
 automatically. If it asks, or if the ACM number changes, pin it:
 
 ```bash
-ESPFLASH_PORT=/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_70:04:1D:D7:A1:70-if00 cargo run --release
+ESPFLASH_PORT=/dev/ttyACM0 cargo run --release
 # or, flashing an already-built ELF:
 espflash flash --monitor --flash-size 8mb --partition-table partitions.csv \
-  --port /dev/ttyACM1 ../../target/xtensa-esp32s3-espidf/release/handheld
+  --port /dev/ttyACM0 ../../target/xtensa-esp32s3-espidf/release/handheld
 ```
 
 **Permissions:** if you get `Permission denied` on `/dev/ttyACM1`, add yourself

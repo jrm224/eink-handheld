@@ -3,10 +3,10 @@ plugins {
 }
 
 android {
-    namespace = "com.jeremimiller.einkcompanion"
+    namespace = "io.github.jrm224.einkcompanion"
     compileSdk = 36
     defaultConfig {
-        applicationId = "com.jeremimiller.einkcompanion"
+        applicationId = "io.github.jrm224.einkcompanion"
         minSdk = 33
         targetSdk = 36
         versionCode = 1

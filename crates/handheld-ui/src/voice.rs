@@ -1,4 +1,4 @@
-//! Push-to-talk voice recordings streamed to the phone (Bebidon replies,
+//! Push-to-talk voice recordings streamed to the phone (chat replies,
 //! Gemini questions, Rozmowa turns): ids, start / stop and the Recording
 //! screen's controls.
 

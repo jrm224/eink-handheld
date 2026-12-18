@@ -21,7 +21,7 @@ if [[ -f "$HOME/export-esp.sh" ]]; then
 fi
 
 echo "==> Building ESP32-S3 release firmware..."
-(cd "$ROOT/crates/firmware" && cargo build --release)
+(cd "$ROOT/crates/firmware" && RUSTFLAGS="--cfg espidf_time64 --remap-path-prefix=$HOME=/build --remap-path-prefix=$ROOT=/src" cargo build --release)
 
 mkdir -p "$OUT_DIR"
 echo "==> Exporting OTA .bin image..."

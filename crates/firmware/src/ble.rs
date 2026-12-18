@@ -166,7 +166,7 @@ pub fn init(battery_percent: u8, link: Sender<crate::MainMsg>) -> anyhow::Result
 
     let mut hid = BLEHIDDevice::new(server);
     let media = hid.input_report(MEDIA_REPORT_ID);
-    hid.manufacturer("jeremimiller");
+    hid.manufacturer("E-Ink Handheld");
     hid.pnp(0x02, 0x303a, 0x4001, 0x0100);
     hid.hid_info(0x00, 0x01);
     hid.report_map(REPORT_MAP);

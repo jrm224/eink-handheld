@@ -69,7 +69,7 @@
             </intent-filter>
         </service>
 
-        <!-- Read-only: picks up messages while Basia's chat is open in WhatsApp
+        <!-- Read-only: picks up messages while the allow-listed contact's chat is open in WhatsApp
              (messages typed on the phone never create notifications). -->
         <service
             android:name=".ChatReader"

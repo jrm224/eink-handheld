@@ -1,4 +1,4 @@
-//! Renders the Basia chat screens + launcher badge to target/preview/chat_*.pbm.
+//! Renders the chat screens + launcher badge to target/preview/chat_*.pbm.
 use std::{fs, io::Write};
 use handheld_ui::chat::{ChatEvent, Log};
 use handheld_ui::chat_app::ChatApp;

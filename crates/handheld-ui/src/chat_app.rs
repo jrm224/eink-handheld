@@ -1,4 +1,4 @@
-//! "Basia": the WhatsApp conversation with one contact, bridged by the phone
+//! "Czat": the WhatsApp conversation with one contact, bridged by the phone
 //! companion app (see [`crate::chat`]).
 //!
 //! Conversation: newest message at the bottom. BOOT = older page (wraps
@@ -177,7 +177,7 @@ impl ChatApp {
         let mut y = (AREA_BOTTOM - total).max(AREA_TOP);
         for m in blocks {
             let (x, w) = block_x(m);
-            let who = if m.mine { "Ja" } else { "Basia" };
+            let who = if m.mine { "Ja" } else { "Kontakt" };
             let meta = format!("{who} · {}{}", crate::time::format_time(m.time, self.now, crate::time::utc_offset_s()), status_label(m));
             text::draw_line(fb, Face::Small, &meta, Point::new(x, y));
             y += text::line_height(Face::Small);
@@ -363,7 +363,7 @@ impl App for ChatApp {
             self.menu.render(fb, "< Odpowiedz", "", &items);
             return;
         }
-        widgets::header(fb, "< Basia");
+        widgets::header(fb, "< Czat");
         match &self.view {
             View::Conversation => self.render_conversation(fb),
             View::Confirm { text, voice } => self.render_confirm(fb, text, *voice),

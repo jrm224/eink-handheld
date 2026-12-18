@@ -9,7 +9,7 @@ default-members = ["crates/handheld-ui"]
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
-authors = ["Jeremi Miller"]
+authors = ["jrm224"]
 license = "Apache-2.0"
 
 [workspace.dependencies]

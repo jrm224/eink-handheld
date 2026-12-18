@@ -8,13 +8,20 @@ Opening the port may reset the board; the script waits for it to boot.
 """
 
 import argparse
+import glob
+import os
 import re
 import sys
 import time
 
 import serial
 
-PORT = "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_70:04:1D:D7:A1:70-if00"
+
+def default_port():
+    if env := os.environ.get("ESPFLASH_PORT"):
+        return env
+    matches = sorted(glob.glob("/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_*-if00"))
+    return matches[0] if matches else "/dev/ttyACM0"
 
 
 def open_port(port):
@@ -70,7 +77,7 @@ def sync(s):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("action", choices=["check", "sync"])
-    ap.add_argument("--port", default=PORT)
+    ap.add_argument("--port", default=default_port())
     args = ap.parse_args()
     s = open_port(args.port)
     wait_ready(s)

@@ -28,7 +28,7 @@ pub fn clean(s: &str) -> Cow<'_, str> {
 /// A line from the phone.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum FromPhone {
-    /// `M` `S` `T` `X` `E` `A` `U`: Bebidon, voice transcripts, Gemini, clock.
+    /// `M` `S` `T` `X` `E` `A` `U`: chat, voice transcripts, Gemini, clock.
     Chat(ChatEvent),
     /// `NT` / `NE`: a note's text from the phone, or why it failed.
     Note(NoteLine),
@@ -352,7 +352,7 @@ impl FromPhone {
 /// What a voice recording streamed to the phone is for.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum VoicePurpose {
-    /// A Bebidon reply, transcribed and sent back for confirmation.
+    /// A chat reply, transcribed and sent back for confirmation.
     Dictation,
     /// A turn in a Rozmowa session.
     Tutor,
@@ -373,7 +373,7 @@ pub enum VoicePurpose {
 pub enum ToPhone<'a> {
     /// `H`: hello on connect, asking for messages newer than `last_id`.
     Hello { last_id: u32 },
-    /// `R`: send a Bebidon reply.
+    /// `R`: send a chat reply.
     Reply { id: u32, text: &'a str },
     VoiceBegin { id: u32, purpose: VoicePurpose },
     VoiceEnd { id: u32, blocks: u32 },

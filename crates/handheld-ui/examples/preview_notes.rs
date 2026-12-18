@@ -17,7 +17,7 @@ fn main() {
     let mut app = NotesApp::new();
     app.on_mount(&mut p);
     for line in [
-        "NT\t1792300000\tPomysł na prezent\tprezenty,basia\tKsiążka o ogrodach albo warsztaty ceramiki w Krakowie.",
+        "NT\t1792300000\tPomysł na prezent\tprezenty,dom\tKsiążka o ogrodach albo warsztaty ceramiki.",
         "NT\t1792400000\tDzień w biurze\tdziennik,praca\tDużo spotkań, ale udało się skończyć zegar w czytniku. Wieczorem spacer nad Wisłą.",
         "NT\t1792450000\tZakupy na weekend\tdom,zakupy\tNa sobotnią kolację:\u{1F}[x] mleko\u{1F}[ ] chleb na zakwasie\u{1F}[ ] pomidory malinowe i bazylia\u{1F}[ ] wino",
     ] {

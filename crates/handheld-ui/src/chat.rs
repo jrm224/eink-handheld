@@ -1,4 +1,4 @@
-//! Chat with one contact (Basia), bridged from WhatsApp by the phone
+//! Chat with one allow-listed contact, bridged from WhatsApp by the phone
 //! companion app over BLE. Persistent log of the last [`MAX_MESSAGES`]
 //! messages plus the wire protocol shared with the app.
 //!
@@ -117,7 +117,7 @@ impl ChatEvent {
 
 static UNREAD: AtomicBool = AtomicBool::new(false);
 
-/// Unread messages from Basia (drives the header "B").
+/// Unread messages from the contact (drives the header badge).
 pub fn has_unread() -> bool {
     UNREAD.load(Ordering::Relaxed)
 }

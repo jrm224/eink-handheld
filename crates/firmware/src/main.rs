@@ -58,7 +58,7 @@ use input::{InputMsg, InputShared};
 const NAV_SETTLE: Duration = Duration::from_millis(180);
 /// How often the heap is reported to the phone's log ([`health`]).
 const HEALTH_PERIOD: Duration = Duration::from_secs(5 * 60);
-/// Prototype: scroll "BEBIDON" along the header bar when a new Bebidon
+/// Prototype: scroll the chat banner along the header bar when a new chat
 /// message arrives (the B appears there), using the fast waveform (`epd::fast_begin`).
 const BANNER_ON_NEW_MESSAGE: bool = true;
 /// Banner speed: pixels per scan (~30 scans/s). The letters' strokes are
@@ -161,7 +161,7 @@ impl Ui<'_> {
         self.header = HeaderState::now();
     }
 
-    /// "BEBIDON" scrolled along the header bar in fast mode
+    /// Incoming-chat banner scrolled along the header bar in fast mode
     /// (`handheld_ui::fast`) over the freshly rendered screen, ending on that
     /// screen with its real header, back in normal partial mode (no flash).
     fn banner(&mut self) -> Result<()> {

@@ -5,7 +5,7 @@
 //! masks from [`Drive::prepare`] to the panel each scan (`epd::fast_scan`).
 //!
 //! [`banner`] draws the one animation so far: a word scrolled along the
-//! header bar when a new Bebidon message arrives.
+//! header bar when a new chat message arrives.
 
 use alloc::vec;
 use alloc::vec::Vec;
@@ -88,7 +88,7 @@ impl Drive {
 /// The scrolled word: white lowercase pixel glyphs (7 rows, ascenders in
 /// the top two) on the black header bar. Cells are wider than tall, so the
 /// vertical strokes are bold.
-pub const WORD: &str = "bebidon";
+pub const WORD: &str = "chat";
 const CELL_W: i32 = 4;
 const CELL_H: i32 = 3;
 const TOP: i32 = (HEADER_H as i32 - 7 * CELL_H) / 2;
@@ -96,12 +96,10 @@ const TOP: i32 = (HEADER_H as i32 - 7 * CELL_H) / 2;
 /// A glyph's width in cells and its rows (bit `width - 1` = leftmost cell).
 fn glyph(c: char) -> (i32, [u8; 7]) {
     match c {
-        'b' => (4, [0b1000, 0b1000, 0b1110, 0b1001, 0b1001, 0b1001, 0b1110]),
-        'e' => (4, [0b0000, 0b0000, 0b0110, 0b1001, 0b1111, 0b1000, 0b0111]),
-        'i' => (1, [0b1, 0b0, 0b1, 0b1, 0b1, 0b1, 0b1]),
-        'd' => (4, [0b0001, 0b0001, 0b0111, 0b1001, 0b1001, 0b1001, 0b0111]),
-        'o' => (4, [0b0000, 0b0000, 0b0110, 0b1001, 0b1001, 0b1001, 0b0110]),
-        'n' => (4, [0b0000, 0b0000, 0b1110, 0b1001, 0b1001, 0b1001, 0b1001]),
+        'c' => (4, [0b0000, 0b0000, 0b0111, 0b1000, 0b1000, 0b1000, 0b0111]),
+        'h' => (4, [0b1000, 0b1000, 0b1110, 0b1001, 0b1001, 0b1001, 0b1001]),
+        'a' => (4, [0b0000, 0b0000, 0b0111, 0b0001, 0b0111, 0b1001, 0b0111]),
+        't' => (3, [0b010, 0b010, 0b111, 0b010, 0b010, 0b010, 0b001]),
         _ => (0, [0; 7]),
     }
 }
@@ -199,13 +197,14 @@ mod tests {
         assert_eq!(bar(&fb), 0, "first frame: a plain black bar");
         assert!(!fb.is_black(0, HEADER_H), "below the bar is untouched");
         banner(&mut fb, 0);
-        assert!(!fb.is_black(0, TOP as u32) && !fb.is_black(0, (TOP + 7 * CELL_H - 1) as u32), "b's stem spans the letter height");
-        assert!(fb.is_black(0, (TOP - 1) as u32) || TOP == 0);
+        let h_x = (5 * CELL_W) as u32;
+        assert!(!fb.is_black(h_x, TOP as u32) && !fb.is_black(h_x, (TOP + 7 * CELL_H - 1) as u32), "h's stem spans the letter height");
+        assert!(fb.is_black(h_x, (TOP - 1) as u32) || TOP == 0);
         let last = *offsets.last().unwrap();
         banner(&mut fb, last - 2);
         assert_eq!(bar(&fb), 0, "gone after the last frame");
         banner(&mut fb, last);
-        assert!(bar(&fb) > 0, "the last frame still shows the N");
+        assert!(bar(&fb) > 0, "the last frame still shows the last letter");
         assert!((HEADER_H as u32..200).all(|y| !fb.is_black(5, y)));
     }
 }
