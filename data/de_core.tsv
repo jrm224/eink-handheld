@@ -1,0 +1,1063 @@
+rank	headword	pos	pl	ru	pl_ex	note
+1	ich	zaim.	ja	Ich bin müde.	Jestem zmęczony.	
+2	der, die, das	zaim.	rodzajnik określony	Der Kaffee ist heiß.	Kawa jest gorąca.	das = też „to”, „który”
+3	sein	czas.	być	Ich bin zu Hause.	Jestem w domu.	bin, bist, ist; war – gewesen (sein)
+4	haben	czas.	mieć	Hast du Zeit?	Masz czas?	hat; hatte – gehabt
+5	nicht	part.	nie	Das weiß ich nicht.	Tego nie wiem.	
+6	sich	zaim.	się; siebie	Setz dich bitte.	Usiądź, proszę.	mich, dich, sich, uns, euch
+7	mein	zaim.	mój	Das ist mein Bruder.	To mój brat.	
+8	und	spój.	i; a	Ich und du.	Ja i ty.	
+9	wer	zaim.	kto	Wer ist das?	Kto to jest?	wen, wem; was = co
+10	ein	zaim.	jakiś; jeden (rodzajnik)	Ich habe eine Idee.	Mam pewien pomysł.	rodzajnik nieokreślony: ein, eine, ein
+11	zu	przyim.	do; za (zbyt); zamknięty	Ich gehe zu Anna.	Idę do Anny.	zum = zu dem, zur = zu der
+12	werden	czas.	stawać się; zostać	Es wird kalt.	Robi się zimno.	wird; wurde – geworden (sein); + bezok. = czas przyszły
+13	in	przyim.	w; do	Wir sind in Berlin.	Jesteśmy w Berlinie.	im = in dem, ins = in das
+14	können	czas.	móc; umieć	Kannst du mir helfen?	Możesz mi pomóc?	kann; konnte – gekonnt
+15	Ja	part.	tak; przecież	Ja, gerne.	Tak, chętnie.	
+16	mit	przyim.	z (kimś, czymś)	Kommst du mit mir?	Idziesz ze mną?	+ celownik
+18	wie	przysł.	jak	Wie geht es dir?	Jak się masz?	
+19	auf	przyim.	na; otwarty	Das Buch liegt auf dem Tisch.	Książka leży na stole.	aufs = auf das
+20	dass	spój.	że	Ich weiß, dass du recht hast.	Wiem, że masz rację.	
+21	Aber	spój.	ale	Das ist teuer, aber gut.	To drogie, ale dobre.	
+22	wollen	czas.	chcieć	Ich will nach Hause.	Chcę do domu.	will, willst; wollte – gewollt
+23	gut	przym.	dobry; dobrze	Das Essen ist gut.	Jedzenie jest dobre.	besser – am besten
+24	so	przysł.	tak; taki	Das ist so schön!	To jest takie piękne!	
+25	hier	przysł.	tu; tutaj	Ich wohne hier.	Mieszkam tutaj.	
+26	für	przyim.	dla; za	Das ist für dich.	To dla ciebie.	+ biernik
+27	von	przyim.	od; z; (dopełniacz)	Das ist ein Brief von Oma.	To list od babci.	+ celownik; vom = von dem
+28	wenn	spój.	jeśli; kiedy	Wenn du willst, komm mit.	Jeśli chcesz, chodź z nami.	
+29	kein	zaim.	żaden; nie (przy rz.)	Ich habe kein Geld.	Nie mam pieniędzy.	
+30	nein	part.	nie	Nein, danke.	Nie, dziękuję.	
+31	alle	zaim.	wszyscy; wszystko	Alle sind schon da.	Wszyscy już są.	alles = wszystko
+32	an	przyim.	przy; na; do	Das Bild hängt an der Wand.	Obraz wisi na ścianie.	am = an dem, ans = an das
+33	gehen	czas.	iść; chodzić	Ich gehe nach Hause.	Idę do domu.	ging – gegangen (sein)
+34	dieser	zaim.	ten; ta; to	Dieser Film ist gut.	Ten film jest dobry.	dieser, diese, dieses
+35	noch	przysł.	jeszcze	Ich habe noch Zeit.	Mam jeszcze czas.	
+36	nur	przysł.	tylko	Ich habe nur fünf Euro.	Mam tylko pięć euro.	
+37	da	przysł.	tam; tu; ponieważ	Ist Peter da?	Czy jest Peter?	
+38	sehen	czas.	widzieć; zobaczyć	Ich sehe dich morgen.	Zobaczymy się jutro.	sieht; sah – gesehen
+39	sagen	czas.	mówić; powiedzieć	Was sagst du?	Co mówisz?	
+40	kommen	czas.	przychodzić; przyjść	Wann kommst du?	Kiedy przyjdziesz?	kam – gekommen (sein)
+41	auch	przysł.	też; także	Ich komme auch.	Ja też przyjdę.	
+42	tun	czas.	robić	Was soll ich tun?	Co mam robić?	tat – getan
+43	schon	przysł.	już	Bist du schon fertig?	Już skończyłeś?	
+44	als	spój.	niż; jako; gdy	Er ist älter als ich.	On jest starszy ode mnie.	
+45	Mal	part.	no (zachęta); raz	Komm mal her!	No chodź tu!	das Mal = raz; zwei Mal = dwa razy
+46	jetzt	przysł.	teraz	Ich muss jetzt gehen.	Muszę już iść.	
+47	dann	przysł.	potem; wtedy	Und dann?	A potem?	
+48	aus	przyim.	z; skończony	Ich komme aus Polen.	Jestem z Polski.	+ celownik
+49	um	przyim.	o (godzinie); wokół	Wir treffen uns um acht.	Spotykamy się o ósmej.	um ... zu = żeby
+50	geben	czas.	dawać; dać	Gib mir das Buch.	Daj mi tę książkę.	gibt; gab – gegeben; es gibt = jest
+52	meinen	czas.	sądzić; mieć na myśli	Was meinst du?	Co o tym sądzisz?	die Meinung = zdanie, opinia
+53	doch	part.	przecież; jednak	Das weißt du doch!	Przecież to wiesz!	
+54	weiß	przym.	biały	Die Wand ist weiß.	Ściana jest biała.	też forma wissen: ich weiß = wiem
+55	machen	czas.	robić	Was machst du heute?	Co dziś robisz?	
+56	wissen	czas.	wiedzieć	Ich weiß es nicht.	Nie wiem.	weiß, weißt; wusste – gewusst
+57	oder	spój.	albo; czy	Tee oder Kaffee?	Herbata czy kawa?	
+58	nach	przyim.	po; do; według	Ich fahre nach Berlin.	Jadę do Berlina.	+ celownik; nach Hause = do domu
+60	nichts	zaim.	nic	Ich habe nichts gesehen.	Nic nie widziałem.	
+62	sollen	czas.	mieć (powinność)	Was soll ich machen?	Co mam zrobić?	sollte = powinien
+63	man	zaim.	się (bezosobowo)	Das sagt man nicht.	Tak się nie mówi.	≠ der Mann = mężczyzna
+65	viel	przysł.	dużo; wiele	Ich habe viel Arbeit.	Mam dużo pracy.	mehr – am meisten
+66	wo	przysł.	gdzie	Wo wohnst du?	Gdzie mieszkasz?	wohin = dokąd; woher = skąd
+67	etwas	zaim.	coś; trochę	Möchtest du etwas trinken?	Chcesz się czegoś napić?	
+69	der Mann	rz. m	mężczyzna; mąż	Das ist mein Mann.	To mój mąż.	Pl. die Männer; ≠ man
+70	mehr	przysł.	więcej; już (nie)	Ich habe keine Zeit mehr.	Nie mam już czasu.	
+71	bei	przyim.	u; przy; koło	Ich bin bei Oma.	Jestem u babci.	+ celownik; beim = bei dem
+72	also	przysł.	więc; zatem	Also, was machen wir?	No więc, co robimy?	≠ ang. also (= auch)
+73	Bitte	part.	proszę	Einen Kaffee, bitte.	Poproszę kawę.	Bitte! = też „Nie ma za co”
+74	immer	przysł.	zawsze	Er kommt immer zu spät.	On zawsze się spóźnia.	
+75	Weg	przysł.	precz; nie ma (zniknął)	Mein Schlüssel ist weg.	Nie ma mojego klucza.	der Weg = droga
+77	warum	przysł.	dlaczego	Warum lachst du?	Dlaczego się śmiejesz?	
+78	vor	przyim.	przed; temu	Ich warte vor dem Haus.	Czekam przed domem.	vor zwei Jahren = dwa lata temu
+79	Los	przysł.	naprzód; (dzieje się)	Was ist los?	Co się dzieje?	Los! = Dalej!; das Los = los
+80	wieder	przysł.	znowu; z powrotem	Er ist wieder krank.	On znowu jest chory.	
+81	denken	czas.	myśleć	Ich denke an dich.	Myślę o tobie.	dachte – gedacht; + an + biernik
+82	sehr	przysł.	bardzo	Danke sehr!	Bardzo dziękuję!	
+83	denn	spój.	bo; właściwie (w pyt.)	Was ist denn passiert?	Co się właściwie stało?	
+84	leben	czas.	żyć; mieszkać	Ich lebe in Wien.	Mieszkam w Wiedniu.	das Leben = życie
+86	vielleicht	przysł.	może; być może	Vielleicht komme ich morgen.	Może przyjdę jutro.	
+87	mögen	czas.	lubić	Ich mag Schokolade.	Lubię czekoladę.	mag; mochte; ich möchte = chciałbym
+90	über	przyim.	nad; o; przez	Wir sprechen über das Wetter.	Rozmawiamy o pogodzie.	
+92	müssen	czas.	musieć	Ich muss arbeiten.	Muszę pracować.	muss, musst; musste – gemusst
+94	wirklich	przysł.	naprawdę; prawdziwy	Ist das wirklich wahr?	Czy to naprawdę prawda?	
+95	nie	przysł.	nigdy	Ich war nie in Rom.	Nigdy nie byłem w Rzymie.	≠ pol. nie (= nicht)
+97	die Frau	rz. ż	kobieta; żona; pani	Seine Frau ist Ärztin.	Jego żona jest lekarką.	Pl. die Frauen
+98	finden	czas.	znaleźć; uważać	Ich finde meine Brille nicht.	Nie mogę znaleźć okularów.	fand – gefunden
+99	ganz	przym.	cały; całkiem	Das ist ganz einfach.	To całkiem proste.	
+100	einfach	przym.	prosty; po prostu	Komm einfach mit!	Po prostu chodź z nami!	
+101	nehmen	czas.	brać; wziąć	Ich nehme den Bus.	Pojadę autobusem.	nimmt, nahm – genommen
+102	lassen	czas.	zostawić; pozwolić	Lass mich in Ruhe!	Zostaw mnie w spokoju!	ließ – gelassen
+104	die Zeit	rz. ż	czas	Ich habe keine Zeit.	Nie mam czasu.	Pl. die Zeiten
+105	danke	part.	dziękuję; dzięki	Danke für deine Hilfe!	Dzięki za pomoc!	der Dank = podziękowanie; vielen Dank!
+106	hören	czas.	słyszeć; słuchać	Hörst du mich?	Słyszysz mnie?	
+107	weil	spój.	bo; ponieważ	Ich bleibe, weil es regnet.	Zostaję, bo pada.	czasownik na końcu zdania
+108	brauchen	czas.	potrzebować	Ich brauche deine Hilfe.	Potrzebuję twojej pomocy.	
+109	jeder	zaim.	każdy	Jeder kennt dieses Lied.	Każdy zna tę piosenkę.	jede, jedes; jeden Tag = codziennie
+110	heute	przysł.	dzisiaj; dziś	Heute ist Montag.	Dziś jest poniedziałek.	
+111	damit	spój.	żeby; z tym	Ich sage es, damit du es weißt.	Mówię to, żebyś wiedział.	Też zaim.: Was machst du damit?
+112	sicher	przym.	pewny; bezpieczny	Bist du sicher?	Jesteś pewien?	Też przysł.: na pewno
+113	jemand	zaim.	ktoś	Ist hier jemand?	Jest tu ktoś?	
+116	das Jahr	rz. n	rok	Ich bin dreißig Jahre alt.	Mam trzydzieści lat.	Pl. die Jahre
+117	der Gott	rz. m	Bóg; bóg	Gott sei Dank!	Dzięki Bogu!	Pl. die Götter
+118	nun	przysł.	teraz; no więc	Was machen wir nun?	Co teraz zrobimy?	
+119	kennen	czas.	znać	Kennst du ihn?	Znasz go?	kannte – gekannt
+120	bis	przyim.	do; aż	Bis morgen!	Do jutra!	bis zum = do (+ dem)
+121	leid	przysł.	przykro	Es tut mir leid.	Przykro mi.	leidtun; das Leid = cierpienie
+122	na	part.	no; i jak	Na, wie geht's?	No i jak leci?	
+123	die Macht	rz. ż	władza; moc	Er hat viel Macht.	Ma dużą władzę.	Pl. die Mächte; macht to też forma machen
+124	helfen	czas.	pomagać	Kannst du mir helfen?	Możesz mi pomóc?	hilft, half – geholfen; + Dativ
+125	groß	przym.	duży; wielki; wysoki	Das Haus ist sehr groß.	Ten dom jest bardzo duży.	größer, am größten
+126	zurück	przysł.	z powrotem	Ich bin gleich zurück.	Zaraz wracam.	
+127	bringen	czas.	przynieść; zawieźć	Bring mir bitte Wasser.	Przynieś mi wody.	brachte – gebracht
+128	der Tag	rz. m	dzień	Guten Tag!	Dzień dobry!	Pl. die Tage
+129	schön	przym.	ładny; piękny	Das Wetter ist schön.	Pogoda jest ładna.	
+130	reden	czas.	mówić; rozmawiać	Wir müssen reden.	Musimy porozmawiać.	
+131	weit	przym.	daleki; szeroki	Ist es weit von hier?	Czy to daleko stąd?	weiter = dalej
+132	Hallo	wykrz.	cześć; halo	Hallo, wie geht's?	Cześć, jak leci?	
+133	das Kind	rz. n	dziecko	Sie hat zwei Kinder.	Ona ma dwoje dzieci.	Pl. die Kinder
+134	die Leute	rz. lm	ludzie	Hier sind viele Leute.	Jest tu dużo ludzi.	
+135	bleiben	czas.	zostać; pozostać	Bleib hier!	Zostań tutaj!	blieb – ist geblieben
+136	danken	czas.	dziękować	Ich danke dir.	Dziękuję ci.	+ Dativ
+137	zwei	liczeb.	dwa	Ich habe zwei Brüder.	Mam dwóch braci.	
+138	genau	przym.	dokładny; dokładnie	Genau, das meine ich.	Właśnie, o to mi chodzi.	
+139	der Vater	rz. m	ojciec	Mein Vater ist Lehrer.	Mój tata jest nauczycielem.	Pl. die Väter
+140	stehen	czas.	stać	Der Bus steht da.	Autobus stoi tam.	stand – gestanden
+141	morgen	przysł.	jutro	Bis morgen!	Do jutra!	der Morgen = rano; morgen früh = jutro rano
+144	glauben	czas.	wierzyć; sądzić	Ich glaube dir.	Wierzę ci.	+ Dativ (osobie), an + Akk.
+145	klar	przym.	jasny; jasne	Alles klar!	Wszystko jasne!	
+146	das Haus	rz. n	dom	Ich gehe nach Hause.	Idę do domu.	Pl. die Häuser; zu Hause = w domu
+147	verstehen	czas.	rozumieć	Ich verstehe dich nicht.	Nie rozumiem cię.	verstand – verstanden
+148	dürfen	czas.	móc; wolno	Darf ich reinkommen?	Mogę wejść?	darf, durfte – gedurft
+149	halten	czas.	trzymać; zatrzymać się	Halt das mal kurz.	Potrzymaj to chwilę.	hält, hielt – gehalten
+150	andere	zaim.	inny	Ich will eine andere Farbe.	Chcę inny kolor.	anderer, anderes
+151	der Glaube	rz. m	wiara	Sein Glaube ist stark.	Jego wiara jest silna.	bez lm; ich glaube = forma glauben
+152	ab	przyim.	od; z	Ab Montag arbeite ich.	Od poniedziałku pracuję.	ab und zu = od czasu do czasu
+153	sprechen	czas.	mówić; rozmawiać	Sprichst du Deutsch?	Mówisz po niemiecku?	spricht, sprach – gesprochen
+154	gerade	przysł.	właśnie; prosto	Ich esse gerade.	Właśnie jem.	Też przym.: prosty
+156	wohl	part.	chyba; dobrze	Er ist wohl krank.	On chyba jest chory.	sich wohl fühlen = dobrze się czuć
+157	das Geld	rz. n	pieniądze	Ich habe kein Geld.	Nie mam pieniędzy.	lp. w niem.! Pl. die Gelder
+158	die Liebe	rz. ż	miłość	Liebe ist wichtig.	Miłość jest ważna.	Liebe Anna = Droga Anno
+159	die Mutter	rz. ż	matka	Meine Mutter kocht gut.	Moja mama dobrze gotuje.	Pl. die Mütter
+160	durch	przyim.	przez	Wir gehen durch den Park.	Idziemy przez park.	+ Akk.
+161	ob	spój.	czy	Weißt du, ob er kommt?	Wiesz, czy on przyjdzie?	
+162	raus	przysł.	na zewnątrz; wyjść	Raus hier!	Wynoś się stąd!	= heraus
+163	der Mensch	rz. m	człowiek	Er ist ein guter Mensch.	To dobry człowiek.	Pl. die Menschen
+164	das Paar	rz. n	para; kilka	Warte ein paar Minuten.	Poczekaj kilka minut.	ein paar = kilka; Pl. die Paare
+166	erst	przysł.	dopiero; najpierw	Es ist erst acht Uhr.	Jest dopiero ósma.	der erste = pierwszy
+168	der Freund	rz. m	przyjaciel; chłopak	Er ist mein bester Freund.	To mój najlepszy przyjaciel.	Pl. die Freunde
+171	wieso	przysł.	dlaczego	Wieso fragst du?	Dlaczego pytasz?	
+173	der Name	rz. m	imię; nazwa	Wie ist dein Name?	Jak masz na imię?	Pl. die Namen
+174	das Recht	rz. n	prawo; rację	Du hast recht.	Masz rację.	recht haben = mieć rację; Pl. die Rechte
+175	selbst	zaim.	sam; nawet	Ich mache das selbst.	Zrobię to sam.	
+177	bekommen	czas.	dostać; otrzymać	Ich habe einen Brief bekommen.	Dostałem list.	bekam – bekommen
+178	ohne	przyim.	bez	Kaffee ohne Zucker, bitte.	Kawę bez cukru, proszę.	+ Akk.
+180	die Nacht	rz. ż	noc	Gute Nacht!	Dobranoc!	Pl. die Nächte
+181	her	przysł.	tu (do mnie); temu	Komm her!	Chodź tu!	Das ist lange her. = To było dawno.
+182	richtig	przym.	dobry; prawidłowy	Das ist richtig.	To prawda.	Też przysł.: dobrze
+184	warten	czas.	czekać	Ich warte auf dich.	Czekam na ciebie.	auf + Akk.
+186	natürlich	przysł.	oczywiście; naturalny	Natürlich komme ich!	Oczywiście, że przyjdę!	
+187	Lange	przysł.	długo	Wie lange dauert das?	Jak długo to potrwa?	
+189	gar	part.	wcale; w ogóle	Das ist gar nicht schlecht.	To wcale nie jest złe.	gar nicht = wcale nie
+190	schnell	przym.	szybki; szybko	Komm schnell!	Chodź szybko!	
+191	spät	przym.	późny; późno	Es ist schon spät.	Jest już późno.	später = później
+192	die Sache	rz. ż	rzecz; sprawa	Das ist meine Sache.	To moja sprawa.	Pl. die Sachen
+194	heißen	czas.	nazywać się; znaczyć	Wie heißt du?	Jak masz na imię?	hieß – geheißen; das heißt = to znaczy
+196	fahren	czas.	jechać; prowadzić	Ich fahre morgen nach Berlin.	Jutro jadę do Berlina.	fährt, fuhr – ist gefahren
+197	dort	przysł.	tam	Dort ist der Bahnhof.	Tam jest dworzec.	
+198	niemand	zaim.	nikt	Niemand ist zu Hause.	Nikogo nie ma w domu.	
+199	der Fall	rz. m	przypadek; sprawa	Auf jeden Fall komme ich.	Na pewno przyjdę.	Pl. die Fälle; falls = jeśli
+200	fragen	czas.	pytać; zapytać	Darf ich etwas fragen?	Mogę o coś zapytać?	
+201	gleich	przysł.	zaraz; taki sam	Ich komme gleich.	Zaraz przyjdę.	Też przym.: das gleiche Auto
+202	arbeiten	czas.	pracować	Wo arbeitest du?	Gdzie pracujesz?	
+203	seit	przyim.	od (czasu)	Ich warte seit einer Stunde.	Czekam od godziny.	+ celownik
+204	das Problem	rz. n	problem	Kein Problem!	Nie ma problemu!	Pl. die Probleme
+205	die Ordnung	rz. ż	porządek	Alles in Ordnung?	Wszystko w porządku?	bez lm
+207	sterben	czas.	umierać; umrzeć	Die Blumen sterben.	Kwiaty umierają.	stirbt, starb – ist gestorben
+208	davon	przysł.	o tym; z tego	Ich weiß nichts davon.	Nic o tym nie wiem.	
+209	klein	przym.	mały	Das Zimmer ist klein.	Pokój jest mały.	
+210	dafür	przysł.	za tym; na to; za to	Danke dafür!	Dzięki za to!	
+211	der Herr	rz. m	pan	Guten Tag, Herr Müller!	Dzień dobry, panie Müller!	Pl. die Herren
+213	essen	czas.	jeść	Was essen wir heute?	Co dziś jemy?	isst, aß – gegessen; das Essen = jedzenie
+214	das Mädchen	rz. n	dziewczyna; dziewczynka	Das Mädchen lacht.	Dziewczynka się śmieje.	Pl. die Mädchen; rodzaj nijaki!
+215	stimmen	czas.	zgadzać się (być prawdą)	Das stimmt!	Zgadza się!	Stimmt so. = Reszty nie trzeba.
+216	welcher	zaim.	który; jaki	Welche Farbe magst du?	Jaki kolor lubisz?	welche, welches
+217	tot	przym.	martwy; nieżywy	Der Fisch ist tot.	Ryba nie żyje.	
+218	der Junge	rz. m	chłopiec; chłopak	Der Junge spielt Fußball.	Chłopiec gra w piłkę.	Pl. die Jungen; przym. jung = młody
+219	hin	przysł.	tam (kierunek)	Wo gehst du hin?	Dokąd idziesz?	hin und zurück = tam i z powrotem
+220	der Abend	rz. m	wieczór	Guten Abend!	Dobry wieczór!	Pl. die Abende; heute Abend = dziś wieczorem
+221	laufen	czas.	biec; iść; działać	Ich laufe jeden Morgen.	Biegam każdego ranka.	läuft, lief – ist gelaufen
+223	drei	liczeb.	trzy	Ich habe drei Kinder.	Mam troje dzieci.	
+224	lieb	przym.	kochany; miły	Das ist lieb von dir.	To miło z twojej strony.	lieber = raczej, wolę
+225	die Welt	rz. ż	świat	Die Welt ist klein.	Świat jest mały.	Pl. die Welten
+227	die Angst	rz. ż	strach; lęk	Ich habe Angst vor Hunden.	Boję się psów.	Pl. die Ängste; Angst haben vor + cel.
+228	spielen	czas.	grać; bawić się	Die Kinder spielen draußen.	Dzieci bawią się na dworze.	
+229	zusammen	przysł.	razem	Wir essen zusammen.	Jemy razem.	Zusammen oder getrennt? = Razem czy osobno?
+230	rein	przym.	czysty	Das ist reines Wasser.	To czysta woda.	pot. rein = do środka (herein)
+231	unter	przyim.	pod; wśród	Die Katze ist unter dem Tisch.	Kot jest pod stołem.	+ cel. (gdzie) / bier. (dokąd)
+232	die Hand	rz. ż	ręka; dłoń	Gib mir die Hand.	Podaj mi rękę.	Pl. die Hände
+233	treffen	czas.	spotkać; trafić	Wir treffen uns um acht.	Spotykamy się o ósmej.	trifft, traf – getroffen
+234	verdammt	przym.	cholerny; cholera!	Verdammt, ich bin zu spät!	Cholera, spóźniłem się!	pot., lekko wulgarne
+237	töten	czas.	zabić; zabijać	Rauchen kann töten.	Palenie może zabić.	
+238	holen	czas.	przynieść; pójść po	Ich hole dir ein Glas.	Przyniosę ci szklankę.	abholen = odebrać kogoś
+239	der Moment	rz. m	chwila; moment	Einen Moment, bitte.	Chwileczkę, proszę.	Pl. die Momente
+240	halt	part.	po prostu; stój!	Das ist halt so.	No tak po prostu jest.	Halt! = Stój!
+241	liegen	czas.	leżeć	Das Buch liegt auf dem Tisch.	Książka leży na stole.	lag – gelegen
+242	genug	przysł.	dość; wystarczająco	Ich habe genug Geld.	Mam dość pieniędzy.	
+243	fühlen	czas.	czuć; czuć się	Ich fühle mich gut.	Czuję się dobrze.	sich fühlen = czuć się
+244	die Familie	rz. ż	rodzina	Meine Familie ist groß.	Moja rodzina jest duża.	Pl. die Familien
+245	gegen	przyim.	przeciw; około; o	Ich bin gegen den Plan.	Jestem przeciw temu planowi.	+ biernik; gegen acht = około ósmej
+248	lang	przym.	długi; długo	Der Film war sehr lang.	Film był bardzo długi.	länger = dłużej
+249	sonst	przysł.	inaczej; poza tym	Sonst noch etwas?	Coś jeszcze?	Beeil dich, sonst … = bo inaczej …
+250	der Bruder	rz. m	brat	Mein Bruder ist älter.	Mój brat jest starszy.	Pl. die Brüder
+251	die Musik	rz. ż	muzyka	Ich höre gern Musik.	Lubię słuchać muzyki.	
+252	die Arbeit	rz. ż	praca	Ich gehe zur Arbeit.	Idę do pracy.	Pl. die Arbeiten
+254	dabei	przysł.	przy tym; przy sobie	Hast du Geld dabei?	Masz przy sobie pieniądze?	Ich bin dabei. = Wchodzę w to.
+255	beide	zaim.	obaj; oba; oboje	Beide sind meine Freunde.	Obaj są moimi przyjaciółmi.	beides = jedno i drugie
+256	neu	przym.	nowy	Ist das Auto neu?	Czy to auto jest nowe?	
+257	echt	przym.	prawdziwy; naprawdę	Das ist echt gut!	To naprawdę dobre!	
+258	sofort	przysł.	natychmiast; zaraz	Komm sofort her!	Chodź tu natychmiast!	
+259	bevor	spój.	zanim	Iss, bevor es kalt wird.	Jedz, zanim wystygnie.	
+260	der Sohn	rz. m	syn	Das ist mein Sohn.	To jest mój syn.	Pl. die Söhne
+261	einmal	przysł.	raz; kiedyś	Ich war einmal in Wien.	Byłem kiedyś w Wiedniu.	noch einmal = jeszcze raz
+262	die Woche	rz. ż	tydzień	Bis nächste Woche!	Do przyszłego tygodnia!	Pl. die Wochen
+263	das Auge	rz. n	oko	Mach die Augen zu.	Zamknij oczy.	Pl. die Augen
+264	wann	przysł.	kiedy	Wann kommst du?	Kiedy przyjdziesz?	Tylko w pytaniach; ≠ wenn
+265	wahr	przym.	prawdziwy	Das ist nicht wahr!	To nieprawda!	nicht wahr? = prawda?
+266	die Minute	rz. ż	minuta	Ich bin in fünf Minuten da.	Będę za pięć minut.	Pl. die Minuten
+267	fertig	przym.	gotowy; skończony	Das Essen ist fertig.	Obiad jest gotowy.	fertig sein = być wykończonym
+268	allein	przysł.	sam; samotnie	Ich wohne allein.	Mieszkam sam.	
+269	vergessen	czas.	zapomnieć	Ich habe es vergessen.	Zapomniałem o tym.	vergisst, vergaß – vergessen
+271	kriegen	czas.	dostać (pot.)	Was kriegst du dafür?	Co za to dostajesz?	pot. = bekommen; ≠ der Krieg (wojna)
+273	lieben	czas.	kochać	Ich liebe dich.	Kocham cię.	
+274	zeigen	czas.	pokazać; pokazywać	Zeig mir das Foto!	Pokaż mi to zdjęcie!	
+276	wenig	zaim.	mało; niewiele	Ich habe wenig Zeit.	Mam mało czasu.	ein wenig = trochę; weniger = mniej
+277	die Hilfe	rz. ż	pomoc	Danke für deine Hilfe!	Dzięki za pomoc!	Hilfe! = Na pomoc!
+279	toll	przym.	super; świetny	Das ist eine tolle Idee!	To świetny pomysł!	
+280	gern	przysł.	chętnie	Ich helfe dir gern.	Chętnie ci pomogę.	gern + czas. = lubić: Ich lese gern.
+282	darüber	przysł.	o tym; nad tym	Lass uns darüber reden.	Porozmawiajmy o tym.	
+283	alt	przym.	stary	Wie alt bist du?	Ile masz lat?	älter = starszy
+285	früh	przym.	wczesny; wcześnie	Ich stehe früh auf.	Wstaję wcześnie.	früher = dawniej; wcześniej
+286	hoch	przym.	wysoki; wysoko	Der Berg ist sehr hoch.	Ta góra jest bardzo wysoka.	höher, am höchsten; ein hoher Turm
+288	dazu	przysł.	do tego; na to	Was sagst du dazu?	Co ty na to?	
+289	daran	przysł.	o tym; na tym; przy tym	Denk daran!	Pamiętaj o tym!	an + das; potocznie dran
+290	das Baby	rz. n	niemowlę; dziecko	Das Baby schläft.	Dziecko śpi.	Pl. die Babys
+291	entschuldigen	czas.	przepraszać; wybaczać	Entschuldigen Sie, bitte!	Przepraszam pana/panią!	sich entschuldigen = przeprosić
+292	versuchen	czas.	próbować	Ich versuche es noch mal.	Spróbuję jeszcze raz.	
+293	egal	przysł.	obojętne; wszystko jedno	Das ist mir egal.	Jest mi to obojętne.	
+294	erste	liczeb.	pierwszy	Das ist mein erster Tag.	To mój pierwszy dzień.	zum ersten Mal = po raz pierwszy
+295	das Ding	rz. n	rzecz; coś	Was ist das für ein Ding?	Co to za rzecz?	Pl. die Dinge
+296	die Stadt	rz. ż	miasto	Ich wohne in der Stadt.	Mieszkam w mieście.	Pl. die Städte
+297	erinnern	czas.	przypominać; pamiętać	Ich erinnere mich an dich.	Pamiętam cię.	sich erinnern an + Akk.
+298	rufen	czas.	wołać; wzywać	Ruf die Polizei!	Wezwij policję!	rief – gerufen
+299	die Frage	rz. ż	pytanie	Ich habe eine Frage.	Mam pytanie.	Pl. die Fragen
+300	das Auto	rz. n	samochód	Mein Auto ist kaputt.	Mój samochód się zepsuł.	Pl. die Autos
+302	die Uhr	rz. ż	zegar; zegarek; godzina	Es ist drei Uhr.	Jest trzecia.	Pl. die Uhren; Wie viel Uhr? = Która?
+303	eigentlich	przysł.	właściwie; w ogóle	Was willst du eigentlich?	Czego ty właściwie chcesz?	
+305	der Kopf	rz. m	głowa	Mir tut der Kopf weh.	Boli mnie głowa.	Pl. die Köpfe
+306	suchen	czas.	szukać	Ich suche meine Brille.	Szukam okularów.	
+307	nennen	czas.	nazywać	Nenn mich einfach Max.	Mów mi po prostu Max.	nannte – genannt
+308	schlafen	czas.	spać	Hast du gut geschlafen?	Dobrze spałeś?	schläft; schlief – geschlafen
+309	ziehen	czas.	ciągnąć; przeprowadzać się	Wir ziehen nach Berlin.	Przeprowadzamy się do Berlina.	zog – gezogen; Perfekt z sein przy ruchu
+310	das Glück	rz. n	szczęście	Viel Glück!	Powodzenia!	zum Glück = na szczęście
+312	hoffen	czas.	mieć nadzieję	Ich hoffe, du kommst.	Mam nadzieję, że przyjdziesz.	
+313	schaffen	czas.	dać radę; zdążyć	Wir schaffen das!	Damy radę!	schaffen = stworzyć: schuf – geschaffen
+314	stellen	czas.	stawiać; postawić	Stell die Tasche hier hin.	Postaw torbę tutaj.	eine Frage stellen = zadać pytanie
+316	das Ende	rz. n	koniec	Das ist das Ende.	To koniec.	Pl. die Enden; am Ende = w końcu
+317	kurz	przym.	krótki; krótko	Warte kurz!	Poczekaj chwilę!	
+318	das Wort	rz. n	słowo	Ich verstehe kein Wort.	Nie rozumiem ani słowa.	Pl. die Wörter / die Worte
+319	die Tür	rz. ż	drzwi	Mach die Tür zu!	Zamknij drzwi!	Pl. die Türen; ≠ pol. lm drzwi
+320	darauf	przysł.	na tym; na to; potem	Ich freue mich darauf.	Cieszę się na to.	auf + das
+321	verrückt	przym.	szalony; zwariowany	Bist du verrückt?	Zwariowałeś?	
+322	nett	przym.	miły; sympatyczny	Er ist sehr nett.	Jest bardzo miły.	≠ pol. netto
+323	bald	przysł.	wkrótce; niedługo	Bis bald!	Do zobaczenia wkrótce!	
+324	sorgen	czas.	martwić się; dbać	Mach dir keine Sorgen.	Nie martw się.	sich sorgen um; sorgen für = dbać o
+325	eins	liczeb.	jeden; jedynka	Eins, zwei, drei!	Raz, dwa, trzy!	die Eins = jedynka (najlepsza ocena)
+326	der Kerl	rz. m	facet; gość	Er ist ein netter Kerl.	To miły facet.	Pl. die Kerle
+327	der Schatz	rz. m	skarb; kochanie	Gute Nacht, Schatz!	Dobranoc, kochanie!	Pl. die Schätze
+328	die Idee	rz. ż	pomysł; idea	Gute Idee!	Dobry pomysł!	Pl. die Ideen
+329	bereit	przym.	gotowy	Bist du bereit?	Jesteś gotowy?	
+330	verschwinden	czas.	znikać; zniknąć	Verschwinde von hier!	Znikaj stąd!	verschwand – ist verschwunden
+331	die Waffe	rz. ż	broń	Er hat keine Waffe.	On nie ma broni.	Pl. die Waffen
+332	der Tod	rz. m	śmierć	Er hat Angst vor dem Tod.	Boi się śmierci.	rodz. męski! Pl. die Tode (rzadko)
+333	die Schwester	rz. ż	siostra; pielęgniarka	Das ist meine Schwester.	To moja siostra.	Pl. die Schwestern
+334	der Monat	rz. m	miesiąc	Ich bleibe einen Monat.	Zostaję na miesiąc.	Pl. die Monate
+335	wichtig	przym.	ważny	Das ist sehr wichtig.	To bardzo ważne.	
+336	die Ahnung	rz. ż	pojęcie; przeczucie	Keine Ahnung!	Nie mam pojęcia!	Pl. die Ahnungen
+337	bisschen	zaim.	trochę	Ich bin ein bisschen müde.	Jestem trochę zmęczony.	ein bisschen = trochę
+338	schlecht	przym.	zły; słaby; źle	Mir ist schlecht.	Niedobrze mi.	
+339	einzige	przym.	jedyny	Du bist der Einzige.	Jesteś jedyny.	
+341	der Grund	rz. m	powód; grunt	Aus welchem Grund?	Z jakiego powodu?	Pl. die Gründe; Grund und Boden = grunt, ziemia
+342	die Polizei	rz. ż	policja	Ruf die Polizei!	Dzwoń na policję!	bez lm
+343	scheinen	czas.	wydawać się; świecić	Die Sonne scheint.	Świeci słońce.	schien – geschienen
+344	setzen	czas.	sadzać; stawiać	Setz dich, bitte!	Usiądź, proszę!	sich setzen = usiąść
+345	draußen	przysł.	na zewnątrz; na dworze	Die Kinder spielen draußen.	Dzieci bawią się na dworze.	
+346	die Tochter	rz. ż	córka	Meine Tochter ist fünf.	Moja córka ma pięć lat.	Pl. die Töchter
+347	erzählen	czas.	opowiadać	Erzähl mir alles!	Opowiedz mi wszystko!	
+348	fast	przysł.	prawie	Ich bin fast fertig.	Prawie skończyłem.	
+349	trinken	czas.	pić	Was möchtest du trinken?	Co chcesz do picia?	trank – getrunken
+350	sitzen	czas.	siedzieć	Wo sitzt du?	Gdzie siedzisz?	saß – gesessen
+351	schwer	przym.	ciężki; trudny	Die Tasche ist schwer.	Torba jest ciężka.	
+352	runter	przysł.	na dół; w dół	Komm sofort runter!	Zejdź natychmiast na dół!	potocznie = herunter/hinunter
+353	die Geschichte	rz. ż	historia; opowieść	Das ist eine lange Geschichte.	To długa historia.	Pl. die Geschichten
+354	verlassen	czas.	opuszczać; zostawiać	Verlass mich nicht!	Nie zostawiaj mnie!	verließ – verlassen
+355	ruhig	przym.	spokojny; cichy	Sei ruhig!	Bądź cicho!	
+356	vorbei	przysł.	obok; minione	Alles ist vorbei.	Wszystko się skończyło.	vorbeikommen = wpaść (do kogoś)
+357	gerne	przysł.	chętnie	Ich helfe dir gerne.	Chętnie ci pomogę.	też gern; Gern geschehen = Nie ma za co
+358	der Job	rz. m	praca; robota	Ich suche einen Job.	Szukam pracy.	Pl. die Jobs
+359	dran	przysł.	przy tym; na tym	Du bist dran.	Twoja kolej.	potoczne daran
+360	hinter	przyim.	za	Er steht hinter dir.	Stoi za tobą.	+ celownik/biernik
+363	ziemlich	przysł.	dość; całkiem	Es ist ziemlich kalt.	Jest dość zimno.	
+364	das Land	rz. n	kraj; wieś; ląd	Aus welchem Land kommst du?	Z jakiego kraju jesteś?	Pl. die Länder; auf dem Land = na wsi
+365	darum	przysł.	dlatego; o to	Darum bin ich hier.	Dlatego tu jestem.	Darum geht es = O to chodzi
+366	kümmern	czas.	troszczyć się; zajmować się	Ich kümmere mich darum.	Zajmę się tym.	sich kümmern um + Akk.
+367	der Typ	rz. m	facet; typ	Wer ist der Typ?	Kim jest ten facet?	Pl. die Typen
+369	voll	przym.	pełny; pełen	Das Glas ist voll.	Szklanka jest pełna.	
+370	drin	przysł.	w środku	Was ist da drin?	Co jest w środku?	potoczne darin
+371	der Krieg	rz. m	wojna	Der Krieg ist vorbei.	Wojna się skończyła.	Pl. die Kriege
+372	sogar	part.	nawet	Er hat sogar gelacht.	Nawet się zaśmiał.	
+373	der Teufel	rz. m	diabeł	Wo zum Teufel bist du?	Gdzie ty, do diabła, jesteś?	Pl. die Teufel
+374	je	przysł.	kiedykolwiek; po	Warst du je in Rom?	Byłeś kiedyś w Rzymie?	je … desto = im … tym
+375	woher	przysł.	skąd	Woher kommst du?	Skąd jesteś?	
+377	schlimm	przym.	zły; niedobry; poważny	Das ist nicht so schlimm.	To nic strasznego.	
+378	die Mama	rz. ż	mama	Mama, ich habe Hunger!	Mamo, jestem głodny!	Pl. die Mamas
+379	wagen	czas.	odważyć się; ryzykować	Wag es nicht!	Nie waż się!	der Wagen = wóz, samochód
+380	überhaupt	przysł.	w ogóle	Ich habe überhaupt keine Zeit.	W ogóle nie mam czasu.	
+382	die Seite	rz. ż	strona; bok	Lies die erste Seite!	Przeczytaj pierwszą stronę!	Pl. die Seiten
+383	gefallen	czas.	podobać się	Das Bild gefällt mir.	Ten obraz mi się podoba.	gefällt; gefiel – gefallen; + celownik
+385	führen	czas.	prowadzić; kierować	Wohin führt dieser Weg?	Dokąd prowadzi ta droga?	
+386	die Ruhe	rz. ż	spokój; cisza	Lass mich in Ruhe!	Zostaw mnie w spokoju!	
+387	schreiben	czas.	pisać	Ich schreibe dir morgen.	Napiszę do ciebie jutro.	schrieb – geschrieben
+388	verlieren	czas.	gubić; tracić; przegrywać	Ich habe meinen Schlüssel verloren.	Zgubiłem klucz.	verlor – verloren
+389	das Spiel	rz. n	gra; mecz	Das Spiel beginnt um acht.	Mecz zaczyna się o ósmej.	Pl. die Spiele
+390	jung	przym.	młody	Sie ist noch sehr jung.	Ona jest jeszcze bardzo młoda.	jünger, am jüngsten
+392	bestimmt	przysł.	na pewno; określony	Er kommt bestimmt gleich.	On na pewno zaraz przyjdzie.	
+393	oben	przysł.	na górze; u góry	Das Bad ist oben.	Łazienka jest na górze.	
+395	gestern	przysł.	wczoraj	Gestern war ich zu Hause.	Wczoraj byłem w domu.	
+396	tragen	czas.	nosić; dźwigać	Sie trägt ein rotes Kleid.	Ona ma na sobie czerwoną sukienkę.	trägt; trug – getragen
+397	lachen	czas.	śmiać się	Warum lachst du?	Dlaczego się śmiejesz?	
+399	die Art	rz. ż	rodzaj; sposób	Was für eine Art Film ist das?	Co to za rodzaj filmu?	Pl. die Arten; ≠ pol. art
+400	endlich	przysł.	wreszcie; nareszcie	Endlich bist du da!	Nareszcie jesteś!	
+402	etwa	przysł.	około; mniej więcej	Das dauert etwa eine Stunde.	To potrwa około godziny.	
+404	das Wasser	rz. n	woda	Ein Glas Wasser, bitte.	Poproszę szklankę wody.	Pl. die Wasser
+405	reichen	czas.	wystarczać; podawać	Das reicht für heute.	Na dziś wystarczy.	
+406	anders	przysł.	inaczej; inny	Heute ist alles anders.	Dziś wszystko jest inaczej.	
+408	die Chance	rz. ż	szansa	Gib mir noch eine Chance.	Daj mi jeszcze jedną szansę.	Pl. die Chancen
+409	die Freundin	rz. ż	przyjaciółka; dziewczyna	Das ist meine Freundin Anna.	To moja dziewczyna Anna.	Pl. die Freundinnen
+410	ernst	przym.	poważny; poważnie	Das ist mein Ernst.	Mówię poważnie.	
+412	fünf	liczeb.	pięć	Wir haben fünf Minuten.	Mamy pięć minut.	
+416	das Alter	rz. n	wiek; starość	In deinem Alter war ich Student.	W twoim wieku byłem studentem.	
+417	die Wahrheit	rz. ż	prawda	Sag mir die Wahrheit.	Powiedz mi prawdę.	Pl. die Wahrheiten
+418	falsch	przym.	zły; błędny; fałszywy	Das ist die falsche Nummer.	To zły numer.	
+420	deshalb	przysł.	dlatego	Ich bin müde, deshalb bleibe ich.	Jestem zmęczony, dlatego zostaję.	
+422	das Zimmer	rz. n	pokój	Mein Zimmer ist klein.	Mój pokój jest mały.	Pl. die Zimmer
+423	lernen	czas.	uczyć się	Ich lerne Deutsch.	Uczę się niemieckiego.	
+425	der Ort	rz. m	miejsce; miejscowość	Das ist ein schöner Ort.	To piękne miejsce.	Pl. die Orte
+426	der Spaß	rz. m	zabawa; żart	Viel Spaß!	Miłej zabawy!	Pl. die Späße; Das macht Spaß = to fajne
+427	vier	liczeb.	cztery	Wir sind zu viert.	Jest nas czworo.	
+428	fallen	czas.	padać; spadać	Pass auf, du fällst!	Uważaj, spadniesz!	fällt; fiel – ist gefallen
+429	niemals	przysł.	nigdy	Ich gebe niemals auf.	Nigdy się nie poddam.	
+431	die Schuld	rz. ż	wina; dług	Das ist nicht meine Schuld.	To nie moja wina.	Pl. die Schulden = długi
+432	der Plan	rz. m	plan	Ich habe einen Plan.	Mam plan.	Pl. die Pläne
+433	das Gesicht	rz. n	twarz	Wasch dir das Gesicht.	Umyj twarz.	Pl. die Gesichter
+434	fangen	czas.	łapać; złapać	Fang den Ball!	Łap piłkę!	fängt; fing – gefangen
+435	retten	czas.	ratować	Du hast mich gerettet.	Uratowałeś mnie.	
+436	eben	przysł.	właśnie; przed chwilą	Er ist eben gegangen.	Właśnie wyszedł.	też przym. równy, płaski
+437	manchmal	przysł.	czasami	Manchmal koche ich selbst.	Czasami sam gotuję.	
+439	zwischen	przyim.	między	Ich sitze zwischen euch.	Siedzę między wami.	
+440	während	przyim.	podczas; w czasie gdy	Während des Essens nicht reden.	Nie rozmawiaj podczas jedzenia.	+ Genitiv; też spój.
+441	klingen	czas.	brzmieć	Das klingt gut.	Brzmi dobrze.	klang – geklungen
+442	der Teil	rz. m	część	Das ist der beste Teil.	To najlepsza część.	Pl. die Teile
+443	das Bett	rz. n	łóżko	Ich gehe ins Bett.	Idę do łóżka.	Pl. die Betten
+446	das Gefühl	rz. n	uczucie; przeczucie	Ich habe ein gutes Gefühl.	Mam dobre przeczucie.	Pl. die Gefühle
+447	glücklich	przym.	szczęśliwy	Ich bin sehr glücklich.	Jestem bardzo szczęśliwy.	
+448	schauen	czas.	patrzeć; oglądać	Schau mal hier!	Popatrz tutaj!	
+449	stecken	czas.	wkładać; tkwić	Der Schlüssel steckt.	Klucz jest w zamku.	
+451	freuen	czas.	cieszyć się	Ich freue mich auf dich.	Cieszę się na spotkanie z tobą.	sich freuen auf/über
+452	vertrauen	czas.	ufać	Ich vertraue dir.	Ufam ci.	+ Dativ
+453	die Entschuldigung	rz. ż	przepraszam; przeprosiny	Entschuldigung, wo ist der Bahnhof?	Przepraszam, gdzie jest dworzec?	Pl. die Entschuldigungen
+455	frei	przym.	wolny; darmowy	Ist der Platz frei?	Czy to miejsce jest wolne?	
+457	wiedersehen	czas.	znowu zobaczyć	Wann sehen wir uns wieder?	Kiedy znowu się zobaczymy?	rozdzielny; Auf Wiedersehen! = do widzenia
+458	das Buch	rz. n	książka	Ich lese ein Buch.	Czytam książkę.	Pl. die Bücher
+459	die Schule	rz. ż	szkoła	Die Kinder sind in der Schule.	Dzieci są w szkole.	Pl. die Schulen
+460	der Hund	rz. m	pies	Unser Hund heißt Max.	Nasz pies wabi się Max.	Pl. die Hunde
+461	schicken	czas.	wysyłać	Schick mir eine Nachricht.	Wyślij mi wiadomość.	
+462	wünschen	czas.	życzyć; pragnąć	Ich wünsche dir viel Glück.	Życzę ci powodzenia.	
+463	die Nachricht	rz. ż	wiadomość	Ich habe deine Nachricht bekommen.	Dostałem twoją wiadomość.	Pl. die Nachrichten = też wiadomości (TV)
+467	der Platz	rz. m	miejsce; plac	Nimm Platz, bitte.	Proszę, usiądź.	Pl. die Plätze
+469	geschehen	czas.	dziać się; stać się	Was ist geschehen?	Co się stało?	geschah – ist geschehen
+470	böse	przym.	zły; gniewny	Bist du mir böse?	Gniewasz się na mnie?	
+471	lesen	czas.	czytać	Ich lese gern.	Lubię czytać.	liest; las – gelesen
+472	bloß	part.	tylko; po prostu	Ich wollte bloß helfen.	Chciałem tylko pomóc.	
+473	heiraten	czas.	brać ślub; poślubić	Wir heiraten im Mai.	Bierzemy ślub w maju.	
+474	fest	przym.	mocny; stały; mocno	Halt dich fest!	Trzymaj się mocno!	das Fest = święto, impreza
+476	ehrlich	przym.	szczery; uczciwy	Sei ehrlich zu mir.	Bądź ze mną szczery.	
+477	unten	przysł.	na dole	Ich warte unten.	Czekam na dole.	
+478	derselbe	zaim.	ten sam	Wir haben dasselbe Auto.	Mamy taki sam samochód.	dieselbe, dasselbe
+479	möglich	przym.	możliwy	Ist das möglich?	Czy to możliwe?	
+480	das Blut	rz. n	krew	Er hat Angst vor Blut.	On boi się krwi.	
+481	kaufen	czas.	kupować; kupić	Ich kaufe Brot.	Kupuję chleb.	
+482	schlagen	czas.	bić; uderzać	Schlag ihn nicht!	Nie bij go!	schlug – geschlagen
+483	oft	przysł.	często	Ich komme oft hierher.	Często tu przychodzę.	
+484	die Sorge	rz. ż	troska; zmartwienie	Keine Sorge!	Nie martw się!	Pl. die Sorgen; sich Sorgen machen
+485	der Versuch	rz. m	próba	Das ist einen Versuch wert.	Warto spróbować.	Pl. die Versuche
+487	das Herz	rz. n	serce	Mein Herz schlägt schnell.	Serce mi szybko bije.	Pl. die Herzen
+489	Einige	zaim.	kilka; niektórzy	Ich habe einige Fragen.	Mam kilka pytań.	
+490	wohnen	czas.	mieszkać	Wo wohnst du?	Gdzie mieszkasz?	
+491	legen	czas.	kłaść; położyć	Leg das Buch auf den Tisch.	Połóż książkę na stole.	
+492	die Eltern	rz. lm	rodzice	Meine Eltern wohnen in Berlin.	Moi rodzice mieszkają w Berlinie.	tylko lm
+493	die Nummer	rz. ż	numer	Gib mir deine Nummer.	Daj mi swój numer.	Pl. die Nummern
+494	langsam	przym.	powolny; powoli	Sprich bitte langsam.	Mów, proszę, powoli.	
+497	drauf	przysł.	na tym; na to	Was steht drauf?	Co tam jest napisane?	pot. = darauf
+498	der Papa	rz. m	tata	Papa ist noch bei der Arbeit.	Tata jest jeszcze w pracy.	Pl. die Papas
+499	irgendwie	przysł.	jakoś	Irgendwie schaffen wir das.	Jakoś damy radę.	
+500	stark	przym.	silny; mocny	Der Kaffee ist sehr stark.	Kawa jest bardzo mocna.	
+501	der König	rz. m	król	Der König ist tot.	Król nie żyje.	Pl. die Könige
+502	kaum	przysł.	ledwo; prawie nie	Ich kann es kaum glauben.	Ledwo mogę w to uwierzyć.	
+503	irgendwas	zaim.	coś; cokolwiek	Sag doch irgendwas!	Powiedz coś!	pot. = irgendetwas
+504	nächste	przym.	następny; najbliższy	Bis nächste Woche!	Do przyszłego tygodnia!	
+505	laut	przym.	głośny; głośno	Die Musik ist zu laut.	Muzyka jest za głośna.	też przyim. laut = według
+506	der Film	rz. m	film	Der Film war super.	Film był super.	Pl. die Filme
+508	sondern	spój.	lecz; ale (po nie)	Nicht heute, sondern morgen.	Nie dziś, tylko jutro.	po przeczeniu; nicht nur… sondern auch
+509	das Telefon	rz. n	telefon	Das Telefon klingelt.	Dzwoni telefon.	Pl. die Telefone
+510	der Arzt	rz. m	lekarz	Du musst zum Arzt gehen.	Musisz iść do lekarza.	Pl. die Ärzte
+511	versprechen	czas.	obiecywać; obiecać	Ich verspreche es dir.	Obiecuję ci to.	versprach – versprochen
+512	leicht	przym.	łatwy; lekki	Das ist ganz leicht.	To całkiem łatwe.	
+513	bitten	czas.	prosić	Darf ich dich um etwas bitten?	Mogę cię o coś prosić?	bat – gebeten; um + Akk.
+514	das Schiff	rz. n	statek	Das Schiff fährt morgen ab.	Statek odpływa jutro.	Pl. die Schiffe
+515	ändern	czas.	zmieniać; zmienić	Das ändert nichts.	To niczego nie zmienia.	
+516	erfahren	czas.	dowiedzieć się	Wie hast du das erfahren?	Jak się o tym dowiedziałeś?	erfuhr – erfahren; też przym. doświadczony
+517	wohin	przysł.	dokąd	Wohin gehst du?	Dokąd idziesz?	
+519	außer	przyim.	oprócz; poza	Alle außer mir.	Wszyscy oprócz mnie.	+ Dativ
+521	fliegen	czas.	latać; lecieć	Wir fliegen nach Rom.	Lecimy do Rzymu.	flog – ist geflogen
+522	zuerst	przysł.	najpierw	Zuerst essen wir.	Najpierw zjemy.	
+523	aufhören	czas.	przestać; skończyć	Hör auf damit!	Przestań!	rozdzielny: hört auf
+524	wahrscheinlich	przysł.	prawdopodobnie	Er kommt wahrscheinlich später.	Pewnie przyjdzie później.	
+525	anrufen	czas.	dzwonić (do kogoś)	Ruf mich morgen an!	Zadzwoń do mnie jutro!	rozdzielny; rief an – angerufen
+526	kämpfen	czas.	walczyć	Wir kämpfen weiter.	Walczymy dalej.	
+528	aussehen	czas.	wyglądać	Du siehst müde aus.	Wyglądasz na zmęczonego.	rozdzielny; sah aus – ausgesehen
+529	der Fehler	rz. m	błąd	Das war ein großer Fehler.	To był duży błąd.	Pl. die Fehler
+530	beginnen	czas.	zaczynać (się)	Der Film beginnt um acht.	Film zaczyna się o ósmej.	begann – begonnen
+531	der Dollar	rz. m	dolar	Das kostet zehn Dollar.	To kosztuje dziesięć dolarów.	Pl. die Dollar(s)
+532	die Straße	rz. ż	ulica; droga	Ich wohne in dieser Straße.	Mieszkam na tej ulicy.	Pl. die Straßen
+533	die Dame	rz. ż	pani; dama	Meine Damen und Herren!	Panie i panowie!	Pl. die Damen
+534	willkommen	przym.	mile widziany; witaj	Herzlich willkommen!	Serdecznie witamy!	
+535	hierher	przysł.	tutaj (dokąd)	Komm sofort hierher!	Chodź tu natychmiast!	kierunek; hier = tu (gdzie)
+536	Arm	przym.	biedny	Er ist arm, aber glücklich.	Jest biedny, ale szczęśliwy.	der Arm (Pl. die Arme) = ramię
+537	das Büro	rz. n	biuro	Ich bin noch im Büro.	Jestem jeszcze w biurze.	Pl. die Büros
+541	zehn	liczeb.	dziesięć	Ich bin in zehn Minuten da.	Będę za dziesięć minut.	
+543	folgen	czas.	iść za; śledzić	Folgen Sie mir, bitte.	Proszę iść za mną.	+ Dativ; Perfekt z sein
+544	erklären	czas.	wyjaśniać; tłumaczyć	Kannst du mir das erklären?	Możesz mi to wyjaśnić?	
+545	die Stunde	rz. ż	godzina; lekcja	Ich warte seit einer Stunde.	Czekam od godziny.	Pl. die Stunden; czas trwania
+546	die Menge	rz. ż	ilość; mnóstwo; tłum	Das kostet eine Menge Geld.	To kosztuje mnóstwo pieniędzy.	Pl. die Mengen
+547	gewinnen	czas.	wygrywać; zdobyć	Wir haben gewonnen!	Wygraliśmy!	gewann – gewonnen
+548	bereits	przysł.	już	Er ist bereits weg.	On już poszedł.	
+549	sechs	liczeb.	sześć	Wir sind zu sechst.	Jest nas sześcioro.	
+551	das Bild	rz. n	obraz; zdjęcie	Das Bild hängt an der Wand.	Obraz wisi na ścianie.	Pl. die Bilder
+552	die Sekunde	rz. ż	sekunda	Warte eine Sekunde!	Poczekaj sekundę!	Pl. die Sekunden
+553	dauern	czas.	trwać	Wie lange dauert das?	Jak długo to potrwa?	
+554	hart	przym.	twardy; ciężki	Das war ein harter Tag.	To był ciężki dzień.	
+555	das Geschäft	rz. n	sklep; interes	Das Geschäft ist geschlossen.	Sklep jest zamknięty.	Pl. die Geschäfte
+556	direkt	przym.	bezpośredni; prosto	Ich komme direkt nach Hause.	Przyjdę prosto do domu.	
+557	leider	przysł.	niestety	Ich habe leider keine Zeit.	Niestety nie mam czasu.	
+558	umbringen	czas.	zabić	Er will mich umbringen.	On chce mnie zabić.	rozdzielny; brachte um – umgebracht
+559	das Foto	rz. n	zdjęcie	Mach ein Foto von uns!	Zrób nam zdjęcie!	Pl. die Fotos
+560	die Million	rz. ż	milion	Das kostet eine Million.	To kosztuje milion.	Pl. die Millionen
+562	das Stück	rz. n	kawałek; sztuka	Noch ein Stück Kuchen?	Jeszcze kawałek ciasta?	Pl. die Stücke
+563	die Hölle	rz. ż	piekło	Hier ist die Hölle los.	Tu jest istne piekło.	
+564	der Doktor	rz. m	doktor; lekarz	Ist der Doktor da?	Czy jest pan doktor?	Pl. die Doktoren
+565	trotzdem	przysł.	mimo to; jednak	Ich gehe trotzdem.	Mimo to idę.	
+566	der Kumpel	rz. m	kumpel	Er ist mein bester Kumpel.	To mój najlepszy kumpel.	Pl. die Kumpel(s)
+567	tja	wykrz.	no cóż	Tja, was soll man machen?	No cóż, co zrobić?	
+569	überall	przysł.	wszędzie	Ich habe überall gesucht.	Szukałem wszędzie.	
+570	der Himmel	rz. m	niebo	Der Himmel ist blau.	Niebo jest niebieskie.	
+572	zahlen	czas.	płacić	Ich möchte zahlen, bitte.	Poproszę rachunek.	
+573	völlig	przysł.	zupełnie; całkowicie	Das ist völlig egal.	To zupełnie obojętne.	
+574	behalten	czas.	zatrzymać; zachować	Behalte das Geld!	Zatrzymaj pieniądze!	behielt – behalten
+575	singen	czas.	śpiewać	Sie singt sehr schön.	Ona bardzo ładnie śpiewa.	sang – gesungen
+576	das Feuer	rz. n	ogień; pożar	Hast du Feuer?	Masz ogień?	Feuer! = Pali się! / Ognia!
+577	das Licht	rz. n	światło	Mach bitte das Licht an.	Włącz, proszę, światło.	Pl. die Lichter
+578	danach	przysł.	potem; później	Danach gehen wir essen.	Potem idziemy coś zjeść.	
+579	funktionieren	czas.	działać; funkcjonować	Das Handy funktioniert nicht.	Telefon nie działa.	
+580	froh	przym.	zadowolony; rad	Ich bin froh, dass du da bist.	Cieszę się, że jesteś.	Frohe Weihnachten! = Wesołych Świąt!
+581	krank	przym.	chory	Ich bin heute krank.	Jestem dziś chory.	
+582	deswegen	przysł.	dlatego	Deswegen bin ich hier.	Dlatego tu jestem.	
+583	schade	przysł.	szkoda	Das ist aber schade!	Ale szkoda!	Też czas. schaden = szkodzić
+585	klappen	czas.	udać się; wyjść	Hat alles gut geklappt?	Wszystko się udało?	Es klappt = to działa, wychodzi
+587	werfen	czas.	rzucać	Wirf mir den Ball!	Rzuć mi piłkę!	wirft, warf – geworfen
+588	alleine	przysł.	sam; samotnie	Ich wohne alleine.	Mieszkam sam.	= allein
+589	wert	przym.	wart; wartościowy	Das ist es nicht wert.	Nie warto.	der Wert = wartość
+590	die Party	rz. ż	impreza	Kommst du zur Party?	Przyjdziesz na imprezę?	Pl. die Partys
+591	die Stelle	rz. ż	miejsce; posada	An deiner Stelle würde ich gehen.	Na twoim miejscu bym poszedł.	Pl. die Stellen
+594	die Luft	rz. ż	powietrze	Ich brauche frische Luft.	Potrzebuję świeżego powietrza.	Pl. die Lüfte
+595	die Person	rz. ż	osoba	Ein Tisch für drei Personen.	Stolik dla trzech osób.	Pl. die Personen
+596	anfangen	czas.	zaczynać	Wann fängt der Film an?	Kiedy zaczyna się film?	rozdzielny: fängt an; fing an – angefangen
+597	total	przysł.	totalnie; zupełnie	Das ist total egal.	To zupełnie bez znaczenia.	
+598	der Kaffee	rz. m	kawa	Möchtest du einen Kaffee?	Chcesz kawę?	≠ rodzaj: der Kaffee (m)
+599	öffnen	czas.	otwierać	Kannst du das Fenster öffnen?	Możesz otworzyć okno?	
+600	hängen	czas.	wisieć; wieszać	Das Bild hängt an der Wand.	Obraz wisi na ścianie.	wisieć: hing – gehangen
+601	cool	przym.	fajny; spoko	Das ist echt cool!	To naprawdę fajne!	
+602	dumm	przym.	głupi	Das war eine dumme Idee.	To był głupi pomysł.	dümmer, am dümmsten
+603	beweisen	czas.	udowodnić	Kannst du das beweisen?	Możesz to udowodnić?	bewies – bewiesen
+605	die Suche	rz. ż	poszukiwanie; szukanie	Ich bin auf der Suche nach Arbeit.	Szukam pracy.	Pl. die Suchen
+606	eigen	przym.	własny	Ich habe ein eigenes Zimmer.	Mam własny pokój.	
+607	zwar	part.	wprawdzie; mianowicie	Es ist zwar alt, aber gut.	Jest wprawdzie stare, ale dobre.	und zwar = a mianowicie
+608	vorstellen	czas.	przedstawić; wyobrazić	Darf ich mich vorstellen?	Czy mogę się przedstawić?	rozdzielny; sich etwas vorstellen = wyobrazić
+610	lügen	czas.	kłamać	Du lügst doch!	Przecież kłamiesz!	log – gelogen; die Lüge = kłamstwo
+611	der Mord	rz. m	morderstwo	Das war kein Unfall, sondern Mord.	To nie wypadek, tylko morderstwo.	Pl. die Morde; ≠ pol. morda
+612	die Wahl	rz. ż	wybór; wybory	Ich habe keine Wahl.	Nie mam wyboru.	Pl. die Wahlen = wybory
+613	schießen	czas.	strzelać	Nicht schießen!	Nie strzelać!	schoss – geschossen
+614	der Onkel	rz. m	wujek	Mein Onkel wohnt in Berlin.	Mój wujek mieszka w Berlinie.	Pl. die Onkel
+615	der Witz	rz. m	dowcip; żart	Das ist doch ein Witz!	To chyba żart!	Pl. die Witze
+616	schreien	czas.	krzyczeć	Warum schreist du so?	Dlaczego tak krzyczysz?	schrie – geschrien
+617	süß	przym.	słodki	Der Hund ist so süß!	Ten pies jest taki słodki!	
+618	der Fuß	rz. m	stopa	Mir tut der Fuß weh.	Boli mnie stopa.	Pl. die Füße; zu Fuß = pieszo; noga = das Bein
+619	das Opfer	rz. n	ofiara	Er war das Opfer.	On był ofiarą.	Pl. die Opfer
+620	Super	przym.	super; świetny	Das Essen war super.	Jedzenie było super.	
+621	fehlen	czas.	brakować; nie być	Du fehlst mir.	Brakuje mi ciebie.	Was fehlt dir? = Co ci jest?
+623	die Leiche	rz. ż	zwłoki; trup	Die Polizei hat eine Leiche gefunden.	Policja znalazła zwłoki.	Pl. die Leichen
+624	großartig	przym.	wspaniały	Das ist eine großartige Idee!	To wspaniały pomysł!	
+626	der Körper	rz. m	ciało	Mein ganzer Körper tut weh.	Boli mnie całe ciało.	Pl. die Körper
+627	laden	czas.	ładować	Ich muss mein Handy laden.	Muszę naładować telefon.	lädt, lud – geladen; der Laden = sklep
+628	damals	przysł.	wtedy; dawniej	Damals war ich noch jung.	Wtedy byłem jeszcze młody.	
+629	hübsch	przym.	ładny	Sie ist sehr hübsch.	Ona jest bardzo ładna.	
+630	nachdem	spój.	po tym, jak	Nachdem wir gegessen hatten, gingen wir.	Po jedzeniu wyszliśmy.	
+633	interessiert	przym.	zainteresowany	Ich bin an Kunst interessiert.	Interesuję się sztuką.	+ an; sich interessieren für = interesować się
+634	der Rest	rz. m	reszta	Den Rest mache ich morgen.	Resztę zrobię jutro.	Pl. die Reste
+636	irgendwo	przysł.	gdzieś	Ich habe es irgendwo gesehen.	Gdzieś to widziałem.	
+637	genauso	przysł.	tak samo	Mir geht es genauso.	Mam tak samo.	
+639	die Zukunft	rz. ż	przyszłość	In Zukunft bin ich pünktlich.	W przyszłości będę punktualny.	
+640	das Gefängnis	rz. n	więzienie	Er sitzt im Gefängnis.	On siedzi w więzieniu.	Pl. die Gefängnisse
+641	das Pferd	rz. n	koń	Kannst du ein Pferd reiten?	Umiesz jeździć konno?	Pl. die Pferde
+643	die Kraft	rz. ż	siła	Ich habe keine Kraft mehr.	Nie mam już siły.	Pl. die Kräfte
+644	der Sinn	rz. m	sens; zmysł	Das macht keinen Sinn.	To nie ma sensu.	Pl. die Sinne
+645	drüben	przysł.	tam (po drugiej stronie)	Er wohnt da drüben.	On mieszka tam naprzeciwko.	
+647	die Wohnung	rz. ż	mieszkanie	Die Wohnung ist sehr klein.	Mieszkanie jest bardzo małe.	Pl. die Wohnungen
+650	erwarten	czas.	oczekiwać; spodziewać się	Wir erwarten Gäste.	Spodziewamy się gości.	
+651	bezahlen	czas.	zapłacić	Kann ich mit Karte bezahlen?	Mogę zapłacić kartą?	
+653	der Schlüssel	rz. m	klucz	Wo ist mein Schlüssel?	Gdzie jest mój klucz?	Pl. die Schlüssel
+654	das Bein	rz. n	noga	Mir tut das Bein weh.	Boli mnie noga.	Pl. die Beine
+655	die Erde	rz. ż	ziemia; Ziemia	Die Erde ist rund.	Ziemia jest okrągła.	
+656	der Agent	rz. m	agent	Er ist ein geheimer Agent.	On jest tajnym agentem.	Pl. die Agenten
+657	passieren	czas.	zdarzyć się	Was ist passiert?	Co się stało?	Perfekt z sein
+658	perfekt	przym.	doskonały; idealny	Dein Deutsch ist perfekt.	Twój niemiecki jest doskonały.	
+659	eher	przysł.	raczej; wcześniej	Ich trinke eher Tee.	Piję raczej herbatę.	
+660	der Traum	rz. m	sen; marzenie	Das ist mein Traum.	To moje marzenie.	Pl. die Träume
+661	lustig	przym.	zabawny; śmieszny	Der Film war sehr lustig.	Film był bardzo zabawny.	≠ pol. lustro
+662	ansehen	czas.	obejrzeć; popatrzeć	Sieh mich an!	Spójrz na mnie!	rozdzielny; sah an – angesehen
+663	das Team	rz. n	zespół; drużyna	Wir sind ein gutes Team.	Jesteśmy dobrym zespołem.	Pl. die Teams
+664	drehen	czas.	kręcić; obracać	Dreh dich um!	Odwróć się!	einen Film drehen = kręcić film
+665	die Entscheidung	rz. ż	decyzja	Das ist deine Entscheidung.	To twoja decyzja.	Pl. die Entscheidungen
+667	vorsichtig	przym.	ostrożny	Sei vorsichtig!	Uważaj!	
+668	der Mist	rz. m	bzdura; kurczę	So ein Mist!	A niech to!	dosł. gnój
+671	verletzt	przym.	ranny	Bist du verletzt?	Jesteś ranny?	verletzen = zranić
+672	Stolz	przym.	dumny	Ich bin stolz auf dich.	Jestem z ciebie dumny.	+ auf; der Stolz = duma
+673	die Klasse	rz. ż	klasa; super (pot.)	Sie ist in der dritten Klasse.	Ona jest w trzeciej klasie.	Pl. die Klassen; Klasse! = Super!
+674	übernehmen	czas.	przejąć; wziąć na siebie	Ich übernehme das.	Ja się tym zajmę.	übernimmt – übernahm – übernommen
+676	wovon	zaim.	o czym; od czego	Wovon redest du?	O czym ty mówisz?	
+677	sobald	spój.	jak tylko	Ich rufe an, sobald ich kann.	Zadzwonię, jak tylko będę mogła.	
+678	nochmal	przysł.	jeszcze raz	Sag das nochmal!	Powiedz to jeszcze raz!	= noch einmal
+679	der Sex	rz. m	seks	Sie reden nie über Sex.	Nigdy nie rozmawiają o seksie.	
+680	wehtun	czas.	boleć	Mein Kopf tut weh.	Boli mnie głowa.	rozdzielny: es tut weh
+681	fürchten	czas.	bać się; obawiać się	Ich fürchte, das stimmt.	Obawiam się, że to prawda.	sich fürchten vor + Dat.
+682	das Krankenhaus	rz. n	szpital	Er liegt im Krankenhaus.	On leży w szpitalu.	Pl. die Krankenhäuser
+683	gefährlich	przym.	niebezpieczny	Das ist zu gefährlich.	To zbyt niebezpieczne.	
+684	tanzen	czas.	tańczyć	Wollen wir tanzen?	Zatańczymy?	
+685	außerdem	przysł.	poza tym; ponadto	Außerdem ist es schon spät.	Poza tym jest już późno.	
+686	schätzen	czas.	cenić; szacować	Ich schätze deine Hilfe.	Cenię twoją pomoc.	Ich schätze … = Myślę, że…
+687	unglaublich	przym.	niewiarygodny	Das ist unglaublich!	To niewiarygodne!	
+689	normal	przym.	normalny	Das ist ganz normal.	To zupełnie normalne.	
+690	tief	przym.	głęboki; nisko	Der See ist sehr tief.	Jezioro jest bardzo głębokie.	
+691	wenigstens	przysł.	przynajmniej	Ruf wenigstens an!	Przynajmniej zadzwoń!	
+692	komisch	przym.	dziwny; zabawny	Das ist komisch.	To dziwne.	częściej „dziwny” niż „komiczny”
+695	verkaufen	czas.	sprzedawać	Wir verkaufen das Auto.	Sprzedajemy samochód.	
+696	still	przym.	cichy; spokojny	Sei still!	Bądź cicho!	
+697	der Mörder	rz. m	morderca	Die Polizei sucht den Mörder.	Policja szuka mordercy.	Pl. die Mörder
+698	erkennen	czas.	rozpoznać; poznać	Ich habe dich nicht erkannt.	Nie poznałem cię.	erkannte – erkannt
+699	der Boden	rz. m	podłoga; ziemia; dno	Das Buch liegt auf dem Boden.	Książka leży na podłodze.	Pl. die Böden
+700	besonders	przysł.	szczególnie; zwłaszcza	Heute ist es besonders kalt.	Dziś jest szczególnie zimno.	
+701	das Zeug	rz. n	rzeczy; graty	Nimm dein Zeug mit!	Zabierz swoje rzeczy!	pot.; bez l.mn.
+702	der Kampf	rz. m	walka	Der Kampf ist vorbei.	Walka się skończyła.	Pl. die Kämpfe
+703	der Brief	rz. m	list	Ich schreibe dir einen Brief.	Piszę do ciebie list.	Pl. die Briefe
+704	das Tier	rz. n	zwierzę	Hast du ein Tier?	Masz jakieś zwierzę?	Pl. die Tiere
+705	melden	czas.	zgłaszać; meldować	Melde dich bitte morgen!	Odezwij się jutro!	sich melden = odezwać się
+706	solange	spój.	dopóki; jak długo	Bleib, solange du willst.	Zostań, jak długo chcesz.	
+707	der Mund	rz. m	usta	Halt den Mund!	Zamknij się!	Pl. die Münder
+708	gehören	czas.	należeć	Das gehört mir.	To należy do mnie.	+ Dat.: gehört mir
+709	der General	rz. m	generał	Der General gibt Befehle.	Generał wydaje rozkazy.	Pl. die Generäle
+710	die Sicherheit	rz. ż	bezpieczeństwo; pewność	Sicherheit geht vor.	Bezpieczeństwo przede wszystkim.	Pl. die Sicherheiten
+712	die Nähe	rz. ż	bliskość; okolica	Ich wohne hier in der Nähe.	Mieszkam tu niedaleko.	lemat błędny (nähen); in der Nähe = w pobliżu
+713	der Boss	rz. m	szef	Wer ist hier der Boss?	Kto tu jest szefem?	Pl. die Bosse; pot.
+714	die Stimme	rz. ż	głos	Du hast eine schöne Stimme.	Masz piękny głos.	Pl. die Stimmen
+715	kosten	czas.	kosztować	Was kostet das?	Ile to kosztuje?	
+716	die Information	rz. ż	informacja	Ich brauche mehr Informationen.	Potrzebuję więcej informacji.	Pl. die Informationen
+717	der Anwalt	rz. m	adwokat; prawnik	Ich will meinen Anwalt sprechen.	Chcę rozmawiać z adwokatem.	Pl. die Anwälte
+720	die Meinung	rz. ż	zdanie; opinia	Was ist deine Meinung?	Jakie jest twoje zdanie?	Pl. die Meinungen
+723	antworten	czas.	odpowiadać	Bitte antworte mir!	Proszę, odpowiedz mi!	+ Dat. (osoba); auf + Akk.
+724	das Geheimnis	rz. n	tajemnica; sekret	Das ist ein Geheimnis.	To tajemnica.	Pl. die Geheimnisse
+727	stören	czas.	przeszkadzać	Störe ich?	Przeszkadzam?	
+730	das Hotel	rz. n	hotel	Das Hotel ist voll.	Hotel jest pełny.	Pl. die Hotels
+733	der Idiot	rz. m	idiota	Ich war ein Idiot.	Byłem idiotą.	Pl. die Idioten
+735	die Verzeihung	rz. ż	przebaczenie; przepraszam	Verzeihung, wo ist der Bahnhof?	Przepraszam, gdzie jest dworzec?	Verzeihung! = Przepraszam!
+738	heiß	przym.	gorący	Heute ist es sehr heiß.	Dziś jest bardzo gorąco.	
+739	vorher	przysł.	wcześniej; przedtem	Ruf mich vorher an.	Zadzwoń do mnie wcześniej.	
+740	der Schluss	rz. m	koniec	Jetzt ist Schluss!	Teraz koniec!	Schluss machen = zerwać
+741	der Liebling	rz. m	kochanie; ulubieniec	Gute Nacht, Liebling.	Dobranoc, kochanie.	Pl. die Lieblinge
+743	unmöglich	przym.	niemożliwy	Das ist unmöglich.	To niemożliwe.	
+745	wunderbar	przym.	wspaniały; cudowny	Das Essen war wunderbar.	Jedzenie było wspaniałe.	
+747	entscheiden	czas.	decydować; rozstrzygać	Du musst dich entscheiden.	Musisz się zdecydować.	entschied – entschieden
+749	verraten	czas.	zdradzić	Verrate es niemandem!	Nie zdradzaj tego nikomu!	verrät – verriet – verraten
+751	sieben	liczeb.	siedem	Es ist sieben Uhr.	Jest siódma.	
+752	das Geschenk	rz. n	prezent	Das ist ein Geschenk für dich.	To prezent dla ciebie.	Pl. die Geschenke
+753	nötig	przym.	potrzebny; konieczny	Das ist nicht nötig.	Nie trzeba.	
+754	das Handy	rz. n	komórka	Wo ist mein Handy?	Gdzie jest moja komórka?	Pl. die Handys
+755	hinten	przysł.	z tyłu	Ich sitze hinten.	Siedzę z tyłu.	
+756	offen	przym.	otwarty; szczery	Die Tür ist offen.	Drzwi są otwarte.	
+757	schrecklich	przym.	straszny; okropny	Das Wetter ist schrecklich.	Pogoda jest okropna.	
+759	der Soldat	rz. m	żołnierz	Mein Opa war Soldat.	Mój dziadek był żołnierzem.	Pl. die Soldaten
+760	acht	liczeb.	osiem	Wir sind acht Leute.	Jest nas ośmioro.	Acht geben = uważać
+761	der Anfang	rz. m	początek	Das ist erst der Anfang.	To dopiero początek.	Pl. die Anfänge
+762	benutzen	czas.	używać	Darf ich dein Telefon benutzen?	Mogę skorzystać z twojego telefonu?	
+763	der Tisch	rz. m	stół	Das Essen steht auf dem Tisch.	Jedzenie jest na stole.	Pl. die Tische
+764	regeln	czas.	załatwiać; regulować	Ich regle das.	Załatwię to.	
+765	plötzlich	przysł.	nagle; nagły	Plötzlich war es dunkel.	Nagle zrobiło się ciemno.	
+766	heraus	przysł.	na zewnątrz; z (czegoś)	Komm heraus!	Wyjdź!	pot. raus
+767	die Beziehung	rz. ż	związek; relacja	Wir haben eine gute Beziehung.	Mamy dobre relacje.	Pl. die Beziehungen
+768	tatsächlich	przysł.	naprawdę; faktycznie	Er ist tatsächlich gekommen.	On naprawdę przyszedł.	
+770	weinen	czas.	płakać	Warum weinst du?	Dlaczego płaczesz?	
+771	weitere	przym.	dalszy; kolejny	Gibt es weitere Fragen?	Są jeszcze jakieś pytania?	
+772	persönlich	przym.	osobisty; osobiście	Nimm es nicht persönlich.	Nie bierz tego do siebie.	
+773	erhalten	czas.	otrzymać; zachować	Ich habe deinen Brief erhalten.	Dostałem twój list.	erhielt – erhalten
+774	die Seele	rz. ż	dusza	Er hat eine gute Seele.	Ma dobrą duszę.	Pl. die Seelen
+775	kalt	przym.	zimny; zimno	Mir ist kalt.	Zimno mi.	kälter
+776	steigen	czas.	wchodzić; wsiadać; rosnąć	Steig ins Auto!	Wsiadaj do auta!	stieg – ist gestiegen
+777	der Präsident	rz. m	prezydent; prezes	Der Präsident kommt morgen.	Prezydent przyjeżdża jutro.	Pl. die Präsidenten
+778	absolut	przysł.	absolutnie; całkowicie	Das ist absolut richtig.	To absolutnie słuszne.	
+779	brechen	czas.	łamać; złamać	Er hat sich das Bein gebrochen.	Złamał nogę.	bricht, brach – gebrochen
+781	der Meister	rz. m	mistrz	Er ist ein Meister im Kochen.	Jest mistrzem w gotowaniu.	Pl. die Meister
+782	der Geist	rz. m	duch; umysł	Glaubst du an Geister?	Wierzysz w duchy?	Pl. die Geister
+783	das Ziel	rz. n	cel	Wir haben unser Ziel erreicht.	Osiągnęliśmy nasz cel.	Pl. die Ziele
+785	jemals	przysł.	kiedykolwiek	Warst du jemals in Rom?	Byłeś kiedyś w Rzymie?	
+786	teilen	czas.	dzielić; dzielić się	Wir teilen die Pizza.	Dzielimy się pizzą.	
+787	die Bewegung	rz. ż	ruch	Keine Bewegung!	Ani kroku!	Pl. die Bewegungen
+788	nah	przym.	bliski; blisko	Das Hotel ist ganz nah.	Hotel jest całkiem blisko.	näher, am nächsten
+790	schließen	czas.	zamykać; zawierać	Schließ bitte die Tür.	Zamknij proszę drzwi.	schloss – geschlossen
+794	verheiratet	przym.	żonaty; zamężna	Bist du verheiratet?	Jesteś żonaty?	
+795	seltsam	przym.	dziwny	Das ist sehr seltsam.	To bardzo dziwne.	
+796	die Antwort	rz. ż	odpowiedź	Ich warte auf deine Antwort.	Czekam na twoją odpowiedź.	Pl. die Antworten
+797	der Finger	rz. m	palec (u ręki)	Mein Finger tut weh.	Boli mnie palec.	Pl. die Finger
+798	der Befehl	rz. m	rozkaz; polecenie	Das ist ein Befehl!	To rozkaz!	Pl. die Befehle
+799	obwohl	spój.	chociaż; mimo że	Obwohl es regnet, gehe ich.	Choć pada, idę.	czasownik na końcu zdania
+800	der Zug	rz. m	pociąg; ruch (w grze)	Der Zug hat Verspätung.	Pociąg ma opóźnienie.	Pl. die Züge
+801	das Fenster	rz. n	okno	Mach bitte das Fenster auf.	Otwórz proszę okno.	Pl. die Fenster
+802	schwören	czas.	przysięgać	Ich schwöre, es ist wahr.	Przysięgam, że to prawda.	schwor – geschworen
+804	unterwegs	przysł.	w drodze; po drodze	Ich bin schon unterwegs.	Jestem już w drodze.	
+805	der Ärger	rz. m	kłopoty; złość	Du bekommst Ärger!	Będziesz miał kłopoty!	bez Pl.
+806	ständig	przysł.	ciągle; stały	Er ist ständig müde.	Ciągle jest zmęczony.	
+807	die Tasche	rz. ż	torba; kieszeń	Das Handy ist in der Tasche.	Telefon jest w torbie.	Pl. die Taschen
+808	das Kleid	rz. n	sukienka	Das Kleid steht dir gut.	Ładnie ci w tej sukience.	Pl. die Kleider = też ubrania
+809	dagegen	przysł.	przeciw temu; natomiast	Hast du etwas dagegen?	Masz coś przeciwko?	
+810	riechen	czas.	pachnieć; wąchać	Hier riecht es gut.	Tu ładnie pachnie.	roch – gerochen
+813	die Möglichkeit	rz. ż	możliwość	Es gibt keine andere Möglichkeit.	Nie ma innej możliwości.	Pl. die Möglichkeiten
+816	rennen	czas.	biec; pędzić	Wir müssen rennen!	Musimy biec!	rannte – ist gerannt
+817	merken	czas.	zauważyć; zapamiętać	Das habe ich nicht gemerkt.	Nie zauważyłem tego.	sich etw. merken = zapamiętać
+818	hassen	czas.	nienawidzić	Ich hasse Montage.	Nienawidzę poniedziałków.	
+819	der Schlag	rz. m	cios; uderzenie	Das war ein harter Schlag.	To był mocny cios.	Pl. die Schläge
+820	bekannt	przym.	znany; znajomy	Er ist sehr bekannt.	On jest bardzo znany.	
+821	aufhalten	czas.	zatrzymać; powstrzymać	Ich will dich nicht aufhalten.	Nie chcę cię zatrzymywać.	rozdzielny: hält auf, hielt auf
+822	fort	przysł.	precz; dalej	Er ist schon fort.	Już go nie ma.	= weg
+825	der Polizist	rz. m	policjant	Der Polizist hilft uns.	Policjant nam pomaga.	Pl. die Polizisten
+826	der Partner	rz. m	partner; wspólnik	Das ist mein Partner.	To mój partner.	Pl. die Partner
+827	zählen	czas.	liczyć	Zähl bis zehn!	Policz do dziesięciu!	auf jdn. zählen = liczyć na kogoś
+828	die Gefahr	rz. ż	niebezpieczeństwo	Wir sind in Gefahr.	Jesteśmy w niebezpieczeństwie.	Pl. die Gefahren
+830	die Hochzeit	rz. ż	wesele; ślub	Die Hochzeit ist im Mai.	Wesele jest w maju.	Pl. die Hochzeiten
+831	atmen	czas.	oddychać	Atme tief ein.	Weź głęboki oddech.	
+832	der Augenblick	rz. m	chwila; moment	Einen Augenblick, bitte.	Chwileczkę, proszę.	Pl. die Augenblicke
+833	der Bescheid	rz. m	wiadomość; informacja	Sag mir bitte Bescheid.	Daj mi proszę znać.	Bescheid wissen = wiedzieć
+834	manch	zaim.	niejeden; niektóry	Manche Leute mögen das.	Niektórzy to lubią.	zwykle manche = niektórzy
+835	der Raum	rz. m	pomieszczenie; przestrzeń	Der Raum ist zu klein.	Pomieszczenie jest za małe.	Pl. die Räume
+836	wirken	czas.	działać; wyglądać na	Du wirkst müde.	Wyglądasz na zmęczonego.	Das Mittel wirkt = lek działa
+837	der Gedanke	rz. m	myśl	Das ist ein guter Gedanke.	To dobra myśl.	Pl. die Gedanken
+838	die Verbindung	rz. ż	połączenie; związek	Die Verbindung ist schlecht.	Połączenie jest słabe.	Pl. die Verbindungen
+841	der Chef	rz. m	szef	Mein Chef ist im Urlaub.	Mój szef jest na urlopie.	Pl. die Chefs
+842	halb	przym.	pół; w połowie	Es ist halb acht.	Jest wpół do ósmej.	halb acht = 7:30!
+843	die Ehe	rz. ż	małżeństwo	Ihre Ehe ist glücklich.	Ich małżeństwo jest szczęśliwe.	Pl. die Ehen; też spój. ehe = zanim
+845	zweite	liczeb.	drugi	Das ist mein zweiter Versuch.	To moja druga próba.	
+846	bauen	czas.	budować	Sie bauen ein Haus.	Budują dom.	
+847	interessant	przym.	interesujący; ciekawy	Das Buch ist sehr interessant.	Ta książka jest bardzo ciekawa.	
+848	der Unfall	rz. m	wypadek	Er hatte einen Unfall.	Miał wypadek.	Pl. die Unfälle
+849	das Bier	rz. n	piwo	Ein Bier, bitte.	Jedno piwo, proszę.	Pl. die Biere
+850	der Anruf	rz. m	telefon; rozmowa tel.	Danke für deinen Anruf.	Dzięki za telefon.	Pl. die Anrufe
+853	schwarz	przym.	czarny	Ich trinke den Kaffee schwarz.	Piję czarną kawę.	schwarzfahren = jechać na gapę
+856	einzig	przym.	jedyny	Du bist mein einziger Freund.	Jesteś moim jedynym przyjacielem.	
+858	der Beweis	rz. m	dowód	Wir haben keine Beweise.	Nie mamy dowodów.	Pl. die Beweise
+859	spüren	czas.	czuć; wyczuwać	Ich spüre meine Beine nicht.	Nie czuję nóg.	
+860	das Gesetz	rz. n	prawo; ustawa	Das ist gegen das Gesetz.	To niezgodne z prawem.	Pl. die Gesetze
+862	herum	przysł.	wokół; dookoła	Dreh dich herum.	Odwróć się.	um … herum = wokół czegoś
+863	die Rolle	rz. ż	rola	Das spielt keine Rolle.	To nie ma znaczenia.	Pl. die Rollen
+864	reich	przym.	bogaty	Er ist sehr reich.	On jest bardzo bogaty.	das Reich = rzesza; królestwo
+865	der Punkt	rz. m	punkt; kropka	Das ist ein guter Punkt.	To dobry argument.	Pl. die Punkte; Punkt acht = punkt ósma
+869	wach	przym.	obudzony; czujny	Bist du noch wach?	Jeszcze nie śpisz?	wach werden = obudzić się
+870	die Weile	rz. ż	chwila	Das dauert eine Weile.	To trochę potrwa.	Liczone z „Weile”; weil = bo
+871	wozu	przysł.	po co; do czego	Wozu brauchst du das?	Po co ci to?	
+873	das Schwein	rz. n	świnia	Das Schwein ist im Stall.	Świnia jest w chlewie.	Pl. die Schweine; Schwein haben = mieć fart
+874	blöd	przym.	głupi; durny	Das war echt blöd.	To było naprawdę głupie.	
+876	hoffentlich	przysł.	miejmy nadzieję	Hoffentlich regnet es nicht.	Oby nie padało.	
+879	der Schuh	rz. m	but	Meine Schuhe sind nass.	Mam mokre buty.	Pl. die Schuhe
+880	zuhause	przysł.	w domu	Ich bin heute zuhause.	Jestem dziś w domu.	też zu Hause; das Zuhause = dom
+881	bestehen	czas.	istnieć; zdać; nalegać	Ich habe die Prüfung bestanden.	Zdałem egzamin.	bestand – bestanden; bestehen aus = składać się z
+882	die Bar	rz. ż	bar	Wir treffen uns in der Bar.	Spotykamy się w barze.	Pl. die Bars; bar zahlen = płacić gotówką
+883	erledigen	czas.	załatwić; zrobić	Ich erledige das morgen.	Załatwię to jutro.	
+884	wütend	przym.	wściekły	Warum bist du so wütend?	Czemu jesteś taki wściekły?	
+885	wunderschön	przym.	przepiękny	Der Garten ist wunderschön.	Ogród jest przepiękny.	
+886	leiden	czas.	cierpieć	Er leidet unter Kopfschmerzen.	Cierpi na bóle głowy.	litt – gelitten; ich kann ihn nicht leiden
+887	die Reise	rz. ż	podróż	Gute Reise!	Szczęśliwej podróży!	Pl. die Reisen; ≠ pol. rejs
+889	die Lage	rz. ż	sytuacja; położenie	Die Lage ist ernst.	Sytuacja jest poważna.	Pl. die Lagen; in der Lage sein = móc
+890	beruhigen	czas.	uspokajać	Beruhige dich bitte!	Uspokój się, proszę!	sich beruhigen = uspokoić się
+891	beschützen	czas.	chronić; bronić	Ich werde dich beschützen.	Będę cię chronić.	
+893	treten	czas.	kopać; wchodzić; deptać	Tritt bitte ein!	Wejdź, proszę!	tritt, trat – getreten
+894	irgendwann	przysł.	kiedyś	Irgendwann verstehst du das.	Kiedyś to zrozumiesz.	
+897	müde	przym.	zmęczony; śpiący	Ich bin total müde.	Jestem strasznie zmęczony.	
+898	jedenfalls	przysł.	w każdym razie	Jedenfalls danke für alles.	W każdym razie dzięki za wszystko.	
+899	bieten	czas.	oferować; dawać	Was bietest du mir?	Co mi proponujesz?	bot – geboten
+901	rüber	przysł.	na drugą stronę; tu	Komm mal rüber!	Chodź tu do mnie!	pot. = herüber/hinüber
+902	der Rücken	rz. m	plecy	Mir tut der Rücken weh.	Bolą mnie plecy.	Pl. die Rücken; czas. rücken = przesuwać
+903	tschüss	wykrz.	cześć; pa	Tschüss, bis morgen!	Pa, do jutra!	
+904	die Mitte	rz. ż	środek	Wir treffen uns in der Mitte.	Spotkajmy się w połowie drogi.	mitten in = w samym środku
+905	der Gast	rz. m	gość	Heute kommen Gäste.	Dziś przychodzą goście.	Pl. die Gäste
+907	handeln	czas.	działać; handlować	Wir müssen jetzt handeln.	Musimy teraz działać.	es handelt sich um = chodzi o
+908	irgendetwas	zaim.	cokolwiek; coś	Brauchst du irgendetwas?	Potrzebujesz czegoś?	
+909	die Richtung	rz. ż	kierunek	In welche Richtung?	W którą stronę?	Pl. die Richtungen
+910	bisher	przysł.	dotychczas; jak dotąd	Bisher läuft alles gut.	Jak dotąd wszystko idzie dobrze.	
+911	unbedingt	przysł.	koniecznie	Das musst du unbedingt sehen!	Musisz to koniecznie zobaczyć!	
+912	traurig	przym.	smutny	Warum bist du traurig?	Czemu jesteś smutny?	
+913	das Ohr	rz. n	ucho	Mein Ohr tut weh.	Boli mnie ucho.	Pl. die Ohren
+914	stehlen	czas.	kraść	Jemand hat mein Rad gestohlen.	Ktoś ukradł mi rower.	stiehlt, stahl – gestohlen
+915	wofür	przysł.	za co; po co	Wofür ist das?	Do czego to jest?	
+916	der Preis	rz. m	cena; nagroda	Der Preis ist zu hoch.	Cena jest za wysoka.	Pl. die Preise
+919	die Kontrolle	rz. ż	kontrola	Alles unter Kontrolle.	Wszystko pod kontrolą.	Pl. die Kontrollen
+920	die Kamera	rz. ż	kamera; aparat	Die Kamera läuft.	Kamera nagrywa.	Pl. die Kameras
+922	der Schlaf	rz. m	sen	Ich brauche mehr Schlaf.	Potrzebuję więcej snu.	Traum = sen (marzenie senne)
+923	das Beispiel	rz. n	przykład	Gib mir ein Beispiel.	Podaj mi przykład.	Pl. die Beispiele; zum Beispiel = na przykład
+924	stöhnen	czas.	jęczeć; stękać	Hör auf zu stöhnen!	Przestań jęczeć!	
+925	erreichen	czas.	osiągnąć; dodzwonić się	Ich kann ihn nicht erreichen.	Nie mogę się do niego dodzwonić.	
+926	das Boot	rz. n	łódź; łódka	Wir fahren mit dem Boot.	Płyniemy łódką.	Pl. die Boote; ≠ pol. but
+927	die Überraschung	rz. ż	niespodzianka	Was für eine Überraschung!	Co za niespodzianka!	Pl. die Überraschungen
+929	das Haar	rz. n	włos; włosy	Sie hat lange Haare.	Ona ma długie włosy.	Pl. die Haare
+930	das Volk	rz. n	naród; lud	Das Volk hat gewählt.	Naród dokonał wyboru.	Pl. die Völker
+932	das Flugzeug	rz. n	samolot	Das Flugzeug landet gleich.	Samolot zaraz wyląduje.	Pl. die Flugzeuge
+933	dahin	przysł.	tam (dokąd); do tego	Wie komme ich dahin?	Jak się tam dostanę?	
+934	verstecken	czas.	chować; ukrywać	Wo hast du es versteckt?	Gdzie to schowałeś?	sich verstecken = chować się
+935	die Weise	rz. ż	sposób	Auf diese Weise geht es.	W ten sposób się da.	Pl. die Weisen; przym. weise = mądry
+936	darin	przysł.	w tym; w środku	Was ist darin?	Co jest w środku?	
+937	ewig	przym.	wieczny; wiecznie	Das dauert ja ewig!	To trwa wieki!	
+939	sauer	przym.	kwaśny; zły (pot.)	Bist du sauer auf mich?	Jesteś na mnie zły?	
+940	die Vorsicht	rz. ż	ostrożność; uwaga!	Vorsicht, Stufe!	Uwaga, stopień!	
+941	enden	czas.	kończyć się	Der Film endet gut.	Film dobrze się kończy.	
+944	der Tote	rz. m	zmarły; trup	Es gab zwei Tote.	Były dwie ofiary śmiertelne.	die Tote = zmarła; Pl. die Toten
+946	zumindest	przysł.	przynajmniej	Zumindest regnet es nicht.	Przynajmniej nie pada.	
+947	träumen	czas.	śnić; marzyć	Ich träume von Urlaub.	Marzę o urlopie.	träumen von = marzyć o
+948	vermissen	czas.	tęsknić; brakować	Ich vermisse dich.	Tęsknię za tobą.	+ biernik: ich vermisse dich
+949	Übel	przym.	zły; niedobrze	Mir ist übel.	Niedobrze mi.	nimm es mir nicht übel = nie gniewaj się
+950	der Planet	rz. m	planeta	Die Erde ist ein Planet.	Ziemia jest planetą.	Pl. die Planeten; rodz. męski!
+951	sowieso	przysł.	i tak; tak czy owak	Ich wollte sowieso gehen.	I tak chciałem iść.	
+953	die Ehre	rz. ż	honor; zaszczyt	Es ist mir eine Ehre.	To dla mnie zaszczyt.	
+955	das Gericht	rz. n	sąd; danie	Wir sehen uns vor Gericht.	Spotkamy się w sądzie.	Pl. die Gerichte
+959	die Tante	rz. ż	ciocia; ciotka	Meine Tante wohnt in Wien.	Moja ciocia mieszka w Wiedniu.	Pl. die Tanten
+961	der Bulle	rz. m	byk; glina (policjant)	Die Bullen kommen!	Gliny jadą!	Pl. die Bullen; potocznie
+962	der Hunger	rz. m	głód	Ich habe Hunger.	Jestem głodny.	
+965	verliebt	przym.	zakochany	Sie ist in ihn verliebt.	Ona jest w nim zakochana.	verliebt in + Akk.
+966	die Erinnerung	rz. ż	wspomnienie; pamięć	Das ist eine schöne Erinnerung.	To piękne wspomnienie.	Pl. die Erinnerungen
+968	der Held	rz. m	bohater	Du bist mein Held.	Jesteś moim bohaterem.	Pl. die Helden
+969	der Wein	rz. m	wino	Ein Glas Wein, bitte.	Poproszę kieliszek wina.	Pl. die Weine
+971	zurückkommen	czas.	wracać; wrócić	Wann kommst du zurück?	Kiedy wrócisz?	rozdzielny; Perfekt: ist zurückgekommen
+972	der Geburtstag	rz. m	urodziny	Alles Gute zum Geburtstag!	Wszystkiego najlepszego!	Pl. die Geburtstage
+973	die Hoffnung	rz. ż	nadzieja	Es gibt noch Hoffnung.	Jest jeszcze nadzieja.	Pl. die Hoffnungen
+974	der Wald	rz. m	las	Wir gehen in den Wald.	Idziemy do lasu.	Pl. die Wälder
+975	die Droge	rz. ż	narkotyk	Er nimmt keine Drogen.	On nie bierze narkotyków.	Pl. die Drogen; ≠ pol. droga (= der Weg)
+977	schützen	czas.	chronić	Ich werde dich schützen.	Będę cię chronić.	schützen vor + Dat.
+978	die Kirche	rz. ż	kościół	Die Kirche ist sehr alt.	Kościół jest bardzo stary.	Pl. die Kirchen
+979	der Frieden	rz. m	pokój; spokój	Lass mich in Frieden!	Daj mi spokój!	
+981	die Liste	rz. ż	lista	Steht er auf der Liste?	Czy on jest na liście?	Pl. die Listen
+982	neben	przyim.	obok; przy	Sie sitzt neben mir.	Ona siedzi obok mnie.	+ Dat. (gdzie?) / + Akk. (dokąd?)
+983	feiern	czas.	świętować; imprezować	Heute feiern wir!	Dziś świętujemy!	
+984	die Firma	rz. ż	firma	Er arbeitet bei einer Firma.	Pracuje w pewnej firmie.	Pl. die Firmen
+985	die Süße	rz. ż	kochanie; słodka (zwrot)	Komm her, Süße!	Chodź tu, kochanie!	zwrot do kobiety; od süß
+986	nutzen	czas.	używać; wykorzystać	Nutze die Chance!	Wykorzystaj szansę!	
+987	bewegen	czas.	ruszać; poruszać	Beweg dich nicht!	Nie ruszaj się!	sich bewegen = ruszać się
+988	erwischen	czas.	złapać; przyłapać	Ich hab dich erwischt!	Mam cię!	erwischt = imiesłów
+989	der Schritt	rz. m	krok	Schritt für Schritt.	Krok po kroku.	Pl. die Schritte
+990	der Major	rz. m	major	Ja, Herr Major.	Tak jest, panie majorze.	Pl. die Majore
+991	der Feind	rz. m	wróg	Er ist nicht dein Feind.	On nie jest twoim wrogiem.	Pl. die Feinde
+992	das Wunder	rz. n	cud	Das ist ein Wunder!	To cud!	Pl. die Wunder; kein Wunder = nic dziwnego
+993	besorgen	czas.	załatwić; kupić; zdobyć	Ich besorge uns Karten.	Załatwię nam bilety.	besorgt = zmartwiony
+994	der Besuch	rz. m	wizyta; goście	Wir haben Besuch.	Mamy gości.	Pl. die Besuche
+995	die Majestät	rz. ż	majestat	Ja, Eure Majestät.	Tak, Wasza Królewska Mość.	Eure Majestät = Wasza Królewska Mość
+996	geboren	przym.	urodzony	Ich bin 1990 geboren.	Urodziłem się w 1990 roku.	od gebären; Wann bist du geboren?
+997	derjenige	zaim.	ten (który)	Derjenige, der lügt, verliert.	Ten, kto kłamie, przegrywa.	diejenige, dasjenige, diejenigen
+998	ergeben	czas.	wynikać; dawać (wynik)	Das ergibt keinen Sinn.	To nie ma sensu.	ergab – ergeben; sich ergeben = poddać się
+999	besuchen	czas.	odwiedzać; zwiedzać	Ich besuche meine Oma.	Odwiedzam babcię.	
+1000	vermutlich	przysł.	przypuszczalnie	Er kommt vermutlich später.	Pewnie przyjdzie później.	
+1001	der Kontakt	rz. m	kontakt	Wir bleiben in Kontakt.	Będziemy w kontakcie.	Pl. die Kontakte
+1002	der Computer	rz. m	komputer	Mein Computer ist kaputt.	Mój komputer się zepsuł.	Pl. die Computer
+1006	der Patient	rz. m	pacjent	Der Patient schläft jetzt.	Pacjent teraz śpi.	Pl. die Patienten
+1007	passen	czas.	pasować	Das passt dir gut.	Dobrze ci w tym.	passen zu + Dat.; Pass auf! = Uważaj!
+1008	links	przysł.	w lewo; po lewej	Geh hier nach links.	Idź tu w lewo.	
+1009	der Professor	rz. m	profesor	Der Professor ist krank.	Profesor jest chory.	Pl. die Professoren
+1010	kennenlernen	czas.	poznać; poznawać	Schön, dich kennenzulernen.	Miło cię poznać.	Perfekt: kennengelernt
+1011	sauber	przym.	czysty	Das Zimmer ist sauber.	Pokój jest czysty.	
+1012	rot	przym.	czerwony	Sie trägt ein rotes Kleid.	Ma na sobie czerwoną sukienkę.	
+1013	überleben	czas.	przeżyć; przetrwać	Wir werden das überleben.	Przeżyjemy to.	nierozdzielny: überlebt
+1014	leise	przym.	cichy; cicho	Sei bitte leise!	Bądź cicho, proszę!	
+1015	die Haut	rz. ż	skóra	Sie hat sehr helle Haut.	Ma bardzo jasną skórę.	Pl. die Häute
+1016	selber	zaim.	sam; sama; samo	Mach es doch selber!	Zrób to sam!	= selbst (potoczne)
+1018	die Nase	rz. ż	nos	Meine Nase läuft.	Leci mi z nosa.	Pl. die Nasen
+1019	entfernt	przym.	oddalony; daleki	Wie weit ist es entfernt?	Jak daleko to jest?	od entfernen = usuwać
+1020	die Regierung	rz. ż	rząd	Die Regierung lügt.	Rząd kłamie.	Pl. die Regierungen
+1021	die Wette	rz. ż	zakład	Wollen wir wetten?	Założymy się?	Pl. die Wetten
+1023	die Show	rz. ż	show; przedstawienie	Die Show beginnt gleich.	Show zaraz się zaczyna.	Pl. die Shows
+1027	verdienen	czas.	zarabiać; zasługiwać	Du verdienst es.	Zasługujesz na to.	
+1028	der Wille	rz. m	wola	Um Gottes willen!	Na litość boską!	D. des Willens; gegen meinen Willen
+1029	gemeinsam	przym.	wspólny; razem	Wir machen das gemeinsam.	Zrobimy to razem.	
+1030	besondere	przym.	szczególny; wyjątkowy	Heute ist ein besonderer Tag.	Dziś jest wyjątkowy dzień.	besonders = szczególnie
+1031	die Karte	rz. ż	karta; bilet; mapa	Hast du die Karten?	Masz bilety?	Pl. die Karten
+1032	einig	przym.	zgodny	Wir sind uns einig.	Zgadzamy się.	einige = kilka
+1033	verbringen	czas.	spędzać (czas)	Wir verbringen Zeit zusammen.	Spędzamy razem czas.	verbrachte – verbracht
+1034	mitnehmen	czas.	zabrać ze sobą	Nimm einen Schirm mit!	Weź parasol!	rozdzielny; nahm mit – mitgenommen
+1035	schwierig	przym.	trudny	Das ist sehr schwierig.	To bardzo trudne.	
+1036	witzig	przym.	zabawny; dowcipny	Du bist echt witzig.	Jesteś naprawdę zabawny.	
+1037	die Güte	rz. ż	dobroć	Meine Güte!	O rany!	Meine Güte! = O Boże! / O rany!
+1038	diesmal	przysł.	tym razem	Diesmal klappt es.	Tym razem się uda.	
+1039	furchtbar	przym.	okropny; strasznie	Das Wetter ist furchtbar.	Pogoda jest okropna.	
+1040	beschäftigt	przym.	zajęty	Ich bin gerade beschäftigt.	Jestem teraz zajęty.	
+1041	verändern	czas.	zmieniać	Du hast dich verändert.	Zmieniłeś się.	sich verändern = zmienić się
+1042	offensichtlich	przym.	oczywisty; najwyraźniej	Das ist doch offensichtlich.	To przecież oczywiste.	
+1043	das Glas	rz. n	szkło; szklanka	Ein Glas Wasser, bitte.	Poproszę szklankę wody.	Pl. die Gläser
+1044	die Sonne	rz. ż	słońce	Die Sonne scheint.	Świeci słońce.	
+1045	kaputt	przym.	zepsuty; wykończony	Mein Handy ist kaputt.	Mój telefon się zepsuł.	
+1046	die Bank	rz. ż	bank; ławka	Ich gehe zur Bank.	Idę do banku.	Pl. die Banken (bank) / die Bänke (ławka)
+1047	nämlich	przysł.	bowiem; mianowicie	Ich bin nämlich krank.	Jestem bowiem chory.	
+1049	der Blick	rz. m	spojrzenie; widok	Was für ein Blick!	Co za widok!	Pl. die Blicke
+1050	das Gebäude	rz. n	budynek	Das Gebäude ist leer.	Budynek jest pusty.	Pl. die Gebäude
+1051	klingeln	czas.	dzwonić	Es klingelt an der Tür.	Ktoś dzwoni do drzwi.	
+1052	jagen	czas.	polować; gonić	Wir jagen ihn.	Ścigamy go.	
+1053	verzeihen	czas.	wybaczać	Bitte verzeih mir!	Proszę, wybacz mi!	verzieh – verziehen; + Dat.
+1055	Weihnachten	rz. n	Boże Narodzenie; święta	Frohe Weihnachten!	Wesołych Świąt!	zwykle bez rodzajnika; zu Weihnachten
+1056	die Situation	rz. ż	sytuacja	Die Situation ist ernst.	Sytuacja jest poważna.	Pl. die Situationen
+1057	sich verhalten	czas.	zachowywać się	Er verhält sich seltsam.	Zachowuje się dziwnie.	verhielt – verhalten; das Verhalten = zachowanie
+1058	naja	wykrz.	no cóż; no tak	Naja, war nicht schlecht.	No cóż, nie było źle.	
+1059	vergeben	czas.	wybaczać; przyznawać	Kannst du mir vergeben?	Możesz mi wybaczyć?	vergab – vergeben; vergeben sein = być zajętym
+1060	ermorden	czas.	zamordować	Er wurde ermordet.	Został zamordowany.	
+1061	die Armee	rz. ż	armia; wojsko	Er war in der Armee.	Był w wojsku.	Pl. die Armeen
+1062	die Zeitung	rz. ż	gazeta	Ich lese die Zeitung.	Czytam gazetę.	Pl. die Zeitungen
+1063	schulden	czas.	być winnym (coś)	Du schuldest mir Geld.	Wisisz mi pieniądze.	die Schulden (lm) = długi
+1064	der Wunsch	rz. m	życzenie; pragnienie	Hast du einen Wunsch?	Masz jakieś życzenie?	Pl. die Wünsche
+1066	treiben	czas.	pędzić; uprawiać (sport)	Treibst du Sport?	Uprawiasz sport?	trieb – getrieben
+1067	der Drink	rz. m	drink	Noch einen Drink?	Jeszcze jednego drinka?	Pl. die Drinks
+1069	sich nähern	czas.	zbliżać się	Der Sturm nähert sich.	Zbliża się burza.	+ celownik; näher = bliżej (od nah)
+1070	das Gold	rz. n	złoto	Das ist echtes Gold.	To prawdziwe złoto.	
+1071	nachdenken	czas.	zastanawiać się	Ich muss darüber nachdenken.	Muszę się nad tym zastanowić.	rozdzielny: ich denke nach; dachte nach
+1072	der Stein	rz. m	kamień	Er wirft einen Stein.	Rzuca kamieniem.	Pl. die Steine
+1073	springen	czas.	skakać	Spring ins Wasser!	Skacz do wody!	sprang – ist gesprungen
+1074	das Heim	rz. n	dom; schronisko; zakład	Sie lebt in einem Heim.	Mieszka w domu opieki.	Pl. die Heime; heim (przysł.) = do domu
+1075	die Maschine	rz. ż	maszyna; samolot	Die Maschine läuft.	Maszyna działa.	Pl. die Maschinen
+1077	die meisten	zaim.	większość; najwięcej	Die meisten Leute wissen das.	Większość ludzi to wie.	am meisten = najbardziej
+1078	das Schicksal	rz. n	los; przeznaczenie	Das war Schicksal.	To było przeznaczenie.	Pl. die Schicksale
+1079	zerstören	czas.	niszczyć; zniszczyć	Der Sturm zerstört alles.	Burza niszczy wszystko.	
+1080	der Grad	rz. m	stopień	Es sind dreißig Grad.	Jest trzydzieści stopni.	Pl. die Grade; grad (pot.) = gerade
+1081	ran	przysł.	bliżej; do (czegoś)	Komm ran!	Podejdź bliżej!	pot. = heran/daran; ran an die Arbeit!
+1082	gegenüber	przyim.	naprzeciwko; wobec	Er wohnt gegenüber.	Mieszka naprzeciwko.	+ celownik
+1083	die Lust	rz. ż	ochota	Ich habe keine Lust.	Nie mam ochoty.	Lust auf etw. haben = mieć ochotę na coś
+1086	übrigens	przysł.	swoją drogą; a propos	Übrigens, ich komme morgen.	A tak w ogóle, przyjdę jutro.	
+1088	übrig	przym.	pozostały; zbywający	Ist noch Kuchen übrig?	Zostało jeszcze ciasto?	übrig bleiben = zostać
+1089	reisen	czas.	podróżować	Ich reise gern.	Lubię podróżować.	Perfekt z sein: ist gereist
+1090	schuldig	przym.	winny	Er ist nicht schuldig.	On nie jest winny.	jdm. etw. schuldig sein = być komuś coś winnym
+1091	das Gespräch	rz. n	rozmowa	Das war ein gutes Gespräch.	To była dobra rozmowa.	Pl. die Gespräche
+1094	die Hose	rz. ż	spodnie	Die Hose ist zu kurz.	Spodnie są za krótkie.	Pl. die Hosen; po niem. l. poj.!
+1095	lächeln	czas.	uśmiechać się	Sie lächelt immer.	Ona zawsze się uśmiecha.	das Lächeln = uśmiech
+1097	nervös	przym.	zdenerwowany	Ich bin etwas nervös.	Trochę się denerwuję.	
+1098	trauen	czas.	ufać; udzielać ślubu	Ich traue dir nicht.	Nie ufam ci.	+ celownik; sich trauen = odważyć się
+1099	sich befinden	czas.	znajdować się	Wo befindet sich der Ausgang?	Gdzie jest wyjście?	befand – befunden
+1100	schnappen	czas.	łapać; złapać	Wir schnappen ihn!	Złapiemy go!	Luft schnappen = zaczerpnąć powietrza
+1101	die Aufgabe	rz. ż	zadanie	Das ist deine Aufgabe.	To twoje zadanie.	Pl. die Aufgaben
+1102	miteinander	przysł.	ze sobą; razem	Wir reden miteinander.	Rozmawiamy ze sobą.	
+1103	das Lied	rz. n	piosenka; pieśń	Sing ein Lied!	Zaśpiewaj piosenkę!	Pl. die Lieder
+1104	indem	spój.	(przez to) że; -ąc	Er lernt, indem er liest.	Uczy się, czytając.	
+1105	überrascht	przym.	zaskoczony	Ich bin echt überrascht.	Jestem naprawdę zaskoczony.	überraschen = zaskakiwać
+1106	der Richter	rz. m	sędzia	Der Richter ist streng.	Sędzia jest surowy.	Pl. die Richter
+1107	leisten	czas.	dokonywać; pozwolić sobie	Ich kann mir das nicht leisten.	Nie stać mnie na to.	sich etw. leisten = pozwolić sobie na coś
+1108	aufgeben	czas.	poddawać się; rezygnować	Gib nicht auf!	Nie poddawaj się!	rozdzielny; gab auf – aufgegeben
+1109	weder	spój.	ani	Weder heute noch morgen.	Ani dziś, ani jutro.	weder … noch = ani … ani
+1111	die Gesellschaft	rz. ż	społeczeństwo; towarzystwo	Danke für die Gesellschaft.	Dzięki za towarzystwo.	Pl. die Gesellschaften; też: spółka
+1113	der Bericht	rz. m	raport; sprawozdanie	Der Bericht ist fertig.	Raport jest gotowy.	Pl. die Berichte
+1114	die Vergangenheit	rz. ż	przeszłość	Das ist Vergangenheit.	To już przeszłość.	
+1115	der Tee	rz. m	herbata	Möchtest du Tee?	Chcesz herbaty?	rodz. męski!
+1116	die Freude	rz. ż	radość	Das macht mir Freude.	To sprawia mi radość.	Pl. die Freuden
+1117	der Hals	rz. m	szyja; gardło	Mir tut der Hals weh.	Boli mnie gardło.	Pl. die Hälse
+1118	entweder	spój.	albo	Entweder du oder ich.	Albo ty, albo ja.	entweder … oder = albo … albo
+1121	die Gruppe	rz. ż	grupa	Wir reisen in einer Gruppe.	Podróżujemy w grupie.	Pl. die Gruppen
+1122	das Mädel	rz. n	dziewczyna (pot.)	Hallo, Mädels!	Cześć, dziewczyny!	Pl. die Mädels
+1123	der Rat	rz. m	rada	Danke für den Rat.	Dzięki za radę.	Pl. die Ratschläge; raten = radzić
+1124	hauen	czas.	bić; walnąć	Hau ab!	Spadaj!	abhauen = zwiewać
+1125	die Königin	rz. ż	królowa	Es lebe die Königin!	Niech żyje królowa!	Pl. die Königinnen
+1126	besorgt	przym.	zmartwiony; zaniepokojony	Ich bin etwas besorgt.	Trochę się martwię.	besorgt sein um = martwić się o
+1128	der Ball	rz. m	piłka; bal	Wirf mir den Ball!	Rzuć mi piłkę!	Pl. die Bälle
+1129	der Untertitel	rz. m	napis (w filmie)	Mit Untertiteln, bitte.	Z napisami, proszę.	Pl. die Untertitel
+1131	gesund	przym.	zdrowy	Obst ist gesund.	Owoce są zdrowe.	gesünder, am gesündesten
+1134	die Flasche	rz. ż	butelka	Eine Flasche Wasser, bitte.	Butelkę wody, proszę.	Pl. die Flaschen
+1135	wählen	czas.	wybierać; głosować	Wen wählst du?	Na kogo głosujesz?	eine Nummer wählen = wybrać numer
+1136	lösen	czas.	rozwiązywać	Wir lösen das Problem.	Rozwiążemy ten problem.	
+1138	die Küche	rz. ż	kuchnia	Er ist in der Küche.	Jest w kuchni.	Pl. die Küchen
+1139	bedeuten	czas.	znaczyć; oznaczać	Was bedeutet das?	Co to znaczy?	
+1140	unternehmen	czas.	przedsięwziąć; zrobić	Wir müssen etwas unternehmen.	Musimy coś zrobić.	das Unternehmen = firma
+1141	der Bord	rz. m	pokład	Willkommen an Bord!	Witamy na pokładzie!	an Bord = na pokładzie
+1142	die Blume	rz. ż	kwiat	Die Blumen sind schön.	Kwiaty są piękne.	Pl. die Blumen
+1144	solch	zaim.	taki	Solche Leute mag ich.	Lubię takich ludzi.	
+1145	meist	przysł.	zwykle; przeważnie	Er ist meist zu Hause.	Zwykle jest w domu.	
+1147	das Vergnügen	rz. n	przyjemność	Mit Vergnügen!	Z przyjemnością!	Viel Vergnügen! = Dobrej zabawy!
+1148	verantwortlich	przym.	odpowiedzialny	Wer ist dafür verantwortlich?	Kto za to odpowiada?	für + biernik
+1150	das Zeichen	rz. n	znak; sygnał	Das ist ein gutes Zeichen.	To dobry znak.	Pl. die Zeichen
+1151	überlegen	czas.	zastanawiać się	Ich muss es mir überlegen.	Muszę się nad tym zastanowić.	sich etw. überlegen
+1152	die Adresse	rz. ż	adres	Wie ist deine Adresse?	Jaki jest twój adres?	Pl. die Adressen
+1154	die Gegend	rz. ż	okolica	Wohnst du in der Gegend?	Mieszkasz w okolicy?	Pl. die Gegenden
+1155	herkommen	czas.	przychodzić tutaj	Kannst du mal herkommen?	Możesz tu podejść?	rozdz.: kommt her; Perfekt z sein
+1158	der Test	rz. m	test	Der Test war leicht.	Test był łatwy.	Pl. die Tests
+1159	entkommen	czas.	uciec; zbiec	Der Dieb ist entkommen.	Złodziej uciekł.	entkam – ist entkommen
+1161	heilig	przym.	święty	Der Sonntag ist ihm heilig.	Niedziela jest dla niego święta.	der/die Heilige = święty/święta
+1162	herausfinden	czas.	dowiedzieć się	Ich werde es herausfinden.	Dowiem się tego.	rozdz.: fand heraus – herausgefunden
+1163	schmecken	czas.	smakować	Die Suppe schmeckt gut.	Zupa dobrze smakuje.	
+1164	der Dienst	rz. m	służba; dyżur	Ich habe heute Dienst.	Mam dziś dyżur.	Pl. die Dienste
+1165	gelassen	przym.	spokojny; opanowany	Sie bleibt immer gelassen.	Ona zawsze zachowuje spokój.	też imiesłów od lassen
+1167	allerdings	przysł.	jednak; owszem	Das ist allerdings teuer.	To jednak drogie.	
+1168	soweit	spój.	o ile; na tyle	Soweit ich weiß, ja.	O ile wiem, tak.	soweit ist alles gut = na razie
+1170	der Verstand	rz. m	rozum	Hast du den Verstand verloren?	Postradałeś zmysły?	też: verstand = Prät. od verstehen
+1171	das Monster	rz. n	potwór	Das Kind hat Angst vor Monstern.	Dziecko boi się potworów.	Pl. die Monster
+1172	ähnlich	przym.	podobny	Ihr seht euch sehr ähnlich.	Jesteście bardzo podobni.	+ celownik
+1177	die Band	rz. ż	zespół muzyczny	Er spielt in einer Band.	On gra w zespole.	Pl. die Bands; der Band = tom
+1178	die Mission	rz. ż	misja	Die Mission war erfolgreich.	Misja zakończyła się sukcesem.	Pl. die Missionen
+1179	der Deal	rz. m	umowa; układ	Wir haben einen Deal.	Mamy umowę.	pot.; Pl. die Deals
+1182	worauf	zaim.	na co	Worauf wartest du?	Na co czekasz?	
+1184	das Dorf	rz. n	wieś; wioska	Sie wohnt in einem Dorf.	Ona mieszka na wsi.	Pl. die Dörfer
+1185	gelten	czas.	obowiązywać; uchodzić	Die Regel gilt für alle.	Zasada obowiązuje wszystkich.	gilt, galt – gegolten
+1186	die Achtung	rz. ż	uwaga!; szacunek	Achtung, der Zug kommt!	Uwaga, nadjeżdża pociąg!	
+1188	verlangen	czas.	żądać; wymagać	Er verlangt zu viel.	On żąda za dużo.	
+1190	der Glückwunsch	rz. m	gratulacje; życzenia	Herzlichen Glückwunsch!	Serdeczne gratulacje!	Pl. die Glückwünsche
+1191	nerven	czas.	denerwować; irytować	Du nervst mich!	Denerwujesz mnie!	die Nerven = nerwy
+1192	statt	przyim.	zamiast	Ich trinke Tee statt Kaffee.	Piję herbatę zamiast kawy.	+ dopełniacz; auch: anstatt
+1193	das Interesse	rz. n	zainteresowanie	Ich habe kein Interesse.	Nie jestem zainteresowany.	Pl. die Interessen
+1194	der Staat	rz. m	państwo	Der Staat zahlt die Schulen.	Państwo finansuje szkoły.	Pl. die Staaten
+1196	gleichen	czas.	przypominać; być podobnym	Sie gleicht ihrer Mutter.	Ona przypomina swoją matkę.	glich – geglichen; + celownik
+1198	das Messer	rz. n	nóż	Das Messer ist scharf.	Nóż jest ostry.	Pl. die Messer
+1199	das Verbrechen	rz. n	przestępstwo	Das ist ein schweres Verbrechen.	To ciężkie przestępstwo.	Pl. die Verbrechen
+1201	die Position	rz. ż	pozycja; stanowisko	Bleib in Position!	Zostań na pozycji!	Pl. die Positionen
+1202	beenden	czas.	zakończyć; skończyć	Wir müssen das beenden.	Musimy to zakończyć.	
+1203	unterhalten	czas.	rozmawiać; bawić	Wir müssen uns unterhalten.	Musimy porozmawiać.	unterhielt – unterhalten; sich ~ = rozmawiać
+1204	das System	rz. n	system	Das System ist kaputt.	System jest zepsuty.	Pl. die Systeme
+1206	herein	przysł.	do środka	Herein, bitte!	Proszę wejść!	
+1207	die Rose	rz. ż	róża	Sie liebt rote Rosen.	Ona kocha czerwone róże.	Pl. die Rosen
+1208	packen	czas.	pakować; chwycić	Ich packe meinen Koffer.	Pakuję walizkę.	
+1209	der Kunde	rz. m	klient	Der Kunde ist König.	Klient nasz pan.	Pl. die Kunden
+1210	landen	czas.	lądować	Das Flugzeug ist gelandet.	Samolot wylądował.	Perfekt z sein
+1211	jawohl	part.	tak jest	Jawohl, Herr Kapitän!	Tak jest, panie kapitanie!	
+1214	der Ring	rz. m	pierścionek; obrączka	Er kauft ihr einen Ring.	Kupuje jej pierścionek.	Pl. die Ringe
+1215	das Abendessen	rz. n	kolacja	Das Abendessen ist fertig.	Kolacja gotowa.	Pl. die Abendessen
+1216	Neun	liczeb.	dziewięć	Es ist neun Uhr.	Jest dziewiąta.	
+1217	fantastisch	przym.	fantastyczny	Das ist fantastisch!	To fantastyczne!	
+1218	die Katze	rz. ż	kot; kotka	Die Katze schläft.	Kot śpi.	Pl. die Katzen
+1220	die Wand	rz. ż	ściana	Das Bild hängt an der Wand.	Obraz wisi na ścianie.	Pl. die Wände
+1221	das Wochenende	rz. n	weekend	Schönes Wochenende!	Miłego weekendu!	Pl. die Wochenenden
+1223	ungefähr	przysł.	około; mniej więcej	Es dauert ungefähr eine Stunde.	To trwa około godziny.	
+1224	drinnen	przysł.	w środku	Bleib drinnen!	Zostań w środku!	
+1225	das Frühstück	rz. n	śniadanie	Was gibt es zum Frühstück?	Co jest na śniadanie?	Pl. die Frühstücke
+1226	zuvor	przysł.	przedtem; wcześniej	Ich war nie zuvor hier.	Nigdy wcześniej tu nie byłem.	
+1228	gucken	czas.	patrzeć; oglądać	Guck mal!	Popatrz!	pot.; Fernsehen ~ = oglądać TV
+1229	der Erfolg	rz. m	sukces	Viel Erfolg!	Powodzenia!	Pl. die Erfolge
+1231	die Hälfte	rz. ż	połowa	Die Hälfte ist für dich.	Połowa jest dla ciebie.	Pl. die Hälften
+1232	die Spur	rz. ż	ślad; trop	Keine Spur von ihm.	Ani śladu po nim.	Pl. die Spuren
+1233	die Insel	rz. ż	wyspa	Wir leben auf einer Insel.	Mieszkamy na wyspie.	Pl. die Inseln
+1234	der Sergeant	rz. m	sierżant	Ja, Sergeant!	Tak jest, sierżancie!	Pl. die Sergeants
+1236	kochen	czas.	gotować	Ich koche heute Abend.	Gotuję dziś wieczorem.	
+1238	das Angebot	rz. n	oferta; propozycja	Das ist ein gutes Angebot.	To dobra oferta.	Pl. die Angebote
+1239	der Angriff	rz. m	atak	Der Angriff beginnt jetzt.	Atak zaczyna się teraz.	Pl. die Angriffe
+1241	die Schwierigkeit	rz. ż	trudność	Wir haben Schwierigkeiten.	Mamy trudności.	Pl. die Schwierigkeiten
+1242	der Respekt	rz. m	szacunek; respekt	Ich habe Respekt vor ihm.	Mam do niego szacunek.	
+1243	der Ehemann	rz. m	mąż	Mein Ehemann ist Arzt.	Mój mąż jest lekarzem.	Pl. die Ehemänner
+1249	erschießen	czas.	zastrzelić	Er wurde erschossen.	Został zastrzelony.	erschoss – erschossen
+1251	vorne	przysł.	z przodu; na przedzie	Setz dich nach vorne.	Usiądź z przodu.	von vorne = od nowa
+1254	der Unsinn	rz. m	bzdura; nonsens	Das ist doch Unsinn!	Przecież to bzdura!	
+1256	rauchen	czas.	palić (papierosy)	Hier darf man nicht rauchen.	Tu nie wolno palić.	
+1257	brennen	czas.	palić się; płonąć	Das Haus brennt!	Dom się pali!	brannte – gebrannt
+1258	überprüfen	czas.	sprawdzić; skontrolować	Ich überprüfe die Adresse.	Sprawdzę adres.	nierozdzielny
+1259	pro	przyim.	na; za (każdy)	Zehn Euro pro Person.	Dziesięć euro na osobę.	
+1260	fassen	czas.	chwycić; pojąć	Ich kann es nicht fassen.	Nie mogę w to uwierzyć.	sich kurz fassen = mówić krótko
+1261	drücken	czas.	naciskać; ściskać	Drück den grünen Knopf.	Naciśnij zielony guzik.	
+1262	der Prinz	rz. m	książę	Der Prinz wohnt im Schloss.	Książę mieszka w zamku.	Pl. die Prinzen
+1263	davor	przysł.	przed tym; przedtem	Ich habe Angst davor.	Boję się tego.	
+1264	schwanger	przym.	w ciąży	Meine Schwester ist schwanger.	Moja siostra jest w ciąży.	
+1265	beten	czas.	modlić się	Sie betet jeden Abend.	Ona modli się co wieczór.	
+1266	hinterlassen	czas.	zostawić (po sobie)	Er hat eine Nachricht hinterlassen.	Zostawił wiadomość.	hinterließ – hinterlassen
+1269	klopfen	czas.	pukać; stukać	Jemand klopft an die Tür.	Ktoś puka do drzwi.	
+1270	das Papier	rz. n	papier; dokumenty	Hast du ein Blatt Papier?	Masz kartkę papieru?	Pl. die Papiere = dokumenty
+1271	die Prinzessin	rz. ż	księżniczka	Die Prinzessin lacht.	Księżniczka się śmieje.	Pl. die Prinzessinnen
+1272	genießen	czas.	rozkoszować się	Ich genieße die Sonne.	Cieszę się słońcem.	genoss – genossen
+1275	zufrieden	przym.	zadowolony	Bist du zufrieden?	Jesteś zadowolony?	
+1276	der Baum	rz. m	drzewo	Der Baum ist sehr alt.	To drzewo jest bardzo stare.	Pl. die Bäume
+1277	klug	przym.	mądry; bystry	Sie ist sehr klug.	Ona jest bardzo mądra.	klüger, am klügsten
+1278	der Schmerz	rz. m	ból	Ich habe Schmerzen im Rücken.	Bolą mnie plecy.	Pl. die Schmerzen
+1280	das Loch	rz. n	dziura	Die Socke hat ein Loch.	Skarpetka ma dziurę.	Pl. die Löcher
+1281	aufpassen	czas.	uważać; pilnować	Pass auf dich auf!	Uważaj na siebie!	rozdzielny: passt auf
+1282	der Kollege	rz. m	kolega z pracy	Mein Kollege ist krank.	Mój kolega z pracy jest chory.	Pl. die Kollegen
+1283	der Park	rz. m	park	Wir gehen in den Park.	Idziemy do parku.	Pl. die Parks
+1284	irgendwelche	zaim.	jakieś; jakiekolwiek	Hast du irgendwelche Fragen?	Masz jakieś pytania?	
+1285	schmerzen	czas.	boleć	Mein Kopf schmerzt.	Boli mnie głowa.	
+1286	das Eis	rz. n	lód; lody	Ich möchte ein Eis.	Poproszę loda.	
+1287	erscheinen	czas.	pojawić się; ukazać się	Das Buch erscheint im Mai.	Książka ukaże się w maju.	erschien – ist erschienen
+1288	das Meer	rz. n	morze	Wir fahren ans Meer.	Jedziemy nad morze.	Pl. die Meere
+1289	die Neuigkeit	rz. ż	nowina; wiadomość	Ich habe tolle Neuigkeiten.	Mam świetne wieści.	Pl. die Neuigkeiten
+1290	fernsehen	czas.	oglądać telewizję	Die Kinder sehen fern.	Dzieci oglądają telewizję.	rozdzielny; das Fernsehen = telewizja
+1291	die Farbe	rz. ż	kolor; farba	Welche Farbe magst du?	Jaki kolor lubisz?	Pl. die Farben
+1292	ausgehen	czas.	wychodzić (z domu)	Wir gehen heute Abend aus.	Wychodzimy dziś wieczorem.	ging aus – ist ausgegangen
+1293	worüber	przysł.	o czym	Worüber sprecht ihr?	O czym rozmawiacie?	
+1295	die Erfahrung	rz. ż	doświadczenie	Sie hat viel Erfahrung.	Ona ma duże doświadczenie.	Pl. die Erfahrungen
+1296	das Tor	rz. n	brama; bramka; gol	Er schießt ein Tor.	On strzela gola.	Pl. die Tore; der Tor = głupiec
+1297	betrunken	przym.	pijany	Er war gestern betrunken.	Wczoraj był pijany.	
+1299	der Hass	rz. m	nienawiść	Hass ist keine Lösung.	Nienawiść nie jest rozwiązaniem.	dawna pisownia: Haß
+1300	das Gehirn	rz. n	mózg	Das Gehirn braucht Schlaf.	Mózg potrzebuje snu.	Pl. die Gehirne
+1301	Dunkel	przym.	ciemny	Draußen ist es schon dunkel.	Na zewnątrz jest już ciemno.	
+1302	nachts	przysł.	nocą; w nocy	Er arbeitet nachts.	On pracuje nocą.	
+1304	lächerlich	przym.	śmieszny; żałosny	Das ist doch lächerlich!	To przecież śmieszne!	
+1305	leer	przym.	pusty	Der Kühlschrank ist leer.	Lodówka jest pusta.	
+1306	zufällig	przym.	przypadkowy; przypadkiem	Ich war zufällig in der Nähe.	Byłem przypadkiem w pobliżu.	
+1307	der Meter	rz. m	metr	Das Haus ist zehn Meter hoch.	Dom ma dziesięć metrów wysokości.	Pl. die Meter
+1308	schließlich	przysł.	w końcu; przecież	Schließlich hat er Ja gesagt.	W końcu powiedział tak.	
+1309	der Zahn	rz. m	ząb	Mir tut ein Zahn weh.	Boli mnie ząb.	Pl. die Zähne
+1310	das Schätzchen	rz. n	skarbie; kochanie	Komm her, Schätzchen!	Chodź tu, skarbie!	Pl. die Schätzchen
+1312	wachen	czas.	czuwać; pilnować	Sie wacht am Bett ihres Kindes.	Czuwa przy łóżku dziecka.	
+1313	das Risiko	rz. n	ryzyko	Das Risiko ist zu groß.	Ryzyko jest za duże.	Pl. die Risiken
+1315	der Auftrag	rz. m	zlecenie; zadanie	Wir haben einen neuen Auftrag.	Mamy nowe zlecenie.	Pl. die Aufträge
+1317	der Vogel	rz. m	ptak	Ein Vogel sitzt auf dem Dach.	Na dachu siedzi ptak.	Pl. die Vögel
+1318	ehren	czas.	czcić; honorować	Wir ehren seine Erinnerung.	Czcimy jego pamięć.	
+1319	der See	rz. m	jezioro	Wir schwimmen im See.	Pływamy w jeziorze.	Pl. die Seen; die See = morze
+1320	die Freiheit	rz. ż	wolność	Freiheit ist kein Geschenk.	Wolność nie jest prezentem.	Pl. die Freiheiten
+1321	der Gang	rz. m	korytarz; chód; bieg	Das Klo ist am Ende des Gangs.	Toaleta jest na końcu korytarza.	Pl. die Gänge
+1322	der Stern	rz. m	gwiazda	Heute sieht man viele Sterne.	Dziś widać wiele gwiazd.	Pl. die Sterne
+1323	dick	przym.	gruby	Das Buch ist sehr dick.	Ta książka jest bardzo gruba.	
+1326	lauten	czas.	brzmieć	Wie lautet deine Antwort?	Jak brzmi twoja odpowiedź?	
+1328	der Bus	rz. m	autobus	Der Bus kommt gleich.	Autobus zaraz przyjedzie.	Pl. die Busse
+1330	die Falle	rz. ż	pułapka	Das ist eine Falle!	To pułapka!	Pl. die Fallen
+1331	daher	przysł.	dlatego; stąd	Daher bin ich so müde.	Dlatego jestem taki zmęczony.	
+1332	jener	zaim.	tamten	Jener Tag war besonders.	Tamten dzień był wyjątkowy.	jene, jenes
+1333	die Akte	rz. ż	akta; teczka	Ich brauche seine Akte.	Potrzebuję jego akt.	Pl. die Akten
+1334	die Ecke	rz. ż	róg; kąt	Das Café ist gleich um die Ecke.	Kawiarnia jest zaraz za rogiem.	Pl. die Ecken
+1335	annehmen	czas.	przyjąć; przypuszczać	Ich nehme dein Angebot an.	Przyjmuję twoją ofertę.	rozdzielny: nimmt an, nahm an – angenommen
+1336	die Sprache	rz. ż	język; mowa	Welche Sprache sprichst du?	Jakim językiem mówisz?	Pl. die Sprachen
+1338	die Operation	rz. ż	operacja	Die Operation war erfolgreich.	Operacja się udała.	Pl. die Operationen
+1339	das Taxi	rz. n	taksówka	Ich rufe dir ein Taxi.	Zamówię ci taksówkę.	Pl. die Taxis
+1340	einverstanden	przym.	zgoda; zgadzający się	Bist du damit einverstanden?	Zgadzasz się na to?	
+1341	abholen	czas.	odebrać; przyjechać po	Ich hole dich um acht ab.	Przyjadę po ciebie o ósmej.	rozdzielny: holt ab
+1344	das Fleisch	rz. n	mięso	Ich esse kein Fleisch.	Nie jem mięsa.	
+1345	die Energie	rz. ż	energia	Ich habe heute keine Energie.	Nie mam dziś energii.	Pl. die Energien
+1346	der Engel	rz. m	anioł	Du bist ein Engel!	Jesteś aniołem!	Pl. die Engel
+1347	offenbar	przysł.	najwyraźniej; jawny	Er ist offenbar krank.	On jest najwyraźniej chory.	offenbaren = ujawnić
+1348	entlang	przyim.	wzdłuż	Geh die Straße entlang.	Idź wzdłuż ulicy.	zwykle po rzeczowniku
+1350	der Unterschied	rz. m	różnica	Wo ist der Unterschied?	Gdzie jest różnica?	Pl. die Unterschiede

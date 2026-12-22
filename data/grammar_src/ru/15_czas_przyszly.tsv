@@ -1,0 +1,27 @@
+topic	Czas przyszły	A2
+rule	Jak w polskim – dwa typy.
+rule	ndk: быть + bezokolicznik
+rule	  я бу'ду, ты бу'дешь,
+rule	  он будет, мы бу'дем,
+rule	  вы бу'дете, они бу'дут
+rule	  Я бу'ду работать.
+rule	Tylko bezokolicznik!
+rule	  (pol. też „będę robił”
+rule	  – po rosyjsku nie)
+page
+rule	dk: forma teraźniejsza
+rule	= przyszłość:
+rule	  сделаю = zrobię
+rule	  напишу = napiszę
+rule	Nigdy: бу'ду + dk!
+rule	Samo быть = będę, będzie:
+rule	  Завтра я бу'ду до'ма.
+rule	  Завтра будет холодно.
+rule	  У меня будет время.
+choice	Завтра я ___ до'ма весь день.	бу'ду	будет;бу'дешь;есть	я → бу'ду (pol. będę)
+choice	Вечером мы ___ смотреть фильм.	бу'дем	бу'дут;бу'ду;бу'дете	мы → бу'дем + bezokolicznik
+choice	Что ты ___ делать летом?	бу'дешь	бу'ду;будет;бу'дете	ты → бу'дешь
+choice	Завтра ___ дождь.	будет	бу'дут;есть;был	завтра → будет (pol. będzie)
+choice	Я ___ тебе завтра.	позвоню	позвонил;позвонить;позвонят	dk w formie teraźn. = przyszłość
+choice	Завтра я ___ письмо маме.	напишу	написал;напишет;написать	я + dk teraźn.: напишу = napiszę
+choice	Ты ___ мне завтра?	поможешь	помог;помогу;поможет	ты: поможешь = pomożesz

@@ -1,0 +1,23 @@
+[package]
+name = "handheld-firmware"
+description = "ESP32-S3 firmware for the Waveshare ESP32-S3-Touch-ePaper-1.54 handheld."
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "handheld"
+path = "src/main.rs"
+harness = false # No test harness on the device.
+
+[dependencies]
+handheld-ui.workspace = true
+embedded-graphics.workspace = true
+esp-idf-svc = "0.53"
+log = "0.4"
+anyhow = "1"
+esp32-nimble = "0.13"
+
+[build-dependencies]
+embuild = "0.33"

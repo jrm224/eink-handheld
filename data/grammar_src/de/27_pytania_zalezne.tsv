@@ -1,0 +1,26 @@
+topic	Pytania zależne	B1
+rule	Pytanie w zdaniu = zdanie
+rule	podrzędne: czasownik na
+rule	KOŃCU, przecinek przed.
+rule	  Wo wohnt er? →
+rule	  Weißt du, wo er wohnt?
+rule	Słowo pytające zostaje:
+rule	wo, wann, was, wie, warum
+rule	Tak/nie → ob (czy):
+rule	  Ich frage, ob er kommt.
+page
+rule	Grzecznie:
+rule	  Können Sie mir sagen,
+rule	  wie spät es ist?
+rule	Nie mylić: ob (czy) –
+rule	wenn (jeśli, kiedy)!
+rule	Rozdzielne razem na końcu:
+rule	  …, wann der Zug ankommt.
+choice	Weißt du, wo ___?	er wohnt	wohnt er	pytanie zależne: czasownik na końcu
+choice	Ich weiß nicht, ___ er heute kommt.	ob	wenn;was	pytanie tak/nie → ob (czy)
+choice	Kannst du mir sagen, wie spät ___?	es ist	ist es	czasownik na końcu
+choice	Ich frage ihn, ___ er Zeit hat.	ob	wenn;dass	pytam, czy… → ob
+choice	Weißt du, ___ der Zug kommt? (kiedy)	wann	wenn;als	pytanie „kiedy?” → wann
+choice	Ich verstehe nicht, ___ er sagt.	was	dass;ob	co mówi? → was
+choice	Weißt du, wann der Bus ___?	abfährt	fährt ab	rozdzielne razem na końcu
+choice	Wissen Sie, wo ___?	die Post ist	ist die Post	czasownik na końcu

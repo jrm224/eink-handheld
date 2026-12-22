@@ -1,0 +1,26 @@
+topic	Zdania względne	B1
+rule	Zaimek względny (który) =
+rule	zwykle der/die/das. Rodzaj
+rule	od rzeczownika, przypadek
+rule	od roli w zdaniu.
+rule	Czasownik na KOŃCU:
+rule	  Der Mann, der dort steht…
+rule	  Die Frau, die ich kenne…
+rule	Przypadek jak w polskim:
+rule	który/którego/któremu.
+page
+rule	      m    ż    n    lm
+rule	Mian. der  die  das  die
+rule	Akk.  den  die  das  die
+rule	Dat.  dem  der  dem  denen
+rule	Uwaga: lm w Dat. = denen!
+rule	Przyimek przed zaimkiem:
+rule	  die Frau, mit der ich…
+choice	Der Mann, ___ dort steht, ist Arzt.	der	den;dem	kto stoi? mianownik, m: der
+choice	Die Frau, ___ ich liebe, heißt Eva.	die	der;den	kogo kocham? Akk., ż: die
+choice	Das Buch, ___ ich lese, ist gut.	das	den;dem	co czytam? Akk., n: das
+choice	Der Film, ___ ich sehe, ist gut.	den	der;dem	co oglądam? Akk., m: den
+choice	Der Freund, ___ ich helfe, ist krank.	dem	den;der	helfen + Dat., m: dem
+choice	Die Kinder, ___ hier spielen, sind laut.	die	denen;der	kto się bawi? mianownik lm: die
+choice	Das ist die Frau, mit ___ ich arbeite.	der	die;dem	mit + Dat., ż: der
+choice	Die Leute, mit ___ ich wohne, sind nett.	denen	den;die	mit + Dat., lm: denen

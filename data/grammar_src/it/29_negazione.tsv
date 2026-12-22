@@ -1,0 +1,33 @@
+topic	Przeczenie	A2
+rule	Jak po polsku – podwójne
+rule	przeczenie: non przed
+rule	czasownikiem + drugie
+rule	słowo po nim:
+rule	  non … mai – nigdy
+rule	  non … niente – nic
+rule	  non … nessuno – nikt
+rule	  non … più – już nie
+page
+rule	  Non mangio mai carne.
+rule	  Non vedo nessuno.
+rule	  Non abito più qui.
+rule	Na początku zdania bez non:
+rule	  Nessuno lo sa.
+rule	  – Nikt tego nie wie.
+rule	nessuno + rzecz. = żaden:
+rule	  nessun problema
+page
+rule	Passato: mai, più – przed
+rule	imiesłowem:
+rule	  Non ho mai visto Roma.
+rule	niente, nessuno – po nim:
+rule	  Non ho visto nessuno.
+rule	  Non ho mangiato niente.
+choice	Non vado ___ in palestra. (nigdy)	mai	più;niente	nigdy: non … mai
+choice	Non c'è ___ in casa. (nikt)	nessuno	niente;mai	nikt: non … nessuno
+choice	Non ho mangiato ___. (nic)	niente	nessuno;mai	nic: non … niente
+choice	Marco non abita ___ qui. (już nie)	più	mai;ancora	już nie: non … più
+choice	___ mi ha telefonato. (nikt)	Nessuno	Non nessuno;Niente	na początku zdania: bez non
+choice	Non ho ___ visto questo film. (nigdy)	mai	niente;nessuno	mai – przed imiesłowem
+choice	Io ___ capisco niente.	non	no;né	przed czasownikiem: non (no = nie jako odpowiedź)
+choice	Non c'è ___ problema.	nessun	nessuno;niente	żaden + rzeczownik męski: nessun

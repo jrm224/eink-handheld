@@ -1,0 +1,58 @@
+# Manual corrections to the automatic lemma ranking (tools/deck/rank_lemmas.py).
+# drop<TAB>bare<TAB>pos|*      remove a ranking artifact
+# merge<TAB>src<TAB>dst        add src's frequency to dst and remove src
+#
+# Oblique pronoun forms are taught on the nominative card (forms in the note).
+merge	мне	я
+merge	меня	я
+merge	мной	я
+merge	тебя	ты
+merge	тебе	ты
+merge	тобой	ты
+merge	его	он
+merge	ему	он
+merge	него	он
+merge	нему	он
+merge	нём	он
+merge	её	она
+merge	ей	она
+merge	неё	она
+merge	ней	она
+merge	нас	мы
+merge	нам	мы
+merge	нами	мы
+merge	вас	вы
+merge	вам	вы
+merge	вами	вы
+merge	их	они
+merge	им	они
+merge	ими	они
+merge	них	они
+merge	ним	они
+merge	ними	они
+merge	себе	себя
+merge	собой	себя
+merge	будет	быть
+merge	все	весь
+merge	всё	весь
+# Wrong homonym / inflection artifacts.
+drop	уж	noun
+drop	житься	verb
+drop	мыть	verb
+merge	чего	что
+merge	чём	что
+merge	тем	тот
+merge	всего	весь
+drop	том	noun
+drop	быль	noun
+drop	черта	noun
+drop	смог	noun
+drop	тут	noun
+drop	двух	adj
+drop	никой	adj
+drop	ж	other
+drop	зовут	other
+# Dubbed-film forms of address; not useful core vocabulary.
+drop	мистер	noun
+drop	сэр	noun
+drop	мисс	noun

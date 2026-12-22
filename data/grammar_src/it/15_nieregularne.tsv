@@ -1,0 +1,37 @@
+topic	andare, fare, volere…	A1
+rule	andare – iść, jechać:
+rule	  vado, vai, va,
+rule	  andiamo, andate, vanno
+rule	fare – robić:
+rule	  faccio, fai, fa,
+rule	  facciamo, fate, fanno
+rule	venire – przychodzić:
+rule	  vengo, vieni, viene,
+rule	  veniamo, venite, vengono
+page
+rule	volere – chcieć:
+rule	  voglio, vuoi, vuole,
+rule	  vogliamo, volete,
+rule	  vogliono
+rule	potere – móc:
+rule	  posso, puoi, può,
+rule	  possiamo, potete,
+rule	  possono
+page
+rule	dovere – musieć:
+rule	  devo, devi, deve,
+rule	  dobbiamo, dovete,
+rule	  devono
+rule	Po volere/potere/dovere
+rule	bezokolicznik, jak w pl:
+rule	  Devo lavorare.
+rule	andare a + bezokolicznik:
+rule	  Vado a mangiare.
+choice	Domani ___ a Roma. (io, andare)	vado	va;vanno	andare: io vado
+choice	Che lavoro ___? (tu, fare)	fai	fa;faccio	fare: tu fai
+choice	Stasera ___ anche Luca? (venire)	viene	vieni;vengono	venire: lui viene
+choice	Cosa ___ mangiare? (tu)	vuoi	vuole;voglio	volere: tu vuoi
+choice	___ aprire la finestra? (io)	Posso	Può;Puoi	potere: io posso
+choice	Noi ___ partire presto. (dovere)	dobbiamo	dovete;devono	dovere: noi dobbiamo
+choice	I ragazzi ___ al cinema. (andare)	vanno	vado;andate	andare: loro vanno
+choice	Che cosa ___ stasera? (voi, fare)	fate	fanno;fai	fare: voi fate

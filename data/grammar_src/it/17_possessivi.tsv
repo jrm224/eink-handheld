@@ -1,0 +1,33 @@
+topic	Zaimki dzierżawcze	A2
+rule	Zwykle z rodzajnikiem:
+rule	  il mio libro, la mia casa
+rule	  mio, mia, miei, mie
+rule	  tuo, tua, tuoi, tue
+rule	  suo, sua, suoi, sue
+rule	  nostro, vostro: -a -i -e
+rule	  loro – nieodmienne:
+rule	  la loro casa
+page
+rule	Zgoda z rzeczownikiem,
+rule	nie z właścicielem!
+rule	  suo/sua – jego i jej:
+rule	  la sua casa –
+rule	  jego dom lub jej dom
+rule	Brak „swój” – mówimy
+rule	„mój, twój, jego”:
+rule	  Prendo il mio libro.
+rule	  Marco ama sua madre.
+page
+rule	Rodzina w lp – bez il/la:
+rule	  mia madre, tuo fratello
+rule	Ale z rodzajnikiem:
+rule	  lm: i miei fratelli
+rule	  loro: la loro madre
+choice	Dov'è ___ macchina? (moja)	la mia	il mio;mia	la macchina – żeńska; rzecz: z rodzajnikiem
+choice	Questo è ___ libro? (tu)	il tuo	la tua;tuo	il libro – męski: il tuo
+choice	___ madre è medico. (moja)	Mia	La mia;Mio	rodzina w lp: bez rodzajnika
+choice	Anna è uscita con ___ fratello.	suo	sua;il suo	fratello – męski lp; rodzina: bez il
+choice	Marco cerca ___ chiavi. (jego)	le sue	i suoi;le loro	le chiavi – żeńskie lm: le sue
+choice	Questi sono ___ amici. (moi)	i miei	miei;le mie	amici – męskie lm: i miei
+choice	Conosci ___ padre? (oni)	il loro	loro;suo	loro: zawsze z rodzajnikiem
+choice	Anna parla con ___ sorelle. (swoimi)	le sue	sue;le loro	rodzina w lm: z rodzajnikiem

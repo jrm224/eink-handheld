@@ -1,0 +1,28 @@
+topic	Odmiana przymiotników	A2
+rule	Mianownik jak w polskim:
+rule	  новый дом
+rule	  новая книга
+rule	  новое окно
+rule	  новые дома'
+rule	Akcent na końcu → -ой:
+rule	  большой, молодой
+rule	Po г, к, х, ж, ш, ч, щ: -и-
+rule	  русский, хорошие
+page
+rule	Biernik ż.: новая → новую
+rule	  новую книгу (pol. -ą)
+rule	Biernik m. żywotny:
+rule	  нового друга
+rule	  (czyt. -awa)
+rule	Miejscownik: -ом / -ой
+rule	  в новом доме
+rule	  в новой школе
+rule	  (pol. w nowym, w nowej)
+choice	У меня ___ машина.	новая	новый;новое;новые	машина – rodzaj żeński: новая
+choice	Это ___ окно.	большое	большой;больша'я;больши'е	окно – rodzaj nijaki: большое
+choice	Я купил ___ книгу.	новую	новая;новой;новое	biernik ż.: новая → новую
+choice	Мы живём в ___ доме.	старом	старый;старого;старой	в + miejscownik m.: -ом
+choice	Она работает в ___ школе.	хоро'шей	хорошая;хорошую;хорошем	miejscownik ż.: -ей (po ш)
+choice	Я жду ___ друга.	старого	старый;старому;старом	biernik m. żywotny = dopełniacz: старого
+choice	Это ___ студенты.	русские	русский;русская;русское	lm, po к: русские (-и-)
+choice	Он смотрит ___ фильм.	интересный	интересного;интересная;интересном	m. nieżywotny: biernik = mianownik

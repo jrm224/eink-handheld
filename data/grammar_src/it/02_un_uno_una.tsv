@@ -1,0 +1,26 @@
+topic	Rodzajnik un, uno, una	A1
+rule	Polskie „jakiś, pewien” –
+rule	po włosku un/uno/una.
+rule	Męski:
+rule	  un libro, un amico
+rule	  uno: s+spółgł., z, gn, ps
+rule	  uno studente, uno zaino
+rule	Żeński:
+rule	  una casa, una ragazza
+rule	  un' + samogł.: un'amica
+page
+rule	Męski + samogłoska: un
+rule	bez apostrofu: un amico
+rule	Liczba mnoga: brak un/una,
+rule	ewentualnie dei/degli/delle
+rule	(= kilka, trochę):
+rule	  dei libri, degli amici
+rule	  delle case
+choice	Ho ___ fratello.	un	uno;una	męski, zwykła spółgłoska: un
+choice	È ___ studente bravo.	uno	un;una	s + spółgłoska: uno
+choice	Ho ___ amica a Roma.	un'	un;una	żeński + samogłoska: un'
+choice	Vorrei ___ caffè.	un	uno;una	il caffè – męski: un
+choice	C'è ___ zaino sulla sedia.	uno	un;un'	z-: uno zaino
+choice	Lei è ___ ragazza simpatica.	una	un;uno	żeński + spółgłoska: una
+choice	Marco è ___ amico.	un	un';uno	męski + samogłoska: un (bez apostrofu)
+choice	Compro ___ pizza.	una	un;uno	la pizza – żeński: una

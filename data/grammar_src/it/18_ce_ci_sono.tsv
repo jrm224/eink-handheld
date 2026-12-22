@@ -1,0 +1,36 @@
+topic	C'è, ci sono, ecco	A1
+rule	Polskie „jest/są” w
+rule	sensie „znajduje się”:
+rule	  c'è + lp
+rule	  ci sono + lm
+rule	  C'è un bar qui vicino.
+rule	  Ci sono due letti.
+rule	Pytanie – ta sama forma:
+rule	  C'è Marco? – Jest Marco?
+rule	Nie ma: non c'è, non ci sono
+page
+rule	Polskie „nie ma” + dopeł.,
+rule	włoskie bez zmiany:
+rule	  Non c'è pane.
+rule	Przeszłość:
+rule	  c'era / c'erano
+rule	Znana rzecz – essere:
+rule	  La stazione è lì.
+rule	Nowa, nieokreślona – c'è:
+rule	  C'è una farmacia?
+page
+rule	ecco – oto (pokazuję,
+rule	podaję):
+rule	  Ecco il treno!
+rule	  Ecco il conto.
+rule	Zaimek łączy się z ecco:
+rule	  eccolo – oto on
+rule	  eccola, eccoli, eccole
+choice	___ un supermercato qui vicino?	C'è	Ci sono;È	coś nowego, lp: c'è
+choice	Nel frigo ___ tre uova.	ci sono	c'è;sono	lm (tre uova): ci sono
+choice	Scusi, ___ Marco? – No, è uscito.	c'è	ci sono;è	czy jest (na miejscu)? – c'è
+choice	Oggi non ___ molte persone.	ci sono	c'è;sono	lm: ci sono
+choice	La farmacia ___ lì, a destra.	è	c'è;ci sono	znana rzecz (la farmacia): essere
+choice	Dove sono le chiavi? – ___!	Eccole	Eccoli;Eccola	le chiavi – żeńskie lm: eccole
+choice	Ieri alla festa ___ molti amici.	c'erano	c'era;ci sono	przeszłość, lm: c'erano
+choice	___ il conto, signora.	Ecco	C'è;Ci sono	podaję: ecco

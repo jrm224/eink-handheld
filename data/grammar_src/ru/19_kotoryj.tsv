@@ -1,0 +1,26 @@
+topic	Zdania z который	B1
+rule	который = który
+rule	Odmiana jak przymiotnik:
+rule	  который, которая,
+rule	  которое, которые
+rule	Rodzaj i liczba – jak
+rule	rzeczownik przed nim:
+rule	  книга, которая лежит
+rule	Przecinek – jak w pol.
+page
+rule	Przypadek – wg roli
+rule	w zdaniu względnym:
+rule	  дом, который я купил
+rule	  друг, которого я жду
+rule	  город, в котором я живу
+rule	  девушка, с которой…
+rule	Męski żywotny B. = D.:
+rule	  которого (jak нового)
+choice	Это книга, ___ я читаю.	которую	которая;который;которой	книга (ż.), читаю что? – biernik
+choice	Вот дом, в ___ я живу.	котором	который;которой;которого	дом (m.), в + miejscownik
+choice	Это друг, ___ я жду.	которого	который;которому;котором	друг – żywotny: biernik = dopełniacz
+choice	Девушка, ___ там стои'т, – А'нна.	которая	которую;которой;который	kto stoi? – mianownik ż.
+choice	Это люди, ___ работают со мной.	которые	который;которых;которыми	люди (lm), mianownik
+choice	Это мой брат, с ___ я живу.	которым	которого;котором;который	с + narzędnik m.: -ым
+choice	Это фильм, ___ все смотрят.	который	которого;которому;которым	фильм – nieżywotny: biernik = mianownik
+choice	Где девушка, ___ я дал книгу?	которой	которую;которая;которым	дать komu? – celownik ż.: -ой

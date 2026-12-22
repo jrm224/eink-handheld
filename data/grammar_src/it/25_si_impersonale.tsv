@@ -1,0 +1,28 @@
+topic	Si bezosobowe	B1
+rule	Polskie „się” bezosobowe
+rule	(je się, mówi się) = si:
+rule	  Si mangia bene qui.
+rule	  – Dobrze się tu je.
+rule	  Come si dice …?
+rule	  – Jak się mówi …?
+rule	Czasownik w 3 os. lp.
+page
+rule	Z rzeczownikiem w lm –
+rule	czasownik w lm:
+rule	  Si vende una casa.
+rule	  Si vendono case.
+rule	  Si parlano tre lingue.
+rule	Inaczej niż polskie
+rule	„sprzedaje się domy”!
+page
+rule	Przymiotnik po si è – lm:
+rule	  Si è felici.
+rule	  – Jest się szczęśliwym.
+choice	In Italia ___ mangia bene.	si	ci;se	bezosobowe „się”: si
+choice	Come ___ „grazie” in polacco?	si dice	dice;si dicono	jak się mówi: si dice
+choice	Qui si ___ appartamenti. (vendere)	vendono	vende;vendiamo	appartamenti – lm: vendono
+choice	In questo bar si ___ bene. (bere)	beve	bevono;bevi	bez rzeczownika: 3 os. lp
+choice	Da qui si ___ le montagne. (vedere)	vedono	vede;vediamo	le montagne – lm: vedono
+choice	A che ora si ___ in Italia? (cenare)	cena	cenano;ceni	bez rzeczownika: 3 os. lp
+choice	Si ___ italiano qui? (parlare)	parla	parlano;parli	jeden język – lp: parla
+choice	Da giovani si è più ___.	felici	felice;felicità	po si è przymiotnik w lm

@@ -1,0 +1,25 @@
+topic	Zaimki: lo, la, li, le	A2
+rule	Jak polskie go, ją, je:
+rule	  lo – go (on, to)
+rule	  la – ją
+rule	  li – ich, je (męskie lm)
+rule	  le – je (żeńskie lm)
+rule	mi, ti, ci, vi – mnie, cię,
+rule	  nas, was
+page
+rule	Pozycja: PRZED odmienionym
+rule	czasownikiem:
+rule	  Lo vedo. – Widzę go.
+rule	  Non la conosco.
+rule	Przed samogłoską/h: l'
+rule	  L'ho visto.
+rule	Bezokolicznik: na końcu,
+rule	razem: Voglio vederlo.
+choice	Il libro? ___ leggo stasera.	Lo	La;Li;Le	il libro – męski lp: lo
+choice	Conosci Anna? Sì, ___ conosco.	la	lo;le;li	Anna – ją: la
+choice	Dove sono le chiavi? Non ___ trovo.	le	li;la;lo	le chiavi – żeńskie lm: le
+choice	Compri i biglietti? Sì, ___ compro.	li	le;lo;la	i biglietti – męskie lm: li
+choice	Marco ___ chiama ogni giorno. (mnie)	mi	ti;ci;lo	mnie: mi
+choice	Ragazzi, ___ aspetto qui!	vi	ti;lo	was (ragazzi): vi
+choice	La pizza? Voglio ___.	mangiarla	la mangiare;mangiarlo	bezokolicznik: zaimek na końcu; la pizza → la
+choice	Il caffè? Non ___ bevo.	lo	la;li;le	il caffè – męski lp: lo

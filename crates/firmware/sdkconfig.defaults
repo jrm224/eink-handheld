@@ -1,0 +1,49 @@
+# ESP-IDF configuration for the Waveshare ESP32-S3-Touch-ePaper-1.54.
+
+# Rust std + logging needs a bigger main task stack than the IDF default.
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=32768
+
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_FREERTOS_HZ=1000
+
+# 8 MB quad flash (confirmed with `espflash board-info`).
+CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
+
+# Logs go out over the native USB port (the one you flash through).
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+
+# PSRAM is intentionally left off for the POC: the 5 KB framebuffer fits in
+# internal SRAM, and `espflash board-info` did not report embedded PSRAM on
+# this unit. Enable once the audio pipeline needs it:
+# CONFIG_SPIRAM=y
+# CONFIG_SPIRAM_MODE_OCT=y
+# CONFIG_SPIRAM_SPEED_80M=y
+
+# Catch stack overflows at the exact store instead of corrupting memory.
+CONFIG_FREERTOS_WATCHPOINT_END_OF_STACK=y
+
+# Bluetooth LE (NimBLE host) for the Media Remote HID profile.
+CONFIG_BT_ENABLED=y
+CONFIG_BT_BLE_ENABLED=y
+CONFIG_BT_BLUEDROID_ENABLED=n
+CONFIG_BT_NIMBLE_ENABLED=y
+CONFIG_BT_NIMBLE_MAX_CONNECTIONS=1
+CONFIG_BT_NIMBLE_ROLE_CENTRAL=n
+CONFIG_BT_NIMBLE_ROLE_OBSERVER=n
+# Keep bonding keys across reboots so the phone reconnects by itself.
+CONFIG_BT_NIMBLE_NVS_PERSIST=y
+
+# Speech from the phone is handed to the player on the NimBLE host task.
+CONFIG_BT_NIMBLE_HOST_TASK_STACK_SIZE=8192
+# A crash leaves an ELF core dump in the `coredump` partition (espcoredump).
+CONFIG_ESP_COREDUMP_ENABLE_TO_FLASH=y
+CONFIG_ESP_COREDUMP_DATA_FORMAT_ELF=y
+CONFIG_BT_NIMBLE_LOG_LEVEL_WARNING=y
+# Live speech arrives in bursts while the recording streams out: the
+# default mbuf pools (12 + 24) ran dry and NimBLE crashed in os_mbuf code.
+CONFIG_BT_NIMBLE_MSYS_1_BLOCK_COUNT=64
+CONFIG_BT_NIMBLE_MSYS_2_BLOCK_COUNT=48
+CONFIG_BT_NIMBLE_TRANSPORT_ACL_FROM_LL_COUNT=48
+
+# Automatic A/B OTA rollback if a new image crashes before confirming boot.
+CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE=y

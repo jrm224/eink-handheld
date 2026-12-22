@@ -1,0 +1,28 @@
+topic	Godzina i daty	A2
+rule	Godzina: um + Uhr:
+rule	  um 8 Uhr (o ósmej)
+rule	halb drei = 2:30 (jak
+rule	polskie „wpół do trzeciej”)
+rule	  Viertel nach zwei = 2:15
+rule	  Viertel vor drei = 2:45
+rule	  zehn nach vier = 4:10
+rule	  fünf vor sechs = 5:55
+rule	Wie spät ist es? (Która?)
+page
+rule	Dni i pory dnia: am
+rule	  am Montag, am Abend
+rule	  ale: in der Nacht
+rule	Miesiące, pory roku: im
+rule	  im Mai, im Winter
+rule	Data: am + porządkowy:
+rule	  am 3. (dritten) Mai
+rule	Rok bez przyimka:
+rule	  Ich bin 1990 geboren.
+choice	Der Kurs beginnt ___ 9 Uhr.	um	am;im	godzina → um
+choice	Wir treffen uns ___ Freitag.	am	im;um	dzień tygodnia → am
+choice	Mein Geburtstag ist ___ Juli.	im	am;um	miesiąc → im
+choice	Es ist 2:30 = halb ___.	drei	zwei;vier	halb drei = wpół do trzeciej
+choice	Es ist 7:45 = Viertel ___ acht.	vor	nach;halb	za kwadrans ósma → Viertel vor acht
+choice	___ Winter ist es kalt.	Im	Am;Um	pora roku → im
+choice	Ich arbeite ___ Abend.	am	im;um	pora dnia → am Abend
+choice	Ich schlafe gut ___ der Nacht.	in	an;am	wyjątek: in der Nacht

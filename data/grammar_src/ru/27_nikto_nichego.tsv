@@ -1,0 +1,24 @@
+topic	Podwójne przeczenie	A2
+rule	Jak w polskim: ни- + не:
+rule	  никто не = nikt nie
+rule	  ничего не = nic nie
+rule	  никогда не = nigdy nie
+rule	  нигде не (gdzie?)
+rule	  никуда не (dokąd?)
+rule	  = nigdzie nie
+page
+rule	Odmiana jak кто, что:
+rule	  никого' не вижу
+rule	  (pol. nikogo nie widzę)
+rule	  никому' не скажу
+rule	Przyimek – w środku!
+rule	  ни с кем (z nikim)
+rule	  ни о чём (o niczym)
+rule	  ни у кого' (u nikogo)
+choice	Я ___ не знаю об этом.	ничего	никто;нигде	nic nie wiem: ничего не
+choice	___ не пришёл на уро'к.	Никто	Ничего;Никого	nikt (podmiot): никто не
+choice	Он ___ не был в Москве.	никогда	никто;ничего	nigdy nie: никогда не
+choice	Я ___ не вижу. (kogo?)	никого'	никто;никому'	nikogo (biernik): никого' не
+choice	Вчера мы ___ не ходили.	никуда	нигде;никого'	dokąd? – никуда (pol. nigdzie)
+choice	Он ___ не говорил. (z nikim)	ни с кем	с нике'м;нике'м	przyimek w środku: ни с кем
+choice	Я ___ не работал. (gdzie?)	нигде	никуда;никого'	gdzie? – нигде (pol. nigdzie)

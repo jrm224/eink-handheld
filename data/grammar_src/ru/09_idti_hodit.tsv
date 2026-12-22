@@ -1,0 +1,26 @@
+topic	Ruch: идти / ходить	A2
+rule	Jak pol. iść / chodzić:
+rule	идти – teraz, w jedną
+rule	  stronę: Я иду домой.
+rule	ходить – regularnie,
+rule	  bez kierunku, tam
+rule	  i z powrotem:
+rule	  Я хожу в школу.
+rule	  Вчера я ходил в кино.
+rule	  (= byłem i wróciłem)
+page
+rule	идти: иду, идёшь, идёт,
+rule	  идём, идёте, идут
+rule	  przeszły: шёл, шла, шли
+rule	ходить: хожу, ходишь,
+rule	  ходит, ходим, ходят
+rule	Umiejętność – ходить:
+rule	  Он уже умеет ходить.
+choice	Смотри, вот ___ мой брат.	идёт	ходит;ходил;идут	teraz, w jedną stronę: идти
+choice	Я часто ___ в парк.	хожу	иду;идёт;ходит	часто – regularnie: ходить
+choice	Куда ты сейчас ___?	идёшь	ходишь;идёт;ходит	сейчас, dokąd?: идти
+choice	Вчера мы ___ в кино.	ходили	идём;ходим;идут	byliśmy i wróciliśmy: ходили
+choice	Ребёнок уже умеет ___.	ходить	идти;ходит;идёт	umiejętność: ходить
+choice	Когда я ___ домой, я видел А'нну.	шёл	ходил;иду;хожу	w drodze, w jedną stronę: шёл
+choice	Они ___ в магазин, смотри!	идут	ходят;ходили;идёт	teraz, w jedną stronę: идти
+choice	Мы ___ по па'рку весь вечер.	ходили	идём;идут;ходят	bez kierunku, po parku: ходить

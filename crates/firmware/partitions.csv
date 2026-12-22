@@ -1,0 +1,17 @@
+# ESP32-S3 8 MB flash layout with A/B OTA (flashed by espflash via --partition-table).
+# `nvs`, `tutor`, and `notes` stay at their exact original offsets so the one-time
+# USB repartition keeps BT bonds, learning/poker progress, and notes intact.
+# Name,   Type, SubType,   Offset,   Size
+nvs,      data, nvs,       0x9000,   0x6000
+phy_init, data, phy,       0xf000,   0x1000
+otadata,  data, ota,       0x10000,  0x2000
+ota_0,    app,  ota_0,     0x20000,  0x2F0000
+# Russian Tutor / Poker / Dzisiaj progress (NVS, unmoved).
+tutor,    data, nvs,       0x310000, 0x40000
+# Notatki: note text + outbox (NVS, unmoved).
+notes,    data, nvs,       0x350000, 0x80000
+ota_1,    app,  ota_1,     0x3D0000, 0x2F0000
+# Offline voice note recordings waiting for the phone (~2.5 min of 16 kHz ADPCM).
+rec,      data, undefined, 0x6C0000, 0x130000
+# Crash dump (ELF) written on a panic; read with espcoredump.
+coredump, data, coredump,  0x7F0000, 0x10000

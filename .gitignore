@@ -1,0 +1,7 @@
+/target
+/.embuild
+/crates/firmware/.embuild
+/tools/deck/.cache
+/crates/firmware/secrets.env
+__pycache__/
+*.pyc

@@ -1,0 +1,35 @@
+topic	Liczba mnoga	A1
+rule	Zamiast wielu polskich
+rule	końcówek – prosty schemat:
+rule	  -o → -i: libro → libri
+rule	  -a → -e: casa → case
+rule	  -e → -i: notte → notti
+rule	  (m. i ż.: padre → padri)
+rule	Przymiotnik tak samo:
+rule	  libri nuovi, case nuove
+rule	  case grandi (-e → -i)
+page
+rule	-ca/-ga → -che/-ghe:
+rule	  amica → amiche
+rule	-co/-go → -chi/-ghi
+rule	  (zwykle): lago → laghi
+rule	  ale: amico → amici,
+rule	  medico → medici
+rule	Bez zmian: akcent na końcu
+rule	i słowa obce:
+rule	  città, caffè, film, bar
+page
+rule	Wyjątki:
+rule	  uomo → uomini
+rule	  la mano → le mani (ż.!)
+rule	Rodzajnik też w lm:
+rule	  il → i, lo/l' → gli,
+rule	  la/l' → le
+choice	Ho comprato due ___.	libri	libro	-o → -i
+choice	Le ___ sono care. (casa)	case	casa;casi	-a → -e
+choice	Lavoro tre ___ a settimana.	notti	notte;note	la notte: -e → -i
+choice	Ho due ___ italiane. (amica)	amiche	amici;amica	-ca → -che (h zachowuje dźwięk k)
+choice	I miei amici sono ___. (simpatico)	simpatici	simpatico;simpatiche	simpatico → simpatici (jak amico, medico)
+choice	In centro ci sono due ___. (bar)	bar	bari;bare	słowo obce: bez zmian
+choice	Le ragazze sono ___. (alto)	alte	alti;alta	żeńskie lm: -e
+choice	Ho le mani ___. (freddo)	fredde	freddi;fredda	la mano – żeńska: le mani fredde

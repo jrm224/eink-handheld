@@ -1,0 +1,26 @@
+topic	Piacere: mi piace	A2
+rule	Jak „podoba mi się”:
+rule	to, co lubię, jest
+rule	podmiotem!
+rule	mi piace + lp / bezokol.
+rule	mi piacciono + lm
+rule	  Mi piace il caffè.
+rule	  Mi piace leggere.
+rule	  Mi piacciono i gatti.
+page
+rule	Komu? – zaimek przed:
+rule	  mi – mnie, ti – tobie
+rule	  gli – jemu (i im)
+rule	  le – jej
+rule	  Le – Panu/Pani
+rule	  ci – nam, vi – wam
+rule	  A Marco piace il calcio.
+rule	Non mi piace. – Nie lubię.
+choice	Mi ___ la musica italiana.	piace	piacciono;piaccio	la musica – lp: piace
+choice	Mi ___ gli spaghetti.	piacciono	piace;piaci	gli spaghetti – lm: piacciono
+choice	Ti ___ ballare?	piace	piacciono;piaci	bezokolicznik: piace
+choice	A Marco ___ il calcio.	piace	piacciono;piacere	il calcio – lp: piace
+choice	Marco? ___ piace il vino.	Gli	Le;Lo;La	komu? jemu: gli (nie lo)
+choice	Anna? ___ piacciono i fiori.	Le	Gli;La;Lo	komu? jej: le (nie la)
+choice	Signora, ___ piace il caffè?	Le	La;Gli	Pani (komu?): Le
+choice	Non mi ___ i film tristi.	piacciono	piace;piaci	i film – lm: piacciono

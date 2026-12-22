@@ -1,0 +1,33 @@
+topic	Czasowniki zwrotne	A2
+rule	Jak polskie „się”, ale
+rule	zaimek zmienia się z osobą:
+rule	  mi chiamo – nazywam się
+rule	  ti chiami
+rule	  si chiama
+rule	  ci chiamiamo
+rule	  vi chiamate
+rule	  si chiamano
+rule	Bezokolicznik: chiamarsi
+page
+rule	Zaimek przed czasownikiem:
+rule	  Mi alzo alle sette.
+rule	Z bezokol. – na końcu:
+rule	  Devo alzarmi presto.
+rule	Uwaga, różnice z pl:
+rule	  ricordarsi – pamiętać
+rule	  uczyć się – studiare
+rule	  śmiać się – ridere
+page
+rule	Passato: zawsze essere,
+rule	imiesłów się zgadza:
+rule	  Mi sono alzato/alzata.
+rule	  Anna si è svegliata.
+rule	  Ci siamo divertiti.
+choice	Come ___ chiami?	ti	si;mi	tu: ti
+choice	Mia sorella ___ chiama Anna.	si	ci;mi	lei: si
+choice	Noi ___ alziamo alle sette.	ci	si;vi	noi: ci
+choice	A che ora ___? (tu, svegliarsi)	ti svegli	si sveglia;mi sveglio	tu: ti svegli
+choice	Domani devo ___ presto.	alzarmi	alzarsi;mi alzare	bezokolicznik: zaimek na końcu (io → -mi)
+choice	Ieri Anna ___ divertita.	si è	si ha;ha	zwrotne w passato: zawsze essere
+choice	Io e Marco ci siamo ___ tardi.	alzati	alzato;alzata	Marco i ja: męskie lm -i
+choice	Non ___ ricordo il suo nome.	mi	si;ti	ricordarsi; io: mi

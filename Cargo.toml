@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = ["crates/handheld-ui", "crates/firmware"]
+# `cargo test` / `cargo build` from the workspace root only touches the
+# host-testable crates. The firmware is built from `crates/firmware/`, where
+# `.cargo/config.toml` selects the Xtensa ESP-IDF target.
+default-members = ["crates/handheld-ui"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["jrm224"]
+license = "Apache-2.0"
+
+[workspace.dependencies]
+embedded-graphics = "0.8"
+handheld-ui = { path = "crates/handheld-ui" }
+
+[profile.release]
+opt-level = "s"
+debug = true # Symbols stay in the ELF only; they are not flashed.
+
+[profile.dev]
+debug = true
+opt-level = "z" # Rust std + ESP-IDF in debug is big; keep it flashable.

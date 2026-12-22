@@ -1,0 +1,26 @@
+topic	Zaimki свой i себя	B1
+rule	Jak w polskim:
+rule	свой = swój, себя = siebie
+rule	свой – właściciel to
+rule	  podmiot zdania:
+rule	  Он любит свою жену.
+rule	его/её/их – ktoś inny
+rule	  (jak pol. jego/jej):
+rule	  Он любит его жену. (!)
+page
+rule	свой nigdy w podmiocie:
+rule	  Его брат до'ма.
+rule	Odmiana jak мой:
+rule	  свою, своего, своей
+rule	себя (brak mianownika):
+rule	  себя, себе, собо'й
+rule	 (pol. siebie, sobie, sobą)
+rule	  думать о себе
+choice	Я часто думаю о ___.	себе	себя;собо'й	о + miejscownik: о себе
+choice	Он купил ___ подарок.	себе	себя;собо'й	komu? – celownik: себе (pol. sobie)
+choice	Она довольна ___.	собо'й	себя;себе	czym? – narzędnik: собо'й (pol. sobą)
+choice	Ты видишь ___ в зеркале?	себя	себе;собо'й	biernik: себя (pol. siebie)
+choice	Мы ждём ___ друзей.	своих	свои;своим;своими	ждать kogo? – żywotne lm: своих
+choice	Он рассказал о ___ работе.	своей	свою;своя;свой	о + miejscownik ż.: своей
+choice	___ сестра – врач.	Его	Свой;Своя;Своей	w podmiocie nie ma свой: его
+choice	Он уехал со ___ женой.	своей	своя;свою;своим	с + narzędnik ż.: со своей

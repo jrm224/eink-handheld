@@ -1,0 +1,27 @@
+topic	Dopełniacz (Genitiv)	B1
+rule	Genitiv: wessen? (czyj?)
+rule	  m/n: des … -(e)s
+rule	  das Auto des Mannes
+rule	  ż/lm: der (bez końcówki)
+rule	  die Tasche der Frau
+rule	  eines (m/n), einer (ż)
+rule	Imiona: + s bez apostrofu:
+rule	  Annas Buch, Peters Auto
+rule	W mowie częściej von+Dat.
+page
+rule	Po wegen (z powodu),
+rule	trotz (mimo), während
+rule	(podczas) – Genitiv:
+rule	  wegen des Wetters
+rule	  trotz des Regens
+rule	Jednosylabowe m/n: -es
+rule	  (Mannes), inne: -s
+rule	  (Vaters)
+choice	Das ist das Auto ___ Vaters.	meines	meinem;meinen	m: des/eines → meines + -s
+choice	Die Tasche ___ Frau ist rot.	der	die;des	ż: Genitiv = der
+choice	Das ist ___ Buch. (Anna)	Annas	Anna	imię + s, bez apostrofu
+choice	Wegen ___ Regens bleiben wir hier.	des	dem;den	wegen + Genitiv: des Regens
+choice	Trotz ___ Kälte gehen wir raus.	der	die;den	trotz + Genitiv, ż: der
+choice	Das ist die Farbe des ___.	Hauses	Haus;Häuser	n: des + -es
+choice	Am Ende ___ Films weinte ich.	des	dem;der	m: des Films
+choice	Während ___ Arbeit trinke ich Kaffee.	der	die;dem	während + Genitiv, ż: der

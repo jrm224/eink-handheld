@@ -1,0 +1,24 @@
+topic	Szyk zdania (V2)	A1
+rule	Czasownik odmieniony stoi
+rule	ZAWSZE na 2. miejscu.
+rule	Po polsku szyk jest wolny,
+rule	po niemiecku nie!
+rule	  Ich gehe heute ins Kino.
+rule	  Heute gehe ich ins Kino.
+rule	Gdy zdanie zaczyna coś
+rule	innego, podmiot idzie za
+rule	czasownikiem.
+page
+rule	Miejsce 1 może być dłuższe:
+rule	  Am Montag arbeite ich.
+rule	Pytanie W-: W + czasownik:
+rule	  Wo wohnst du?
+rule	Tak/nie: czasownik na 1.:
+rule	  Hast du Zeit?
+choice	Morgen ___ nach Berlin.	fahre ich	ich fahre	Morgen = 1. miejsce, czasownik 2., potem ich
+choice	Wo ___?	wohnst du	du wohnst	pytanie W-: Wo + czasownik + podmiot
+choice	___ heute Zeit?	Hast du	Du hast	pytanie tak/nie: czasownik na 1. miejscu
+choice	Am Abend ___ Musik.	höre ich	ich höre	Am Abend = 1. miejsce, czasownik 2.
+choice	Heute ___ Pizza.	essen wir	wir essen	Heute = 1. miejsce, potem czasownik
+choice	Was ___ am Wochenende?	machst du	du machst	pytanie W-: Was + czasownik + du
+choice	In Polen ___ kalt.	ist es	es ist	In Polen = 1. miejsce, ist na 2.

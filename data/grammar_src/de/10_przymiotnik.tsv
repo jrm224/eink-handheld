@@ -1,0 +1,28 @@
+topic	Odmiana przymiotnika	B1
+rule	Przed rzeczownikiem
+rule	przymiotnik ma końcówkę.
+rule	Po der/die/das – zwykle -e:
+rule	  der gute Mann
+rule	  die gute Frau
+rule	  das gute Kind
+rule	Biernik m. i lm: -en
+rule	  den guten Mann
+rule	  die guten Kinder
+page
+rule	Po ein rodzaj pokazuje
+rule	końcówka przymiotnika:
+rule	  ein guter Mann (-er, m)
+rule	  eine gute Frau (-e, ż)
+rule	  ein gutes Kind (-es, n)
+rule	Biernik m: einen guten Mann
+rule	Tak samo po kein, mein…
+rule	Po sein bez końcówki:
+rule	  Der Mann ist gut.
+choice	Das ist ein ___ Mann.	guter	gute;gutes	ein + rodzaj męski (mianownik): -er
+choice	Der ___ Tisch ist neu.	alte	alter;alten	po der (mianownik): -e
+choice	Ich habe einen ___ Hund.	kleinen	kleiner;kleine	biernik m: einen … -en
+choice	Das ist ein ___ Auto.	neues	neue;neuer	ein + rodzaj nijaki: -es
+choice	Ich kaufe die ___ Jacke.	rote	roten;roter	ż: biernik = mianownik: die rote
+choice	Sie hat eine ___ Wohnung.	schöne	schönen;schöner	eine + ż: -e (biernik jak mianownik)
+choice	Ich sehe den ___ Mann.	alten	alte;alter	po den: -en
+choice	Die ___ Kinder spielen.	kleinen	kleine;kleiner	lm po die: -en

@@ -1,0 +1,27 @@
+topic	ехать / ездить	A2
+rule	Jak pol. jechać / jeździć:
+rule	ехать – teraz, w jedną
+rule	  stronę: Я е'ду в Москву.
+rule	ездить – regularnie,
+rule	  tam i z powrotem:
+rule	  Я езжу на работу.
+rule	е'ду, едешь, едут
+rule	езжу, ездишь, ездят
+page
+rule	Czym? zwykle на + miejsc.
+rule	(pol. narzędnik!):
+rule	  на машине = samochodem
+rule	  на поезде, на автобусе
+rule	  ale: пешком = pieszo
+rule	куда? (dokąd) + biernik:
+rule	  в Москву, на работу
+rule	где? (gdzie) + miejscownik:
+rule	  в Москве, на работе
+choice	Я е'ду на работу на ___.	машине	машину;машина;машины	czym? на + miejscownik (pol. autem)
+choice	Каждое лето мы ___ на море.	ездим	едем;едут;ездят	co roku – regularnie: ездить
+choice	Сейчас мы ___ домой.	едем	ездим;ездят;едут	teraz, w jedną stronę: ехать
+choice	Он едет в ___.	Москву	Москве;Москва;Москвой	куда? в + biernik: -а → -у
+choice	Она живёт в ___.	Москве	Москву;Москва;Москвой	где? в + miejscownik: -а → -е
+choice	Я е'ду в Москву на ___.	поезде	поезд;по'езда;поезду	czym? на + miejscownik: на поезде
+choice	Вчера я ___ к бабушке.	ездил	е'ду;езжу;ездит	byłem i wróciłem: ездил
+choice	Ты ___ на автобусе каждый день?	ездишь	едешь;едет;ездит	каждый день – regularnie: ездить

@@ -1,0 +1,34 @@
+topic	Congiuntivo – użycie	B1
+rule	Po polsku „że” + zwykły
+rule	czas. Po włosku po:
+rule	  penso/credo che (opinia)
+rule	  voglio che (wola)
+rule	  spero che (nadzieja)
+rule	  è importante che …
+rule	→ congiuntivo:
+rule	  Penso che sia vero.
+rule	  Voglio che tu venga.
+page
+rule	Forma: -are → -i,
+rule	  -ere/-ire → -a:
+rule	  parli, prenda, dorma
+rule	  (io, tu, lui – to samo)
+rule	  noi -iamo, voi -iate,
+rule	  loro -ino / -ano
+rule	Nieregularne: sia, abbia,
+rule	  vada, faccia, venga
+page
+rule	Ten sam podmiot → di +
+rule	bezokolicznik:
+rule	  Penso di venire.
+rule	  Voglio venire. (bez che)
+rule	Fakt, pewność – indicativo:
+rule	  So che è vero.
+choice	Penso che Marco ___ a casa.	sia	è;sei	opinia (penso che): congiuntivo
+choice	Voglio che tu ___ con me. (venire)	venga	vieni;vengo	wola + inny podmiot: congiuntivo
+choice	È importante che loro ___. (studiare)	studino	studiano;studiare	è importante che: congiuntivo, loro -ino
+choice	Spero che tu ___ ragione. (avere)	abbia	hai;ha	nadzieja: congiuntivo (avere → abbia)
+choice	Credo che loro ___ italiani.	siano	sono;sia	opinia: congiuntivo; loro: siano
+choice	So che Luca ___ in ufficio.	è	sia;sei	fakt (so che): indicativo
+choice	Penso ___ partire domani. (ja)	di	che;a	ten sam podmiot: di + bezokolicznik
+choice	Voglio che voi ___ presto. (venire)	veniate	venite;vengano	wola: congiuntivo; voi: -iate

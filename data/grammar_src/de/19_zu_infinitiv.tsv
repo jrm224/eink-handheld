@@ -1,0 +1,27 @@
+topic	Bezokolicznik z zu	B1
+rule	Po wielu wyrażeniach:
+rule	zu + bezokolicznik na końcu
+rule	  Ich habe keine Zeit,
+rule	  ins Kino zu gehen.
+rule	Typowe: Lust/Zeit haben,
+rule	versuchen, vergessen,
+rule	anfangen, Es ist schwer…
+rule	Rozdzielne: zu w środku:
+rule	  anzurufen, aufzustehen
+page
+rule	BEZ zu po modalnych:
+rule	  Ich kann schwimmen.
+rule	  (nie: kann zu schwimmen)
+rule	um … zu = żeby (cel):
+rule	  Ich lerne Deutsch, um
+rule	  in Berlin zu arbeiten.
+rule	Ten sam podmiot w obu
+rule	częściach zdania.
+choice	Ich habe keine Lust, ___.	aufzuräumen	aufräumen;zu aufräumen	rozdzielne: zu w środku: auf-zu-räumen
+choice	Ich habe vergessen, dich ___.	anzurufen	anrufen;zu anrufen	rozdzielne: an-zu-rufen
+choice	Es ist schwer, Deutsch zu ___.	lernen	lernt;gelernt	po zu: bezokolicznik
+choice	Ich kann gut ___.	kochen	zu kochen;kocht	po modalnym bez zu
+choice	Ich spare Geld, ___ ein Auto zu kaufen.	um	für;damit	cel (żeby) → um … zu
+choice	Er versucht, pünktlich ___.	zu sein	sein;ist	versuchen + zu + bezokolicznik
+choice	Ich fahre nach Berlin, um Oma zu ___.	besuchen	besucht;zu besuchen	um … zu + bezokolicznik (zu już jest)
+choice	Hast du Zeit, mir zu ___?	helfen	hilfst;geholfen	po zu: bezokolicznik

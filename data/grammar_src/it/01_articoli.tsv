@@ -1,0 +1,26 @@
+topic	Rodzajniki il, lo, la	A1
+rule	Po polsku brak – po włosku
+rule	rodzajnik prawie zawsze.
+rule	Męski:
+rule	  il libro, i libri
+rule	  lo: s+spółgł., z, gn, ps
+rule	  lo studente, gli studenti
+rule	  l' + samogłoska: l'amico
+rule	  → lm: gli amici
+page
+rule	Żeński:
+rule	  la casa, le case
+rule	  l' + samogłoska: l'amica
+rule	  → lm: le amiche
+rule	Zwykle -o męski, -a żeński,
+rule	-e: trzeba zapamiętać
+rule	  il pane, la notte
+choice	___ libro è nuovo.	Il	Lo;La	męski, zwykła spółgłoska: il
+choice	___ studente legge.	Lo	Il;La	s + spółgłoska: lo
+choice	___ amica di Marco.	L'	La;Lo	samogłoska: l'
+choice	Dove sono ___ chiavi?	le	gli;i	żeńskie lm: le
+choice	___ zaino è pesante.	Lo	Il;L'	z-: lo zaino
+choice	Ecco ___ amici.	gli	i;le	męskie lm przed samogłoską: gli
+choice	___ casa è grande.	La	Il;Lo	żeński: la
+choice	Compro ___ pane.	il	la;lo	il pane (męski, -e)
+flip	l'amico → lm	gli amici		l' (m) → gli

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">E-Ink Companion</string>
+    <string name="reader_description">Tylko odczyt: gdy w WhatsApp otwarty jest czat z wybranym kontaktem, przekazuje widoczne wiadomości na E-Ink. Nic nie klika i nie czyta innych czatów ani aplikacji.</string>
+</resources>

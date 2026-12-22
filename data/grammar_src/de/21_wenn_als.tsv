@@ -1,0 +1,28 @@
+topic	wenn czy als?	B1
+rule	„Kiedy” po niemiecku:
+rule	als – jeden raz lub okres
+rule	w przeszłości:
+rule	  Als ich Kind war, …
+rule	  Als ich ankam, …
+rule	wenn – za każdym razem,
+rule	gdy (też w przeszłości):
+rule	  Immer wenn ich kam, …
+rule	Teraz i w przyszłości: wenn
+page
+rule	wenn = też „jeśli”.
+rule	Pytanie „kiedy?” = wann:
+rule	  Wann kommst du?
+rule	  Ich weiß nicht, wann…
+rule	Po als/wenn czasownik na
+rule	końcu, potem od razu drugi
+rule	czasownik:
+rule	  Wenn es regnet, bleibe
+rule	  ich zu Hause.
+choice	___ ich Kind war, wohnte ich in Polen.	Als	Wenn;Wann	okres w przeszłości (dzieciństwo) → als
+choice	___ ich nach Hause komme, esse ich.	Wenn	Als;Wann	teraźniejszość, za każdym razem → wenn
+choice	Immer ___ er kam, brachte er Blumen.	wenn	als;wann	powtarzalnie w przeszłości → wenn
+choice	___ kommt der Bus?	Wann	Wenn;Als	pytanie „kiedy?” → wann
+choice	___ ich gestern ankam, war es dunkel.	Als	Wenn;Wann	jeden raz (wczoraj) → als
+choice	___ es morgen regnet, bleiben wir hier.	Wenn	Als;Wann	przyszłość (jeśli) → wenn
+choice	Ich weiß nicht, ___ er kommt.	wann	als;wenn	pytanie zależne „kiedy” → wann
+choice	___ wir 2020 in Rom waren, war es heiß.	Als	Wenn;Wann	jeden pobyt w przeszłości → als

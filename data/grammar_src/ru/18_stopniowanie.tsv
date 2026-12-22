@@ -1,0 +1,28 @@
+topic	Stopniowanie	A2
+rule	Wyższy: jedna forma, bez
+rule	odmiany (pol. nowszy/-a):
+rule	  новый → нове'е
+rule	  интересный → интере'снее
+rule	Nieregularne:
+rule	  хороший → лучше
+rule	  плохой → хуже
+rule	  большой → больше
+rule	  маленький → меньше
+page
+rule	Też: доро'же, деше'вле,
+rule	  ста'рше, моло'же
+rule	„niż” = чем:
+rule	  Он ста'рше, чем я.
+rule	lub dopełniacz bez чем:
+rule	  Он ста'рше меня.
+rule	Najwyższy: самый + przym.
+rule	  самый большой город
+rule	  (pol. największy)
+choice	Москва ___, чем Варша'ва.	больше	больша'я;большой;самая	stopień wyższy: большой → больше
+choice	Сегодня погода ___, чем вчера.	лучше	хорошая;хороший;хорошо	хороший → лучше (nieregularne)
+choice	Брат ста'рше ___.	меня	я;мне;мной	bez чем → dopełniacz: ста'рше меня
+choice	Он ста'рше, ___ я.	чем	как;что;меня	pol. niż = чем
+choice	Это ___ большой город в стране.	самый	самая;са'мое;больше	najwyższy: самый + przym. (m.)
+choice	Это самая ___ книга.	интересная	интересный;интере'снее;интересное	самая + przym. ż.: интересная
+choice	Говорите ___, пожалуйста. (wolniej)	ме'дленнее	медленно;медленный;медленная	wolniej: ме'дленнее (bez odmiany)
+choice	Чай ___, чем кофе. (tańszy)	деше'вле	дешёвый;дешёвая;самый	дешёвый → деше'вле (nieregularne)

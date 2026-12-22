@@ -1,0 +1,28 @@
+topic	Czas przeszły z essere	A2
+rule	Niektóre czasowniki mają
+rule	essere zamiast avere:
+rule	ruch: andare, venire,
+rule	  arrivare, partire, uscire
+rule	zmiana stanu: nascere,
+rule	  morire, diventare
+rule	też: stare, restare, essere
+rule	i wszystkie na -si:
+rule	  alzarsi → mi sono alzato
+page
+rule	Imiesłów zgadza się jak
+rule	przymiotnik z podmiotem:
+rule	  Marco è andato
+rule	  Anna è andata
+rule	  Noi siamo andati
+rule	  Le ragazze sono andate
+rule	Jak polskie poszedł/poszła.
+rule	Nieregularne: venuto,
+rule	  nato, morto, stato
+choice	Ieri Anna ___ andata al mare.	è	ha;sono	andare (ruch): essere
+choice	Maria è ___ a casa tardi.	tornata	tornato;tornati;tornate	Maria – żeński lp: -a
+choice	I ragazzi sono ___ alle sei.	partiti	partito;partita;partite	ragazzi – męskie lm: -i
+choice	Noi ___ usciti ieri sera.	siamo	abbiamo;sono;siete	uscire (ruch): essere; noi: siamo
+choice	Mia nonna è ___ nel 1940.	nata	nato;nate;nati	nascere → nato; nonna: nata
+choice	Luca si è ___ presto.	alzato	alzata;alzati	-si: essere; Luca – męski lp
+choice	Le amiche sono ___ a Roma.	venute	venuto;venuti;venite	venire → venuto; żeńskie lm: -e
+choice	Paolo ___ mangiato tanto.	ha	è;sono	mangiare (nie ruch): avere

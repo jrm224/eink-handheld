@@ -1,0 +1,27 @@
+topic	nicht czy kein?	A2
+rule	Polskie „nie” to dwa słowa:
+rule	kein – przed rzeczownikiem
+rule	bez rodzajnika lub z ein:
+rule	  Ich habe ein Auto. →
+rule	  Ich habe kein Auto.
+rule	  Ich trinke Kaffee. →
+rule	  Ich trinke keinen Kaffee.
+rule	kein odmienia się jak ein.
+page
+rule	nicht – w pozostałych:
+rule	czasownik, przymiotnik,
+rule	der/die/das, mein, imię:
+rule	  Ich komme nicht.
+rule	  Das ist nicht gut.
+rule	  Das ist nicht mein Auto.
+rule	nicht zwykle na końcu lub
+rule	przed tym, co neguje:
+rule	  Ich sehe den Film nicht.
+choice	Ich habe ___ Zeit.	keine	nicht;kein	die Zeit bez rodzajnika → keine
+choice	Das ist ___ gut.	nicht	kein;keine	przymiotnik → nicht
+choice	Er hat ___ Bruder.	keinen	kein;nicht	der Bruder, Akk. → keinen
+choice	Ich verstehe das ___.	nicht	kein;keine	czasownik → nicht na końcu
+choice	Das ist ___ mein Auto.	nicht	kein;keine	przed mein → nicht
+choice	Hier gibt es ___ Supermarkt.	keinen	kein;nicht	es gibt + Akk.: keinen
+choice	Das ist ___ Problem.	kein	keine;nicht	das Problem bez rodzajnika → kein
+choice	Ich kenne den Mann ___.	nicht	kein;keinen	z rodzajnikiem der/den → nicht

@@ -1,0 +1,27 @@
+topic	Czas przyszły (Futur)	A2
+rule	Czas przyszły:
+rule	werden (2. miejsce) +
+rule	bezokolicznik na KOŃCU.
+rule	  Ich werde dich anrufen.
+rule	  ich werde   wir werden
+rule	  du wirst    ihr werdet
+rule	  er wird     sie werden
+rule	Uwaga: du wirst, er wird!
+page
+rule	Najczęściej jednak Präsens
+rule	+ określenie czasu:
+rule	  Morgen fahre ich weg.
+rule	(jak polskie „jutro jadę”)
+rule	Futur: plany, obietnice,
+rule	przypuszczenia:
+rule	  Er wird krank sein.
+rule	  (pewnie jest chory)
+rule	werden = też „stawać się”
+choice	Ich ___ dich morgen anrufen.	werde	wird;wirst	ich werde
+choice	___ du am Samstag kommen?	Wirst	Wird;Werdet	du wirst (pytanie: na 1. miejscu)
+choice	Er ___ nächstes Jahr 30.	wird	werde;wirst	er wird (tu: skończy 30 lat)
+choice	Wir werden im Sommer nach Spanien ___.	fahren	fahre;gefahren	po werden bezokolicznik na końcu
+choice	Es ___ morgen regnen.	wird	werdet;werden	es wird
+choice	Ihr ___ das schaffen!	werdet	werden;wird	ihr werdet
+choice	Morgen ___ ich nach Hause.	fahre	werde;fahren	Präsens + morgen = przyszłość
+choice	Ich glaube, er ___ nicht kommen.	wird	werde;wirst	przypuszczenie: er wird + bezokolicznik

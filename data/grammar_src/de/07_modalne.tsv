@@ -1,0 +1,27 @@
+topic	Czasowniki modalne	A2
+rule	Modalny na 2. miejscu,
+rule	bezokolicznik na KOŃCU:
+rule	  Ich kann gut schwimmen.
+rule	  können – móc, umieć
+rule	  müssen – musieć
+rule	  wollen – chcieć
+rule	  dürfen – wolno (mi)
+rule	  sollen – mieć (powinien)
+rule	  möchten – chciałbym
+page
+rule	Odmiana: ich = er, bez -t:
+rule	  ich kann, du kannst,
+rule	  er kann, wir können
+rule	  ich/er: muss, will, darf,
+rule	  soll, möchte
+rule	Uwaga: nicht müssen = nie
+rule	musieć; nie wolno = nicht
+rule	dürfen.
+choice	Ich ___ gut schwimmen.	kann	kannst;können	ich kann – bez końcówki
+choice	Du ___ heute arbeiten.	musst	muss;müssen	du musst
+choice	Er will ins Kino ___.	gehen	geht;gegangen	bezokolicznik na końcu
+choice	Hier ___ man nicht rauchen.	darf	dürfen;darfst	nie wolno = nicht dürfen; man darf
+choice	Ich ___ einen Kaffee, bitte.	möchte	möchten;möchtest	grzecznie: ich möchte (chciałbym)
+choice	Wir ___ morgen früh aufstehen.	müssen	muss;müsst	wir müssen
+choice	___ du mir helfen?	Kannst	Kann;Können	pytanie: modalny na 1. miejscu; du kannst
+flip	musieć → er	er muss		ich/er bez końcówki

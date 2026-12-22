@@ -1,0 +1,25 @@
+topic	Tryb przypuszczający	B1
+rule	Prościej niż po polsku:
+rule	czas przeszły + бы,
+rule	bez końcówek osobowych:
+rule	  я бы хотел (chciałbym)
+rule	  ты бы хотел (chciałbyś)
+rule	  мы бы хотели
+rule	бы stoi zwykle po 1. słowie
+rule	  lub po czasowniku.
+page
+rule	Warunek nierzeczywisty:
+rule	если бы + przeszły,
+rule	w drugiej części też бы:
+rule	  Если бы я знал,
+rule	  я бы сказал.
+rule	  (pol. Gdybym wiedział,
+rule	  powiedziałbym.)
+rule	Grzecznie: Я бы хотел…
+choice	Я ___ хотел чаю.	бы	был;бу'ду;быть	tryb przypuszczający: бы
+choice	Если бы у меня ___ время, я бы помог.	было	будет;есть;был	если бы + przeszły (время – n.)
+choice	Если бы я знал, я бы ___.	сказал	скажу;сказать;скажет	бы + czas przeszły
+choice	Она бы ___ в кино.	пошла	пошёл;пойдёт;пошли'	она – przeszły ż.: пошла
+choice	Мы бы ___ поехать на море.	хотели	хотим;хотел;хотела	мы – przeszły lm: хотели
+choice	Если ___ я был богат, я бы купил дом.	бы	быть;был;бу'ду	если бы = gdyby
+choice	Если бы ты ___ раньше, ты бы успел.	пришёл	придёшь;прийти;приходишь	если бы + czas przeszły

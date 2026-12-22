@@ -1,0 +1,28 @@
+topic	Aspekt czasownika	A2
+rule	Jak w polskim! Pary:
+rule	niedokonany – proces,
+rule	  powtarzanie
+rule	dokonany – wynik, raz
+rule	  делать → сделать
+rule	  читать → прочитать
+rule	  писа'ть → написать
+rule	  покупать → купить
+rule	  говорить → сказать
+page
+rule	Przyszły:
+rule	  ndk: бу'ду читать
+rule	  dk: прочитаю (forma
+rule	  teraźniejsza = przyszły)
+rule	Nigdy: бу'ду + dk!
+rule	Po начать – zawsze ndk:
+rule	  на'чал читать
+rule	Nieregularne, jak w pol.:
+rule	брать → взять (brać/wziąć)
+choice	Вчера я весь вечер ___.	читал	прочитал;прочитаю;читаю	cały wieczór – proces: ndk
+choice	Я ___ письмо за час.	написал	писа'л;пишу;писа'ть	за час – wynik: dk
+choice	Каждый день он ___ газету.	читает	прочитает;прочитал;прочитать	każdy dzień – powtarzanie: ndk
+choice	Завтра я бу'ду ___ весь день.	читать	прочитать;читаю;прочитаю	бу'ду + bezokolicznik ndk
+choice	Он ___ хлеб и пошёл домой.	купил	покупал;купит;покупает	jedna czynność, wynik: dk
+choice	Не мешай, я ___ уроки.	делаю	сделаю;сделал;сделать	proces teraz: ndk (dk nie ma teraźn.)
+choice	Мы ___ дом два года.	стро'или	построили;построим;стро'им	dwa lata – proces: ndk
+choice	Я на'чал ___ книгу.	читать	прочитать;почита'ть	po начать – zawsze ndk
