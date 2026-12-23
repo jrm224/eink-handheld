@@ -2,6 +2,7 @@ package io.github.jrm224.einkcompanion
 
 import android.content.Context
 import android.net.Uri
+import android.os.PowerManager
 import android.util.Log
 import org.json.JSONObject
 import java.io.ByteArrayOutputStream
@@ -191,7 +192,7 @@ object Ota {
                     val data = downloadReleaseAsset(meta, token)
                     meta.tag to data
                 }
-                streamImage(label, bytes)
+                streamImage(appCtx, label, bytes)
                 Store.setLastOta(appCtx, label, deviceBuildUnix)
             } catch (e: Exception) {
                 Log.w(TAG, "GitHub OTA failed", e)
@@ -223,7 +224,7 @@ object Ota {
                 setStatus("Czytam $label…")
                 val bytes = appCtx.contentResolver.openInputStream(uri)?.use { it.readBytes() }
                     ?: throw IllegalStateException("Nie można otworzyć pliku")
-                streamImage(label, bytes)
+                streamImage(appCtx, label, bytes)
             } catch (e: Exception) {
                 Log.w(TAG, "Local OTA failed", e)
                 setStatus("Błąd: ${e.message}")
@@ -301,89 +302,98 @@ object Ota {
         }
     }
 
-    private fun streamImage(label: String, bytes: ByteArray) {
+    private fun streamImage(ctx: Context, label: String, bytes: ByteArray) {
         if (bytes.size < 64 * 1024 || (bytes[0].toInt() and 0xFF) != 0xE9) {
             throw IllegalStateException("Nieprawidłowy obraz ESP32 (.bin musi zaczynać się od 0xE9)")
         }
-        val shaHex = sha256Hex(bytes)
-        val total = bytes.size
-
-        // Reset sync state.
-        doneOk = false
-        failMsg = null
-        doneLatch = CountDownLatch(1)
-        synchronized(ackLock) {
-            ackOffset.set(-1)
-            ackSignalGen++
+        val pm = ctx.getSystemService(PowerManager::class.java)
+        val wl = pm?.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "EInkOta:transfer")?.apply {
+            setReferenceCounted(false)
+            acquire(5 * 60 * 1000L)
         }
-        LinkService.clearOtaQueue()
+        try {
+            val shaHex = sha256Hex(bytes)
+            val total = bytes.size
 
-        setStatus("Start OTA $label (${total / 1024} KB)…")
-        val cleanLabel = label.replace('\t', ' ').replace('\n', ' ').take(24)
-        if (!LinkService.sendIfConnected("OB\t$total\t$shaHex\t$cleanLabel")) {
-            throw IllegalStateException("Utracono połączenie z E-Ink")
-        }
+            // Reset sync state.
+            doneOk = false
+            failMsg = null
+            doneLatch = CountDownLatch(1)
+            synchronized(ackLock) {
+                ackOffset.set(-1)
+                ackSignalGen++
+            }
+            LinkService.clearOtaQueue()
 
-        // Wait for `OA\t0` (device opened the inactive OTA partition).
-        if (!waitForAck(minOffset = 0, timeoutMs = 10_000L)) {
-            throw IllegalStateException(failMsg ?: "E-Ink nie odpowiedział na OB")
-        }
+            setStatus("Start OTA $label (${total / 1024} KB)…")
+            val cleanLabel = label.replace('\t', ' ').replace('\n', ' ').take(24)
+            if (!LinkService.sendIfConnected("OB\t$total\t$shaHex\t$cleanLabel")) {
+                throw IllegalStateException("Utracono połączenie z E-Ink")
+            }
 
-        val started = System.currentTimeMillis()
-        var offset = 0
-        var lastPct = -1
+            // Wait for `OA\t0` (device opened the inactive OTA partition).
+            if (!waitForAck(minOffset = 0, timeoutMs = 15_000L)) {
+                throw IllegalStateException(failMsg ?: "E-Ink nie odpowiedział na OB")
+            }
 
-        while (offset < total) {
-            failMsg?.let { throw IllegalStateException(it) }
-            val chunkSize = LinkService.otaMtuPayload()
-            val windowEnd = minOf(total, offset + WINDOW_BYTES)
-            val genBefore = synchronized(ackLock) { ackSignalGen }
+            val started = System.currentTimeMillis()
+            var offset = 0
+            var lastPct = -1
 
-            var pos = offset
-            while (pos < windowEnd) {
+            while (offset < total) {
                 failMsg?.let { throw IllegalStateException(it) }
-                val len = minOf(chunkSize, windowEnd - pos)
-                val pkt = ByteArray(4 + len)
-                pkt[0] = (pos and 0xFF).toByte()
-                pkt[1] = ((pos ushr 8) and 0xFF).toByte()
-                pkt[2] = ((pos ushr 16) and 0xFF).toByte()
-                pkt[3] = ((pos ushr 24) and 0xFF).toByte()
-                System.arraycopy(bytes, pos, pkt, 4, len)
-                LinkService.sendOtaChunk(pkt)
-                pos += len
+                val chunkSize = LinkService.otaMtuPayload()
+                val windowEnd = minOf(total, offset + WINDOW_BYTES)
+                val genBefore = synchronized(ackLock) { ackSignalGen }
+
+                var pos = offset
+                while (pos < windowEnd) {
+                    failMsg?.let { throw IllegalStateException(it) }
+                    val len = minOf(chunkSize, windowEnd - pos)
+                    val pkt = ByteArray(4 + len)
+                    pkt[0] = (pos and 0xFF).toByte()
+                    pkt[1] = ((pos ushr 8) and 0xFF).toByte()
+                    pkt[2] = ((pos ushr 16) and 0xFF).toByte()
+                    pkt[3] = ((pos ushr 24) and 0xFF).toByte()
+                    System.arraycopy(bytes, pos, pkt, 4, len)
+                    LinkService.sendOtaChunk(pkt)
+                    pos += len
+                }
+
+                // Wait for the handheld to ACK the end of this window (or report a gap to rewind to).
+                val nextOff = waitForWindowAck(windowEnd, genBefore, timeoutMs = 12_000L)
+                if (nextOff < 0) {
+                    throw IllegalStateException(failMsg ?: "Timeout transferu przy ${offset / 1024} KB")
+                }
+                if (nextOff < windowEnd) {
+                    // Packet dropped in flight: clear any stale queued chunks and rewind cleanly!
+                    LinkService.clearOtaQueue()
+                    LinkService.log("ota: rewind ${windowEnd / 1024} -> ${nextOff / 1024} KB")
+                }
+                offset = nextOff
+
+                val pct = (offset * 100L / total).toInt().coerceIn(0, 100)
+                if (pct != lastPct) {
+                    lastPct = pct
+                    val elapsedS = ((System.currentTimeMillis() - started).coerceAtLeast(1)) / 1000.0
+                    val kbps = ((offset / 1024.0) / elapsedS).toInt()
+                    status = "Wgrywam $label: $pct% ($kbps KB/s)"
+                }
             }
 
-            // Wait for the handheld to ACK the end of this window (or report a gap to rewind to).
-            val nextOff = waitForWindowAck(windowEnd, genBefore, timeoutMs = 6_000L)
-            if (nextOff < 0) {
-                throw IllegalStateException(failMsg ?: "Timeout transferu przy ${offset / 1024} KB")
+            setStatus("Weryfikuję SHA-256 i restartuję…")
+            if (!LinkService.sendIfConnected("OE")) {
+                throw IllegalStateException("Utracono połączenie przed OE")
             }
-            if (nextOff < windowEnd) {
-                // Packet dropped in flight: clear any stale queued chunks and rewind cleanly!
-                LinkService.clearOtaQueue()
-                LinkService.log("ota: rewind ${windowEnd / 1024} -> ${nextOff / 1024} KB")
+            val finished = doneLatch?.await(20, TimeUnit.SECONDS) == true
+            if (!finished || !doneOk) {
+                throw IllegalStateException(failMsg ?: "Brak potwierdzenia restartu")
             }
-            offset = nextOff
-
-            val pct = (offset * 100L / total).toInt().coerceIn(0, 100)
-            if (pct != lastPct) {
-                lastPct = pct
-                val elapsedS = ((System.currentTimeMillis() - started).coerceAtLeast(1)) / 1000.0
-                val kbps = ((offset / 1024.0) / elapsedS).toInt()
-                status = "Wgrywam $label: $pct% ($kbps KB/s)"
-            }
+            val elapsedS = ((System.currentTimeMillis() - started).coerceAtLeast(1)) / 1000.0
+            setStatus("Zaktualizowano do $label w ${elapsedS.toInt()} s!")
+        } finally {
+            runCatching { if (wl?.isHeld == true) wl.release() }
         }
-
-        setStatus("Weryfikuję SHA-256 i restartuję…")
-        if (!LinkService.sendIfConnected("OE")) {
-            throw IllegalStateException("Utracono połączenie przed OE")
-        }
-        val finished = doneLatch?.await(15, TimeUnit.SECONDS) == true
-        if (!finished || !doneOk) {
-            throw IllegalStateException(failMsg ?: "Brak potwierdzenia restartu")
-        }
-        val elapsedS = ((System.currentTimeMillis() - started).coerceAtLeast(1)) / 1000.0
-        setStatus("Zaktualizowano do $label w ${elapsedS.toInt()} s!")
     }
 
     private fun waitForAck(minOffset: Int, timeoutMs: Long): Boolean {

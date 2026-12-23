@@ -29,7 +29,7 @@ use crate::input::Button;
 use crate::menu::{ListMenu, MenuAction, MenuItem};
 use crate::poker::PokerApp;
 use crate::postflop::{self, PfPack, PostflopApp};
-use crate::proto::{FromPhone, ToPhone};
+use crate::proto::FromPhone;
 use crate::text::{self, Face};
 use crate::widgets::{self, Bar, INK};
 
@@ -535,7 +535,7 @@ enum View {
     Home,
     Exercise(Active),
     GoalReached,
-    /// Top-level Dzisiaj settings: Cel dzienny, Tryb, Częstotliwość ›, Aktualizuj FW.
+    /// Top-level Dzisiaj settings: Cel dzienny, Tryb, Częstotliwość >.
     Settings,
     /// Frequency menu: Русский ›, Deutsch ›, Italiano ›, Poker preflop/postflop/HU, Scrabble.
     FreqMenu,
@@ -550,7 +550,6 @@ pub struct TodayApp {
     settings_menu: ListMenu,
     freq_menu: ListMenu,
     lang_menu: ListMenu,
-    ota_note: String,
     due_total: usize,
     last_source: Option<Source>,
     rng: u64,
@@ -581,10 +580,9 @@ impl TodayApp {
                 weights,
             },
             device_mode: DeviceMode::Launcher,
-            settings_menu: ListMenu::new(4, 34, true),
+            settings_menu: ListMenu::new(3, 34, true),
             freq_menu: ListMenu::new(LangGroup::ALL.len() + Source::STANDALONE.len(), 34, true),
             lang_menu: ListMenu::new(4, 34, true),
-            ota_note: String::from("sprawdź przez Bluetooth"),
             due_total: 0,
             last_source: None,
             rng: 0xD215_1A11_7733_1234,
@@ -837,10 +835,6 @@ impl TodayApp {
                 title: String::from("Częstotliwość >"),
                 detail: format!("tematy i wagi ({active_n} aktyw.)"),
             },
-            MenuItem {
-                title: String::from("Aktualizuj FW"),
-                detail: self.ota_note.clone(),
-            },
         ];
         self.settings_menu.render(fb, "< Ustawienia", "", &items);
     }
@@ -918,7 +912,6 @@ impl App for TodayApp {
             self.rng = 0xD215_1A11;
         }
         self.refresh_due(ctx);
-        self.ota_note = ctx.firmware_label().unwrap_or_else(|| String::from("sprawdź przez Bluetooth"));
         self.view = View::Home;
     }
 
@@ -1040,14 +1033,6 @@ impl App for TodayApp {
                 }
                 MenuAction::Select(2) => {
                     self.view = View::FreqMenu;
-                    AppAction::REDRAW
-                }
-                MenuAction::Select(3) => {
-                    self.ota_note = String::from(if ctx.send(ToPhone::OtaCheck) {
-                        "sprawdzam z telefonem…"
-                    } else {
-                        "brak połączenia z tel."
-                    });
                     AppAction::REDRAW
                 }
                 MenuAction::Select(_) => AppAction::None,
@@ -1320,9 +1305,8 @@ mod tests {
         app.refresh_due(&mut p);
         push(&app);
 
-        // 2. Level 1: < Ustawienia (4 clean rows, nested Częstotliwość >)
+        // 2. Level 1: < Ustawienia (3 clean rows, nested Częstotliwość >)
         app.view = View::Settings;
-        app.ota_note = String::from("8c22a19 (ota_1)");
         app.settings_menu.select(2);
         push(&app);
 

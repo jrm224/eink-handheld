@@ -50,6 +50,7 @@ class LinkService : Service() {
     /** Bumped to cancel the speech stream being sent. */
     @Volatile private var playGen = 0
     private var writing = false
+    private var writeGen = 0
     private val inbox = java.io.ByteArrayOutputStream()
     private var voiceWakeLock: PowerManager.WakeLock? = null
     private var txWakeLock: PowerManager.WakeLock? = null
@@ -272,7 +273,10 @@ class LinkService : Service() {
 
         override fun onCharacteristicWrite(g: BluetoothGatt, c: BluetoothGattCharacteristic, st: Int) {
             if (st != BluetoothGatt.GATT_SUCCESS) log("write result: $st")
-            synchronized(writesLock) { writing = false }
+            synchronized(writesLock) {
+                writing = false
+                writeGen++
+            }
             pump()
         }
     }
@@ -293,7 +297,9 @@ class LinkService : Service() {
                 MediaApps.hello { enqueue(it) }
                 if (Store.takePendingConfigSync(this)) enqueue(Store.configLine(this))
                 if (Store.takePendingWeightsSync(this)) enqueue(Store.dailyWeightsLine(this))
-                if (Store.takePendingQrSync(this)) QrCodes.syncLines(this).forEach { enqueue(it) }
+                if (Store.takePendingQrSync(this) || Store.qrCodes(this).isNotEmpty()) {
+                    QrCodes.syncLines(this).forEach { enqueue(it) }
+                }
                 // A hello means the handheld (re)started: nothing it was
                 // playing or talking about is on its screen any more.
                 stopSpeech()
@@ -509,8 +515,27 @@ class LinkService : Service() {
         val noRsp = (c.properties and BluetoothGattCharacteristic.PROPERTY_WRITE_NO_RESPONSE) != 0
         val type = if (kind != 0 || noRsp) BluetoothGattCharacteristic.WRITE_TYPE_NO_RESPONSE else BluetoothGattCharacteristic.WRITE_TYPE_DEFAULT
         val r = g.writeCharacteristic(c, bytes, type)
-        if (r == BluetoothGatt.GATT_SUCCESS && kind == 0) synchronized(writesLock) { midLine = bytes[0].toInt() and 1 == 1 }
-        if (r != BluetoothGatt.GATT_SUCCESS) {
+        if (r == BluetoothGatt.GATT_SUCCESS) {
+            val gen = synchronized(writesLock) {
+                if (kind == 0) midLine = bytes[0].toInt() and 1 == 1
+                ++writeGen
+            }
+            // Watchdog: if Android's BLE stack drops an onCharacteristicWrite callback while asleep, recover cleanly.
+            pacer.schedule({
+                val stalled = synchronized(writesLock) {
+                    if (writing && writeGen == gen) {
+                        writing = false
+                        true
+                    } else {
+                        false
+                    }
+                }
+                if (stalled) {
+                    log("ble: write callback stalled, resuming pump")
+                    pump()
+                }
+            }, 2000, java.util.concurrent.TimeUnit.MILLISECONDS)
+        } else {
             Log.w(TAG, "write failed ($r), retrying")
             synchronized(writesLock) {
                 when (kind) {

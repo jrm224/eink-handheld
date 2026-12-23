@@ -289,7 +289,7 @@ fn worker(rx: mpsc::Receiver<Cmd>, ui_tx: Sender<crate::MainMsg>) {
                 }
 
                 let pct = ((sess.received as u64 * 100) / sess.total_size.max(1) as u64).min(100) as u8;
-                if pct >= sess.last_ui_pct + 10 || pct == 100 && sess.last_ui_pct < 100 {
+                if pct >= sess.last_ui_pct + 5 || pct == 100 && sess.last_ui_pct < 100 {
                     sess.last_ui_pct = pct;
                     let _ = ui_tx.send(crate::MainMsg::OtaUi(OtaScreen::Progress {
                         label: sess.label.clone(),
@@ -335,7 +335,7 @@ fn worker(rx: mpsc::Receiver<Cmd>, ui_tx: Sender<crate::MainMsg>) {
             Err(RecvTimeoutError::Timeout) => {
                 if let Some(sess) = active.as_mut() {
                     let idle = sess.last_rx.elapsed();
-                    if idle >= Duration::from_secs(20) {
+                    if idle >= Duration::from_secs(45) {
                         log::warn!("ota: timed out at {}/{}", sess.received, sess.total_size);
                         if let Some(s) = active.take() {
                             s.abort();

@@ -157,7 +157,7 @@ fn hex_nibble(c: u8) -> Option<u8> {
 enum View {
     Empty,
     List(ListMenu),
-    Show { idx: usize, fullscreen: bool },
+    Show { idx: usize },
 }
 
 pub struct QrApp {
@@ -180,7 +180,7 @@ impl QrApp {
         self.store = QrStore::load(ctx);
         self.view = match self.store.codes.len() {
             0 => View::Empty,
-            1 => View::Show { idx: 0, fullscreen: false },
+            1 => View::Show { idx: 0 },
             n => View::List(ListMenu::new(n, 36, true)),
         };
     }
@@ -228,60 +228,38 @@ impl App for QrApp {
                 MenuAction::Back => AppAction::SwitchApp(AppId::Launcher),
                 MenuAction::Select(idx) => {
                     if idx < self.store.codes.len() {
-                        self.view = View::Show { idx, fullscreen: false };
+                        self.view = View::Show { idx };
                         AppAction::Redraw(RedrawScope::Full)
                     } else {
                         AppAction::None
                     }
                 }
             },
-            View::Show { idx, fullscreen } => {
-                if *fullscreen {
-                    return match *event {
-                        SystemEvent::Back
-                        | SystemEvent::TouchTap { .. }
-                        | SystemEvent::ButtonPress { long_press: false, .. } => {
-                            *fullscreen = false;
-                            AppAction::Redraw(RedrawScope::Full)
-                        }
-                        _ => AppAction::None,
-                    };
+            View::Show { idx } => match *event {
+                SystemEvent::Back => {
+                    if self.store.codes.len() > 1 {
+                        self.view = View::List(ListMenu::new(self.store.codes.len(), 36, true));
+                        AppAction::REDRAW
+                    } else {
+                        AppAction::SwitchApp(AppId::Launcher)
+                    }
                 }
-                match *event {
-                    SystemEvent::Back => {
-                        if self.store.codes.len() > 1 {
-                            self.view = View::List(ListMenu::new(self.store.codes.len(), 36, true));
-                            AppAction::REDRAW
-                        } else {
-                            AppAction::SwitchApp(AppId::Launcher)
-                        }
-                    }
-                    SystemEvent::ButtonPress { button: Button::Boot, long_press: false } => {
-                        if self.store.codes.len() > 1 {
-                            *idx = (*idx + 1) % self.store.codes.len();
-                            AppAction::Redraw(RedrawScope::Full)
-                        } else {
-                            *fullscreen = true;
-                            AppAction::Redraw(RedrawScope::Full)
-                        }
-                    }
-                    SystemEvent::ButtonPress { button: Button::Power, long_press: false }
-                    | SystemEvent::TouchTap { .. } => {
-                        *fullscreen = true;
+                SystemEvent::ButtonPress { button: Button::Boot, long_press: false }
+                | SystemEvent::TouchTap { .. } => {
+                    if self.store.codes.len() > 1 {
+                        *idx = (*idx + 1) % self.store.codes.len();
                         AppAction::Redraw(RedrawScope::Full)
+                    } else {
+                        AppAction::None
                     }
-                    _ => AppAction::None,
                 }
-            }
+                _ => AppAction::None,
+            },
         }
     }
 
     fn coalesce_navigation(&self) -> bool {
         matches!(self.view, View::List(_))
-    }
-
-    fn back_zone(&self) -> bool {
-        !matches!(self.view, View::Show { .. })
     }
 
     fn render(&self, fb: &mut DisplayBuffer) {
@@ -302,23 +280,18 @@ impl App for QrApp {
                 let items = self.list_items();
                 menu.render(fb, "< Kody QR", "", &items);
             }
-            View::Show { idx, fullscreen } => {
+            View::Show { idx } => {
                 let Some(code) = self.store.codes.get(*idx) else {
                     widgets::header(fb, "< Kody QR");
                     return;
                 };
-                let top_y = if *fullscreen {
-                    0
+                let title = if self.store.codes.len() > 1 {
+                    format!("< {} {}/{}", code.label, *idx + 1, self.store.codes.len())
                 } else {
-                    let title = if self.store.codes.len() > 1 {
-                        format!("< {} {}/{}", code.label, *idx + 1, self.store.codes.len())
-                    } else {
-                        format!("< {}", code.label)
-                    };
-                    widgets::header(fb, &title);
-                    HEADER_H as i32
+                    format!("< {}", code.label)
                 };
-                render_qr(fb, code, top_y);
+                widgets::header(fb, &title);
+                render_qr(fb, code, HEADER_H as i32);
             }
         }
     }
@@ -415,7 +388,7 @@ mod tests {
     }
 
     #[test]
-    fn single_code_opens_directly_and_toggles_fullscreen() {
+    fn single_code_opens_directly_and_back_returns_to_launcher() {
         let mut p = MemoryPlatform::default();
         let q = sample_qr("Pass", 29);
         let st = QrStore { codes: alloc::vec![q] };
@@ -423,21 +396,15 @@ mod tests {
 
         let mut app = QrApp::new();
         app.on_mount(&mut p);
-        assert!(!app.back_zone(), "showing QR disables left-third back zone");
+        assert!(app.back_zone(), "left-third back zone active");
 
         let mut fb = DisplayBuffer::new();
         app.render(&mut fb);
-        assert!(fb.is_black(0, 0), "header visible initially");
+        assert!(fb.is_black(0, 0), "header visible");
         assert!(!fb.is_black(10, 40), "quiet zone is pure white");
 
-        // Tap QR -> fullscreen (header hidden, full white quiet zone at top-left).
-        assert_eq!(app.handle_event(&SystemEvent::TouchTap { x: 100, y: 100 }, &mut p), AppAction::Redraw(RedrawScope::Full));
-        let mut fb_full = DisplayBuffer::new();
-        app.render(&mut fb_full);
-        assert!(!fb_full.is_black(0, 0), "fullscreen hides header so top margin is white quiet zone");
-
-        // Tap again exits fullscreen; Back returns directly to Launcher when only 1 code.
-        assert_eq!(app.handle_event(&SystemEvent::TouchTap { x: 100, y: 100 }, &mut p), AppAction::Redraw(RedrawScope::Full));
+        // Tapping QR on single code is a no-op (no zoom/fullscreen); Back returns to Launcher.
+        assert_eq!(app.handle_event(&SystemEvent::TouchTap { x: 100, y: 100 }, &mut p), AppAction::None);
         assert_eq!(app.handle_event(&SystemEvent::Back, &mut p), AppAction::SwitchApp(AppId::Launcher));
     }
 
