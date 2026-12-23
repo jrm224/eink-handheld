@@ -37,6 +37,7 @@ pub mod poker;
 pub mod postflop;
 pub mod powiedz;
 pub mod proto;
+pub mod qr;
 pub mod radar;
 pub mod refresh;
 pub mod remote;

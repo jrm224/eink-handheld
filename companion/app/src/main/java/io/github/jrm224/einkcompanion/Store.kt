@@ -56,7 +56,8 @@ object Store {
 
     // --- Device mode, 3x3 launcher layout (`CF`), and Dzisiaj topic weights (`DW`) ---
 
-    val DEFAULT_SLOTS = listOf("radar", "lang", "poker", "scrabble", "chat", "notes", "gemini", "media", "today")
+    val KNOWN_APPS = listOf("radar", "learn", "qr", "chat", "notes", "gemini", "media", "today", "lang", "poker", "scrabble")
+    val DEFAULT_SLOTS = listOf("radar", "learn", "qr", "chat", "notes", "gemini", "media", "-", "today")
     val DEFAULT_WEIGHTS = intArrayOf(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0)
     const val DEFAULT_LANG_MASK = 1 // bit 0 = RU, bit 1 = DE, bit 2 = IT
 
@@ -64,20 +65,20 @@ object Store {
     fun deviceMode(ctx: Context): Int = prefs(ctx).getInt("device_mode", 0).coerceIn(0, 1)
     fun setDeviceMode(ctx: Context, mode: Int) = prefs(ctx).edit().putInt("device_mode", mode.coerceIn(0, 1)).apply()
 
-    /** Exactly 9 tokens (`radar`, `lang`, ..., `today`, or `-` for empty slot). */
+    /** Exactly 9 tokens (`radar`, `learn`, `qr`, ..., `today`, or `-` for empty slot). */
     fun launcherSlots(ctx: Context): List<String> {
         val raw = prefs(ctx).getString("launcher_slots", null) ?: return DEFAULT_SLOTS
         val parts = raw.split(',').map { it.trim() }
-        if (parts.size != 9 || parts.all { it == "-" || it !in DEFAULT_SLOTS }) return DEFAULT_SLOTS
+        if (parts.size != 9 || parts.all { it == "-" || it !in KNOWN_APPS }) return DEFAULT_SLOTS
         val seen = mutableSetOf<String>()
         val clean = parts.map { tok ->
-            if (tok in DEFAULT_SLOTS && seen.add(tok)) tok else "-"
+            if (tok in KNOWN_APPS && seen.add(tok)) tok else "-"
         }
         return if (seen.isEmpty()) DEFAULT_SLOTS else clean
     }
 
     fun setLauncherSlots(ctx: Context, slots: List<String>) {
-        if (slots.size != 9 || slots.none { it in DEFAULT_SLOTS }) return
+        if (slots.size != 9 || slots.none { it in KNOWN_APPS }) return
         prefs(ctx).edit().putString("launcher_slots", slots.joinToString(",")).apply()
     }
 
@@ -161,6 +162,61 @@ object Store {
         val p = prefs(ctx)
         if (!p.getBoolean("pending_dw_sync", false)) return false
         p.edit().putBoolean("pending_dw_sync", false).apply()
+        return true
+    }
+
+    // --- Saved QR codes (`QC` / `QA`) ---
+
+    fun qrCodes(ctx: Context): List<QrEntry> {
+        val arr = runCatching { JSONArray(prefs(ctx).getString("qr_codes", "[]")) }.getOrNull() ?: return emptyList()
+        val out = mutableListOf<QrEntry>()
+        for (i in 0 until arr.length()) {
+            val o = arr.optJSONObject(i) ?: continue
+            val label = o.optString("label", "").trim()
+            val text = o.optString("text", "")
+            val size = o.optInt("size", 0)
+            val hex = o.optString("hex", "")
+            if (label.isNotEmpty() && size in 21..65 && hex.isNotEmpty()) {
+                out += QrEntry(label, text, size, hex)
+            }
+        }
+        return out
+    }
+
+    fun setQrCodes(ctx: Context, codes: List<QrEntry>) {
+        val arr = JSONArray()
+        codes.take(QrCodes.MAX_CODES).forEach { e ->
+            arr.put(
+                JSONObject()
+                    .put("label", e.label)
+                    .put("text", e.text)
+                    .put("size", e.size)
+                    .put("hex", e.hexBits)
+            )
+        }
+        prefs(ctx).edit().putString("qr_codes", arr.toString()).apply()
+    }
+
+    fun addOrUpdateQrCode(ctx: Context, entry: QrEntry): List<QrEntry> {
+        val list = qrCodes(ctx).toMutableList()
+        val idx = list.indexOfFirst { it.label.equals(entry.label, ignoreCase = true) }
+        if (idx >= 0) {
+            list[idx] = entry
+        } else {
+            if (list.size >= QrCodes.MAX_CODES) list.removeAt(list.lastIndex)
+            list.add(0, entry)
+        }
+        setQrCodes(ctx, list)
+        return list
+    }
+
+    fun setPendingQrSync(ctx: Context, pending: Boolean) =
+        prefs(ctx).edit().putBoolean("pending_qr_sync", pending).apply()
+
+    fun takePendingQrSync(ctx: Context): Boolean {
+        val p = prefs(ctx)
+        if (!p.getBoolean("pending_qr_sync", false)) return false
+        p.edit().putBoolean("pending_qr_sync", false).apply()
         return true
     }
 

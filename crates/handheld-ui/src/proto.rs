@@ -53,6 +53,16 @@ pub enum FromPhone {
     /// `DW\t<goal>\t<w0,...,w12>[\t<lang_mask>]` (also accepts legacy 9-weight CSV):
     /// `Dzisiaj` daily goal + relative topic weights (`0..5`) + language master mask.
     DailyWeights { goal: u16, weights: [u8; crate::today::NUM_SOURCES], lang_mask: u8 },
+    /// `QC` / `QA\t<label>\t<size>\t<hex_bits>`: offline QR code wallet sync.
+    Qr(QrLine),
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum QrLine {
+    /// `QC`: remove all saved QR codes before a fresh sync batch.
+    Clear,
+    /// `QA\t<label>\t<size>\t<hex_bits>`: add or update one QR code bit-matrix.
+    Add { label: String, size: u8, bits: Vec<u8> },
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -321,6 +331,19 @@ impl FromPhone {
                 }
                 FromPhone::DailyWeights { goal: goal.clamp(5, 200), weights, lang_mask }
             }
+            "QC" => FromPhone::Qr(QrLine::Clear),
+            "QA" => {
+                let label = f.req()?;
+                let size: u8 = f.0.next()?.trim().parse().ok()?;
+                if !(crate::qr::MIN_SIZE..=crate::qr::MAX_SIZE).contains(&size) {
+                    return None;
+                }
+                let bits = crate::qr::decode_hex(&f.req()?)?;
+                if bits.len() != crate::qr::QrCode::expected_bytes(size) {
+                    return None;
+                }
+                FromPhone::Qr(QrLine::Add { label, size, bits })
+            }
             _ => return None,
         })
     }
@@ -345,6 +368,7 @@ impl FromPhone {
             FromPhone::Flight(_) => AppId::FlightRadar,
             FromPhone::Config(_) => return None,
             FromPhone::DailyWeights { .. } => AppId::Today,
+            FromPhone::Qr(_) => AppId::Qr,
         })
     }
 }

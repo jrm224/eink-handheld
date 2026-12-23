@@ -35,6 +35,8 @@ pub enum Tile {
 
 enum View {
     Grid,
+    /// Sub-grid opened by the `Nauka` (`AppId::Learning`) folder tile.
+    Folder { selected: usize },
     Settings(ListMenu),
     Rearrange { cursor: usize, picked: Option<usize> },
 }
@@ -82,14 +84,14 @@ impl Launcher {
         self.tile(self.selected)
     }
 
-    /// Top-left corner `(x, y)` of 3x3 grid `slot` (0..9) in display pixels.
+    /// Top-left corner `(x, y)` of 3x3 grid `slot` (`0..9`) in display pixels.
     pub const fn tile_origin(slot: usize) -> (i32, i32) {
         let col = (slot % COLS) as i32;
         let row = (slot / COLS) as i32;
         (GRID_X + col * (TILE_W + GAP), GRID_Y + row * (TILE_H + GAP))
     }
 
-    /// Center `(x, y)` of 3x3 grid `slot` (0..9), handy for touch hit-tests.
+    /// Center `(x, y)` of 3x3 grid `slot` (`0..9`), handy for touch hit-tests.
     pub const fn tile_center(slot: usize) -> (u16, u16) {
         let (x, y) = Self::tile_origin(slot);
         ((x + TILE_W / 2) as u16, (y + TILE_H / 2) as u16)
@@ -118,8 +120,12 @@ impl Launcher {
         from
     }
 
-    fn activate(&self, slot: usize) -> AppAction {
+    fn activate(&mut self, slot: usize) -> AppAction {
         match self.tile(slot) {
+            Tile::App(AppId::Learning) => {
+                self.view = View::Folder { selected: 0 };
+                AppAction::REDRAW
+            }
             Tile::App(app) => AppAction::SwitchApp(app),
             Tile::Empty => AppAction::None,
         }
@@ -177,11 +183,35 @@ impl App for Launcher {
                     self.selected = self.next_populated(self.selected);
                     AppAction::REDRAW
                 }
-                SystemEvent::ButtonPress { button: Button::Power, .. } => self.activate(self.selected),
+                SystemEvent::ButtonPress { button: Button::Power, .. } => {
+                    let s = self.selected;
+                    self.activate(s)
+                }
                 SystemEvent::TouchTap { x, y } => match Self::hit_slot(x, y) {
                     Some(slot) if self.config.slots[slot].is_some() => {
                         self.selected = slot;
                         self.activate(slot)
+                    }
+                    _ => AppAction::None,
+                },
+            },
+            View::Folder { selected } => match *event {
+                SystemEvent::Back => {
+                    self.view = View::Grid;
+                    AppAction::REDRAW
+                }
+                SystemEvent::ButtonPress { long_press: true, .. } => AppAction::None,
+                SystemEvent::ButtonPress { button: Button::Boot, .. } => {
+                    *selected = (*selected + 1) % AppId::LEARNING_APPS.len();
+                    AppAction::REDRAW
+                }
+                SystemEvent::ButtonPress { button: Button::Power, .. } => {
+                    AppAction::SwitchApp(AppId::LEARNING_APPS[*selected])
+                }
+                SystemEvent::TouchTap { x, y } => match Self::hit_slot(x, y) {
+                    Some(slot) if slot < AppId::LEARNING_APPS.len() => {
+                        *selected = slot;
+                        AppAction::SwitchApp(AppId::LEARNING_APPS[slot])
                     }
                     _ => AppAction::None,
                 },
@@ -228,9 +258,7 @@ impl App for Launcher {
                 }
             },
             View::Rearrange { cursor, picked } => match *event {
-                SystemEvent::Back => {
-                    self.open_settings(ctx)
-                }
+                SystemEvent::Back => self.open_settings(ctx),
                 SystemEvent::ButtonPress { button: Button::Boot, long_press: false } => {
                     *cursor = (*cursor + 1) % SLOTS;
                     AppAction::REDRAW
@@ -284,6 +312,12 @@ impl App for Launcher {
                     if let Tile::App(app) = self.tile(slot) {
                         draw_tile(fb, slot, app, slot == self.selected, false);
                     }
+                }
+            }
+            View::Folder { selected } => {
+                widgets::header(fb, "< Nauka");
+                for (slot, &app) in AppId::LEARNING_APPS.iter().enumerate() {
+                    draw_tile(fb, slot, app, slot == *selected, false);
                 }
             }
             View::Settings(menu) => {
@@ -484,6 +518,38 @@ fn draw_icon(
                 .into_styled(stroke2)
                 .draw(fb);
         }
+        AppId::Qr => {
+            // Miniature QR code glyph: 3 finder squares + data modules.
+            let x0 = cx - 10;
+            let y0 = cy - 10;
+            let finder = |fb: &mut DisplayBuffer, fx: i32, fy: i32| {
+                let _ = Rectangle::new(Point::new(fx, fy), Size::new(7, 7)).into_styled(stroke1).draw(fb);
+                let _ = Rectangle::new(Point::new(fx + 2, fy + 2), Size::new(3, 3)).into_styled(fill).draw(fb);
+            };
+            finder(fb, x0, y0);
+            finder(fb, x0 + 13, y0);
+            finder(fb, x0, y0 + 13);
+            for (dx, dy) in [(9, 2), (9, 6), (9, 10), (13, 10), (17, 10), (11, 14), (15, 14), (18, 17), (13, 18)] {
+                let _ = Rectangle::new(Point::new(x0 + dx, y0 + dy), Size::new(2, 2)).into_styled(fill).draw(fb);
+            }
+        }
+        AppId::Learning => {
+            // Open book icon representing Languages, Poker & Scrabble.
+            let _ = Line::new(Point::new(cx, cy - 7), Point::new(cx, cy + 9)).into_styled(stroke2).draw(fb);
+            // Left page
+            let _ = Line::new(Point::new(cx, cy - 7), Point::new(cx - 12, cy - 9)).into_styled(stroke2).draw(fb);
+            let _ = Line::new(Point::new(cx - 12, cy - 9), Point::new(cx - 12, cy + 7)).into_styled(stroke2).draw(fb);
+            let _ = Line::new(Point::new(cx - 12, cy + 7), Point::new(cx, cy + 9)).into_styled(stroke2).draw(fb);
+            // Right page
+            let _ = Line::new(Point::new(cx, cy - 7), Point::new(cx + 12, cy - 9)).into_styled(stroke2).draw(fb);
+            let _ = Line::new(Point::new(cx + 12, cy - 9), Point::new(cx + 12, cy + 7)).into_styled(stroke2).draw(fb);
+            let _ = Line::new(Point::new(cx + 12, cy + 7), Point::new(cx, cy + 9)).into_styled(stroke2).draw(fb);
+            // Text lines on pages
+            for dy in [-3, 1] {
+                let _ = Line::new(Point::new(cx - 9, cy + dy), Point::new(cx - 3, cy + dy + 1)).into_styled(stroke1).draw(fb);
+                let _ = Line::new(Point::new(cx + 3, cy + dy + 1), Point::new(cx + 9, cy + dy)).into_styled(stroke1).draw(fb);
+            }
+        }
         AppId::Launcher => {}
     }
 }
@@ -509,15 +575,15 @@ mod tests {
         // Long-press BOOT opens Launcher/App settings; Back returns to grid.
         assert_eq!(ev(&mut l, press(Button::Boot, true)), AppAction::REDRAW);
         assert_eq!(ev(&mut l, SystemEvent::Back), AppAction::REDRAW);
-        for _ in 0..SLOTS {
+        for _ in 0..8 {
             ev(&mut l, press(Button::Boot, false));
         }
-        assert_eq!(l.selected(), Tile::App(AppId::Today), "wraps around");
+        assert_eq!(l.selected(), Tile::App(AppId::Today), "wraps around all 8 populated tiles");
         ev(&mut l, press(Button::Boot, false));
         assert_eq!(l.selected(), Tile::App(AppId::FlightRadar));
         assert_eq!(ev(&mut l, press(Button::Power, false)), AppAction::SwitchApp(AppId::FlightRadar));
         ev(&mut l, press(Button::Boot, false));
-        assert_eq!(l.selected(), Tile::App(AppId::Languages));
+        assert_eq!(l.selected(), Tile::App(AppId::Learning));
     }
 
     #[test]
@@ -528,12 +594,17 @@ mod tests {
         assert_eq!(ev(&mut l, SystemEvent::Back), AppAction::REDRAW);
         assert_eq!(ev(&mut l, SystemEvent::Back), AppAction::REDRAW);
         assert_eq!(l.selected(), Tile::App(AppId::Today));
-        // Tap each app tile by its grid slot (0..9); Radar is slot 0, Dzisiaj is slot 8 (bottom-right).
-        for (idx, &expected) in AppId::LAUNCHABLE.iter().enumerate() {
-            let (x, y) = Launcher::tile_center(idx);
-            assert_eq!(ev(&mut l, SystemEvent::TouchTap { x, y }), AppAction::SwitchApp(expected));
-            assert_eq!(l.selected(), Tile::App(expected));
-        }
+        // Tap Radar (slot 0) and QR (slot 2).
+        let (x0, y0) = Launcher::tile_center(0);
+        assert_eq!(ev(&mut l, SystemEvent::TouchTap { x: x0, y: y0 }), AppAction::SwitchApp(AppId::FlightRadar));
+        let (x2, y2) = Launcher::tile_center(2);
+        assert_eq!(ev(&mut l, SystemEvent::TouchTap { x: x2, y: y2 }), AppAction::SwitchApp(AppId::Qr));
+        // Tap Nauka folder (slot 1) -> opens Learning sub-grid, then tap Poker (slot 1 inside folder).
+        let (x1, y1) = Launcher::tile_center(1);
+        assert_eq!(ev(&mut l, SystemEvent::TouchTap { x: x1, y: y1 }), AppAction::REDRAW);
+        assert_eq!(ev(&mut l, SystemEvent::TouchTap { x: x1, y: y1 }), AppAction::SwitchApp(AppId::Poker));
+        // Back exits folder to main grid.
+        assert_eq!(ev(&mut l, SystemEvent::Back), AppAction::REDRAW);
         let (x8, y8) = Launcher::tile_center(8);
         assert_eq!(ev(&mut l, SystemEvent::TouchTap { x: x8, y: y8 }), AppAction::SwitchApp(AppId::Today));
     }

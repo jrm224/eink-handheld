@@ -26,21 +26,33 @@ pub enum AppId {
     Poker,
     /// Real-time nearby flights on a radar map.
     FlightRadar,
+    /// Offline QR code wallet synced from the phone companion app.
+    Qr,
+    /// Learning folder tile (`Nauka`) containing Languages, Poker, and Scrabble.
+    Learning,
 }
 
 impl AppId {
-    /// Apps shown in the 3x3 tile launcher (slots 0..9; `Today` sits in the
-    /// bottom-right corner for thumb access, and the header bar refreshes).
-    pub const LAUNCHABLE: [AppId; 9] = [
+    /// All apps/folders that can be placed on the 3x3 launcher grid.
+    pub const LAUNCHABLE: [AppId; 11] = [
         AppId::FlightRadar,
-        AppId::Languages,
-        AppId::Poker,
-        AppId::Scrabble,
+        AppId::Learning,
+        AppId::Qr,
         AppId::WhatsApp,
         AppId::Notes,
         AppId::GeminiAssistant,
         AppId::MediaRemote,
         AppId::Today,
+        AppId::Languages,
+        AppId::Poker,
+        AppId::Scrabble,
+    ];
+
+    /// Apps grouped inside the `Nauka` (`AppId::Learning`) folder screen.
+    pub const LEARNING_APPS: [AppId; 3] = [
+        AppId::Languages,
+        AppId::Poker,
+        AppId::Scrabble,
     ];
 
     /// Short label used on launcher tiles (fits a 62 px tile in `Face::Small`).
@@ -56,6 +68,8 @@ impl AppId {
             AppId::Notes => "Notatki",
             AppId::Poker => "Poker",
             AppId::FlightRadar => "Radar",
+            AppId::Qr => "QR",
+            AppId::Learning => "Nauka",
         }
     }
 }

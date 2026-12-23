@@ -12,7 +12,7 @@ use crate::app::{AppId, Platform};
 use crate::blob::{Reader, Writer};
 
 pub const STORAGE_KEY: &str = "cfg1";
-const VERSION: u8 = 1;
+const VERSION: u8 = 2;
 pub const SLOTS: usize = 9;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -49,6 +49,8 @@ pub fn app_code(app: AppId) -> u8 {
         AppId::GeminiAssistant => 7,
         AppId::MediaRemote => 8,
         AppId::Today => 9,
+        AppId::Qr => 10,
+        AppId::Learning => 11,
         AppId::Launcher => 0,
     }
 }
@@ -64,6 +66,8 @@ pub fn app_from_code(code: u8) -> Option<AppId> {
         7 => Some(AppId::GeminiAssistant),
         8 => Some(AppId::MediaRemote),
         9 => Some(AppId::Today),
+        10 => Some(AppId::Qr),
+        11 => Some(AppId::Learning),
         _ => None,
     }
 }
@@ -80,6 +84,8 @@ pub fn app_token(app: AppId) -> &'static str {
         AppId::GeminiAssistant => "gemini",
         AppId::MediaRemote => "media",
         AppId::Today => "today",
+        AppId::Qr => "qr",
+        AppId::Learning => "learn",
         AppId::Launcher => "-",
     }
 }
@@ -95,6 +101,8 @@ pub fn app_from_token(tok: &str) -> Option<AppId> {
         "gemini" => Some(AppId::GeminiAssistant),
         "media" => Some(AppId::MediaRemote),
         "today" => Some(AppId::Today),
+        "qr" => Some(AppId::Qr),
+        "learn" => Some(AppId::Learning),
         _ => None,
     }
 }
@@ -107,11 +115,20 @@ pub struct DeviceConfig {
 
 impl Default for DeviceConfig {
     fn default() -> Self {
-        let mut slots = [None; SLOTS];
-        for (i, &app) in AppId::LAUNCHABLE.iter().enumerate().take(SLOTS) {
-            slots[i] = Some(app);
+        Self {
+            mode: DeviceMode::Launcher,
+            slots: [
+                Some(AppId::FlightRadar),
+                Some(AppId::Learning),
+                Some(AppId::Qr),
+                Some(AppId::WhatsApp),
+                Some(AppId::Notes),
+                Some(AppId::GeminiAssistant),
+                Some(AppId::MediaRemote),
+                None,
+                Some(AppId::Today),
+            ],
         }
-        Self { mode: DeviceMode::Launcher, slots }
     }
 }
 
@@ -137,19 +154,39 @@ impl DeviceConfig {
 
     pub fn decode(bytes: &[u8]) -> Option<Self> {
         let mut r = Reader::new(bytes);
-        if r.u8()? != VERSION {
+        let ver = r.u8()?;
+        if ver != 1 && ver != VERSION {
             return None;
         }
         let mode = DeviceMode::from_u8(r.u8()?);
         let mut slots = [None; SLOTS];
-        let mut seen = 0u16;
+        let mut seen = 0u32;
         for slot in &mut slots {
             let code = r.u8()?;
             if let Some(app) = app_from_code(code) {
-                let bit = 1u16 << code;
+                let bit = 1u32 << code;
                 if seen & bit == 0 {
                     seen |= bit;
                     *slot = Some(app);
+                }
+            }
+        }
+        // Migrate v1 configs: group Languages/Poker/Scrabble into Learning and add QR cleanly.
+        if ver == 1 {
+            let mut placed_learn = false;
+            for slot in &mut slots {
+                if matches!(*slot, Some(AppId::Languages | AppId::Poker | AppId::Scrabble)) {
+                    if !placed_learn {
+                        *slot = Some(AppId::Learning);
+                        placed_learn = true;
+                    } else {
+                        *slot = None;
+                    }
+                }
+            }
+            if !slots.contains(&Some(AppId::Qr)) {
+                if let Some(empty) = slots.iter_mut().find(|s| s.is_none()) {
+                    *empty = Some(AppId::Qr);
                 }
             }
         }
@@ -168,7 +205,7 @@ impl DeviceConfig {
             _ => return None,
         };
         let mut slots = [None; SLOTS];
-        let mut seen = 0u16;
+        let mut seen = 0u32;
         let mut count = 0usize;
         for (i, tok) in csv.split(',').enumerate() {
             if i >= SLOTS {
@@ -176,7 +213,7 @@ impl DeviceConfig {
             }
             count += 1;
             if let Some(app) = app_from_token(tok) {
-                let bit = 1u16 << app_code(app);
+                let bit = 1u32 << app_code(app);
                 if seen & bit == 0 {
                     seen |= bit;
                     slots[i] = Some(app);
@@ -246,10 +283,12 @@ mod tests {
     fn config_roundtrips_and_parses_wire() {
         let mut p = MemoryPlatform::default();
         let mut cfg = DeviceConfig::default();
-        assert_eq!(cfg.installed_count(), 9);
-        assert!(cfg.toggle_app(AppId::Scrabble));
         assert_eq!(cfg.installed_count(), 8);
-        assert!(cfg.slot_of(AppId::Scrabble).is_none());
+        assert_eq!(cfg.slot_of(AppId::Learning), Some(1));
+        assert_eq!(cfg.slot_of(AppId::Qr), Some(2));
+        assert!(cfg.toggle_app(AppId::Notes));
+        assert_eq!(cfg.installed_count(), 7);
+        assert!(cfg.slot_of(AppId::Notes).is_none());
         cfg.mode = DeviceMode::TodayOnly;
         cfg.shift_slot(8, -1); // swap Today from slot 8 to slot 7
         assert_eq!(cfg.slot_of(AppId::Today), Some(7));

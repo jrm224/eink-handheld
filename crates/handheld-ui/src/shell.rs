@@ -17,6 +17,7 @@ use crate::notes;
 use crate::notes_app::NotesApp;
 use crate::poker::PokerApp;
 use crate::proto::{FromPhone, MediaLine, ToPhone, TutorLine};
+use crate::qr::{self, QrApp};
 use crate::radar::RadarApp;
 use crate::today::{self, TodayApp};
 use crate::widgets::HEADER_H;
@@ -63,6 +64,12 @@ impl Shell {
             }
             FromPhone::DailyWeights { goal, weights, lang_mask } => {
                 today::apply_weights(self.platform.as_mut(), *goal, *weights, *lang_mask);
+            }
+            FromPhone::Qr(line) => {
+                let mut st = qr::QrStore::load(self.platform.as_mut());
+                if st.apply(line) {
+                    st.save(self.platform.as_mut());
+                }
             }
             // Replayed when Media Remote opens.
             FromPhone::Media(MediaLine::NowPlaying(_)) => self.media[0] = Some(msg.clone()),
@@ -187,7 +194,7 @@ impl Shell {
             old.on_unmount(self.platform.as_mut());
         }
         let mut app: Box<dyn App> = match target {
-            AppId::Launcher => {
+            AppId::Launcher | AppId::Learning => {
                 let cfg = DeviceConfig::load(self.platform.as_mut());
                 self.launcher.set_config(cfg);
                 return;
@@ -201,6 +208,7 @@ impl Shell {
             AppId::Notes => Box::new(NotesApp::new()),
             AppId::Poker => Box::new(PokerApp::new()),
             AppId::FlightRadar => Box::new(RadarApp::new()),
+            AppId::Qr => Box::new(QrApp::new()),
         };
         app.on_mount(self.platform.as_mut());
         if target == AppId::MediaRemote {
@@ -258,7 +266,7 @@ mod tests {
         let next = SystemEvent::ButtonPress { button: Button::Boot, long_press: false };
         let select = SystemEvent::ButtonPress { button: Button::Power, long_press: false };
 
-        for _ in 0..7 {
+        for _ in 0..6 {
             assert_eq!(s.handle_event(&next), Some(RedrawScope::Partial));
         }
         assert_eq!(s.handle_event(&select), Some(RedrawScope::Partial));
@@ -277,9 +285,10 @@ mod tests {
         let back = SystemEvent::TouchTap { x: 10, y: 5 }; // header "<"
         let next = SystemEvent::ButtonPress { button: Button::Boot, long_press: false };
         let select = SystemEvent::ButtonPress { button: Button::Power, long_press: false };
-        s.handle_event(&next); // Odśwież (slot 0)
-        s.handle_event(&next); // Languages (slot 1)
-        s.handle_event(&select);
+        s.handle_event(&next); // FlightRadar (slot 0)
+        s.handle_event(&next); // Nauka folder (slot 1)
+        s.handle_event(&select); // enter Nauka folder (Languages selected)
+        s.handle_event(&select); // open Languages
         assert_eq!(s.current(), AppId::Languages);
         s.handle_event(&select); // Russian course menu
         s.handle_event(&select); // Ucz się
@@ -299,10 +308,10 @@ mod tests {
         assert_eq!(s.current(), AppId::FlightRadar);
         s.handle_event(&SystemEvent::TouchTap { x: 10, y: 5 }); // header back
         assert_eq!(s.current(), AppId::Launcher);
-        // Launcher: no back zone, a left-column tile tap (slot 3 = Scrabble) opens with partial refresh.
+        // Launcher: no back zone, a left-column tile tap (slot 3 = WhatsApp) opens with partial refresh.
         let (x3, y3) = Launcher::tile_center(3);
         assert_eq!(s.handle_event(&SystemEvent::TouchTap { x: x3, y: y3 }), Some(RedrawScope::Partial));
-        assert_eq!(s.current(), AppId::Scrabble);
+        assert_eq!(s.current(), AppId::WhatsApp);
         // Back to launcher via left third.
         s.handle_event(&SystemEvent::TouchTap { x: 20, y: 80 });
         assert_eq!(s.current(), AppId::Launcher);
@@ -313,9 +322,10 @@ mod tests {
         // Inside Today home: left third = back to launcher.
         s.handle_event(&SystemEvent::TouchTap { x: 20, y: 80 });
         assert_eq!(s.current(), AppId::Launcher);
-        // Tap Languages (slot 1, top-center).
+        // Tap Nauka folder (slot 1, top-center) -> tap Languages (slot 0 inside folder).
         let (x1, y1) = Launcher::tile_center(1);
         assert_eq!(s.handle_event(&SystemEvent::TouchTap { x: x1, y: y1 }), Some(RedrawScope::Partial));
+        assert_eq!(s.handle_event(&SystemEvent::TouchTap { x: x0, y: y0 }), Some(RedrawScope::Partial));
         assert_eq!(s.current(), AppId::Languages);
         s.handle_event(&SystemEvent::TouchTap { x: 120, y: 50 }); // "Русский" (right part)
         s.handle_event(&SystemEvent::TouchTap { x: 120, y: 50 }); // "Ucz się" -> card front
@@ -336,10 +346,11 @@ mod tests {
     fn choice_answers_are_not_the_back_zone() {
         let mut s = shell();
         let press = |button| SystemEvent::ButtonPress { button, long_press: false };
-        // Languages (slot 1: 2x Boot from Today) > Русский > Gramatyka > first topic (rule page).
+        // Nauka (slot 1: 2x Boot from Today) > Languages > Русский > Gramatyka > first topic (rule page).
         for b in [
             Button::Boot,
             Button::Boot,
+            Button::Power,
             Button::Power,
             Button::Power,
             Button::Boot,

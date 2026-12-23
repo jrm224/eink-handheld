@@ -34,6 +34,8 @@ class MainActivity : Activity() {
     private lateinit var appUpdateButton: Button
     private lateinit var launcherSummary: TextView
     private lateinit var weightsSummary: TextView
+    private lateinit var qrSummary: TextView
+    private lateinit var qrListBox: LinearLayout
     private val appChecks = mutableMapOf<String, CheckBox>()
     private val slotLabels = arrayOfNulls<TextView>(9)
     private lateinit var goalLabel: TextView
@@ -119,6 +121,21 @@ class MainActivity : Activity() {
         buildWeightsPanel(weightsPanel)
         root.addView(weightsPanel, MATCH_PARENT, WRAP_CONTENT)
 
+        val qrPanel = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            visibility = View.GONE
+            setPadding((8 * resources.displayMetrics.density).toInt(), 0, 0, (8 * resources.displayMetrics.density).toInt())
+        }
+        val qrToggle = button("▸ Kody QR (portfel offline)") {
+            val open = qrPanel.visibility != View.VISIBLE
+            qrPanel.visibility = if (open) View.VISIBLE else View.GONE
+            refreshConfigViews()
+        }
+        qrSummary = TextView(this).apply { textSize = 12f }
+        root.addView(qrSummary, MATCH_PARENT, WRAP_CONTENT)
+        buildQrPanel(qrPanel)
+        root.addView(qrPanel, MATCH_PARENT, WRAP_CONTENT)
+
         // Keep arrow glyphs in sync when toggling collapsible panels.
         launcherToggle.setOnClickListener {
             val open = launcherPanel.visibility != View.VISIBLE
@@ -130,6 +147,12 @@ class MainActivity : Activity() {
             val open = weightsPanel.visibility != View.VISIBLE
             weightsPanel.visibility = if (open) View.VISIBLE else View.GONE
             weightsToggle.text = "${if (open) "▾" else "▸"} Częstotliwość tematów w Dzisiaj"
+            refreshConfigViews()
+        }
+        qrToggle.setOnClickListener {
+            val open = qrPanel.visibility != View.VISIBLE
+            qrPanel.visibility = if (open) View.VISIBLE else View.GONE
+            qrToggle.text = "${if (open) "▾" else "▸"} Kody QR (portfel offline)"
             refreshConfigViews()
         }
 
@@ -228,16 +251,45 @@ class MainActivity : Activity() {
         }
         intent.getStringExtra("github_repo")?.let { Store.setGithubRepo(this, it); intent.removeExtra("github_repo") }
         intent.getStringExtra("github_token")?.let { Store.setGithubToken(this, it); intent.removeExtra("github_token") }
+        intent.getStringExtra("qr_text")?.let { qrText ->
+            val qrLabel = intent.getStringExtra("qr_label")
+            intent.removeExtra("qr_text")
+            intent.removeExtra("qr_label")
+            QrCodes.createEntry(qrText, qrLabel)?.let { entry ->
+                Store.addOrUpdateQrCode(this, entry)
+                pushQrCodes(silent = true)
+            }
+        }
         intent.extras?.takeIf { it.containsKey("bench") }?.let { Bench.start(this, it); intent.removeExtra("bench") }
     }
 
     @Deprecated("Deprecated in Java")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
-        if (requestCode == REQ_OTA_FILE && resultCode == RESULT_OK) {
-            data?.data?.let { uri ->
-                Ota.updateFromUri(this, uri, uri.lastPathSegment?.substringAfterLast('/') ?: "firmware.bin")
-                refresh()
+        if (resultCode != RESULT_OK || data == null) return
+        when (requestCode) {
+            REQ_OTA_FILE -> {
+                data.data?.let { uri ->
+                    Ota.updateFromUri(this, uri, uri.lastPathSegment?.substringAfterLast('/') ?: "firmware.bin")
+                    refresh()
+                }
+            }
+            REQ_QR_SCAN -> {
+                val text = data.getStringExtra(QrScanActivity.EXTRA_QR_TEXT) ?: return
+                promptAndSaveQr(text)
+            }
+            REQ_QR_IMAGE -> {
+                val uri = data.data ?: return
+                Thread {
+                    val decoded = QrCodes.decodeUri(applicationContext, uri)
+                    runOnUiThread {
+                        if (decoded != null) {
+                            promptAndSaveQr(decoded)
+                        } else {
+                            Toast.makeText(this, "Nie znaleziono kodu QR na obrazku", Toast.LENGTH_LONG).show()
+                        }
+                    }
+                }.start()
             }
         }
     }
@@ -381,13 +433,124 @@ class MainActivity : Activity() {
             setOnClickListener { pushDeviceConfig() }
         }, MATCH_PARENT, WRAP_CONTENT)
         panel.addView(Button(this).apply {
-            text = "Przywróć domyślny układ (wszystkie 9)"
+            text = "Przywróć domyślny układ"
             setOnClickListener {
                 Store.setLauncherSlots(this@MainActivity, Store.DEFAULT_SLOTS)
                 refreshConfigViews()
                 pushDeviceConfig()
             }
         }, MATCH_PARENT, WRAP_CONTENT)
+    }
+
+    private fun buildQrPanel(panel: LinearLayout) {
+        panel.addView(Button(this).apply {
+            text = "Skanuj kod QR (aparat)"
+            setOnClickListener {
+                startActivityForResult(Intent(this@MainActivity, QrScanActivity::class.java), REQ_QR_SCAN)
+            }
+        }, MATCH_PARENT, WRAP_CONTENT)
+        panel.addView(Button(this).apply {
+            text = "Importuj kod QR z obrazka / zrzutu"
+            setOnClickListener {
+                val pick = Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
+                    addCategory(Intent.CATEGORY_OPENABLE)
+                    type = "image/*"
+                }
+                startActivityForResult(pick, REQ_QR_IMAGE)
+            }
+        }, MATCH_PARENT, WRAP_CONTENT)
+        panel.addView(Button(this).apply {
+            text = "Dodaj kod QR z tekstu / linku"
+            setOnClickListener { showManualQrDialog() }
+        }, MATCH_PARENT, WRAP_CONTENT)
+
+        qrListBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        panel.addView(qrListBox, MATCH_PARENT, WRAP_CONTENT)
+
+        panel.addView(Button(this).apply {
+            text = "Wyślij kody QR na E-Ink"
+            setOnClickListener { pushQrCodes(silent = false) }
+        }, MATCH_PARENT, WRAP_CONTENT)
+    }
+
+    private fun promptAndSaveQr(qrText: String) {
+        val suggested = QrCodes.suggestLabel(qrText)
+        val input = EditText(this).apply {
+            setText(suggested)
+            setSingleLine()
+            setSelection(text.length)
+        }
+        val pad = (16 * resources.displayMetrics.density).toInt()
+        val box = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(pad, pad / 2, pad, 0)
+            addView(TextView(this@MainActivity).apply {
+                text = "Zeskanowano (${qrText.length} znaków). Nazwa na E-Ink:"
+                textSize = 13f
+            })
+            addView(input, MATCH_PARENT, WRAP_CONTENT)
+        }
+        android.app.AlertDialog.Builder(this)
+            .setTitle("Zapisz kod QR")
+            .setView(box)
+            .setPositiveButton("Zapisz") { _, _ ->
+                val entry = QrCodes.createEntry(qrText, input.text.toString())
+                if (entry == null) {
+                    Toast.makeText(this, "Kod QR za duży (maks. 65×65 modułów)", Toast.LENGTH_LONG).show()
+                    return@setPositiveButton
+                }
+                Store.addOrUpdateQrCode(this, entry)
+                refreshConfigViews()
+                pushQrCodes(silent = false)
+            }
+            .setNegativeButton("Anuluj", null)
+            .show()
+    }
+
+    private fun showManualQrDialog() {
+        val pad = (16 * resources.displayMetrics.density).toInt()
+        val labelIn = EditText(this).apply { hint = "Nazwa (np. Wi-Fi, Karta)"; setSingleLine() }
+        val textIn = EditText(this).apply { hint = "Treść lub link URL"; setSingleLine() }
+        val box = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(pad, pad / 2, pad, 0)
+            addView(labelIn, MATCH_PARENT, WRAP_CONTENT)
+            addView(textIn, MATCH_PARENT, WRAP_CONTENT)
+        }
+        android.app.AlertDialog.Builder(this)
+            .setTitle("Nowy kod QR")
+            .setView(box)
+            .setPositiveButton("Dodaj") { _, _ ->
+                val raw = textIn.text.toString().trim()
+                val entry = QrCodes.createEntry(raw, labelIn.text.toString())
+                if (entry == null) {
+                    Toast.makeText(this, "Wpisz poprawną treść (maks. 65×65 modułów)", Toast.LENGTH_LONG).show()
+                    return@setPositiveButton
+                }
+                Store.addOrUpdateQrCode(this, entry)
+                refreshConfigViews()
+                pushQrCodes(silent = false)
+            }
+            .setNegativeButton("Anuluj", null)
+            .show()
+    }
+
+    private fun pushQrCodes(silent: Boolean) {
+        val lines = QrCodes.syncLines(this)
+        var allSent = true
+        for (line in lines) {
+            if (!LinkService.sendIfConnected(line)) {
+                allSent = false
+                break
+            }
+        }
+        if (allSent) {
+            Store.setPendingQrSync(this, false)
+            if (!silent) Toast.makeText(this, "Wysłano kody QR na E-Ink", Toast.LENGTH_SHORT).show()
+        } else {
+            Store.setPendingQrSync(this, true)
+            if (!silent) Toast.makeText(this, "Zapisano – wyśle się po połączeniu z E-Ink", Toast.LENGTH_SHORT).show()
+        }
     }
 
     private fun buildWeightsPanel(panel: LinearLayout) {
@@ -508,7 +671,7 @@ class MainActivity : Activity() {
     private fun refreshConfigViews() {
         val slots = Store.launcherSlots(this)
         val installed = slots.count { it != "-" }
-        launcherSummary.text = "Zainstalowano: $installed / 9 aplikacji"
+        launcherSummary.text = "Kafelki na ekranie głównym: $installed / 9"
 
         suppressCheckCallback = true
         for ((tok, cb) in appChecks) {
@@ -522,6 +685,56 @@ class MainActivity : Activity() {
             val c = i % 3 + 1
             val name = labelsByTok[slots[i]] ?: "(puste)"
             slotLabels[i]?.text = "${i + 1} [$r,$c]  $name"
+        }
+
+        val codes = Store.qrCodes(this)
+        qrSummary.text = if (codes.isEmpty()) {
+            "Zapisane kody QR: 0"
+        } else {
+            "Zapisane kody QR: ${codes.size} (${codes.take(3).joinToString(", ") { it.label }})"
+        }
+        qrListBox.removeAllViews()
+        val btnW = (44 * resources.displayMetrics.density).toInt()
+        val delW = (64 * resources.displayMetrics.density).toInt()
+        for (idx in codes.indices) {
+            val entry = codes[idx]
+            val row = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                gravity = Gravity.CENTER_VERTICAL
+            }
+            row.addView(
+                TextView(this).apply {
+                    text = "${idx + 1}. ${entry.label} (${entry.size}×${entry.size})"
+                    textSize = 13f
+                },
+                LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f),
+            )
+            row.addView(Button(this).apply {
+                text = "↑"
+                isEnabled = idx > 0
+                setOnClickListener {
+                    val list = Store.qrCodes(this@MainActivity).toMutableList()
+                    if (idx in 1 until list.size) {
+                        val tmp = list[idx - 1]; list[idx - 1] = list[idx]; list[idx] = tmp
+                        Store.setQrCodes(this@MainActivity, list)
+                        refreshConfigViews()
+                        pushQrCodes(silent = true)
+                    }
+                }
+            }, LinearLayout.LayoutParams(btnW, WRAP_CONTENT))
+            row.addView(Button(this).apply {
+                text = "Usuń"
+                setOnClickListener {
+                    val list = Store.qrCodes(this@MainActivity).toMutableList()
+                    if (idx in list.indices) {
+                        list.removeAt(idx)
+                        Store.setQrCodes(this@MainActivity, list)
+                        refreshConfigViews()
+                        pushQrCodes(silent = false)
+                    }
+                }
+            }, LinearLayout.LayoutParams(delW, WRAP_CONTENT))
+            qrListBox.addView(row, MATCH_PARENT, WRAP_CONTENT)
         }
 
         val goal = Store.dailyGoal(this)
@@ -579,16 +792,20 @@ class MainActivity : Activity() {
 
     companion object {
         private const val REQ_OTA_FILE = 42
+        private const val REQ_QR_SCAN = 43
+        private const val REQ_QR_IMAGE = 44
         private val APPS = listOf(
             "radar" to "Radar (loty)",
-            "lang" to "Języki",
-            "poker" to "Poker",
-            "scrabble" to "Scrabble",
+            "learn" to "Nauka (Języki, Poker, Scrabble)",
+            "qr" to "QR (kody QR)",
             "chat" to "Czat (WhatsApp)",
             "notes" to "Notatki",
             "gemini" to "Gemini",
             "media" to "Media",
             "today" to "Dzisiaj",
+            "lang" to "Języki (osobny kafelek)",
+            "poker" to "Poker (osobny kafelek)",
+            "scrabble" to "Scrabble (osobny kafelek)",
         )
         private val LANG_GROUPS = listOf("Русский", "Deutsch", "Italiano")
         private val TOPICS = listOf(

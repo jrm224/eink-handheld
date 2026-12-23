@@ -293,6 +293,7 @@ class LinkService : Service() {
                 MediaApps.hello { enqueue(it) }
                 if (Store.takePendingConfigSync(this)) enqueue(Store.configLine(this))
                 if (Store.takePendingWeightsSync(this)) enqueue(Store.dailyWeightsLine(this))
+                if (Store.takePendingQrSync(this)) QrCodes.syncLines(this).forEach { enqueue(it) }
                 // A hello means the handheld (re)started: nothing it was
                 // playing or talking about is on its screen any more.
                 stopSpeech()

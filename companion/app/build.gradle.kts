@@ -57,4 +57,6 @@ dependencies {
     implementation("androidx.core:core-ktx:1.17.0")
     // On-device Gemma (LiteRT-LM): offline replacement for the Gemini API.
     implementation("com.google.ai.edge.litertlm:litertlm-android:0.19.0")
+    // QR encoding + camera/image QR decoding for the offline E-Ink QR wallet.
+    implementation("com.google.zxing:core:3.5.3")
 }
