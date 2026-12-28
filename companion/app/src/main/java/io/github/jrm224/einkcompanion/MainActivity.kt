@@ -296,6 +296,7 @@ class MainActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
+        Flights.warmUpLocation(this)
         ticker.post(tick)
     }
 
@@ -321,7 +322,13 @@ class MainActivity : Activity() {
             append("Odczyt czatu: ${if (readerEnabled()) "włączony" else "wyłączony"}\n")
             val hasLoc = checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED ||
                 checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED
-            append("Lokalizacja (Radar): ${if (hasLoc) "przyznana" else "BRAK"}\n")
+            val cachedLoc = Store.lastLocation(this@MainActivity)
+            val locText = when {
+                !hasLoc -> "BRAK"
+                cachedLoc != null -> "przyznana (%.2f, %.2f)".format(cachedLoc.first, cachedLoc.second)
+                else -> "przyznana (czekam na GPS…)"
+            }
+            append("Lokalizacja (Radar): $locText\n")
             append("Gemini: ${if (Store.geminiKey(this@MainActivity).isNullOrBlank()) "brak klucza" else "klucz ustawiony"}\n")
             val contactName = Store.contact(this@MainActivity)
             append("Kontakt: ${contactName.ifBlank { "nie ustawiono" }}\n")

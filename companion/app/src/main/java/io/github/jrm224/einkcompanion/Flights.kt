@@ -18,9 +18,11 @@ import java.io.ByteArrayOutputStream
 import java.net.HttpURLConnection
 import java.net.URL
 import java.util.concurrent.ConcurrentHashMap
+import java.util.concurrent.CountDownLatch
 import java.util.concurrent.Executors
 import java.util.concurrent.ScheduledFuture
 import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicReference
 import kotlin.math.PI
 import kotlin.math.asinh
 import kotlin.math.atan2
@@ -114,9 +116,9 @@ object Flights {
 
     private fun pollOnce(ctx: Context, zoom: Int, reply: (String) -> Unit) {
         if (!watching || zoom != activeZoom) return
-        val loc = resolveLocation(ctx)
+        val (loc, err) = resolveLocation(ctx)
         if (loc == null) {
-            reply("FE\tWłącz lokalizację w aplikacji na telefonie.")
+            reply("FE\t${err ?: "Brak lokalizacji na telefonie."}")
             return
         }
         val (lat, lon) = loc
@@ -197,45 +199,138 @@ object Flights {
 
     // --- Location ----------------------------------------------------------
 
+    /** Warms up location cache from a foreground Activity (e.g. MainActivity.onResume). */
     @SuppressLint("MissingPermission")
-    private fun resolveLocation(ctx: Context): Pair<Double, Double>? {
+    fun warmUpLocation(ctx: Context) {
+        val appCtx = ctx.applicationContext
+        val hasFine = appCtx.checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED
+        val hasCoarse = appCtx.checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED
+        if (!hasFine && !hasCoarse) return
+        val lm = appCtx.getSystemService(LocationManager::class.java) ?: return
+        val providers = buildList {
+            if (Build.VERSION.SDK_INT >= 31 && lm.allProviders.contains(LocationManager.FUSED_PROVIDER)) add(LocationManager.FUSED_PROVIDER)
+            if (lm.allProviders.contains(LocationManager.NETWORK_PROVIDER)) add(LocationManager.NETWORK_PROVIDER)
+            if (lm.allProviders.contains(LocationManager.GPS_PROVIDER)) add(LocationManager.GPS_PROVIDER)
+            if (lm.allProviders.contains(LocationManager.PASSIVE_PROVIDER)) add(LocationManager.PASSIVE_PROVIDER)
+        }
+        var best: Location? = null
+        for (prov in providers) {
+            val loc = runCatching { lm.getLastKnownLocation(prov) }.getOrNull() ?: continue
+            if (best == null || loc.time > best.time) best = loc
+        }
+        if (best != null) {
+            Store.setLastLocation(appCtx, best.latitude, best.longitude)
+        }
+        if (Build.VERSION.SDK_INT >= 30 && lm.isLocationEnabled) {
+            for (prov in providers.filter { it != LocationManager.PASSIVE_PROVIDER }) {
+                runCatching {
+                    lm.getCurrentLocation(prov, null, appCtx.mainExecutor) { fresh ->
+                        if (fresh != null) {
+                            Store.setLastLocation(appCtx, fresh.latitude, fresh.longitude)
+                            LinkService.log("flights: fg fix ($prov) %.3f, %.3f".format(fresh.latitude, fresh.longitude))
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @SuppressLint("MissingPermission")
+    private fun resolveLocation(ctx: Context): Pair<Pair<Double, Double>?, String?> {
         val hasFine = ctx.checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED
         val hasCoarse = ctx.checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED
+        val lm = ctx.getSystemService(LocationManager::class.java)
         if (hasFine || hasCoarse) {
-            val lm = ctx.getSystemService(LocationManager::class.java)
             if (lm != null) {
                 val providers = buildList {
-                    if (Build.VERSION.SDK_INT >= 31) add(LocationManager.FUSED_PROVIDER)
-                    add(LocationManager.GPS_PROVIDER)
-                    add(LocationManager.NETWORK_PROVIDER)
-                    add(LocationManager.PASSIVE_PROVIDER)
+                    if (Build.VERSION.SDK_INT >= 31 && lm.allProviders.contains(LocationManager.FUSED_PROVIDER)) add(LocationManager.FUSED_PROVIDER)
+                    if (lm.allProviders.contains(LocationManager.NETWORK_PROVIDER)) add(LocationManager.NETWORK_PROVIDER)
+                    if (lm.allProviders.contains(LocationManager.GPS_PROVIDER)) add(LocationManager.GPS_PROVIDER)
+                    if (lm.allProviders.contains(LocationManager.PASSIVE_PROVIDER)) add(LocationManager.PASSIVE_PROVIDER)
                 }
                 var best: Location? = null
                 for (prov in providers) {
                     val loc = runCatching { lm.getLastKnownLocation(prov) }.getOrNull() ?: continue
                     if (best == null || loc.time > best.time) best = loc
                 }
-                // Request a fresh single fix asynchronously if stale (>2 min) or missing.
-                val stale = best == null || (System.currentTimeMillis() - best.time) > 120_000L
-                if (stale && Build.VERSION.SDK_INT >= 30) {
-                    val prov = when {
-                        Build.VERSION.SDK_INT >= 31 && lm.allProviders.contains(LocationManager.FUSED_PROVIDER) -> LocationManager.FUSED_PROVIDER
-                        lm.isProviderEnabled(LocationManager.NETWORK_PROVIDER) -> LocationManager.NETWORK_PROVIDER
-                        else -> LocationManager.GPS_PROVIDER
+                if (best != null) {
+                    Store.setLastLocation(ctx, best.latitude, best.longitude)
+                    // Refresh quietly in background if older than 2 min.
+                    if (Build.VERSION.SDK_INT >= 30 && (System.currentTimeMillis() - best.time) > 120_000L) {
+                        val prov = providers.firstOrNull { it != LocationManager.PASSIVE_PROVIDER }
+                        if (prov != null) {
+                            runCatching {
+                                lm.getCurrentLocation(prov, null, ctx.mainExecutor) { fresh ->
+                                    if (fresh != null) Store.setLastLocation(ctx, fresh.latitude, fresh.longitude)
+                                }
+                            }
+                        }
                     }
-                    runCatching {
-                        lm.getCurrentLocation(prov, null, ctx.mainExecutor) { fresh ->
-                            if (fresh != null) Store.setLastLocation(ctx, fresh.latitude, fresh.longitude)
+                    return (best.latitude to best.longitude) to null
+                }
+
+                // No cached OS fix yet: actively wait up to 5 s across active providers.
+                if (Build.VERSION.SDK_INT >= 30 && lm.isLocationEnabled) {
+                    val active = providers.filter { it != LocationManager.PASSIVE_PROVIDER }
+                    if (active.isNotEmpty()) {
+                        val result = AtomicReference<Location?>(null)
+                        val latch = CountDownLatch(1)
+                        for (prov in active) {
+                            runCatching {
+                                lm.getCurrentLocation(prov, null, ctx.mainExecutor) { fresh ->
+                                    if (fresh != null && result.compareAndSet(null, fresh)) {
+                                        latch.countDown()
+                                    }
+                                }
+                            }
+                        }
+                        runCatching { latch.await(5, TimeUnit.SECONDS) }
+                        result.get()?.let { fresh ->
+                            Store.setLastLocation(ctx, fresh.latitude, fresh.longitude)
+                            LinkService.log("flights: live fix %.3f, %.3f".format(fresh.latitude, fresh.longitude))
+                            return (fresh.latitude to fresh.longitude) to null
                         }
                     }
                 }
-                if (best != null) {
-                    Store.setLastLocation(ctx, best.latitude, best.longitude)
-                    return best.latitude to best.longitude
-                }
             }
         }
-        return Store.lastLocation(ctx)
+
+        // Fallback 1: previously saved coordinates.
+        Store.lastLocation(ctx)?.let { return it to null }
+
+        // Fallback 2: coarse IP geolocation (works indoors / background on Android 14+ without GPS lock).
+        fetchIpLocation()?.let { ipLoc ->
+            Store.setLastLocation(ctx, ipLoc.first, ipLoc.second)
+            LinkService.log("flights: IP fallback %.3f, %.3f".format(ipLoc.first, ipLoc.second))
+            return ipLoc to null
+        }
+
+        val locOn = lm?.isLocationEnabled == true
+        LinkService.log("flights: no location (fine=$hasFine coarse=$hasCoarse sysLoc=$locOn)")
+        val msg = when {
+            !hasFine && !hasCoarse -> "Brak uprawnień lokalizacji w aplikacji."
+            !locOn -> "Włącz GPS/Lokalizację w ustawieniach telefonu."
+            else -> "Brak sygnału GPS i sieci – spróbuj ponownie."
+        }
+        return null to msg
+    }
+
+    private fun fetchIpLocation(): Pair<Double, Double>? {
+        val endpoints = listOf(
+            "https://get.geojs.io/v1/ip/geo.json" to ("latitude" to "longitude"),
+            "https://ipwho.is/" to ("latitude" to "longitude"),
+        )
+        for ((url, keys) in endpoints) {
+            val raw = httpGetText(url, 5_000) ?: continue
+            val pair = runCatching {
+                val o = JSONObject(raw)
+                val lat = o.optString(keys.first, "").toDoubleOrNull() ?: o.optDouble(keys.first, Double.NaN)
+                val lon = o.optString(keys.second, "").toDoubleOrNull() ?: o.optDouble(keys.second, Double.NaN)
+                if (lat.isFinite() && lon.isFinite() && (lat != 0.0 || lon != 0.0)) lat to lon else null
+            }.getOrNull()
+            if (pair != null) return pair
+        }
+        return null
     }
 
     // --- Mercator Viewport & 1-bit Basemap ---------------------------------
